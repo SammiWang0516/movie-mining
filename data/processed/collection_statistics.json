@@ -1,107 +1,108 @@
 {
-  "input_accepted_entries": 5000,
-  "documents_written": 5000,
+  "input_accepted_entries": 10400,
+  "documents_written": 10400,
   "documents_excluded": 0,
   "cast_limit": 10,
-  "release_year_min": 2024,
+  "release_year_min": 1970,
   "release_year_max": 2026,
   "coverage": {
     "poster": {
-      "count": 4997,
-      "percentage": 99.9
+      "count": 10397,
+      "percentage": 100.0
     },
     "backdrop": {
-      "count": 4932,
-      "percentage": 98.6
+      "count": 10330,
+      "percentage": 99.3
     },
     "keywords": {
-      "count": 3573,
-      "percentage": 71.5
+      "count": 8882,
+      "percentage": 85.4
     },
     "cast": {
-      "count": 4935,
-      "percentage": 98.7
+      "count": 10334,
+      "percentage": 99.4
     },
     "directors": {
-      "count": 4961,
-      "percentage": 99.2
+      "count": 10358,
+      "percentage": 99.6
     },
     "writers": {
-      "count": 4572,
-      "percentage": 91.4
+      "count": 9956,
+      "percentage": 95.7
     },
     "zh-CN": {
-      "count": 4574,
-      "percentage": 91.5
+      "count": 9940,
+      "percentage": 95.6
     },
     "zh-TW": {
-      "count": 2855,
-      "percentage": 57.1
+      "count": 6672,
+      "percentage": 64.2
     },
     "animation": {
-      "count": 389,
-      "percentage": 7.8
+      "count": 955,
+      "percentage": 9.2
     }
   },
   "top_genres": {
-    "Drama": 2150,
-    "Comedy": 1287,
-    "Thriller": 1175,
-    "Action": 895,
-    "Horror": 823,
-    "Romance": 638,
-    "Crime": 557,
-    "Documentary": 423,
-    "Fantasy": 394,
-    "Adventure": 391,
-    "Animation": 389,
-    "Science Fiction": 360,
-    "Mystery": 353,
-    "Family": 306,
-    "Music": 220,
-    "History": 208,
-    "TV Movie": 133,
-    "War": 121,
-    "Western": 42
+    "Drama": 4359,
+    "Comedy": 2998,
+    "Thriller": 2504,
+    "Action": 2487,
+    "Horror": 1628,
+    "Adventure": 1535,
+    "Crime": 1446,
+    "Romance": 1445,
+    "Science Fiction": 1165,
+    "Fantasy": 1126,
+    "Family": 959,
+    "Animation": 955,
+    "Mystery": 814,
+    "History": 451,
+    "Documentary": 445,
+    "Music": 346,
+    "War": 312,
+    "TV Movie": 193,
+    "Western": 160
   },
   "original_languages": {
-    "en": 2393,
-    "ja": 346,
-    "fr": 277,
-    "zh": 276,
-    "es": 224,
-    "ko": 164,
-    "tl": 113,
-    "hi": 110,
-    "de": 101,
-    "id": 96,
-    "pt": 68,
-    "th": 66,
-    "it": 65,
+    "en": 6612,
+    "ja": 673,
+    "fr": 458,
+    "zh": 369,
+    "es": 267,
+    "it": 237,
+    "ko": 228,
+    "cn": 209,
+    "de": 144,
+    "hi": 121,
+    "tl": 115,
+    "id": 98,
+    "pt": 75,
+    "th": 74,
+    "te": 65,
     "ta": 63,
-    "te": 63,
-    "cn": 58,
+    "ru": 58,
+    "tr": 41,
     "ml": 40,
-    "tr": 40,
-    "ru": 36,
+    "sv": 39,
     "vi": 34,
-    "ar": 31,
-    "pl": 28,
-    "sv": 25,
-    "no": 24,
-    "da": 22,
-    "nl": 22,
+    "pl": 33,
+    "ar": 32,
+    "da": 30,
+    "nl": 28,
+    "no": 26,
     "ms": 19,
-    "fi": 13,
-    "cs": 13,
-    "xx": 11,
+    "cs": 15,
+    "fi": 14,
+    "fa": 13,
+    "xx": 12,
     "ro": 10,
     "uk": 10,
+    "ca": 9,
+    "el": 9,
     "hu": 9,
-    "ca": 8,
-    "el": 8,
-    "fa": 8,
     "et": 7,
+    "sr": 7,
     "kn": 6,
     "ka": 6,
     "bn": 5,
@@ -119,7 +120,6 @@
     "my": 3,
     "ga": 3,
     "sk": 3,
-    "sr": 3,
     "si": 2,
     "pa": 2,
     "sl": 2,
@@ -142,7 +142,8 @@
     "ht": 1,
     "qu": 1,
     "az": 1,
-    "kk": 1
+    "kk": 1,
+    "la": 1
   },
   "exclusion_reasons": {}
 }
