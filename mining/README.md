@@ -30,21 +30,40 @@ Objective 2 is largely covered by the retrieval project. The work below focuses 
 
 | Step | Notebook | Methods | Objective | Status |
 |---|---|---|---|---|
-| 0 | — | Environment, folder layout, embedding cache | — | In progress |
-| 1 | — | Decide whether to add pre-2024 movies | 4 | Open |
-| 2 | `01_eda_dedup.ipynb` | Collection profile, genre co-occurrence, MinHash + LSH near-duplicates | 1 | Planned |
-| 3 | `02_clustering_topics.ipynb` | k-means on embeddings and TF-IDF, NMF/LDA topics, silhouette, NMI/ARI vs. genres, UMAP map | 3 | Planned |
+| 0 | — | Environment, folder layout, embedding cache | — | Done |
+| 1 | — | Add 100 movies per year for 1970-2023 | 4 | Done |
+| 2 | `01_eda_dedup.ipynb` | Collection profile, genre co-occurrence lift, outliers, MinHash + LSH near-duplicates | 1 | Done |
+| 3 | `02_clustering_topics.ipynb` | k-means on overview embeddings and TF-IDF, silhouette + stability to choose k, NMI/ARI and lift vs. genres, UMAP map, NMF topic trends by period | 3 | Done |
 | 4 | `03_pseudo_queries.ipynb` | About 5,000 automatic Chinese known-item queries from stored translations; rank of the target per method | 4 | Planned |
 | 5 | `04_failure_analysis.ipynb` | Logistic regression, random forest, chi-square test of language bias | 4 | Planned |
 | 6 | `05_findings.ipynb` | Summary tables, figures, recommendations | 5 | Planned |
 
-### Known data limitation
+### Collection
 
-All 5,000 movies were released between 2024 and 2026. The collector searches newest years first and reached its target before older years. Performance by release period therefore cannot be analyzed with the current collection. Step 1 decides whether to collect older films with a per-year cap or to drop release period from the analysis.
+The original collection held 5,000 movies released 2024-2026, because the collector searched newest years first and reached its target before older years. To make release period analyzable, it was extended with the 100 most popular qualifying movies per year for 1970-2023:
+
+```powershell
+python collect_tmdb_movies.py --append --per-year-cap 100 --start-year 2023 --end-year 1970 --target 10400
+```
+
+The collection now holds 10,400 movies: 1,000 per decade from the 1970s to the 2010s, 400 for 2020-2023, and 5,000 for 2024-2026. Period sizes are set by the sampling, so periods are compared with rates rather than counts. Period, original language, and popularity are confounded (see notebook 01), so models include all three.
 
 ### Note on automatic queries
 
-Step 4 uses each movie's stored Chinese tagline or first overview sentence as a query. These are translations of the English text, so they are easier than real vague descriptions. They provide enough data points to model failure; the 40 hand-written queries remain the realistic test.
+Step 4 builds a Chinese query for each movie from its stored Chinese overview (only 24% of movies have a Chinese tagline). Notebook 01 found that Chinese overviews are written independently of the English ones rather than translated, so these queries do not simply restate the English document. Their first sentence is sometimes not about the plot (for example, "adapted from a best-selling novel"), which the query builder must handle. The 40 hand-written queries remain the realistic test.
+
+### Flags from notebook 01
+
+`mining/data/movie_flags.csv` records two decisions that later notebooks load through `load_movies()`:
+
+- `is_short_overview` / `exclude_from_clustering`: 107 overviews under 15 words, excluded from clustering but kept as a feature in the failure analysis.
+- `ambiguous_known_item`: 32 different films in 15 groups that share a near-identical synopsis (remakes, a stage recording, multi-part releases). A description cannot tell them apart.
+
+### Clusters from notebook 02
+
+Clustering uses e5 embeddings of the **overview alone**, cached in `mining/data/cache/e5_overview.npy` by `src/embeddings.py`. The retrieval project's "plot" embeddings include the genre names in the embedded text, so comparing clusters built from them with genres would be circular.
+
+`mining/data/clusters.csv` gives each movie one of 12 plot clusters (chosen by stability across random starts) and its dominant NMF topic. The 107 short-overview movies have blank clusters. Notebook 04 uses both as features.
 
 ## Folder Layout
 
@@ -53,8 +72,11 @@ mining/
 ├── README.md
 ├── requirements.txt        # mining libraries + the root requirements
 ├── notebooks/              # numbered analysis notebooks, run in order
-├── src/                    # shared helpers (loading documents, embeddings, results)
-├── data/                   # derived data (features, cluster labels, rankings)
+├── src/
+│   ├── movie_data.py       # load_movies(): documents + derived columns + saved flags
+│   ├── embeddings.py       # overview-only e5 embeddings, cached
+│   └── plot_style.py       # shared figure style and colorblind-safe palette
+├── data/                   # derived data (movie_flags.csv, clusters.csv, rankings)
 │   └── cache/              # large regenerable files, gitignored
 └── outputs/
     ├── figures/            # PNG figures for the report
@@ -90,10 +112,10 @@ Run these commands from the repository root (`movie-mining/`), not from `mining/
    python dense_retrieval.py --query "a robot stranded on an island" --text_mode plot
    ```
 
-5. Register the environment as a notebook kernel, then choose **movie-mining** as the kernel in VS Code or JupyterLab:
+5. Register the environment as a notebook kernel, then choose **Python (movie-mining)** as the kernel in VS Code or JupyterLab:
 
    ```powershell
-   python -m ipykernel install --user --name movie-mining --display-name "movie-mining"
+   python -m ipykernel install --user --name movie-mining --display-name "Python (movie-mining)"
    ```
 
 A TMDB token in `.env` is needed only if movies are re-collected.
