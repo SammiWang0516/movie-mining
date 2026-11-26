@@ -1,0 +1,905 @@
+{
+  "adult": false,
+  "backdrop_path": "/i6Xty6GN05CL4DJQx1PqQZlFM2J.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 37,
+      "name": "Western"
+    }
+  ],
+  "homepage": "",
+  "id": 48855,
+  "imdb_id": "tt0073594",
+  "origin_country": [
+    "IT"
+  ],
+  "original_language": "it",
+  "original_title": "I quattro dell'apocalisse",
+  "overview": "Four petty criminals, three men and a woman, wander through the trackless terrain of the Wild West Utah and are hounded by a sadistic bandit.",
+  "popularity": 1.7099,
+  "poster_path": "/fXuIo8Qn3he4QRDQPWI3HDxx6Sf.jpg",
+  "production_companies": [
+    {
+      "id": 1796,
+      "logo_path": null,
+      "name": "Coralta Cinematografica",
+      "origin_country": "IT"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IT",
+      "name": "Italy"
+    }
+  ],
+  "release_date": "1975-08-12",
+  "revenue": 0,
+  "runtime": 104,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Four of the Apocalypse",
+  "video": false,
+  "vote_average": 6.423,
+  "vote_count": 99,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21181,
+        "known_for_department": "Acting",
+        "name": "Fabio Testi",
+        "original_name": "Fabio Testi",
+        "popularity": 1.3596,
+        "profile_path": "/bHP0NtDCl0L2dnaBmkRKCYEuYkL.jpg",
+        "cast_id": 4,
+        "character": "Stubby Preston",
+        "credit_id": "52fe4779c3a36847f813790f",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 18913,
+        "known_for_department": "Acting",
+        "name": "Lynne Frederick",
+        "original_name": "Lynne Frederick",
+        "popularity": 0.6643,
+        "profile_path": "/hEuGAO2YdYfBtbStNr2rAF9zMVa.jpg",
+        "cast_id": 5,
+        "character": "Bunny",
+        "credit_id": "52fe4779c3a36847f8137913",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6451,
+        "known_for_department": "Acting",
+        "name": "Michael J. Pollard",
+        "original_name": "Michael J. Pollard",
+        "popularity": 1.0098,
+        "profile_path": "/yFG06LPdiZ2L5sKp4RaiP96t87X.jpg",
+        "cast_id": 6,
+        "character": "Clem",
+        "credit_id": "52fe4779c3a36847f8137917",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 184951,
+        "known_for_department": "Acting",
+        "name": "Harry Baird",
+        "original_name": "Harry Baird",
+        "popularity": 0.4843,
+        "profile_path": "/uDgl90qZWY65kcVEqcqSFEjN8mm.jpg",
+        "cast_id": 7,
+        "character": "Bud",
+        "credit_id": "52fe4779c3a36847f813791b",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21708,
+        "known_for_department": "Acting",
+        "name": "Tomas Milian",
+        "original_name": "Tomas Milian",
+        "popularity": 0.7816,
+        "profile_path": "/4kJLJS71fMyiA7lD685pCtZlljR.jpg",
+        "cast_id": 8,
+        "character": "Chaco",
+        "credit_id": "52fe4779c3a36847f813791f",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6787,
+        "known_for_department": "Acting",
+        "name": "Adolfo Lastretti",
+        "original_name": "Adolfo Lastretti",
+        "popularity": 0.307,
+        "profile_path": null,
+        "cast_id": 14,
+        "character": "Reverend Sullivan",
+        "credit_id": "5676f8f8c3a368167a006b0d",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 33819,
+        "known_for_department": "Acting",
+        "name": "Bruno Corazzari",
+        "original_name": "Bruno Corazzari",
+        "popularity": 0.4992,
+        "profile_path": "/dWb3zJZM46yKwiBAU5J7kT0kMgP.jpg",
+        "cast_id": 15,
+        "character": "Lemmy",
+        "credit_id": "5676f905c3a36816890060c4",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 14150,
+        "known_for_department": "Acting",
+        "name": "Giorgio Trestini",
+        "original_name": "Giorgio Trestini",
+        "popularity": 0.305,
+        "profile_path": "/zjtWocU4euRHzemUkwt6oxk7qLK.jpg",
+        "cast_id": 16,
+        "character": "Saul",
+        "credit_id": "5676f91392514179e300622a",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 31779,
+        "known_for_department": "Acting",
+        "name": "Donald O'Brien",
+        "original_name": "Donald O'Brien",
+        "popularity": 0.3458,
+        "profile_path": "/hiECbydvhObvJ9PSO5blWK6Fi1n.jpg",
+        "cast_id": 17,
+        "character": "Sheriff of Salt Flat",
+        "credit_id": "5676f92692514179dd0061f4",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 100930,
+        "known_for_department": "Acting",
+        "name": "Lorenzo Robledo",
+        "original_name": "Lorenzo Robledo",
+        "popularity": 0.561,
+        "profile_path": "/p82MoYURVN95wwIJnX7aO1xZc6I.jpg",
+        "cast_id": 22,
+        "character": "Sheriff Being Tortured",
+        "credit_id": "6923bf473ed0e918ad958d27",
+        "order": 9
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 29433,
+        "known_for_department": "Directing",
+        "name": "Lucio Fulci",
+        "original_name": "Lucio Fulci",
+        "popularity": 0.9767,
+        "profile_path": "/wpkbGp2A6HYpH2QZqI9WRSnzxUy.jpg",
+        "credit_id": "52fe4778c3a36847f8137905",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 234564,
+        "known_for_department": "Writing",
+        "name": "Bret Harte",
+        "original_name": "Bret Harte",
+        "popularity": 0.3706,
+        "profile_path": "/kinYb63mHS8GLuDAvBYwMGqIGla.jpg",
+        "credit_id": "52fe4778c3a36847f813790b",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 25316,
+        "known_for_department": "Writing",
+        "name": "Ennio De Concini",
+        "original_name": "Ennio De Concini",
+        "popularity": 0.4826,
+        "profile_path": null,
+        "credit_id": "52fe4779c3a36847f8137925",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 53196,
+        "known_for_department": "Camera",
+        "name": "Sergio Salvati",
+        "original_name": "Sergio Salvati",
+        "popularity": 0.4889,
+        "profile_path": "/jEvEwsI2pCWvJ6gWQVezWOUS77H.jpg",
+        "credit_id": "545f2f620e0a265477002367",
+        "department": "Crew",
+        "job": "Cinematography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 72678,
+        "known_for_department": "Sound",
+        "name": "Franco Bixio",
+        "original_name": "Franco Bixio",
+        "popularity": 0.1187,
+        "profile_path": null,
+        "credit_id": "564a78f7c3a36860370011ca",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 72679,
+        "known_for_department": "Sound",
+        "name": "Vince Tempera",
+        "original_name": "Vince Tempera",
+        "popularity": 0.2017,
+        "profile_path": "/iK3OK5l1KfZyIMBMfrPc4cl5WJC.jpg",
+        "credit_id": "564a79129251414dc80010f4",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 59366,
+        "known_for_department": "Sound",
+        "name": "Fabio Frizzi",
+        "original_name": "Fabio Frizzi",
+        "popularity": 0.2049,
+        "profile_path": "/oern7qrqjQsvP9WU7Gg66QMP3KT.jpg",
+        "credit_id": "564a7902c3a368602b00112a",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 32210,
+        "known_for_department": "Production",
+        "name": "Edmondo Amati",
+        "original_name": "Edmondo Amati",
+        "popularity": 0.1879,
+        "profile_path": null,
+        "credit_id": "5c90213c0e0a2612ed598ca0",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 101099,
+        "known_for_department": "Editing",
+        "name": "Ornella Micheli",
+        "original_name": "Ornella Micheli",
+        "popularity": 0.1839,
+        "profile_path": "/pFOC7LhZ8vQuVRgCU6gtMS4F5c7.jpg",
+        "credit_id": "5c9021560e0a2612ed598d28",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 44958,
+        "known_for_department": "Art",
+        "name": "Massimo Lentini",
+        "original_name": "Massimo Lentini",
+        "popularity": 0.1908,
+        "profile_path": null,
+        "credit_id": "5c902168c3a3687406495ecb",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 7205,
+        "known_for_department": "Art",
+        "name": "Giovanni Natalucci",
+        "original_name": "Giovanni Natalucci",
+        "popularity": 0.1224,
+        "profile_path": null,
+        "credit_id": "5c90215fc3a36861074f5ba6",
+        "department": "Art",
+        "job": "Production Design"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 9748,
+        "name": "revenge"
+      },
+      {
+        "id": 156018,
+        "name": "mining town"
+      },
+      {
+        "id": 156212,
+        "name": "spaghetti western"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Four petty criminals, three men and a woman, wander through the trackless terrain of the Wild West Utah and are hounded by a sadistic bandit.",
+          "runtime": 104,
+          "tagline": "",
+          "title": "Four of the Apocalypse"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Un baro, una prostituta incinta, un sensitivo nero ed un alcolista vengono arrestati e messi nella stessa cella della prigione della cittadina di Salt Flat dallo sceriffo competente. I quattro si salvano in maniera involontaria dall'eccidio che quella notte si compirà nella cittadina di frontiera: il giorno dopo, il gruppo si mette in viaggio verso una meta non ancora decisa.",
+          "runtime": 105,
+          "tagline": "",
+          "title": "I quattro dell'apocalisse"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Utah, 1873. Un joueur professionnel, une prostituée, un ivrogne et un mystique se retrouvent par hasard dans la même cellule, dans une ville dont le shérif collabore avec des milices appréciant la justice expéditive. Les quatre prisonniers parviennent à échapper au lynchage et s’enfuient à bord d’un chariot à travers le désert. Ils y feront diverses rencontres, donc celle avec le bandit de grand chemin Chaco, qui coûtera cher aux quatre proscrits.",
+          "runtime": 104,
+          "tagline": "",
+          "title": "Les Quatre de l'Apocalypse"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Die \"Vier apokalyptischen Reiter\" sind der Falschspieler Stubby Preston, die schwangere Hure Bunny O'Neil, der Trinker Clem und der psychisch verrückte Bud. Alle vier konnten aus dem Gefängnis einer Stadt voller Selbstjustitzler fliehen, und sind in der Prärie Utahs auf der Suche nach Nahrung und Wasser. Eine Weile werden sie begleitet von dem Outlaw Chaco, der sie jedoch letzten Endes unter Drogen setzt, sie foltert, die Hure vergewaltigt, und sie hilflos in der Wüste zurücklässt. Stubby schwört blutige Rache, und gemeinsam setzen sie ihre nun erschwerte Reise fort, auf der Suche nach der rettenden Zivilisation und dem sadistischen Peiniger...",
+          "runtime": 104,
+          "tagline": "",
+          "title": "Verdammt zu leben - verdammt zu sterben!"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "La historia se centra en cuatro perdedores que son expulsados de un pueblo y emprenden juntos un viaje en busca de una vida mejor. Estos cuatro personajes son: un tahúr (Fabio Testi), una prostituta (Lynne Frederick), un alcohólico (Michael J. Pollard) y un antiguo esclavo convencido de que puede comunicarse con los espíritus de los muertos (Harry Baird). Para su desgracia, se toparán en su camino, ya en tierra de nadie, con un sádico bandido llamado Chaco (Tomás Milián) que prácticamente les hará perder la poca autoestima que les queda. Sin embargo, el viaje continuará para algunos de ellos, y en medio de la desolación de sus vidas todavía habrá lugar para la esperanza, personificada en el bebé que está esperando la única mujer del grupo.",
+          "runtime": 103,
+          "tagline": "",
+          "title": "Los cuatro del apocalipsis"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Um jogador de pôquer trapaceiro e simpático. Uma prostituta grávida. Um beberrão que vive sob efeito de álcool. Um escravo fugitivo que conversa com os mortos. Estes quatro personagens tão incomuns terão que unir forças para sobreviver às provações do deserto, depois que um grupo de extermínio mata ou expulsa todos os cidadãos de má índole de uma pequena vila do Velho Oeste. Mas o encontro do quarteto com um sádico bandido chamado Chaco marcará o início da tragédia.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Os Quatro do Apocalipse"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Четверо мелких преступников - игрок и мошенник Стабби Престон, беременная проститутка Банни О'Нил, пьяница Клем и сумасшедший Бад - блуждают по пустошам Юты. Они грабят людей, мошенничают и в то же время спасаются от мексиканского бандита Чако, которому Стабби клянется отомстить за изнасилование Банни.",
+          "runtime": 104,
+          "tagline": "",
+          "title": "Четыре всадника Апокалипсиса"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "이 콰트로 델라포칼리세"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "無法者に牛耳られた西部の町で、市民たちが彼らの支配から逃れるために虐殺を開始する。牢にいたギャンブラー、売春婦、黒人の墓堀り人夫、アル中の四人は殺す価値もないクズとして粗末な馬車を与えられ町を追放される。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "荒野の処刑"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "讲述了四个小罪犯在1873年在犹他州的冒险和旅行，他们包括赌徒和骗子Stubby Preston，怀孕的妓女小兔子O'Neal，酒鬼Clem，还有一个精神失常的人，名叫Bud，他对死人很着迷。这四个人漫无目的地在犹他州的荒地上寻找食物、水和可以诈骗的人，同时他们被一个名叫查科的墨西哥流氓骚扰，这个土包子发誓要报复这个土包子的性侵犯兔子。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "四启示"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Um jogador de pôquer trapaceiro e simpático. Uma prostituta grávida. Um beberrão que vive sob efeito de álcool. Um escravo fugitivo que conversa com os mortos. Estes quatro personagens tão incomuns terão que unir forças para sobreviver às provações do deserto, depois que um grupo de extermínio mata ou expulsa todos os cidadãos de má índole de uma pequena vila do Velho Oeste. Mas o encontro do quarteto com um sádico bandido chamado Chaco marcará o início da tragédia.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Os Quatro do Apocalipse"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "講述了四個小罪犯在 1873 年在猶他州的冒險和旅行，他們包括賭徒和騙子 Stubby Preston，懷孕的妓女小兔子 O'Neal，酒鬼 Clem，還有一個精神失常的人，名叫 Bud，他對死人很著迷。這四個人漫無目的地在猶他州的荒地上尋找食物、水和可以詐騙的人，同時他們被一個名叫查科的墨西哥流氓騷擾，這個土包子發誓要報復這個土包子的性侵犯兔子。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "四啟示"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Vier kleine criminelen, drie mannen en een vrouw, zwerven door het onbegaanbare terrein van het Wilde Westen van Utah en worden achtervolgd door een sadistische bandiet.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "أربعة لصوص صغار، ثلاثة رجال وامرأة، يهيمون في براري يوتا الموحشة بينما يلاحقهم قاطع طريق سادي.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "US",
+        "title": "Four of the Apocalypse",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "4 de l'apocalypse",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "Les quatre de l'apocalypse",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DK",
+        "title": "Chaco - Banditten",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "SE",
+        "title": "Chaco - Banditen",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "NO",
+        "title": "Chaco - Banditen",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0073594",
+    "wikidata_id": "Q979273",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/i6Xty6GN05CL4DJQx1PqQZlFM2J.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cdQ7d4sheNupsbDJEchC67bOzJU.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fCMro0o8X7iNMZDdVqB8d7fAcgA.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 765,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gqqUEMJerzyRhFS5iKv3UnEzuzf.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1360
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8VWsF1ZaDG4TAHPHXDtReGea13Q.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ze1kyt7UnkSvRbobf4w8PVkMjKO.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/79OiVu1OyT2AApPzitAnS86sQMo.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kla3fKkPZ2f3KHOdr1r6edmr9Cp.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eFKYhW4RBTIK53fXpbxYbq2kNTs.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/d6qQTQ7wfNg19rwykwq3SwnbBcq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yFizSQGRyGtkkSN4xpoNObnW5oK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2052,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vYLjGke872j7nFVRqqU8beNJzwh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3648
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 4.333,
+        "height": 180,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4wCtDOb6mHrh5v4yD37YcJJkAEJ.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 780
+      },
+      {
+        "aspect_ratio": 3.431,
+        "height": 202,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/cwGgDLV88l8s8QSJrMS8wtwI5zm.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 693
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1375,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fXuIo8Qn3he4QRDQPWI3HDxx6Sf.jpg",
+        "vote_average": 3.334,
+        "vote_count": 3,
+        "width": 917
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1440,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/c9FDynFjqPTGwqfDwSfBzJMkMxM.jpg",
+        "vote_average": 4.3,
+        "vote_count": 10,
+        "width": 960
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/A0zrgqJ12f02tJrv74UHXZJvPb0.jpg",
+        "vote_average": 3.334,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2700,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bW411pshD05iSf4Pnl8WMM4UdMW.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1800
+      },
+      {
+        "aspect_ratio": 0.664,
+        "height": 907,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dYX1xialgc4ZFWKxiXlvX31WSsy.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 602
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ocZwAkNDzV27ShdKzht3UuBfMry.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6ia7U00ZVKLxwmXzApRFeeFYIa0.jpg",
+        "vote_average": 1.75,
+        "vote_count": 6,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.75,
+        "height": 2666,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qQiQ033NpK6534PSSNt4DrOkNpF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.723,
+        "height": 2000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/11wBaoCebXvojgrKMnWc38YQxjO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1446
+      },
+      {
+        "aspect_ratio": 0.75,
+        "height": 1600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xeYZZ6by8QVGCyS9nKKAh40T80i.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1977-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "Ciné+ Classic",
+            "release_date": "2026-11-17T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1975-08-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Four of the Apocalypse ≣ 1975 ≣ Trailer",
+        "key": "9DX2ooJdLrQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6685c180de2dae1be5bb06c2",
+        "published_at": "2019-11-15T13:24:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Four of the Apocalypse (1975) ORIGINAL US TRAILER [HD 1080p]",
+        "key": "8vv6bprjacw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62e9925a091e62005ae455a3",
+        "published_at": "2018-02-22T14:04:08.000Z"
+      }
+    ]
+  }
+}

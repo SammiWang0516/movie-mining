@@ -1,0 +1,904 @@
+{
+  "adult": false,
+  "backdrop_path": "/awqMGOgenrlMUgWvX6yemTi0yPG.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
+  "homepage": "",
+  "id": 4397,
+  "imdb_id": "tt0074290",
+  "origin_country": [
+    "IT"
+  ],
+  "original_language": "it",
+  "original_title": "Casanova & Company",
+  "overview": "While hiding from the royal authorities, Giacomo Casanova, the famous romancer, encounters his look-alike: Giacomino, a fugitive petty con man. Meanwhile, the Arabian Caliph and his wife are arriving in Venice for a state visit, and she insists on a night with the legendary lover. Through a series of erotic encounters and mistaken-identity comedies, Giacomo and Giacomino make their way back to Venice for their appointment with the Caliph's wife.",
+  "popularity": 1.617,
+  "poster_path": "/5NWsK5VmsrTYDvhEgcZRyGJTEOf.jpg",
+  "production_companies": [
+    {
+      "id": 1776,
+      "logo_path": null,
+      "name": "Neue Delta Filmproduktion",
+      "origin_country": "AT"
+    },
+    {
+      "id": 1777,
+      "logo_path": null,
+      "name": "Pantherfilms",
+      "origin_country": "IT"
+    },
+    {
+      "id": 120505,
+      "logo_path": null,
+      "name": "Compagnie Française de Coproductions Internationales (COFCI)",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "AT",
+      "name": "Austria"
+    },
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    },
+    {
+      "iso_3166_1": "IT",
+      "name": "Italy"
+    }
+  ],
+  "release_date": "1977-03-01",
+  "revenue": 0,
+  "runtime": 104,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "German",
+      "iso_639_1": "de",
+      "name": "Deutsch"
+    },
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "français"
+    },
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    }
+  ],
+  "status": "Released",
+  "tagline": "That man from ''Some Like It Hot'' is back doing it again . . . and again . . . and again . . .",
+  "title": "Casanova & Company",
+  "video": false,
+  "vote_average": 3.9,
+  "vote_count": 12,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3150,
+        "known_for_department": "Acting",
+        "name": "Tony Curtis",
+        "original_name": "Tony Curtis",
+        "popularity": 2.972,
+        "profile_path": "/6Pj1XkYdI5Wc40Jl0UxJk8PPwlY.jpg",
+        "cast_id": 2,
+        "character": "Giacomo Casanova / Giacomino",
+        "credit_id": "52fe43bfc3a36847f806c89d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 31071,
+        "known_for_department": "Acting",
+        "name": "Marisa Berenson",
+        "original_name": "Marisa Berenson",
+        "popularity": 1.1892,
+        "profile_path": "/uFrN8ve0nlBnHLrZmRpqPqcEBSR.jpg",
+        "cast_id": 4,
+        "character": "The Caliph's Wife",
+        "credit_id": "52fe43bfc3a36847f806c8a5",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 29395,
+        "known_for_department": "Acting",
+        "name": "Marisa Mell",
+        "original_name": "Marisa Mell",
+        "popularity": 0.9364,
+        "profile_path": "/s7Y8MOijBZQSiZL4vY3q1OJjay4.jpg",
+        "cast_id": 3,
+        "character": "Duchess of Cornaro",
+        "credit_id": "52fe43bfc3a36847f806c8a1",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 37457,
+        "known_for_department": "Acting",
+        "name": "Jean Lefebvre",
+        "original_name": "Jean Lefebvre",
+        "popularity": 0.578,
+        "profile_path": "/4YCnvkYHj1lEk2JZxhKOUoOuJRB.jpg",
+        "cast_id": 11,
+        "character": "The Sergeant",
+        "credit_id": "52fe43bfc3a36847f806c8c1",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 10262,
+        "known_for_department": "Acting",
+        "name": "Andréa Ferréol",
+        "original_name": "Andréa Ferréol",
+        "popularity": 0.7353,
+        "profile_path": "/l2JBvxmFHXAMXsSxK7x18LVykOe.jpg",
+        "cast_id": 5,
+        "character": "The Baker's Wife",
+        "credit_id": "52fe43bfc3a36847f806c8a9",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 21606,
+        "known_for_department": "Acting",
+        "name": "Sylva Koscina",
+        "original_name": "Sylva Koscina",
+        "popularity": 1.1357,
+        "profile_path": "/woKWzdVc71f8uX0u0yblFISaMIO.jpg",
+        "cast_id": 6,
+        "character": "The Prefect's Wife",
+        "credit_id": "52fe43bfc3a36847f806c8ad",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10598,
+        "known_for_department": "Acting",
+        "name": "Victor Spinetti",
+        "original_name": "Victor Spinetti",
+        "popularity": 0.5671,
+        "profile_path": "/8b81yihxP4zxGG9Bj0P5EsWZ3w0.jpg",
+        "cast_id": 23,
+        "character": "The Prefect",
+        "credit_id": "5a1215de92514138e405b2f8",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 27166,
+        "known_for_department": "Acting",
+        "name": "Umberto Orsini",
+        "original_name": "Umberto Orsini",
+        "popularity": 0.9226,
+        "profile_path": "/hMDyTrHNtVMiyIsWfImpTQf85jo.jpg",
+        "cast_id": 7,
+        "character": "Count Tiretta",
+        "credit_id": "52fe43bfc3a36847f806c8b1",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 131973,
+        "known_for_department": "Acting",
+        "name": "Jenny Arasse",
+        "original_name": "Jenny Arasse",
+        "popularity": 0.2913,
+        "profile_path": "/pbTPPIfTeT7N3wjYfWQwvi99ksE.jpg",
+        "cast_id": 22,
+        "character": "Cecilia",
+        "credit_id": "5a1215d492514138f005db01",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6784,
+        "known_for_department": "Acting",
+        "name": "Jacques Herlin",
+        "original_name": "Jacques Herlin",
+        "popularity": 0.5798,
+        "profile_path": "/ztGRlFmz3GEIWpNb9uIX7TtAiFF.jpg",
+        "cast_id": 14,
+        "character": "Senator Dell‘Acqua",
+        "credit_id": "57ee5af9c3a3684e5a005182",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2575,
+        "known_for_department": "Acting",
+        "name": "Jeannie Bell",
+        "original_name": "Jeannie Bell",
+        "popularity": 0.4239,
+        "profile_path": "/6p3SexInOnJet8ixTn7uvj5hlQ8.jpg",
+        "cast_id": 34,
+        "character": "Fatme",
+        "credit_id": "5b21ce739251416e18011824",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 36888,
+        "known_for_department": "Acting",
+        "name": "Lillian Müller",
+        "original_name": "Lillian Müller",
+        "popularity": 0.6117,
+        "profile_path": "/kVCHoOFoi4rgjRHv0h3XEX7EXa5.jpg",
+        "cast_id": 25,
+        "character": "Beata",
+        "credit_id": "5a1215efc3a368628905b017",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 38584,
+        "known_for_department": "Acting",
+        "name": "Olivia Pascal",
+        "original_name": "Olivia Pascal",
+        "popularity": 0.5368,
+        "profile_path": "/wJEsxjzRJGPmVmEP3Vrl65cusne.jpg",
+        "cast_id": 8,
+        "character": "Angela",
+        "credit_id": "52fe43bfc3a36847f806c8b5",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10021,
+        "known_for_department": "Acting",
+        "name": "Hugh Griffith",
+        "original_name": "Hugh Griffith",
+        "popularity": 0.7146,
+        "profile_path": "/lPIIJDevyALBfQYqMBXiYmnDckw.jpg",
+        "cast_id": 9,
+        "character": "The Caliph",
+        "credit_id": "52fe43bfc3a36847f806c8b9",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 10341,
+        "known_for_department": "Acting",
+        "name": "Britt Ekland",
+        "original_name": "Britt Ekland",
+        "popularity": 1.4598,
+        "profile_path": "/xwqKmseMHCXwLQGxardWgPTtAcW.jpg",
+        "cast_id": 10,
+        "character": "Countess Trivulzi",
+        "credit_id": "52fe43bfc3a36847f806c8bd",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 36890,
+        "known_for_department": "Acting",
+        "name": "Werner Pochath",
+        "original_name": "Werner Pochath",
+        "popularity": 0.4458,
+        "profile_path": "/lGT6Cs0v5BdZg93rcjkdGDtADsp.jpg",
+        "cast_id": 15,
+        "character": "Fulcenzo",
+        "credit_id": "57ee5b0dc3a3684e1e004e9e",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 139129,
+        "known_for_department": "Acting",
+        "name": "Katia Christine",
+        "original_name": "Katia Christine",
+        "popularity": 0.6626,
+        "profile_path": "/66l3ecAXy2Mk6bXNqdDGy3pXDMF.jpg",
+        "cast_id": 26,
+        "character": "Sardella",
+        "credit_id": "5a12163fc3a368628905b0a0",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21171,
+        "known_for_department": "Acting",
+        "name": "Gérard Jugnot",
+        "original_name": "Gérard Jugnot",
+        "popularity": 1.1673,
+        "profile_path": "/8fvIsaf0a5e60IvtNddKCcOZXFO.jpg",
+        "cast_id": 27,
+        "character": "Valente",
+        "credit_id": "5a12164a92514138f005db9b",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 25816,
+        "known_for_department": "Acting",
+        "name": "Umberto Raho",
+        "original_name": "Umberto Raho",
+        "popularity": 0.5388,
+        "profile_path": "/oYhu89cnv7KndDnAY5Q4hhGIla2.jpg",
+        "cast_id": 28,
+        "character": "Doge",
+        "credit_id": "5a121651c3a368628c0537b9",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 102371,
+        "known_for_department": "Acting",
+        "name": "Margherita Horowitz",
+        "original_name": "Margherita Horowitz",
+        "popularity": 0.409,
+        "profile_path": "/2acUHDMwfrWzpCn87sBN4d66w1O.jpg",
+        "cast_id": 29,
+        "character": "Mother Superior",
+        "credit_id": "5a12165dc3a36862860602f0",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1033022,
+        "known_for_department": "Acting",
+        "name": "Mauro Vestri",
+        "original_name": "Mauro Vestri",
+        "popularity": 0.308,
+        "profile_path": "/9SEdMrw50Nu1ZJ89ybHUB1luyED.jpg",
+        "cast_id": 32,
+        "character": "Father Anselmo",
+        "credit_id": "5a121684c3a368628606032d",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 22479,
+        "known_for_department": "Acting",
+        "name": "Giacomo Rossi Stuart",
+        "original_name": "Giacomo Rossi Stuart",
+        "popularity": 0.5965,
+        "profile_path": "/mHy2Yc93UADNPkw2hnThrsnjyLh.jpg",
+        "cast_id": 30,
+        "character": "Marquis Coppafrata (uncredited)",
+        "credit_id": "5a12166d92514138f005dbc4",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 55248,
+        "known_for_department": "Acting",
+        "name": "John Stacy",
+        "original_name": "John Stacy",
+        "popularity": 0.5656,
+        "profile_path": "/zQdHx5MRoEGpdFv5c2UFVz4PZ5R.jpg",
+        "cast_id": 31,
+        "character": "Innkeeper (uncredited)",
+        "credit_id": "5a12167a92514138e705edc1",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 44638,
+        "known_for_department": "Acting",
+        "name": "Herb Andress",
+        "original_name": "Herb Andress",
+        "popularity": 0.4373,
+        "profile_path": "/uOr5qEi3nqxsS38T4ITIcCGb8uw.jpg",
+        "cast_id": 33,
+        "character": "Nobleman (uncredited)",
+        "credit_id": "5a12169692514138f605c747",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 33863,
+        "known_for_department": "Acting",
+        "name": "Carla Romanelli",
+        "original_name": "Carla Romanelli",
+        "popularity": 0.4772,
+        "profile_path": "/3LwTw14cr46rLTrP6Ohie1PY7sT.jpg",
+        "cast_id": 35,
+        "character": "Dice Girl (uncredited)",
+        "credit_id": "63238f5732cc2b007a79016a",
+        "order": 24
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 37860,
+        "known_for_department": "Directing",
+        "name": "Franz Antel",
+        "original_name": "Franz Antel",
+        "popularity": 0.4648,
+        "profile_path": "/9jLx4ugwSHY7ZtbWZtQ49xrce8m.jpg",
+        "credit_id": "52fe43bfc3a36847f806c899",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3774,
+        "known_for_department": "Acting",
+        "name": "Joshua Sinclair",
+        "original_name": "Joshua Sinclair",
+        "popularity": 0.4498,
+        "profile_path": "/obsXGJnLzYd1gTAbVnRAWjNgb1y.jpg",
+        "credit_id": "5702a4bb92514160700034ec",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1600952,
+        "known_for_department": "Writing",
+        "name": "Tom Priman",
+        "original_name": "Tom Priman",
+        "popularity": 0.1091,
+        "profile_path": null,
+        "credit_id": "5702a4afc3a3685694003783",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 57288,
+        "known_for_department": "Editing",
+        "name": "Michel Lewin",
+        "original_name": "Michel Lewin",
+        "popularity": 0.2176,
+        "profile_path": null,
+        "credit_id": "59e3df17c3a36846bd019dd5",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 33804,
+        "known_for_department": "Sound",
+        "name": "Riz Ortolani",
+        "original_name": "Riz Ortolani",
+        "popularity": 0.5141,
+        "profile_path": "/vbHWwbOLeO0z0fsWM7Tzaja4ESs.jpg",
+        "credit_id": "59e3df0ac3a36846ae01b5c1",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1665033,
+        "known_for_department": "Production",
+        "name": "Carl Szokoll",
+        "original_name": "Carl Szokoll",
+        "popularity": 0.0419,
+        "profile_path": null,
+        "credit_id": "59e3df24c3a368465401bcac",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1906374,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Helga Bandini",
+        "original_name": "Helga Bandini",
+        "popularity": 0.0253,
+        "profile_path": null,
+        "credit_id": "59e3df1dc3a36846bd019ddf",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 37860,
+        "known_for_department": "Directing",
+        "name": "Franz Antel",
+        "original_name": "Franz Antel",
+        "popularity": 0.4648,
+        "profile_path": "/9jLx4ugwSHY7ZtbWZtQ49xrce8m.jpg",
+        "credit_id": "59e3df2b925141082401bf14",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 50286,
+        "known_for_department": "Camera",
+        "name": "Hanns Matula",
+        "original_name": "Hanns Matula",
+        "popularity": 0.0568,
+        "profile_path": null,
+        "credit_id": "59e3df10925141084f01baaa",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 8642,
+        "name": "casanova"
+      },
+      {
+        "id": 190370,
+        "name": "erotic movie"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "While hiding from the royal authorities, Giacomo Casanova, the famous romancer, encounters his look-alike: Giacomino, a fugitive petty con man. Meanwhile, the Arabian Caliph and his wife are arriving in Venice for a state visit, and she insists on a night with the legendary lover. Through a series of erotic encounters and mistaken-identity comedies, Giacomo and Giacomino make their way back to Venice for their appointment with the Caliph's wife.",
+          "runtime": 104,
+          "tagline": "That man from ''Some Like It Hot'' is back doing it again . . . and again . . . and again . . .",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Casanova s'évade de prison, et se réfugie dans un couvent, c'est alors qu'il se découvre impuissant à la suite d'expositions répétées aux radiations de plomb lors de sa détention. Un petit voleur, Giacomino, qui s'est évadé en même temps, se fait passer pour Casanova et devient l'homme que l'on s'arrache dans les milieux féminins...",
+          "runtime": 95,
+          "tagline": "",
+          "title": "13 femmes pour Casanova"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Der berühmt-berüchtigte Frauenheld des 18. Jahrhunderts hat in den Bleikammern von Venedig seine Potenz verloren, was seinem Doppelgänger, einem Taschendieb, zahlreiche Bettaffären ermöglicht. Sexposse nach Schema, die nur langweiligen Verwechslungshumor bietet.",
+          "runtime": 104,
+          "tagline": "",
+          "title": "Casanova & Co."
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Для укладення торгового договору до Венеції приїжджає каліф Шираза з коханою дружиною, яка ставить умову владі міста - зустріч з відомим ловеласом Джакомо Казановою...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Казанова і Компанія"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Mientras se esconde de las autoridades, Giacomo Casanova (Tony Curtis), el famoso amante, se encuentra con su doble: Giacomino, un fugitivo de poca monta. Mientras tanto, el califa árabe y su esposa llegan a Venecia para una visita de Estado. Ella se empeña en pasar una noche con el legendario amante. Cuando Giacomo y Giacomino regresen a Venecia se sucederán los encuentros eróticos y las situaciones equívocas de confusión de identidades.",
+          "runtime": 104,
+          "tagline": "",
+          "title": "Casanova y compañía"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Fuggito di prigione, Casanova incontra Giacomino, un ladruncolo che gli somiglia incredibilmente e ne assume l'identità. Tra scambi di persona e avventure galanti, i due finiscono coinvolti nella visita di un califfo a Venezia.",
+          "runtime": 104,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 104,
+          "tagline": "",
+          "title": "卡萨诺瓦"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Casanova & Cia."
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "homepage": "",
+          "overview": "Mentre s'amaga de les autoritats, Giacomo Casanova (Tony Curtis), el famós amant, es troba amb el doble: Giacomino, un fugitiu de poca muntanya. Mentrestant, el califa àrab i la seva muller arriben a Venècia per a una visita d'Estat. Ella s'entesta a passar una nit amb el llegendari amant. Quan Giacomo i Giacomino tornin a Venècia se succeiran les trobades eròtiques i les situacions equívoques de confusió d'identitats.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Casanova i companyia"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Terwijl hij zich verstopt voor de koninklijke autoriteiten, ontmoet Giacomo Casanova, de beroemde romancer, zijn dubbelganger: Giacomino, een voortvluchtige kleine oplichter. Ondertussen arriveren de Arabische kalief en zijn vrouw in Venetië voor een staatsbezoek, en zij dringt aan op een nacht met de legendarische minnaar. Via een reeks erotische ontmoetingen en komedies met verkeerde identiteit keren Giacomo en Giacomino terug naar Venetië voor hun afspraak met de vrouw van de kalief.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Giacomo Casanova, ünlü aşık, kraliyet yetkililerinden saklanırken kendisine tıpatıp benzeyen küçük bir dolandırıcı olan Giacomino ile karşılaşır. Bu sırada, Arap Halife ve eşi bir devlet ziyareti için Venedik'e gelir ve halifenin eşi, efsanevi aşıkla bir gece geçirmekte ısrar eder. Bir dizi erotik karşılaşma ve kimlik karışıklığı komedisiyle, Giacomo ve Giacomino, halifenin eşiyle buluşmak için Venedik'e dönerler.",
+          "runtime": 0,
+          "tagline": "Bazıları Sıcak Sever''deki adam yine aynı şeyi yapmaya devam ediyor... ve yine... ve yine...",
+          "title": "Kazanova: Ilık Geceler"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Ukrywając się przed władzami królewskimi, Giacomo Casanova, słynny kochanek, spotyka swojego sobowtóra: Giacomino, również ukrywającego się drobnego oszusta. Tymczasem do Wenecji z wizytą państwową przybywają arabski kalif wraz żoną. Ona ma na głowie tylko jedno: spędzić noc z legendarnym kochankiem.",
+          "runtime": 104,
+          "tagline": "",
+          "title": "Casanova i spółka"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "US",
+        "title": "Sex on the Run",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "Some Like It Cool",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "The Amorous Mis-Adventures of Casanova",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "GB",
+        "title": "The Rise and Rise of Casanova",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "Treize femmes pour Casanova",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "GB",
+        "title": "Casanova - Italian Style",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "IT",
+        "title": "Casanova y Compania",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "PT",
+        "title": "As 13 Mulheres de Casanova",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DE",
+        "title": "Hilfe, ich bin eine männliche Jungfrau",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0074290",
+    "wikidata_id": "Q3538365",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 943,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/awqMGOgenrlMUgWvX6yemTi0yPG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1677
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gkgFC02xgYybQu5a3Nlv1HwfXoh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1440,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5NWsK5VmsrTYDvhEgcZRyGJTEOf.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 960
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/sZYhH6NYyAGhLdWawia9dRLcbAm.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 800
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Cinerama",
+            "release_date": "1977-04-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1977-08-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "VM18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1977-03-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1979-03-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Some Like It Cool Trailer",
+        "key": "jNe22dJrTMw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63d2dd1fcb71b8008102b2eb",
+        "published_at": "2017-07-13T21:14:03.000Z"
+      }
+    ]
+  }
+}

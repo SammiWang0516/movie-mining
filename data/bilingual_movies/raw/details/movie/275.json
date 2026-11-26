@@ -1,0 +1,3862 @@
+{
+  "adult": false,
+  "backdrop_path": "/747dgDfL5d8esobk7h4odaOFhUq.jpg",
+  "belongs_to_collection": null,
+  "budget": 7000000,
+  "genres": [
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "",
+  "id": 275,
+  "imdb_id": "tt0116282",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Fargo",
+  "overview": "Jerry Lundegaard is a small-town Minnesota car salesman deeply in debt and willing to do almost anything to get out. Police chief Marge Gunderson discovers a string of violent crimes as Jerry's schemes spiral out of control.",
+  "popularity": 11.8773,
+  "poster_path": "/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg",
+  "production_companies": [
+    {
+      "id": 1382,
+      "logo_path": "/8b5XGJ8YhZoEo9LgFP8KRQWHjYL.png",
+      "name": "PolyGram Filmed Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 10163,
+      "logo_path": "/16KWBMmfPX0aJzDExDrPxSLj0Pg.png",
+      "name": "Working Title",
+      "origin_country": "GB"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1996-03-08",
+  "revenue": 60611975,
+  "runtime": 98,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "A lot can happen in the middle of nowhere.",
+  "title": "Fargo",
+  "video": false,
+  "vote_average": 7.848,
+  "vote_count": 9629,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3910,
+        "known_for_department": "Acting",
+        "name": "Frances McDormand",
+        "original_name": "Frances McDormand",
+        "popularity": 2.6222,
+        "profile_path": "/gBkoteKZshmQXEyEoyT6WE7N0tF.jpg",
+        "cast_id": 12,
+        "character": "Marge Gunderson",
+        "credit_id": "52fe4230c3a36847f800af37",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3905,
+        "known_for_department": "Acting",
+        "name": "William H. Macy",
+        "original_name": "William H. Macy",
+        "popularity": 3.4055,
+        "profile_path": "/hdVEGSrP8qWlJnt0v5vSVcGOjy7.jpg",
+        "cast_id": 7,
+        "character": "Jerry Lundegaard",
+        "credit_id": "52fe4230c3a36847f800af23",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 884,
+        "known_for_department": "Acting",
+        "name": "Steve Buscemi",
+        "original_name": "Steve Buscemi",
+        "popularity": 5.3223,
+        "profile_path": "/n0pZumkrcZrAPMoPq684RhYnjPV.jpg",
+        "cast_id": 5,
+        "character": "Carl Showalter",
+        "credit_id": "52fe4230c3a36847f800af1b",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 53,
+        "known_for_department": "Acting",
+        "name": "Peter Stormare",
+        "original_name": "Peter Stormare",
+        "popularity": 3.4847,
+        "profile_path": "/1rtpuUqBV29jDc1huUhtjGDbEwn.jpg",
+        "cast_id": 6,
+        "character": "Gaear Grimsrud",
+        "credit_id": "52fe4230c3a36847f800af1f",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3907,
+        "known_for_department": "Acting",
+        "name": "Harve Presnell",
+        "original_name": "Harve Presnell",
+        "popularity": 1.8586,
+        "profile_path": "/rQ59i2F9xMLp5MzuxmNN91iKzcV.jpg",
+        "cast_id": 9,
+        "character": "Wade Gustafson",
+        "credit_id": "52fe4230c3a36847f800af2b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3911,
+        "known_for_department": "Acting",
+        "name": "John Carroll Lynch",
+        "original_name": "John Carroll Lynch",
+        "popularity": 2.4172,
+        "profile_path": "/cIx1HYFOHmfeAGRDBJwdFK9ZMIM.jpg",
+        "cast_id": 13,
+        "character": "Norm Gunderson",
+        "credit_id": "52fe4230c3a36847f800af3b",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3906,
+        "known_for_department": "Acting",
+        "name": "Kristin Rudrüd",
+        "original_name": "Kristin Rudrüd",
+        "popularity": 0.3786,
+        "profile_path": "/s8XEWxRHYwLfSfGHGBmCePAq694.jpg",
+        "cast_id": 8,
+        "character": "Jean Lundegaard",
+        "credit_id": "52fe4230c3a36847f800af27",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 155861,
+        "known_for_department": "Acting",
+        "name": "Bruce Bohne",
+        "original_name": "Bruce Bohne",
+        "popularity": 0.6336,
+        "profile_path": "/zBe6eyNHbiEClW4Lwu2o8S7Mi75.jpg",
+        "cast_id": 42,
+        "character": "Lou",
+        "credit_id": "5f22ab99eea34d0038347256",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4024,
+        "known_for_department": "Acting",
+        "name": "Steve Reevis",
+        "original_name": "Steve Reevis",
+        "popularity": 0.8654,
+        "profile_path": "/3rwvjFw0NuyvkCeoXeDRH6cIWYH.jpg",
+        "cast_id": 19,
+        "character": "Shep Proudfoot",
+        "credit_id": "52fe4231c3a36847f800af5b",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4025,
+        "known_for_department": "Acting",
+        "name": "Steve Park",
+        "original_name": "Steve Park",
+        "popularity": 0.9149,
+        "profile_path": "/wDa3CYi7GPUcFBoi7Fg0fcCCXDc.jpg",
+        "cast_id": 20,
+        "character": "Mike Yanagita",
+        "credit_id": "52fe4231c3a36847f800af5f",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3909,
+        "known_for_department": "Acting",
+        "name": "Gary Houston",
+        "original_name": "Gary Houston",
+        "popularity": 0.5717,
+        "profile_path": "/1je2kKuTFWourCvPGpst84Tn3d1.jpg",
+        "cast_id": 11,
+        "character": "Irate Customer",
+        "credit_id": "52fe4230c3a36847f800af33",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3912,
+        "known_for_department": "Acting",
+        "name": "Sally Wingert",
+        "original_name": "Sally Wingert",
+        "popularity": 0.1886,
+        "profile_path": "/ykag9cTD0asz8odp3tmD3vT4vnk.jpg",
+        "cast_id": 18,
+        "character": "Irate Customer's Wife",
+        "credit_id": "52fe4231c3a36847f800af57",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1332891,
+        "known_for_department": "Acting",
+        "name": "Larissa Kokernot",
+        "original_name": "Larissa Kokernot",
+        "popularity": 0.1215,
+        "profile_path": "/uhnAhJIuKhe1T42dAQaltxH3VG.jpg",
+        "cast_id": 26,
+        "character": "Hooker #1",
+        "credit_id": "53a6245f0e0a26143200256c",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 145816,
+        "known_for_department": "Acting",
+        "name": "Melissa Peterman",
+        "original_name": "Melissa Peterman",
+        "popularity": 1.3366,
+        "profile_path": "/dyWRlAOJnSGzRwhVVfMIkYC4cp7.jpg",
+        "cast_id": 27,
+        "character": "Hooker #2",
+        "credit_id": "53a625050e0a26143f002506",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3908,
+        "known_for_department": "Acting",
+        "name": "Tony Denman",
+        "original_name": "Tony Denman",
+        "popularity": 0.577,
+        "profile_path": "/pHflMRqifW6jfmZ5MEwlX4Zun29.jpg",
+        "cast_id": 10,
+        "character": "Scotty Lundegaard",
+        "credit_id": "52fe4230c3a36847f800af2f",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 92119,
+        "known_for_department": "Acting",
+        "name": "Larry Brandenburg",
+        "original_name": "Larry Brandenburg",
+        "popularity": 1.0482,
+        "profile_path": "/y13c1a4keaLnoTbi3dERwolQXWP.jpg",
+        "cast_id": 28,
+        "character": "Stan Grossman",
+        "credit_id": "53a625340e0a261439002638",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1356261,
+        "known_for_department": "Acting",
+        "name": "Michelle Hutchison",
+        "original_name": "Michelle Hutchison",
+        "popularity": 0.2479,
+        "profile_path": "/sHURO5OXtbLV9ihSus2sTfRpFL7.jpg",
+        "cast_id": 37,
+        "character": "Escort",
+        "credit_id": "5c16d807c3a36866c337f77d",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 931745,
+        "known_for_department": "Acting",
+        "name": "Bain Boehlke",
+        "original_name": "Bain Boehlke",
+        "popularity": 0.0783,
+        "profile_path": null,
+        "cast_id": 43,
+        "character": "Mr. Mohra",
+        "credit_id": "609fa2d9e63571002a6edda9",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1775566,
+        "known_for_department": "Acting",
+        "name": "Warren Keith",
+        "original_name": "Warren Keith",
+        "popularity": 0.3835,
+        "profile_path": "/asyt7WkHjJLkZ8eAjPmQn35Fmye.jpg",
+        "cast_id": 90,
+        "character": "Reilly Diefenbach (voice)",
+        "credit_id": "6570a8ea4539d000c4c23967",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3258725,
+        "known_for_department": "Acting",
+        "name": "Michelle LeDoux",
+        "original_name": "Michelle LeDoux",
+        "popularity": 0.061,
+        "profile_path": null,
+        "cast_id": 46,
+        "character": "Victim In Car",
+        "credit_id": "615b2752c8a2d4006231331a",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4315712,
+        "known_for_department": "Writing",
+        "name": "Steve Edelman",
+        "original_name": "Steve Edelman",
+        "popularity": 0.0447,
+        "profile_path": null,
+        "cast_id": 91,
+        "character": "Morning Show Host",
+        "credit_id": "6570abbe596a9100ea65e6f7",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1846160,
+        "known_for_department": "Acting",
+        "name": "Sharon Anderson",
+        "original_name": "Sharon Anderson",
+        "popularity": 0.2347,
+        "profile_path": null,
+        "cast_id": 76,
+        "character": "Morning Show Hostess",
+        "credit_id": "62c226bf6a300b00599e0164",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1661118,
+        "known_for_department": "Acting",
+        "name": "Kurt Schweickhardt",
+        "original_name": "Kurt Schweickhardt",
+        "popularity": 0.1235,
+        "profile_path": null,
+        "cast_id": 89,
+        "character": "Car Salesman",
+        "credit_id": "6543360fe1ad79014bd1d266",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1504071,
+        "known_for_department": "Acting",
+        "name": "James Gaulke",
+        "original_name": "James Gaulke",
+        "popularity": 0.3644,
+        "profile_path": "/heCdW2N4TzRPIlSHSJr5FmMqRyN.jpg",
+        "cast_id": 92,
+        "character": "State Trooper",
+        "credit_id": "6570abd6dcb6a300c7f15e02",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 54563,
+        "known_for_department": "Art",
+        "name": "J. Todd Anderson",
+        "original_name": "J. Todd Anderson",
+        "popularity": 0.1809,
+        "profile_path": null,
+        "cast_id": 93,
+        "character": "Victim in the Field",
+        "credit_id": "6570abe0dcb6a3011ebd3a46",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4416334,
+        "known_for_department": "Acting",
+        "name": "Michelle Suzanne LeDoux",
+        "original_name": "Michelle Suzanne LeDoux",
+        "popularity": 0.0397,
+        "profile_path": null,
+        "cast_id": 94,
+        "character": "Victim in Car",
+        "credit_id": "6570abee596a9100ea65e727",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4416337,
+        "known_for_department": "Acting",
+        "name": "Petra Boden",
+        "original_name": "Petra Boden",
+        "popularity": 0.0319,
+        "profile_path": null,
+        "cast_id": 95,
+        "character": "Cashier",
+        "credit_id": "6570ac320d1e7f010b41b4b2",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2311637,
+        "known_for_department": "Acting",
+        "name": "Wayne A. Evenson",
+        "original_name": "Wayne A. Evenson",
+        "popularity": 0.0535,
+        "profile_path": null,
+        "cast_id": 96,
+        "character": "Customer",
+        "credit_id": "6570ac3f0bb07600ab301c51",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4416340,
+        "known_for_department": "Acting",
+        "name": "Cliff Rakerd",
+        "original_name": "Cliff Rakerd",
+        "popularity": 0.0177,
+        "profile_path": null,
+        "cast_id": 97,
+        "character": "Officer Olson",
+        "credit_id": "6570ac4a0d1e7f00ea2d4169",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4416369,
+        "known_for_department": "Acting",
+        "name": "Jessica Shepherd",
+        "original_name": "Jessica Shepherd",
+        "popularity": 0.2253,
+        "profile_path": "/e8ddlfCkgrw6zTS0xdFiMJ581Vt.jpg",
+        "cast_id": 98,
+        "character": "Hotel Clerk",
+        "credit_id": "6570af749ac53501f507ab21",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1510617,
+        "known_for_department": "Acting",
+        "name": "Peter Schmitz",
+        "original_name": "Peter Schmitz",
+        "popularity": 0.0788,
+        "profile_path": null,
+        "cast_id": 99,
+        "character": "Airport Lot Attendant",
+        "credit_id": "6570affa4539d0011b2c4eb5",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2730108,
+        "known_for_department": "Acting",
+        "name": "Steven I. Schafer",
+        "original_name": "Steven I. Schafer",
+        "popularity": 0.1942,
+        "profile_path": null,
+        "cast_id": 100,
+        "character": "Mechanic",
+        "credit_id": "6570b0080bb076011b81fa98",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1223755,
+        "known_for_department": "Acting",
+        "name": "David S. Lomax",
+        "original_name": "David S. Lomax",
+        "popularity": 0.2559,
+        "profile_path": "/xmPi0D4PwUGZeiZHSfBxOfQYlP9.jpg",
+        "cast_id": 101,
+        "character": "Man in Hallway",
+        "credit_id": "6570b01fdcb6a300ae87f31b",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 583808,
+        "known_for_department": "Acting",
+        "name": "José Feliciano",
+        "original_name": "José Feliciano",
+        "popularity": 0.5135,
+        "profile_path": "/n1yuhdSlJe8NYk3Xrbfg8YEeXos.jpg",
+        "cast_id": 102,
+        "character": "José Feliciano",
+        "credit_id": "6570b0279ac53501f41de409",
+        "order": 33
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 146849,
+        "known_for_department": "Writing",
+        "name": "Bix Skahill",
+        "original_name": "Bix Skahill",
+        "popularity": 0.191,
+        "profile_path": null,
+        "cast_id": 103,
+        "character": "Night Parking Attendant",
+        "credit_id": "6570b046f36a3200ac25d504",
+        "order": 34
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3587708,
+        "known_for_department": "Acting",
+        "name": "Rose Stockton",
+        "original_name": "Rose Stockton",
+        "popularity": 0.0919,
+        "profile_path": null,
+        "cast_id": 104,
+        "character": "Valerie (voice)",
+        "credit_id": "6570b06e0bb076011b81fad6",
+        "order": 35
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4416387,
+        "known_for_department": "Acting",
+        "name": "Robert Ozasky",
+        "original_name": "Robert Ozasky",
+        "popularity": 0.0312,
+        "profile_path": null,
+        "cast_id": 105,
+        "character": "Bismarck Cop #1",
+        "credit_id": "6570b08af36a3200feccb3d8",
+        "order": 36
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4416388,
+        "known_for_department": "Acting",
+        "name": "John Bandemer",
+        "original_name": "John Bandemer",
+        "popularity": 0.0305,
+        "profile_path": null,
+        "cast_id": 106,
+        "character": "Bismarck Cop #2",
+        "credit_id": "6570b092f36a3200c442a73a",
+        "order": 37
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3601875,
+        "known_for_department": "Acting",
+        "name": "Don Wescott",
+        "original_name": "Don Wescott",
+        "popularity": 0.0361,
+        "profile_path": null,
+        "cast_id": 107,
+        "character": "Bark Beetle Narrator (voice)",
+        "credit_id": "6570b1329ac53501f13264fa",
+        "order": 38
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11357,
+        "known_for_department": "Acting",
+        "name": "Bruce Campbell",
+        "original_name": "Bruce Campbell",
+        "popularity": 2.3271,
+        "profile_path": "/p9335ljr7luOWsfwZSOlsIzFJKE.jpg",
+        "cast_id": 47,
+        "character": "Soap Opera Actor on TV (uncredited)",
+        "credit_id": "61609c1daa659e0061174e4f",
+        "order": 39
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1223,
+        "known_for_department": "Directing",
+        "name": "Joel Coen",
+        "original_name": "Joel Coen",
+        "popularity": 1.8768,
+        "profile_path": "/rgVaJNkZCgMarUcZuUAsVfXMWk3.jpg",
+        "credit_id": "52fe4230c3a36847f800af05",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1224,
+        "known_for_department": "Writing",
+        "name": "Ethan Coen",
+        "original_name": "Ethan Coen",
+        "popularity": 1.7264,
+        "profile_path": "/lbL8LEcvuxNrzda37g3mysOS2qS.jpg",
+        "credit_id": "52fe4230c3a36847f800af41",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1225,
+        "known_for_department": "Sound",
+        "name": "Carter Burwell",
+        "original_name": "Carter Burwell",
+        "popularity": 0.7445,
+        "profile_path": "/dj5QcSYfXWoUnnL45kj8yoE8KdB.jpg",
+        "credit_id": "52fe4231c3a36847f800af47",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 151,
+        "known_for_department": "Camera",
+        "name": "Roger Deakins",
+        "original_name": "Roger Deakins",
+        "popularity": 1.0692,
+        "profile_path": "/y6tSqoDvl705BnLELyCuUqQujfv.jpg",
+        "credit_id": "52fe4231c3a36847f800af4d",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1227,
+        "known_for_department": "Production",
+        "name": "John S. Lyons",
+        "original_name": "John S. Lyons",
+        "popularity": 0.4191,
+        "profile_path": null,
+        "credit_id": "52fe4231c3a36847f800af53",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2501376,
+        "known_for_department": "Directing",
+        "name": "Michelangelo Csaba Bolla",
+        "original_name": "Michelangelo Csaba Bolla",
+        "popularity": 0.1157,
+        "profile_path": null,
+        "credit_id": "626d97f62ac499009ff22cc6",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1683657,
+        "known_for_department": "Directing",
+        "name": "James Alan Hensz",
+        "original_name": "James Alan Hensz",
+        "popularity": 0.3727,
+        "profile_path": "/aqRt3VR7GaOsxAmvroesKm67k90.jpg",
+        "credit_id": "626d9807d7107e2aa16cde7f",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1559640,
+        "known_for_department": "Directing",
+        "name": "Donald Murphy",
+        "original_name": "Donald Murphy",
+        "popularity": 0.3768,
+        "profile_path": null,
+        "credit_id": "626d981ad7107e2aa0e4009e",
+        "department": "Directing",
+        "job": "Second Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2003462,
+        "known_for_department": "Directing",
+        "name": "Brian O'Kelley",
+        "original_name": "Brian O'Kelley",
+        "popularity": 0.1816,
+        "profile_path": null,
+        "credit_id": "626d98292ac499009ff22d30",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1393568,
+        "known_for_department": "Camera",
+        "name": "Jim Bridges",
+        "original_name": "Jim Bridges",
+        "popularity": 0.2201,
+        "profile_path": null,
+        "credit_id": "626d98639e40120050d270d1",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1771830,
+        "known_for_department": "Camera",
+        "name": "Robin Brown",
+        "original_name": "Robin Brown",
+        "popularity": 0.1435,
+        "profile_path": null,
+        "credit_id": "626d9881eec4f31194a53895",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1755147,
+        "known_for_department": "Camera",
+        "name": "Peter Clemence",
+        "original_name": "Peter Clemence",
+        "popularity": 0.1545,
+        "profile_path": null,
+        "credit_id": "626d988efcadb41bb5424e1d",
+        "department": "Camera",
+        "job": "Best Boy Grip"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3530769,
+        "known_for_department": "Camera",
+        "name": "Milo Durben",
+        "original_name": "Milo Durben",
+        "popularity": 0.1507,
+        "profile_path": null,
+        "credit_id": "626d98b4c74eba2e09d0c6b3",
+        "department": "Camera",
+        "job": "Dolly Grip"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2262046,
+        "known_for_department": "Camera",
+        "name": "Adam Gilmore",
+        "original_name": "Adam Gilmore",
+        "popularity": 0.1224,
+        "profile_path": null,
+        "credit_id": "626d98cc3c43440067b0d5a4",
+        "department": "Camera",
+        "job": "Second Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1573081,
+        "known_for_department": "Camera",
+        "name": "Andy Harris",
+        "original_name": "Andy Harris",
+        "popularity": 0.1803,
+        "profile_path": null,
+        "credit_id": "626d98de2ac499004fe44c7b",
+        "department": "Camera",
+        "job": "First Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1573082,
+        "known_for_department": "Camera",
+        "name": "Mitch Lillian",
+        "original_name": "Mitch Lillian",
+        "popularity": 0.2558,
+        "profile_path": null,
+        "credit_id": "626d98ee162bc30066ab211b",
+        "department": "Camera",
+        "job": "Key Grip"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1401997,
+        "known_for_department": "Lighting",
+        "name": "Bill O'Leary",
+        "original_name": "Bill O'Leary",
+        "popularity": 0.2164,
+        "profile_path": null,
+        "credit_id": "626d98fc38e510009b5dfa4c",
+        "department": "Lighting",
+        "job": "Chief Lighting Technician"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1389594,
+        "known_for_department": "Camera",
+        "name": "Michael Tackett",
+        "original_name": "Michael Tackett",
+        "popularity": 0.1795,
+        "profile_path": null,
+        "credit_id": "626d990bfcadb41bb4afb4a6",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1552196,
+        "known_for_department": "Directing",
+        "name": "T. Kukovinski",
+        "original_name": "T. Kukovinski",
+        "popularity": 0.0464,
+        "profile_path": null,
+        "credit_id": "626d99278258fc005019be19",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1962125,
+        "known_for_department": "Camera",
+        "name": "Steve Speers",
+        "original_name": "Steve Speers",
+        "popularity": 0.1396,
+        "profile_path": null,
+        "credit_id": "64e43bbe594c9400acae10e8",
+        "department": "Art",
+        "job": "Set Dresser"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 92376,
+        "known_for_department": "Sound",
+        "name": "Marko Costanzo",
+        "original_name": "Marko Costanzo",
+        "popularity": 0.3953,
+        "profile_path": null,
+        "credit_id": "64e43bd8e894a6011ef6261f",
+        "department": "Sound",
+        "job": "Foley Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 13165,
+        "known_for_department": "Sound",
+        "name": "Ezra Dweck",
+        "original_name": "Ezra Dweck",
+        "popularity": 0.2357,
+        "profile_path": null,
+        "credit_id": "64e43be2e894a601011f2312",
+        "department": "Sound",
+        "job": "Foley Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1638,
+        "known_for_department": "Sound",
+        "name": "Eugene Gearty",
+        "original_name": "Eugene Gearty",
+        "popularity": 0.3511,
+        "profile_path": null,
+        "credit_id": "64e43becc3c891013aafca1a",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 92380,
+        "known_for_department": "Sound",
+        "name": "Lewis Goldstein",
+        "original_name": "Lewis Goldstein",
+        "popularity": 0.4372,
+        "profile_path": null,
+        "credit_id": "64e43bf806f98400eb5dc581",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1308375,
+        "known_for_department": "Sound",
+        "name": "Frank Kern",
+        "original_name": "Frank Kern",
+        "popularity": 0.2588,
+        "profile_path": null,
+        "credit_id": "64e43c05511d0900ad8eb171",
+        "department": "Sound",
+        "job": "Foley Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1399970,
+        "known_for_department": "Sound",
+        "name": "Glenfield Payne",
+        "original_name": "Glenfield Payne",
+        "popularity": 0.2143,
+        "profile_path": null,
+        "credit_id": "64e43c13511d0901203f4825",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1620010,
+        "known_for_department": "Sound",
+        "name": "Bruce Pross",
+        "original_name": "Bruce Pross",
+        "popularity": 0.2765,
+        "profile_path": null,
+        "credit_id": "64e43c20e0ca7f011ddb6bc6",
+        "department": "Sound",
+        "job": "Foley Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1544908,
+        "known_for_department": "Sound",
+        "name": "Steven Visscher",
+        "original_name": "Steven Visscher",
+        "popularity": 0.249,
+        "profile_path": null,
+        "credit_id": "64e43c2d511d0901203f4837",
+        "department": "Sound",
+        "job": "Foley Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1281538,
+        "known_for_department": "Crew",
+        "name": "Jery Hewitt",
+        "original_name": "Jery Hewitt",
+        "popularity": 0.8333,
+        "profile_path": null,
+        "credit_id": "64e43c6ce894a600ae72511f",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 23653,
+        "known_for_department": "Production",
+        "name": "Christine Sheaks",
+        "original_name": "Christine Sheaks",
+        "popularity": 0.2426,
+        "profile_path": null,
+        "credit_id": "64e43c82511d0901203f4852",
+        "department": "Production",
+        "job": "Casting Associate"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2328235,
+        "known_for_department": "Production",
+        "name": "Sandra Dawes",
+        "original_name": "Sandra Dawes",
+        "popularity": 0.0492,
+        "profile_path": null,
+        "credit_id": "64e43c8cc613ce00ac3fb61e",
+        "department": "Production",
+        "job": "Extras Casting"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1228,
+        "known_for_department": "Editing",
+        "name": "Tricia Cooke",
+        "original_name": "Tricia Cooke",
+        "popularity": 0.4382,
+        "profile_path": "/o0KmTlRJk9aha9gLyKiF5fg0GUk.jpg",
+        "credit_id": "62bcddbb1b722c00619b621d",
+        "department": "Editing",
+        "job": "Associate Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1552157,
+        "known_for_department": "Production",
+        "name": "Gilly Ruben",
+        "original_name": "Gilly Ruben",
+        "popularity": 0.0373,
+        "profile_path": null,
+        "credit_id": "62bcddf0a1a9ba009228495a",
+        "department": "Production",
+        "job": "Unit Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 44482,
+        "known_for_department": "Production",
+        "name": "Robert Graf",
+        "original_name": "Robert Graf",
+        "popularity": 0.4316,
+        "profile_path": null,
+        "credit_id": "62bcde281b722c00619b624f",
+        "department": "Production",
+        "job": "Location Manager"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1535737,
+        "known_for_department": "Production",
+        "name": "Karen Ruth Getchell",
+        "original_name": "Karen Ruth Getchell",
+        "popularity": 0.169,
+        "profile_path": null,
+        "credit_id": "62bcde3e5f6c4900843320d5",
+        "department": "Production",
+        "job": "Production Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3544654,
+        "known_for_department": "Art",
+        "name": "John David Paul",
+        "original_name": "John David Paul",
+        "popularity": 0.1013,
+        "profile_path": null,
+        "credit_id": "62bcdea6ae6f090062e45f12",
+        "department": "Art",
+        "job": "Assistant Art Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 54563,
+        "known_for_department": "Art",
+        "name": "J. Todd Anderson",
+        "original_name": "J. Todd Anderson",
+        "popularity": 0.1809,
+        "profile_path": null,
+        "credit_id": "62bcdec4e1faed1dc4bed747",
+        "department": "Art",
+        "job": "Storyboard Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1795416,
+        "known_for_department": "Camera",
+        "name": "Ed Dally",
+        "original_name": "Ed Dally",
+        "popularity": 0.0742,
+        "profile_path": null,
+        "credit_id": "62bcdee77304b52384a1e5a3",
+        "department": "Camera",
+        "job": "Camera Loader"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1552201,
+        "known_for_department": "Sound",
+        "name": "Allan Byer",
+        "original_name": "Allan Byer",
+        "popularity": 0.2475,
+        "profile_path": null,
+        "credit_id": "62bcdf2017b5ef04e6b3c257",
+        "department": "Sound",
+        "job": "Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223239,
+        "known_for_department": "Sound",
+        "name": "Peter Kurland",
+        "original_name": "Peter Kurland",
+        "popularity": 0.3205,
+        "profile_path": null,
+        "credit_id": "62bcdf2b63d93700613bb86e",
+        "department": "Sound",
+        "job": "Boom Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1562262,
+        "known_for_department": "Sound",
+        "name": "Keenan Wyatt",
+        "original_name": "Keenan Wyatt",
+        "popularity": 0.1836,
+        "profile_path": null,
+        "credit_id": "62bcdf3a229ae2229005d47d",
+        "department": "Sound",
+        "job": "Boom Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1329417,
+        "known_for_department": "Costume & Make-Up",
+        "name": "John Blake",
+        "original_name": "John Blake",
+        "popularity": 0.2187,
+        "profile_path": null,
+        "credit_id": "62bcdf495f6c490084332125",
+        "department": "Costume & Make-Up",
+        "job": "Key Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 121275,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Daniel Curet",
+        "original_name": "Daniel Curet",
+        "popularity": 0.1864,
+        "profile_path": null,
+        "credit_id": "62bcdf538b959e0093f02196",
+        "department": "Costume & Make-Up",
+        "job": "Key Hair Stylist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1337461,
+        "known_for_department": "Sound",
+        "name": "Michael Barry",
+        "original_name": "Michael Barry",
+        "popularity": 0.3882,
+        "profile_path": null,
+        "credit_id": "62bcdfc1a1a9ba0092284a09",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1223,
+        "known_for_department": "Directing",
+        "name": "Joel Coen",
+        "original_name": "Joel Coen",
+        "popularity": 1.8768,
+        "profile_path": "/rgVaJNkZCgMarUcZuUAsVfXMWk3.jpg",
+        "credit_id": "53a623aa0e0a261445002679",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1226,
+        "known_for_department": "Art",
+        "name": "Rick Heinrichs",
+        "original_name": "Rick Heinrichs",
+        "popularity": 0.5371,
+        "profile_path": "/hKTFePEYqeVYHQWOgbHS4RSoB0q.jpg",
+        "credit_id": "5488d600c3a3686f5b000259",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 7418,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Mary Zophres",
+        "original_name": "Mary Zophres",
+        "popularity": 0.5047,
+        "profile_path": "/kLvPS8HSyLSxvROaK9wlc9WlPlr.jpg",
+        "credit_id": "5488d61792514161dc00029a",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 14348,
+        "known_for_department": "Art",
+        "name": "Lauri Gaffin",
+        "original_name": "Lauri Gaffin",
+        "popularity": 0.2399,
+        "profile_path": null,
+        "credit_id": "5488d628c3a3686f580002aa",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 9649,
+        "known_for_department": "Art",
+        "name": "Thomas P. Wilkins",
+        "original_name": "Thomas P. Wilkins",
+        "popularity": 0.1923,
+        "profile_path": null,
+        "credit_id": "5488d63992514161d9000275",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1224,
+        "known_for_department": "Writing",
+        "name": "Ethan Coen",
+        "original_name": "Ethan Coen",
+        "popularity": 1.7264,
+        "profile_path": "/lbL8LEcvuxNrzda37g3mysOS2qS.jpg",
+        "credit_id": "5a160b000e0a2612ec000a60",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 9619,
+        "known_for_department": "Sound",
+        "name": "Skip Lievsay",
+        "original_name": "Skip Lievsay",
+        "popularity": 0.4238,
+        "profile_path": "/2whUczAYkjZYOytRoaw0iOmCX0K.jpg",
+        "credit_id": "5b36cd04c3a368531102f13d",
+        "department": "Sound",
+        "job": "Supervising Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 9619,
+        "known_for_department": "Sound",
+        "name": "Skip Lievsay",
+        "original_name": "Skip Lievsay",
+        "popularity": 0.4238,
+        "profile_path": "/2whUczAYkjZYOytRoaw0iOmCX0K.jpg",
+        "credit_id": "5b36cd399251413c9102ee74",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2238,
+        "known_for_department": "Production",
+        "name": "Eric Fellner",
+        "original_name": "Eric Fellner",
+        "popularity": 0.9975,
+        "profile_path": "/8fEalki5uMWg97FVDk3l2kvf2Dt.jpg",
+        "credit_id": "5e4886cb2d93750013a72b63",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2236,
+        "known_for_department": "Production",
+        "name": "Tim Bevan",
+        "original_name": "Tim Bevan",
+        "popularity": 1.3099,
+        "profile_path": "/nyeqZJr6QVwD3iuLgK5vRgIdcmP.jpg",
+        "credit_id": "5e4886d3676ce2001afec3ec",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1482,
+        "known_for_department": "Production",
+        "name": "John Cameron",
+        "original_name": "John Cameron",
+        "popularity": 0.7059,
+        "profile_path": "/uv1fsKsOxRGC8n1YL7fBGn4mkRP.jpg",
+        "credit_id": "5e4886e8134d580014309310",
+        "department": "Production",
+        "job": "Line Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1224,
+        "known_for_department": "Writing",
+        "name": "Ethan Coen",
+        "original_name": "Ethan Coen",
+        "popularity": 1.7264,
+        "profile_path": "/lbL8LEcvuxNrzda37g3mysOS2qS.jpg",
+        "credit_id": "6987d8dac9142957012ce59b",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1223,
+        "known_for_department": "Directing",
+        "name": "Joel Coen",
+        "original_name": "Joel Coen",
+        "popularity": 1.8768,
+        "profile_path": "/rgVaJNkZCgMarUcZuUAsVfXMWk3.jpg",
+        "credit_id": "6987d8dedda0469b085ca6f8",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 1361,
+        "name": "salesclerk"
+      },
+      {
+        "id": 6059,
+        "name": "unsociability"
+      },
+      {
+        "id": 6149,
+        "name": "police"
+      },
+      {
+        "id": 1332,
+        "name": "cheating"
+      },
+      {
+        "id": 1336,
+        "name": "ransom"
+      },
+      {
+        "id": 1442,
+        "name": "winter"
+      },
+      {
+        "id": 1930,
+        "name": "kidnapping"
+      },
+      {
+        "id": 1360,
+        "name": "minnesota"
+      },
+      {
+        "id": 10123,
+        "name": "dark comedy"
+      },
+      {
+        "id": 9409,
+        "name": "north dakota"
+      },
+      {
+        "id": 10594,
+        "name": "money"
+      },
+      {
+        "id": 9826,
+        "name": "murder"
+      },
+      {
+        "id": 15090,
+        "name": "police officer"
+      },
+      {
+        "id": 15151,
+        "name": "car dealership"
+      },
+      {
+        "id": 33598,
+        "name": "woodchipper"
+      },
+      {
+        "id": 162810,
+        "name": "macabre"
+      },
+      {
+        "id": 190532,
+        "name": "false history"
+      },
+      {
+        "id": 207268,
+        "name": "neo-noir"
+      },
+      {
+        "id": 239797,
+        "name": "complex"
+      },
+      {
+        "id": 252768,
+        "name": "minneapolis, minnesota"
+      },
+      {
+        "id": 309974,
+        "name": "absurd"
+      },
+      {
+        "id": 320420,
+        "name": "hilarious"
+      },
+      {
+        "id": 325851,
+        "name": "straightforward"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Jerry Lundegaard is a small-town Minnesota car salesman deeply in debt and willing to do almost anything to get out. Police chief Marge Gunderson discovers a string of violent crimes as Jerry's schemes spiral out of control.",
+          "runtime": 98,
+          "tagline": "A lot can happen in the middle of nowhere.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Es könnte der Plan zum perfekten Verbrechen sein: Der abgebrannte Autoverkäufer Jerry Lundegaard engagiert zwei Galgenvögel, die seine Ehefrau entführen und vom ebenso reichen wie geizigen Schwiegervater ein Lösegeld erpressen sollen. Doch die beiden Schmalspur-Gangster, der eine ein hypernervöses Wrack, der andere ein schweigsamer Psychopath, gehen derart stümperhaft zu Werke, daß mit einemmal drei Menschen tot in der verschneiten Einöde Minnesotas liegen. Ein Fall für Marge Gunderson. Die hochschwangere Polizistin nimmt die Spur auf – Blutstropfen für Blutstropfen.",
+          "runtime": 98,
+          "tagline": "Es kann viel passieren mitten im Nirgendwo.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Jerry Lundegaard gestisce una concessionaria di Oldsmobile e ha un impellente bisogno di denaro liquido. Escogita il rapimento della moglie per ottenere un cospicuo riscatto dal suocero ostile. Ingaggia due crudeli quanto incapaci malviventi che riescono a tramutare il dramma in tragedia. Sarà l'intervento di Marge Gunderson, capo della polizia locale, al settimo mese di gravidanza, a risolvere la situazione.",
+          "runtime": 98,
+          "tagline": "Molte cose possono capitare nel bel mezzo del nulla.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Jerry Lundegaard, vendeur de voitures d’occasion à Minneapolis est endetté jusqu’au cou. Pour s’en sortir, il fait appel à Carl Showalter et Gaear Grimsrud, deux escrocs à la petite semaine, pour qu’ils enlèvent son épouse Jean. Il pourra ainsi partager avec les ravisseurs la rançon que son riche beau-père paiera pour la libération de sa fille. Mais le plan va rapidement tourner au désastre.",
+          "runtime": 98,
+          "tagline": "Aurez‐vous le courage d’en rire ?",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 98,
+          "tagline": "Malé město. Velký zločin. Vražedná zima.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Для робкого менеджера по продажам, работающего у собственного тестя, похищение собственной жены — отличная идея. Он нанимает двух преступников, чтобы по результатам разделить с ними крупный выкуп за заложницу. Но дело сразу идет не так, как замышлялось, проливается кровь... Вызов преступникам бросает отважная женщина-полицейский...",
+          "runtime": 98,
+          "tagline": "«Обычное место, экстраординарный триллер»",
+          "title": "Фарго"
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "Elokuva kertoo minnesotalaisen rahapulassa olevan autokauppiaan Jerry Lundegaardin tarinan. Tämä palkkaa kaksi miestä, \"hassunnäköisen\" Carl Showalterin ja lakonisen Gaear Grimsrudin, kidnappaamaan vaimonsa ja pyytämään miljoonan dollarin lunnaat rikkaalta appiukoltaan. Kidnappaajat saisivat lunnasrahoista palkaksi 40 000 dollaria kumpikin ja uuden auton. Suunnitelma kuivuu kokoon, kun osavaltion poliisi pysäyttää kidnappaajat lähellä Minnesotan Brainerdia. Showalterin epäonnistuneen lahjusyrityksen jälkeen Grimsrud tappaa poliisin ja kaksi ohiajanutta silminnäkijää. Paikallinen poliisipäällikkö Marge Gunderson tutkii kuolemia. Seitsemännellä kuulla raskaana oleva Marge seuraa johtolankoja läpi Minneapolisin aina Minnesotan takametsille.",
+          "runtime": 0,
+          "tagline": "Kotikutoinen murhatarina.",
+          "title": "Fargo"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Un hombre apocado y tímido, casado con la hija de un millonario que le impide disfrutar de su fortuna, decide contratar a dos delincuentes para que secuestren a su mujer con el fin de montar un negocio propio con el dinero del rescate. Pero, por una serie de azarosas circunstancias, al secuestro se suman tres brutales asesinatos, lo que obliga a la policía a intervenir.",
+          "runtime": 98,
+          "tagline": "Pueden pasar muchas cosas en medio de ninguna parte.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "Jerry Lundegaard är en bilförsäljare från Minnesota med ett enda stort problem. Trots ett lyckligt familjeliv är han en desperat man. Han behöver pengar – massor av pengar. Jerry har satt sig i så stor skuld att han inte ser någon annan utväg än att leja småförbrytarna Carl Showlater och Gaear Grimsrud för att kidnappa sin egen fru och pressa sin rika svärfar på pengar. Det verkar vara en simpel affär, men detta är innan polischefen Marge Gunderson från byn Brainerd sätts på fallet. Hon vaggar från spår till spår och närmar sig sakta men säkert den desperate Jerry, som i sin tur har mycket stora problem att hålla både sin svärfar och de båda kidnapparna i schack.",
+          "runtime": 98,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Jerry, um vendedor de carros que está cheio de dívidas, vai até Fargo para contratar dois homens para raptarem a sua mulher. O esquema, rápido e sem problemas, consiste em pedir um resgate chorudo, a pagar pelo seu sogro rico. Mas logo depois do rapto, os dois homens são mandados parar por um polícia e matam-no. Jerry, por sua vez, começa a ser alvo de suspeitas quando fala do resgate ao sogro, que pretende ser ele próprio a entregar o dinheiro. O caso está a ser acompanhado pela chefe da polícia, uma viciada em café e em estado avançado de gravidez, que não vai desistir até apanhar os criminosos e salvar a mulher de Jerry.",
+          "runtime": 98,
+          "tagline": "Muita coisa pode acontecer no meio do nada.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "明尼阿波里斯市的汽车销售员杰里·隆高德深陷债务泥潭。急于获取现金的他，雇佣了两名蹩脚的歹徒绑架自己的妻子，企图让妻子富有的父亲支付赎金，以此获取足够的钱来偿还同伙并摆脱债务。",
+          "runtime": 98,
+          "tagline": "一个朴实的谋杀故事。",
+          "title": "冰血暴"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Hóborította kisváros fent az amerikai-kanadai határon. A helyi autókereskedő eredeti ötlettel akarja egyenesbe hozni zűrös pénzügyeit: két piti csirkefogóval elraboltatja feleségét, hogy váltságdíjat zsarolhasson ki apósától. Az emberrablók azonban az átlagnál is ütődöttebbek, s csak úgy mellékesen agyoncsapják túszukat. A komikus alaphelyzet véres tragédiába fordul - s az egészet az áldott állapotban lévő helyi seriffnőnek kell felgöngyölítenie.",
+          "runtime": 98,
+          "tagline": "Sokminden megtörténhet a semmi közepén",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Bankrutujący, tonący w długach sprzedawca samochodów z Minneapolis Jerry Lundergaard ma nadzieję, że upozorowane porwanie żony pozwoli mu wyjść z kłopotów finansowych. Jest przekonany, że jego zamożny teść zrobi wszystko, by uratować córkę. Jerry decyduje, że to zadanie na jego zlecenie wykonają dwaj niewydarzeni bandyci. Plan porwania przedstawia gadatliwemu Carlowi i milczącemu Gaerowi. Z pozoru niewinny zamiar przeradza się niebezpieczną, brutalną i zagadkową sprawę. Rozwikłaniem tej historii zajmuje się inteligentna i odważna Marge, policjantka w ciąży.",
+          "runtime": 98,
+          "tagline": "W miejscu takie jak to, wszystko może się zdarzyć...",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Jerry Lundegaard, een autoverkoper in een klein stadje in Minnesota, zit tot over zijn oren in de schulden... maar hij heeft een plan. Hij zal zijn vrouw laten ontvoeren door twee schurken om vervolgens, aan zijn rijke schoonvader een flink bedrag aan losgeld te vragen.",
+          "runtime": 99,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Jerry Lundegaard borçları olan bir sahtekârdır. İhtiyaç duyduğu meblağda parayı acilen edinmeli ve borçlarını temizlemelidir. Karısının babası oldukça zengin bir adamdır; ancak gamsız bir sahtekar olan Jerry’ye yardım etmesi imkansız gibi görünmektedir. Jerry’nin aklına şeytani bir fikir gelir. Jerry, karısını kaçırmak ve kayınpederinden fidye istemek üzere iki adam kiralar. Lakin hiçbir şey planlandığı gibi ilerlemeyecektir.  Sinemalarının ilk döneminden bu yana çizgilerini hiç bozmadan ilerleyen Coen Kardeşler’e büyük bir şöhret kazandıran Fargo, orijinal senaryo ve en iyi kadın oyuncu dallarında Oscar kazanmıştı.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "Bilforhandleren Jerry Lundegaard er i økonomiske vanskeligheder. For at løse problemet hyrer han to forbrydere til kidnappe sin egen kone. Da hans svigerfar er stenrig, så håber Jerry, at han kan få en klækkelig løsesum. Snart viser det sig at han har allieret sig med to af Minnesotas mest uduelige fyre. Det bliver ikke bedre for Jerry, da den snarådige politkvinde Marge Gunderson begynder at kigge på sagen.",
+          "runtime": 97,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "סוחר מכוניות ממינסוטה שוכר שני פושעים קטנים כדי שיחטפו את אשתו. דמי הכופר שישלם אביה, כך הוא מאמין, יחלצו אותו מהצרות הכלכליות בהן הוא שקוע. כדרכן של מזימות מן הסוג זה, העניינים משתבשים...",
+          "runtime": 0,
+          "tagline": "הרבה יכול לקרות באמצע שום מקום...",
+          "title": "פארגו"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "アメリカ中北部の田舎町を舞台に、偽装誘拐が引き起こす惨劇とそれに関わる人々の奇妙な姿を描いたユニークな犯罪ドラマ。コーエン兄弟はその特異な作風で知られる、８０～９０年代アメリカ・インディペンデント映画界の雄だが、この作品はその真価がもっとも発揮された一編と言っていいだろう。実話を基にしているとはいえ、ほとんどは創作だというストーリー自体の面白さももちろんだが、個々のキャラクターのおかしさとさりげなくも効果的な台詞の数々は、ドラマの完成度を極限まで高めている。雪に覆われた白い町で起こる血みどろの物語。まさに“白のフィルム・ノワール”と呼んでもいい。カンヌ映画祭で監督賞に輝いただけでなく、アカデミーでは主演女優賞と脚本賞も獲得した逸品。\r ミネソタ州ミネアポリスに住むカー・ディーラーのジェリー・ランディガード（Ｗ・Ｈ・メイシー）は借金返済のために自分の妻ジーンを誘拐し、会社のオーナーでもある義父から身代金をいただこうと考えた。誘拐を実行するのは、前科者の従業員から紹介された妙な二人組、カール（Ｓ・ブシェミ）とグリムスラッド（Ｐ・ストーメア）。だがジーンを自宅から誘拐した二人は、隣町ブレイナードまで逃げたところで、停車を命じた警官と目撃者を射殺してしまう。ブレイナードの女性警察署長マージ・ガンダーソン（Ｆ・マクドーマンド）は事件を追ってミネアポリスに赴くが、その間にも狂い始めた誘拐計画は次々と犠牲者を産んでいく……。  　",
+          "runtime": 98,
+          "tagline": "人間はおかしくて、哀しい",
+          "title": "ファーゴ"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "Ένας απελπισμένος πωλητής αυτοκινήτων οργανώνει την απαγωγή της συζύγου του, με την ελπίδα να αποσπάσει λύτρα από τον πλούσιο πεθερό του. Προσλαμβάνει δύο ανίκανους αλλά επικίνδυνους εγκληματίες, και το βίαιο χάος που ακολουθεί αναλαμβάνει να το ξεδιαλύνει μία έγκυος αστυνομικός, η οποία ακολουθεί ανυποχώρητα τα ίχνη τους στο παγωμένο χιόνι...",
+          "runtime": 98,
+          "tagline": "Πολλά μπορεί να συμβούν στη μέση του πουθενά.",
+          "title": "Φάργκο"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Джери е търговец на автомобили в малък град в Минесота, който е затънал в дългове, но има план. Той смята да наеме двама гангстера да отвлекат жена му, за да получи голям откуп от заможния си тъст. Всичко е добре организирано и никой няма да пострада, докато не започват да умират хора.",
+          "runtime": 98,
+          "tagline": "",
+          "title": "Фарго"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "빚에 쫓기는 자동차 판매원 제리는 돈 많은 장인에게 손을 벌리는 대신, 아내를 납치해 몸값을 받아내는 계획을 꾸민다. 그는 파고의 술집에서 만난 두 범죄자 칼과 게어에게 자동차 한 대와 몸값의 일부를 약속하며 일을 맡긴다. 가족을 속이면 문제가 풀리리라 믿었지만, 납치범들이 이동 중 경찰의 검문을 받으면서 계획은 뜻밖의 살인으로 이어진다. 눈 덮인 도로에서 벌어진 사건을 맡은 임신 중인 경찰서장 마지는 현장에 남은 흔적을 차분히 살피며 두 남자의 행적을 좇는다. 한편 범인들의 요구와 장인의 개입 사이에 낀 제리는 어설픈 거짓말을 거듭하며 상황을 수습하려 한다. 서로 더 많은 돈을 차지하려는 사람들의 계산은 어긋나고, 마지의 평범한 질문들이 제리가 숨긴 사정에 다가간다.",
+          "runtime": 98,
+          "tagline": "",
+          "title": "파고"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Якщо все дозволено, якщо немає меж насильству, викрадення власної дружини — чудова думка. Тоді жорстокість виривається на волю і заливає весь світ кров’ю. Тоді ланцюг кривавих убивств зростає і немає повернення до нормального життя, а єдине, що пов'язує людей — смерть. Виклик убивцям кидає відважна жінка поліцейський. Розплата буде страшною.",
+          "runtime": 98,
+          "tagline": "Маленьке місто. Великий злочин. Мертвий холод.",
+          "title": "Фарґо"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Jerry Lundegaard é um vendedor de carros que se endividou e está desesperado por dinheiro. Ele contrata dois bandidos para sequestrar sua própria esposa e seu sogro o ajuda a pagar o resgate. Tudo acontece como o planejado até o momento em que os bandidos atiram em um policial.",
+          "runtime": 98,
+          "tagline": "Muita coisa pode acontecer no meio do nada.",
+          "title": "Fargo: Uma Comédia de Erros"
+        }
+      },
+      {
+        "iso_3166_1": "SI",
+        "iso_639_1": "sl",
+        "name": "slovenščina",
+        "english_name": "Slovenian",
+        "data": {
+          "homepage": "",
+          "overview": "Izvrstni kimič s črnohumornim nadihom je režiral Joel Coen po scenariju, ki ga je napisal z bratom Ethanom. Na Festivalu v Cannesu je dobil nagrado za najboljšega režiserja. Frances McDormand je bila nagrajena z oskarjem za najboljšo igralko, Joel in Ethan pa z oskarjem za najboljši scenarij. Fargo je po mnenju mnogih kritikov verjetno najboljši film v karieri bratov Coen.  Prodajalec rabljenih avtomobilov Jerry Lundegaard zaide v hude dolgove, zato se odloči organizirati ugrabitev svoje žene, da bi od njenega bogatega očeta Wadea Gustafsona dobil visoko odkupnino. Jerry živi v Minneapolisu v zvezni državi Minnesoti, za ugrabitev pa najame dva neumna in okrutna kriminalca, ki živita v mestu Fargo v Severni Dakoti. Eden od njiju, Carl Showalter, ves čas govori, drugi, neumnejši in nevarnejši Gaear Grimsurd, pa ves čas molči. Jerry se z njima dogovori, da si bodo razdelili denar od odkupnine.  Dvojec zelo nespretno izvede ugrabitev...",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "homepage": "",
+          "overview": "Jerry er en middelmådig bilselger fra Minnesota. -Nesten sprekkeferdig av gjeld...men med en plan! Han leier to småkjeltringer til å kidnappe sin egen hustru for deretter å presse sin rike svigerfar for sårt tiltrengte løsepenger. I ungangspunktet en liketil og grei plan...",
+          "runtime": 98,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "homepage": "",
+          "overview": "Padėvėtų automobilių pardavėjui Džeriui mirtinai reikia pinigų. Pinigu turi jo uošvis, bet jis yra toks šykštuolis, kad į jį kreiptis net neverta. Bet Džeris sugalvoja originalų planą, kaip tuos pinigus iš uošvio \"išmušti\": kadangi senis tikriausiai myli savo dukterį, tai tikrai sumokes už ją išpirką.  Žmonos pagrobimui Džeris pasamdo du tipus: Karlą, pasižyminti visada perkreipta fizionomija ir ilgšį Girą, kuris per parą sugeba išspausti porą žodžių, bet veido mimika nenusileidžia Basteriui Kitonui.  Mažoje užeigoje sudaromas konkretus veiksmų planas, kuris Džerio nuomone, yra tiesiog idealus. Bet kadangi planą vykdyti imasi du idiotai, tai jis virsta katastrofa. Duetas pradeda veikti savarankiškai, atsiranda lavonų, lagaminėlis pinigų ir absoliutus absurdas, kuriam galą padaro devintą mėnesį nėščia policininkė Marge Gunderson.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "抑鬱不得志的汽車營業員異想天開，買通兩名黑道混混計畫綁架自己老婆，好向富有的岳父勒索贖金，以完成他自立門戶的心願。奈何當他後悔想要喊停，卻聯絡不上綁匪，看似再普通不過的路程最後竟成了屍橫遍野⸺而這一切都要靠身懷六甲的女警長來收拾。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "冰血暴"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "一位被債務壓得喘不過氣來的汽車業務員傑瑞，在急需用錢的狀況下，他僱用了兩名黑道混混綁架自己的老婆，然後再向有錢的嶽父索取贖金。原本事情進行的十分順利，卻因為這兩名混混在過程中誤殺了州警和兩名無辜的目擊者，而將事情癒搞癒大，出現無法收拾的狀況…",
+          "runtime": 0,
+          "tagline": "",
+          "title": "雪花高離奇命案"
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Quelque part dans le Minnesota, en plein hiver. Jerry Lundegaard, un minable vendeur de voitures, contacte un petit escroc, Carl Showalter, et son inquiétant compère, Grimsrud. Il leur demande d’enlever sa femme, Jean, dont le père, Wade, un richissime homme d’affaires, ne manquera pas de régler la rançon exigée. Les deux truands s’empêtrent quelque peu dans les péripéties mais finissent par réussir leur affaire. Grimsrud commence alors à donner la mesure de ses talents. Il tue de sang‐froid un policier lors d’un banal contrôle de routine, puis les deux témoins du meurtre. Marge Gunderson, une femme policier, enceinte, est chargée de l’enquête. Pendant ce temps, Jerry apprend avec déplaisir que son beau‐père entend conduire lui‐même les négociations avec les preneurs d’otage…",
+          "runtime": 98,
+          "tagline": "Aurez‐vous le courage d’en rire ?",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Un hombre apocado y tímido, casado con la hija de un millonario que le impide disfrutar de su fortuna, decide contratar a dos delincuentes para que secuestren a su mujer con el fin de montar un negocio propio con el dinero del rescate. Pero, por una serie de azarosas circunstancias, al secuestro se suman tres brutales asesinatos, lo que obliga a la policía a intervenir.",
+          "runtime": 98,
+          "tagline": "Pueden pasar muchas cosas en medio de la nada.",
+          "title": "Fargo: Secuestro Voluntario"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "Jerry Lundegaard, un vânzător de mașini din Minnesota aflat în dificultăți financiare, angajează doi infractori să-i răpească soția, sperând să obțină o răscumpărare de la socrul său bogat. Când planul scapă de sub control și apar victime, șefa poliției Marge Gunderson începe o anchetă.",
+          "runtime": 98,
+          "tagline": "Orice se poate întâmpla în mijlocul tărâmului nimănui.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "homepage": "",
+          "overview": "Презадужени продавац аутомобила из Минесоте, Џери Лундегард, смишља очајнички план и унајмљује двојицу неспретних криминалаца да киднапују његову супругу како би од свог богатог таста извукао велики откуп. Иако је замислио једноставан посао, акција брзо измиче контроли када криминалци у паници брутално убијају саобраћајног полицајца и двоје случајних пролазника. Бизарни крвави траг почиње да истражује Марџ Ондергард, упорна шефица локалне полиције која је у поодмаклој трудноћи. Кроз низ комичних неспоразума и сурових обрта у завејаној америчкој провинцији, њена оштроумна истрага полако стеже обруч око шокираног Џерија и његових унајмљених убица.",
+          "runtime": 98,
+          "tagline": "Много тога може да се догоди усред ничега.",
+          "title": "Фарго"
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "homepage": "https://www.rtvs.sk/televizia/program/8042/426300",
+          "overview": "Obchodník s autami Jerry Lundegaard má finančné problémy, ktoré sa rozhodne riešiť tak, že si najme dvojicu kriminálnikov, aby uniesli jeho ženu kvôli výkupnému, ktoré budú požadovať od jeho bohatého svokra. Tento nápad sa stal začiatkom série zlých rozhodnutí, ktoré priniesli smrť mnohým ľuďom. Dnes už kultový nezávislý thriller, ktorý vyniká typickým coenovským čiernym humorom získal dva Oscary z celkovo siedmych nominácií.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Fargo"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "homepage": "",
+          "overview": "El 1987, a Minnesota, Jerry, un venedor de cotxes, té greus dificultats econòmiques. Necessita tan desesperadament els diners que encarrega a dos sicaris que segrestin la seva dona. Jerry pretén cobrar el rescat a l'acabalat pare d'ella, i després pagar els raptors i saldar els deutes amb la resta de diners. Però el pla es complica quan els sicaris maten un policia i dos transeünts.",
+          "runtime": 0,
+          "tagline": "Poden passar moltes coses al mig de cap lloc.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "تَنهارُ جَريمَةُ بَائِعِ السَّيَّارات في ولاية مينيسوتا الأمريكية (جيري لونديجارد) بِسَبَبِ أَفعَالِهِ الفَاسِدَةِ وَأَتباعِهِ وَجُهُود الشُّرطَةِ المُستَمِرَّة التي تَقودها (مارج جوندرسون) الحَامِل.",
+          "runtime": 0,
+          "tagline": "يمكن أن يحدث الكثير في وسط اللا مكان.",
+          "title": "فارغو"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "Prodavač rabljenih automobila Jerry Lundegaard upao je u velike dugove, pa je odlučio organizirati otmicu svoje žene kako bi od njezinog bogatog oca Wadea Gustafsona dobio visoku otkupninu. Jerry živi u Minneapolisu, u saveznoj državi Minnesoti, a za otmicu unajmi dvojicu glupih i okrutnih kriminalaca koji žive u gradu Fargu, u Sjevernoj Dakoti. Jedan od njih, Carl Showalter, uvijek priča, dok drugi, gluplji i opasniji Gaear Grimsrud, uvijek šuti. Jerry se s njima dogovori da će podijeliti novac od otkupnine. Oni vrlo nespretno izvedu otmicu. Dok se s Jerryjevom ženom voze u automobilu snijegom pokrivenim cestama Minnesote, zaustavi ih policajac. Od tog trenutka događaji će poprimiti neplanirani tijek. Otmičari za sobom ostavljaju mrtva tijela. Slučaj preuzima policajka Marge Gunderson, koju ni trudnoća ne može omesti...",
+          "runtime": 0,
+          "tagline": "U sjevernoameričko predgrađe okovano snijegom i ledom stižu ubojice.",
+          "title": "Fargo"
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "homepage": "",
+          "overview": "Jerry thuê người bắt cóc vợ mình và lợi dụng cô để bòn rút tiền từ bố vợ. Mọi thứ không diễn ra như kế hoạch và Jerry thấy mình đang gặp rắc rối lớn.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Fargo"
+        }
+      },
+      {
+        "iso_3166_1": "LV",
+        "iso_639_1": "lv",
+        "name": "Latviešu",
+        "english_name": "Latvian",
+        "data": {
+          "homepage": "",
+          "overview": "Džerijam viņa plāns šķita lielisks – likt nolaupīt pašam savu sievu un iegūt prāvu daļu no sievastēva samaksātās izpirkuma maksas. Ja vien nolīgtie nolaupītāji neizrādītos tādi neprašas, bet policijas izmeklētāja tik neatlaidīga!",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "อาชญากรรมที่ไม่เหมาะสมของเจอร์รี ลุนเดการ์ด พนักงานขายรถยนต์ในรัฐมินนิโซตาต้องพังทลายลงเนื่องจากความยุ่งเหยิงของเขาและลูกน้อง และการทำงานของตำรวจอย่างไม่ลดละของมาร์จ กุนเดอร์สันที่ตั้งครรภ์",
+          "runtime": 98,
+          "tagline": "",
+          "title": "ฟาร์โก้ เงินร้อน"
+        }
+      },
+      {
+        "iso_3166_1": "IR",
+        "iso_639_1": "fa",
+        "name": "فارسی",
+        "english_name": "Persian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "فارگو"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "DE",
+        "title": "Fargo - Blutiger Schnee",
+        "type": "TV Title"
+      },
+      {
+        "iso_3166_1": "CN",
+        "title": "笨贼满天飞",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "KR",
+        "title": "파고",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0116282",
+    "wikidata_id": "Q222720",
+    "facebook_id": "Fargo",
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/747dgDfL5d8esobk7h4odaOFhUq.jpg",
+        "vote_average": 4.154,
+        "vote_count": 13,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1038,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vpW29vaW890zYEWjSjtKvY0ZTqu.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1845
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vLhRkMOjdRIA6tdcQrGr8jyvtkf.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qVzo6X7lQn4y3hdrSm7l7nmNkj6.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2076,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lEoLYXbQGtBL3LSFOhTtsmzCLui.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3691
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ksH1X9jCYD3EC4gf0A5cyt4nWHs.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aEbySItCkYFj7qNMmK62hCwj8Oe.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nxi9xfm28MtQZOYpTONKsT0o0wD.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kHHfUmhkJUouqDPd27qcpBdSewC.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rCy3Hay2fqImqHu0ceCVamtkCpV.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/36P236xmuc8aWmXK7YkOM5EAKbA.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yHiIDe3MDgkSTrePg2Xk8wN3b4U.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iQbnudkJYO6idijMSoatSPmfjek.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ql07KHTUAqRTo0czO37IUr6bdUr.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 954,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wzYOvL7q8ltADbIxsBLd7qsctYh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1696
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pvh9969Ns8K7E27tslNX67mqH2K.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kKiEj3qyz4FdaBLrVudhnByhOvN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jkxWQqWGyQ0qKNFGYk1IXaA8Ev9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.776,
+        "height": 964,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/twTGhN7MtZJDm2noXPAyZBQyWmg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1712
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/opUUxoOCis7K7GL2xpLBLr7wsI8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oYHyuckBf4aDA12WVsT1h8kzjIS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bgQsLplkjatYV5KzAfiQ83SxZpl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4DiJpm6t20kySn3ua4GhzSbQOxr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1038,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/v1CmiwDVQAah7uDmG1qQqkMcNEK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1845
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pmetqZfOtAxEvP3RJPpgD2S33mz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fztP2K4V502chDwfC9Qb9yPRoWO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bCaKyQtty6E1tDZJy6PzaElEAKF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 1023,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j2YbZWIGCLU2bQRkHgtl5LpfthW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1820
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1036,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mZJXOizMbDcCSEb0JiJfNGh4Kbf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1842
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1aegv5XhrOesy3mzPKM3QEY7WLb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.776,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tbRbyuHY9Nfz9hMAMwfCcqfYt89.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2558
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1766,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tFxLN2SO5hZu7IWYInNLsTI7Oby.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3139
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1766,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pAxFjkap2so3Jra24IgUTjhXe04.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3139
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1766,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cUBSqg3zuJ6l2AxVgUoC4l3Jm5j.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3139
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2070,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9sPLra7uaAYA5Itz5z5EHmSifkQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3680
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2070,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wQQ7qN2xfhaz2F2gGsYIJDsH5Gn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3680
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2070,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lKJRnZu5WEzWcZhxF3ugscy632p.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3680
+      },
+      {
+        "aspect_ratio": 1.78,
+        "height": 1446,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j2AFp1sgNLnnRGilOgj0jZb07WT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 2574
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1660,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9D2xzyTrEUzhLybjvRtMElEWMJQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 2951
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1095,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3YjRdyKZE5EoHu7rwJbtpDDD2mE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1947
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tfz2ty8o0jjKbVHDqTmVXb8XpE6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2560
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vz6SIol2VI69RsjzPpZsqcgl7xP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2560
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.4,
+        "height": 548,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/j0UwLTEnIq7cmFYX1v6n5WionTt.png",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1315
+      },
+      {
+        "aspect_ratio": 1.922,
+        "height": 387,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/33niNRK7JDLcaGy2pcJsYkVTeq7.png",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 744
+      },
+      {
+        "aspect_ratio": 1.926,
+        "height": 1253,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9a3Tr0iUK3lEmixNnY3rnMjVt0F.png",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 2413
+      },
+      {
+        "aspect_ratio": 3.774,
+        "height": 318,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dNquiH6t7QQf34kHSqg4tSqotnA.png",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 3.933,
+        "height": 194,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/h2peDyR75xQp7yCh0QoSrvgOrNN.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 763
+      },
+      {
+        "aspect_ratio": 1.152,
+        "height": 1211,
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "file_path": "/oJ5yGWfuv66bHqQzssyUJEMBgqH.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1395
+      },
+      {
+        "aspect_ratio": 2.873,
+        "height": 513,
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "file_path": "/5KcReKV4zvHeQJtCW2ugtgNe0kc.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1474
+      },
+      {
+        "aspect_ratio": 2.007,
+        "height": 544,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/6bvPxwK3ttCujcwT3KLD7x6P8Us.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1092
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg",
+        "vote_average": 8.488,
+        "vote_count": 13,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rUjUCT6GvFS475sKJVfHWZUdnv5.jpg",
+        "vote_average": 6.722,
+        "vote_count": 9,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kKpORM0G7xDvJGQiXpQ0wUp9Dwo.jpg",
+        "vote_average": 6.312,
+        "vote_count": 8,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9lyml7x9W2RpXCMGCuspPO11tSY.jpg",
+        "vote_average": 5.778,
+        "vote_count": 9,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/k77A7dU8VcZpwCcrqDovOODkZ55.jpg",
+        "vote_average": 5.682,
+        "vote_count": 11,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bOMoZnNe5B9XzQg5JFTZIy4gH3Y.jpg",
+        "vote_average": 5.25,
+        "vote_count": 8,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9VeqoKEMhiuvOL3XtNHgSnSTIKR.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dWvTQKSXe5YwioNzEqIl43psOzb.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1999
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oDBwydOnNGOm4hBtkh74mKaQKp3.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1999
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1536,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/2oDKNqu4FHFWXryLpMk7PrhHDfr.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1024
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/z7ye5euz6qzKbGE0E7Q7kfr20J0.jpg",
+        "vote_average": 2.542,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kmRfA92btThyt6Lafn4M5IeLHWJ.jpg",
+        "vote_average": 2.542,
+        "vote_count": 4,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fAz28UyNau3YQaDEgjQpXKABifz.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kk5octQtTzboLNoqG4bcec1K8u9.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2475,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/z4yTX6t7odUe87KEeNXaNSJ0Oiu.jpg",
+        "vote_average": 1.75,
+        "vote_count": 3,
+        "width": 1650
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/pGyqusTiXbad7DPtWVjavEwfW3b.jpg",
+        "vote_average": 1.75,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/sC3BaESUQB9dBm0o0B7CDcsd7qL.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gTfAi4iwV43K2ZNIFa93jfHzIN8.jpg",
+        "vote_average": 1.444,
+        "vote_count": 6,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7nakSsq0dCfEuDQZ5fyDhS1nSyN.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/blKP7tOQFyCbzv5bNyTH3gPgyHL.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2UZozi0k4OPLRhI8muM2uBigjhI.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5PsEMOuW1p3nmmUvBiyUxxs3i6N.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fDtDMrQTaiPZM4mH0fNzxKN1FeW.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yL7fufy47kZ1mFcIb7ZAp2HbSd4.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/t4qGCsV3W0UxYdHEr8Szz3LhqaM.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dkXqEtii4RIAMo8fs7jEVysHtrm.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eS8vlzftIePHkhGXGfXWof6k9f5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1050,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6MgUkG3wWnriK6l70CbnN0eAWtM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 700
+      },
+      {
+        "aspect_ratio": 0.707,
+        "height": 1697,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/o7TucvvFzVjg0VZYtxp3Cjr4Zs5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/anHzLf7L676acXXI3r3MuJxQPjT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1999
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1Enz9LmOxWQlmOeCEYSZPwR0FVn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/stC7RRVwBF52QlK6X53znHNt4RF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/tTq28nmltDNqLySdJ0AhmbdCgMG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/aTGHAUzxoQl54Pm2TigHiI8xo3E.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tdF8TbHUu2XGKdPEU06ECFDcBqc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1536,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/4dVc1mtLUe2hXteW3fza1IMZaSQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1024
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bdGo3bE61Mm3ToMNgPUDZyPnXP7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2014-04-07T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Mar del Plata International Film Festival",
+            "release_date": "1996-11-15T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "+16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1997-03-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "MA 15+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-06-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-07-26T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "18A",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-04-05T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CH",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "de",
+            "note": "",
+            "release_date": "1996-11-15T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "",
+            "release_date": "1996-09-06T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "it",
+            "note": "",
+            "release_date": "1996-06-21T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CL",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1997-04-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CZ",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Karlovy Vary International Film Festival",
+            "release_date": "1997-07-10T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "15+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1997-07-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-14T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Best of Cinema",
+            "release_date": "2025-03-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DK",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-08-09T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-06-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FI",
+        "release_dates": [
+          {
+            "certification": "K-16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-12-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Cannes Film Festival",
+            "release_date": "1996-05-14T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-09-04T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Re-release",
+            "release_date": "2001-07-04T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Restored Version",
+            "release_date": "2016-07-20T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Canal+",
+            "release_date": "1998-03-20T00:00:00.000Z",
+            "type": 6
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "France 2",
+            "release_date": "1999-11-25T00:00:00.000Z",
+            "type": 6
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "Canal+ Grand Écran",
+            "release_date": "2026-06-06T00:00:00.000Z",
+            "type": 6
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "Ciné+ Festival",
+            "release_date": "2026-11-01T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-05-03T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Arrow Video 4k Ultra HD Blu-ray",
+            "release_date": "2026-11-09T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "VHS",
+            "release_date": "1997-05-19T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "1997-06-25T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu-ray",
+            "release_date": "2009-05-04T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GR",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1997-05-22T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Re-issue",
+            "release_date": "2023-08-17T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1997-03-22T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HK",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-09-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HU",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1997-02-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IE",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-05-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IS",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-07-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "VM14",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-05-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-09T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Busan International Film Festival",
+            "release_date": "1996-09-01T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1997-03-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KW",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1997-10-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "LT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1999-03-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MX",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1997-03-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-10-17T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu ray",
+            "release_date": "2010-11-03T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2007-01-24T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Nederland 2",
+            "release_date": "2003-06-30T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NO",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-07-19T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PH",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2015-10-28T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Netflix",
+            "release_date": "2026-09-04T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PL",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Lisbon",
+            "release_date": "1996-09-06T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "M/16",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "1996-09-13T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2020-05-13T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "RO",
+        "release_dates": [
+          {
+            "certification": "18+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-03-08T00:00:00.000Z",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "RS",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Belgrade Film Festival",
+            "release_date": "2008-02-24T00:00:00.000Z",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SE",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-15T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2003-09-30T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "VHS release; estimated",
+            "release_date": "1997-04-01T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SG",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "4K restoration",
+            "release_date": "2021-03-11T00:00:00.000Z",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SI",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-10-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SK",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1997-07-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-10-11T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TW",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-09-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "UA",
+        "release_dates": [
+          {
+            "certification": "16+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2022-01-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-03-08T00:00:00.000Z",
+            "type": 2
+          },
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-04-05T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "UY",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1997-05-16T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ZA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-22T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Sizzle",
+        "key": "Y4h7NITkNG0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6aeb49f2f092b7f6df9c22d9",
+        "published_at": "2026-11-04T15:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Trailer",
+        "key": "Pg_CqV3VlPg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6aa954e8ba272dc9d164bdcc",
+        "published_at": "2026-09-15T14:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Roger Deakins and James Ellis Deakins on Fargo and their working relationship | BFI Q&A",
+        "key": "C6IrCNqz72U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6a58d0dfe6afb6b4f843e16c",
+        "published_at": "2026-07-15T12:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #2",
+        "key": "aoOZDiswNaw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "655cabce3d7454010057f52e",
+        "published_at": "2023-11-10T18:21:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "25th Anniversary Official Trailer",
+        "key": "zGDRHfUzlzo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "61edba0c87f3f20043e8395b",
+        "published_at": "2021-04-28T12:05:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "He Was Funny Lookin'",
+        "key": "iJPgVnyEByE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "61edb9b0ba131b0093ecb29a",
+        "published_at": "2021-03-23T14:30:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "ju75Sd4yAZw",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "61edb986ba131b001b353125",
+        "published_at": "2021-03-18T14:30:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "FARGO with Adam Nayman",
+        "key": "f5KB05bVAh0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "655cb08110923000feae5efe",
+        "published_at": "2018-10-18T21:59:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lawful Good vs. Chaotic Evil in FARGO | TIFF 2018",
+        "key": "VmuCh8SgRgE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "655cb078ea84c710922b44dd",
+        "published_at": "2018-10-12T18:08:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Why We Love It",
+        "key": "IAFobhV1ddU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "655cab27d4fe0400fe093b77",
+        "published_at": "2017-08-16T17:05:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"I'm, uh, Jerry Lundegaard.\"",
+        "key": "U5-ythR6f2U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "655cab663d7454013be61e5d",
+        "published_at": "2014-03-21T18:09:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Whoa daddy\"",
+        "key": "Z9L0TXXa-NM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "655cab443d7454010057f503",
+        "published_at": "2014-03-19T18:31:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Sling Blade\" and \"Fargo\" winning Writing Oscars®",
+        "key": "QeaYhL1BXpQ",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "655cae4f3d745400ada2835b",
+        "published_at": "2014-02-14T01:53:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Frances McDormand winning Best Actress | 69th Oscars (1997)",
+        "key": "Phno8FKSl48",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "655cae2453866e00c5b54c4f",
+        "published_at": "2010-05-12T17:02:53.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,828 @@
+{
+  "adult": false,
+  "backdrop_path": "/jXoO2hkrpz9FRs1F9fZvPGHUihw.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 80430,
+  "imdb_id": "tt0079077",
+  "origin_country": [
+    "IT"
+  ],
+  "original_language": "it",
+  "original_title": "Un dramma borghese",
+  "overview": "Home from boarding school after years abroad, a precocious teenager, Mimmina, becomes obsessed with seducing her journalist father.",
+  "popularity": 1.6878,
+  "poster_path": "/vC5AJS2ExpD1UhWUmlttCASrRkO.jpg",
+  "production_companies": [
+    {
+      "id": 17087,
+      "logo_path": null,
+      "name": "A.M.A. Film",
+      "origin_country": "IT"
+    },
+    {
+      "id": 75286,
+      "logo_path": null,
+      "name": "UTI Produzioni Associate",
+      "origin_country": "IT"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IT",
+      "name": "Italy"
+    }
+  ],
+  "release_date": "1979-06-06",
+  "revenue": 0,
+  "runtime": 97,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Mimi",
+  "video": false,
+  "vote_average": 6.067,
+  "vote_count": 15,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 22383,
+        "known_for_department": "Acting",
+        "name": "Franco Nero",
+        "original_name": "Franco Nero",
+        "popularity": 3.5687,
+        "profile_path": "/7jDXqw5bCxh9KemuxYZhkNhxEYA.jpg",
+        "cast_id": 2,
+        "character": "Guido",
+        "credit_id": "52fe47bf9251416c9107472b",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 32915,
+        "known_for_department": "Acting",
+        "name": "Lara Wendel",
+        "original_name": "Lara Wendel",
+        "popularity": 1.0369,
+        "profile_path": "/qsyeG0DpjRuE342SuItNYXqvoRd.jpg",
+        "cast_id": 3,
+        "character": "Mimmina",
+        "credit_id": "52fe47bf9251416c9107472f",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 29918,
+        "known_for_department": "Acting",
+        "name": "Dalila Di Lazzaro",
+        "original_name": "Dalila Di Lazzaro",
+        "popularity": 0.5862,
+        "profile_path": "/vi1StdvybGoPwfYmh0fHyisUv71.jpg",
+        "cast_id": 4,
+        "character": "Therese",
+        "credit_id": "52fe47bf9251416c91074733",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 589458,
+        "known_for_department": "Acting",
+        "name": "Carlo Bagno",
+        "original_name": "Carlo Bagno",
+        "popularity": 0.2932,
+        "profile_path": "/i4EXrkA3iCZfuyYzla8uhehnTqs.jpg",
+        "cast_id": 5,
+        "character": "Doctor Vanetti",
+        "credit_id": "52fe47bf9251416c91074737",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 589459,
+        "known_for_department": "Acting",
+        "name": "Felicita Montrone",
+        "original_name": "Felicita Montrone",
+        "popularity": 0.0337,
+        "profile_path": null,
+        "cast_id": 6,
+        "character": "Chambermaid",
+        "credit_id": "52fe47bf9251416c9107473b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 589460,
+        "known_for_department": "Acting",
+        "name": "Silvio Pascorelli",
+        "original_name": "Silvio Pascorelli",
+        "popularity": 0.0482,
+        "profile_path": null,
+        "cast_id": 7,
+        "character": "Porter",
+        "credit_id": "52fe47bf9251416c9107473f",
+        "order": 5
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 234731,
+        "known_for_department": "Directing",
+        "name": "Florestano Vancini",
+        "original_name": "Florestano Vancini",
+        "popularity": 0.301,
+        "profile_path": "/adYxxZdI6PmHopuod5ImWWbDpht.jpg",
+        "credit_id": "52fe47bf9251416c91074727",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 29895,
+        "known_for_department": "Camera",
+        "name": "Alfio Contini",
+        "original_name": "Alfio Contini",
+        "popularity": 0.3318,
+        "profile_path": null,
+        "credit_id": "639e0307f12cf4009112fa7a",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1194456,
+        "known_for_department": "Production",
+        "name": "Gianni Minervini",
+        "original_name": "Gianni Minervini",
+        "popularity": 0.195,
+        "profile_path": null,
+        "credit_id": "639e031b8ddc340093167c35",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1174245,
+        "known_for_department": "Art",
+        "name": "Fiorenzo Senese",
+        "original_name": "Fiorenzo Senese",
+        "popularity": 0.1603,
+        "profile_path": null,
+        "credit_id": "639e03b6be6d88007f175532",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1625614,
+        "known_for_department": "Sound",
+        "name": "Raul Montesanti",
+        "original_name": "Raul Montesanti",
+        "popularity": 0.1109,
+        "profile_path": null,
+        "credit_id": "639e04699bcd0f00a2cfb2be",
+        "department": "Sound",
+        "job": "Sound"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1385672,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Gianfranco Mecacci",
+        "original_name": "Gianfranco Mecacci",
+        "popularity": 0.1417,
+        "profile_path": null,
+        "credit_id": "639e0481b5400200b0685dd6",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1625594,
+        "known_for_department": "Sound",
+        "name": "Luciano Anzellotti",
+        "original_name": "Luciano Anzellotti",
+        "popularity": 0.2486,
+        "profile_path": null,
+        "credit_id": "639e04f8be6d8800d9cc2285",
+        "department": "Sound",
+        "job": "Foley Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 234731,
+        "known_for_department": "Directing",
+        "name": "Florestano Vancini",
+        "original_name": "Florestano Vancini",
+        "popularity": 0.301,
+        "profile_path": "/adYxxZdI6PmHopuod5ImWWbDpht.jpg",
+        "credit_id": "639e02bcbe6d88007f1754fa",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 239307,
+        "known_for_department": "Camera",
+        "name": "Alessandro Grossi",
+        "original_name": "Alessandro Grossi",
+        "popularity": 0.2076,
+        "profile_path": "/A8lGoHeFu2trBMRvQccb4tsC7L.jpg",
+        "credit_id": "639e044b223e20007d3c9224",
+        "department": "Camera",
+        "job": "Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1941356,
+        "known_for_department": "Sound",
+        "name": "Alberto Tinebra",
+        "original_name": "Alberto Tinebra",
+        "popularity": 0.1348,
+        "profile_path": null,
+        "credit_id": "639e05142f3b170085db126e",
+        "department": "Sound",
+        "job": "Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1867694,
+        "known_for_department": "Production",
+        "name": "Alessandro Vivarelli",
+        "original_name": "Alessandro Vivarelli",
+        "popularity": 0.1809,
+        "profile_path": null,
+        "credit_id": "639e03d08ddc34007c499c1f",
+        "department": "Production",
+        "job": "Unit Manager"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2464584,
+        "known_for_department": "Production",
+        "name": "Raffaello Forti",
+        "original_name": "Raffaello Forti",
+        "popularity": 0.1462,
+        "profile_path": null,
+        "credit_id": "639e04598ddc34008c87cbf3",
+        "department": "Production",
+        "job": "Administration"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3834904,
+        "known_for_department": "Writing",
+        "name": "Guido Morselli",
+        "original_name": "Guido Morselli",
+        "popularity": 0.0093,
+        "profile_path": null,
+        "credit_id": "639e02b4223e2000835976e5",
+        "department": "Writing",
+        "job": "Novel"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1731394,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Sergio Gennari",
+        "original_name": "Sergio Gennari",
+        "popularity": 0.0746,
+        "profile_path": null,
+        "credit_id": "639e04892f3b170094c95b6f",
+        "department": "Costume & Make-Up",
+        "job": "Hairstylist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3834913,
+        "known_for_department": "Camera",
+        "name": "Alessandro Bagno",
+        "original_name": "Alessandro Bagno",
+        "popularity": 0.0063,
+        "profile_path": null,
+        "credit_id": "639e04c9b5400200894d8701",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 105346,
+        "known_for_department": "Production",
+        "name": "Antonio Avati",
+        "original_name": "Antonio Avati",
+        "popularity": 0.7197,
+        "profile_path": "/lCueql84sx9XVIACh33VYBTN1to.jpg",
+        "credit_id": "639e0322be6d8800d9cc2222",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5672,
+        "known_for_department": "Art",
+        "name": "Stefano Maria Ortolani",
+        "original_name": "Stefano Maria Ortolani",
+        "popularity": 0.208,
+        "profile_path": null,
+        "credit_id": "639e04234f33ad00845562ce",
+        "department": "Art",
+        "job": "Assistant Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2017853,
+        "known_for_department": "Crew",
+        "name": "Alessandro Baragli",
+        "original_name": "Alessandro Baragli",
+        "popularity": 0.1461,
+        "profile_path": null,
+        "credit_id": "639e049d2f3b17007ca54c95",
+        "department": "Editing",
+        "job": "Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 53195,
+        "known_for_department": "Production",
+        "name": "Ugo Tucci",
+        "original_name": "Ugo Tucci",
+        "popularity": 0.2347,
+        "profile_path": null,
+        "credit_id": "639e0356be6d8800d9cc222d",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2324246,
+        "known_for_department": "Lighting",
+        "name": "Antonio Leurini",
+        "original_name": "Antonio Leurini",
+        "popularity": 0.0914,
+        "profile_path": null,
+        "credit_id": "639e04dcbe6d88007f175583",
+        "department": "Lighting",
+        "job": "Gaffer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2540967,
+        "known_for_department": "Editing",
+        "name": "Elvira Tonini",
+        "original_name": "Elvira Tonini",
+        "popularity": 0.073,
+        "profile_path": null,
+        "credit_id": "639e0496f12cf400ba46600a",
+        "department": "Editing",
+        "job": "Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3503501,
+        "known_for_department": "Directing",
+        "name": "Valerio Zecca",
+        "original_name": "Valerio Zecca",
+        "popularity": 0.1738,
+        "profile_path": null,
+        "credit_id": "639e03e42f3b170085db120f",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 239904,
+        "known_for_department": "Writing",
+        "name": "Lucio Battistrada",
+        "original_name": "Lucio Battistrada",
+        "popularity": 0.5025,
+        "profile_path": null,
+        "credit_id": "639e02c44f33ad00d532e340",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4670,
+        "known_for_department": "Editing",
+        "name": "Nino Baragli",
+        "original_name": "Nino Baragli",
+        "popularity": 0.4824,
+        "profile_path": "/2iWNZkKmuo17q4QCI8TMhGPD7PA.jpg",
+        "credit_id": "639e02e9b5400200894d869b",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 33804,
+        "known_for_department": "Sound",
+        "name": "Riz Ortolani",
+        "original_name": "Riz Ortolani",
+        "popularity": 0.5141,
+        "profile_path": "/vbHWwbOLeO0z0fsWM7Tzaja4ESs.jpg",
+        "credit_id": "639e02f5223e2000835976f6",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3834910,
+        "known_for_department": "Directing",
+        "name": "Piermaria Formento",
+        "original_name": "Piermaria Formento",
+        "popularity": 0.0445,
+        "profile_path": null,
+        "credit_id": "639e0417be6d880084eb25ba",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1174245,
+        "known_for_department": "Art",
+        "name": "Fiorenzo Senese",
+        "original_name": "Fiorenzo Senese",
+        "popularity": 0.1603,
+        "profile_path": null,
+        "credit_id": "639e03bd8ddc3400c6a8dac1",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1603951,
+        "known_for_department": "Camera",
+        "name": "Sandro Tamborra",
+        "original_name": "Sandro Tamborra",
+        "popularity": 0.4337,
+        "profile_path": null,
+        "credit_id": "639e04322f3b1700ba035af8",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1754330,
+        "known_for_department": "Camera",
+        "name": "Spartaco Pizzi",
+        "original_name": "Spartaco Pizzi",
+        "popularity": 0.1137,
+        "profile_path": null,
+        "credit_id": "639e04d5be6d88007f17557e",
+        "department": "Camera",
+        "job": "Key Grip"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 612,
+        "name": "hotel"
+      },
+      {
+        "id": 1525,
+        "name": "puberty"
+      },
+      {
+        "id": 736,
+        "name": "journalist"
+      },
+      {
+        "id": 818,
+        "name": "based on novel or book"
+      },
+      {
+        "id": 10683,
+        "name": "coming of age"
+      },
+      {
+        "id": 10809,
+        "name": "teenage girl"
+      },
+      {
+        "id": 33841,
+        "name": "incest"
+      },
+      {
+        "id": 240303,
+        "name": "father daughter relationship"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Home from boarding school after years abroad, a precocious teenager, Mimmina, becomes obsessed with seducing her journalist father.",
+          "runtime": 97,
+          "tagline": "",
+          "title": "Mimi"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "15-летняя Мария-Луиза приезжает из школы-интерната, чтобы ухаживать за своим отцом, журналистом Гвидо, которого разбил приступ ревматизма. Но когда мужчине стало лучше, его дочь, которую он привык называть ласковым прозвищем «Миммина», не вернулась к учебе. Причина была банальной — девушка подхватила простуду. Впрочем, болезнь стала для нее всего лишь поводом остаться рядом с отцом, к которому за время его беспомощности Мария-Луиза начала испытывать совсем не дочерние чувства.  Вскоре это становится очевидно и для Гвидо. В этот момент в его доме появляется взрослая подруга его дочери Тереза, приехавшая навестить заболевшую Миммину. Ее появление для Гвидо поначалу выглядит как спасательный круг для потерпевшего кораблекрушение, но спустя короткое время ему предстоит столкнуться со слепой ревностью родной дочери…",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Буржуазная драма"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Mimmina abandona el internado de Ginebra para hacer compañía a su padre, un escritor paralizado por el reumatismo. Cuando él se recupera, ella se ha enamorado de él e intenta seducirle. La llegada de su compañera de habitación, ocho años mayor que ella, desencadenará la tragedia.",
+          "runtime": 110,
+          "tagline": "",
+          "title": "Un drama burgués"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "出国多年后，从寄宿学校回家，一个不成熟的青少年Mimmina着迷于诱惑她的记者父亲。",
+          "runtime": 96,
+          "tagline": "",
+          "title": "咪咪"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Guido è un giornalista internazionale con una relazione insolitamente difficile con sua figlia, Mimì. Non la vede da diversi anni e l'ha appena portata via dal collegio in cui era rinchiusa. Ora ha 15 anni e per qualche motivo sta facendo tutto ciò che è in suo potere per convincerlo a fare sesso con lei. Si porta persino all'orgasmo mentre è sdraiata nel letto accanto a lui. Diventa quasi apoplettico cercando di evitare le sue avances. Alla fine, la sua compagna di scuola Therese viene a trovarli, e Guido ha finalmente un oggetto semiadatto alle sue passioni ormai piuttosto surriscaldate. La storia è liberamente tratta da un romanzo di Guido Morselli.",
+          "runtime": 104,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Von seiner Frau verlassen, holt Carlo seine fünfzehnjährige Tochter Mimi zurück, die in einem Schweizer Internat studiert. Die beiden halten in Lugano an und zwischen ihnen beginnt eine gefährliche Beziehung. Um dieser zwiespältigen Beziehung ein Ende zu bereiten, lässt sich Carlo mit einer Frau ein. einer älteren Freundin des Mädchens, doch diese greift gekränkt zu extremen Mitteln...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Ein bürgerliches Drama"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "15 yaşındaki Maria-Luise, romatizmalı babası Guido'ya bakmak için okulundan gelir. Babası iyileştiğinde, ona karşı romantik duygular beslediği için okula dönmeyi reddeder. Bu sırada yetişkin arkadaşı Teresa onları ziyarete geldiğinde, Guido onun varlığını bir \"kurtuluş\" olarak görür. Ancak, Maria-Luise'in aşırı kıskançlığı durumu daha da karmaşık ve tehlikeli bir hale getirir.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Küçük Bakire Mimi"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "咪咪"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Na jaren in het buitenland te hebben gewoond, keert de vroegrijpe tiener Mimmina terug naar huis vanaf een kostschool en raakt geobsedeerd door het idee haar vader, een journalist, te verleiden.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Guido, un journaliste et sa fille Mimmina, s'arrêtent dans un hôtel car ils sont malades tous les deux. Ne connaissant pas celle-ci, il fait tout pour établir le contact. Progressivement, il s'aperçoit que Mimmina a un étrange comportement à son égard...",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "DE",
+        "title": "Ein bürgerliches Drama",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "PT",
+        "title": "Um Drama Burguês",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "TR",
+        "title": "Mimi",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "PL",
+        "title": "Dramat mieszczanski",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "GR",
+        "title": "Mimi, to pathos mias anilikis",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0079077",
+    "wikidata_id": "Q4003796",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jXoO2hkrpz9FRs1F9fZvPGHUihw.jpg",
+        "vote_average": 3.334,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xUoR8ufXWWm54dVC3y7bWyaQiHp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zDyZME4YaMUeep7cxBwK4PRPool.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": []
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2022-05-30T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1979-06-06T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1981-03-09T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1979-10-10T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": []
+  }
+}

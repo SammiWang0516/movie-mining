@@ -1,0 +1,963 @@
+{
+  "adult": false,
+  "backdrop_path": "/5rFN70d7gTxJIGW3n833fTkI1xG.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
+  "homepage": "",
+  "id": 151024,
+  "imdb_id": "tt0078290",
+  "origin_country": [
+    "IT"
+  ],
+  "original_language": "it",
+  "original_title": "La soldatessa alle grandi manovre",
+  "overview": "Doctor Eva Marini takes up a position at an army base to investigate the sexual behavior of the Italian male soldier and soon finds out she's taken on more than she bargained for.",
+  "popularity": 3.0865,
+  "poster_path": "/2L79x76HRN1sUlDM5WJ0dFHJfEr.jpg",
+  "production_companies": [
+    {
+      "id": 32208,
+      "logo_path": null,
+      "name": "Imp.Ex.Ci.",
+      "origin_country": "FR"
+    },
+    {
+      "id": 9152,
+      "logo_path": null,
+      "name": "Devon Film",
+      "origin_country": "IT"
+    },
+    {
+      "id": 15868,
+      "logo_path": null,
+      "name": "Medusa Distribuzione",
+      "origin_country": "IT"
+    },
+    {
+      "id": 1639,
+      "logo_path": null,
+      "name": "Les Films Jacques Leitienne",
+      "origin_country": "FR"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    },
+    {
+      "iso_3166_1": "IT",
+      "name": "Italy"
+    }
+  ],
+  "release_date": "1978-12-07",
+  "revenue": 0,
+  "runtime": 96,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "The Soldier with Great Maneuvers",
+  "video": false,
+  "vote_average": 4.9,
+  "vote_count": 47,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 44434,
+        "known_for_department": "Acting",
+        "name": "Edwige Fenech",
+        "original_name": "Edwige Fenech",
+        "popularity": 1.9912,
+        "profile_path": "/AplCfkkWGoPdh6FgOI1sKvlg9IY.jpg",
+        "cast_id": 1,
+        "character": "Doctor Eva Marini",
+        "credit_id": "52fe4af59251416c910cb41f",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11190,
+        "known_for_department": "Acting",
+        "name": "Renzo Montagnani",
+        "original_name": "Renzo Montagnani",
+        "popularity": 0.8203,
+        "profile_path": "/fg11GzaogxIDZvBF9VoHPodSHxo.jpg",
+        "cast_id": 10,
+        "character": "Colonel Fiaschetta",
+        "credit_id": "52fe4af59251416c910cb445",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 38593,
+        "known_for_department": "Acting",
+        "name": "Alvaro Vitali",
+        "original_name": "Alvaro Vitali",
+        "popularity": 0.6431,
+        "profile_path": "/6Lel88DA599JZfxYGSBn1s1sOnM.jpg",
+        "cast_id": 2,
+        "character": "Alvaro",
+        "credit_id": "52fe4af59251416c910cb423",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 134214,
+        "known_for_department": "Acting",
+        "name": "Michele Gammino",
+        "original_name": "Michele Gammino",
+        "popularity": 0.3534,
+        "profile_path": "/1GL6wTbYyd9Ca1dBpoqbMhbR9Le.jpg",
+        "cast_id": 20,
+        "character": "Gianluca Capretti",
+        "credit_id": "5819c7e5c3a368094f0059ff",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 38598,
+        "known_for_department": "Acting",
+        "name": "Lucio Montanaro",
+        "original_name": "Lucio Montanaro",
+        "popularity": 0.3092,
+        "profile_path": "/zCJclgTAafgTgml3a2W04xgs9sG.jpg",
+        "cast_id": 21,
+        "character": "Salvatore",
+        "credit_id": "5819c7f4c3a3680960005e7d",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1410034,
+        "known_for_department": "Acting",
+        "name": "Enzo Monteduro",
+        "original_name": "Enzo Monteduro",
+        "popularity": 0.2475,
+        "profile_path": "/eekQnIvh1AO0VQpjPGQZn7iJAyi.jpg",
+        "cast_id": 22,
+        "character": "Calogero",
+        "credit_id": "5819c807925141339f005c20",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 134215,
+        "known_for_department": "Acting",
+        "name": "Nino Terzo",
+        "original_name": "Nino Terzo",
+        "popularity": 0.4106,
+        "profile_path": "/7ZYo88mFpPYJ1TO9HdonMb0PAQG.jpg",
+        "cast_id": 4,
+        "character": "Male nurse",
+        "credit_id": "52fe4af59251416c910cb427",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1137518,
+        "known_for_department": "Acting",
+        "name": "Antonino Faà di Bruno",
+        "original_name": "Antonino Faà di Bruno",
+        "popularity": 0.2312,
+        "profile_path": "/bcMf6U62UpwAPVjwDZ23jHa0GXy.jpg",
+        "cast_id": 23,
+        "character": "General Barattoli",
+        "credit_id": "5819c81a92514133a5005961",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 144617,
+        "known_for_department": "Acting",
+        "name": "Renzo Ozzano",
+        "original_name": "Renzo Ozzano",
+        "popularity": 0.2011,
+        "profile_path": "/oYvPrWOoHFd1dGYbd509zm3Wp2b.jpg",
+        "cast_id": 24,
+        "character": "The sergeant",
+        "credit_id": "5819c82cc3a3680960005e91",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1066281,
+        "known_for_department": "Acting",
+        "name": "Rita Di Lernia",
+        "original_name": "Rita Di Lernia",
+        "popularity": 0.1656,
+        "profile_path": "/43EtZ50sZ7GrjqMqMUzYc3jz8PK.jpg",
+        "cast_id": 25,
+        "character": "La Leoparda",
+        "credit_id": "5819c83ac3a368094f005a19",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 93126,
+        "known_for_department": "Acting",
+        "name": "Jacques Stany",
+        "original_name": "Jacques Stany",
+        "popularity": 0.3833,
+        "profile_path": "/lNPmGxFsR2Jtvovbr2AV6fAGjbl.jpg",
+        "cast_id": 26,
+        "character": "Capitano",
+        "credit_id": "5819c84ac3a36809470060be",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 80230,
+        "known_for_department": "Acting",
+        "name": "Lino Banfi",
+        "original_name": "Lino Banfi",
+        "popularity": 0.8867,
+        "profile_path": "/j7ZOhttsQ6SeDS2c5hgxEOjlRrp.jpg",
+        "cast_id": 27,
+        "character": "Don Pagnotta",
+        "credit_id": "5819c85c92514133a5005974",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 232884,
+        "known_for_department": "Acting",
+        "name": "Gianfranco D'Angelo",
+        "original_name": "Gianfranco D'Angelo",
+        "popularity": 0.3422,
+        "profile_path": "/2VAOuA3o9Xb1vKAkbzOmSDXdNUL.jpg",
+        "cast_id": 5,
+        "character": "Medical captain",
+        "credit_id": "52fe4af59251416c910cb42b",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91545,
+        "known_for_department": "Acting",
+        "name": "Tiberio Murgia",
+        "original_name": "Tiberio Murgia",
+        "popularity": 0.7049,
+        "profile_path": "/uwtYy6bZLOkFMeVR4fgnoDncuNp.jpg",
+        "cast_id": 6,
+        "character": "Carmelo, the stationmaster",
+        "credit_id": "52fe4af59251416c910cb42f",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1189935,
+        "known_for_department": "Acting",
+        "name": "Grazia Di Marzà",
+        "original_name": "Grazia Di Marzà",
+        "popularity": 0.2952,
+        "profile_path": "/zmFaAppv32tcOwIsq1776ogsAZs.jpg",
+        "cast_id": 28,
+        "character": "Mother of Fiaschetta",
+        "credit_id": "5819c872c3a36809470060c6",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 556454,
+        "known_for_department": "Acting",
+        "name": "Marcello Martana",
+        "original_name": "Marcello Martana",
+        "popularity": 0.2385,
+        "profile_path": "/nNss8gIyhCAg8ucTt4AuHOIxnMk.jpg",
+        "cast_id": 32,
+        "character": "President",
+        "credit_id": "5819c8afc3a368095c0053b6",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 118499,
+        "known_for_department": "Acting",
+        "name": "Jimmy il Fenomeno",
+        "original_name": "Jimmy il Fenomeno",
+        "popularity": 0.3572,
+        "profile_path": "/uClNYTViNfgEAc5dYCRQ1mdMDCZ.jpg",
+        "cast_id": 31,
+        "character": "Dumb soldier",
+        "credit_id": "5819c8a092514133a5005984",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 101326,
+        "known_for_department": "Acting",
+        "name": "Alessandra Vazzoler",
+        "original_name": "Alessandra Vazzoler",
+        "popularity": 0.3492,
+        "profile_path": "/wrFB6AjMLDMwJlQTkHtGxW8hppa.jpg",
+        "cast_id": 35,
+        "character": "Carmelo's wife",
+        "credit_id": "5819c8dfc3a3680954005881",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 150913,
+        "known_for_department": "Acting",
+        "name": "Renato Malavasi",
+        "original_name": "Renato Malavasi",
+        "popularity": 0.4647,
+        "profile_path": "/r8Yn1RCKcxiV4Jn6S39Nf48jRcc.jpg",
+        "cast_id": 36,
+        "character": "Pepito",
+        "credit_id": "5819c8eec3a3680960005ecc",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584233,
+        "known_for_department": "Acting",
+        "name": "Alfredo Adami",
+        "original_name": "Alfredo Adami",
+        "popularity": 0.2585,
+        "profile_path": "/18zgOwAlZkMdh33UOgdpkS0MXxO.jpg",
+        "cast_id": 38,
+        "character": "Trump player on the train",
+        "credit_id": "5819c91192514133ae005a2d",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 30901,
+        "known_for_department": "Acting",
+        "name": "Salvatore Baccaro",
+        "original_name": "Salvatore Baccaro",
+        "popularity": 0.4762,
+        "profile_path": "/4ICceV8wau2FauUwPnZx5JFlsRN.jpg",
+        "cast_id": 40,
+        "character": "Crispino (uncredited)",
+        "credit_id": "5819c93492514133a2005c44",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1692865,
+        "known_for_department": "Acting",
+        "name": "Valentino Simeoni",
+        "original_name": "Valentino Simeoni",
+        "popularity": 0.1209,
+        "profile_path": "/nHkG7CLwxmKuFcfup6geRhOEKfn.jpg",
+        "cast_id": 44,
+        "character": "Barman (uncredited)",
+        "credit_id": "5819c97c925141339f005cb2",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1207139,
+        "known_for_department": "Acting",
+        "name": "Sofia Lusy",
+        "original_name": "Sofia Lusy",
+        "popularity": 0.0934,
+        "profile_path": "/d9HxrPTcoV4l4SqeNQmC5KZQwa8.jpg",
+        "cast_id": 34,
+        "character": "Old lady at the trial",
+        "credit_id": "5819c8d092514133ab00587b",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1702928,
+        "known_for_department": "Acting",
+        "name": "Maria De Sisti",
+        "original_name": "Maria De Sisti",
+        "popularity": 0.1126,
+        "profile_path": "/pIUqZnXHwweeqx7P2ZJdRGfpSe8.jpg",
+        "cast_id": 42,
+        "character": "Farfallina",
+        "credit_id": "5819c95bc3a368095c0053f1",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 67899,
+        "known_for_department": "Acting",
+        "name": "Ferruccio Amendola",
+        "original_name": "Ferruccio Amendola",
+        "popularity": 0.5082,
+        "profile_path": "/U80wToFpvmFiDuTqsXBBDUmkbW.jpg",
+        "cast_id": 39,
+        "character": "Farfallina (voice)",
+        "credit_id": "5819c924925141339c005f4b",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 101196,
+        "known_for_department": "Acting",
+        "name": "Franco Caracciolo",
+        "original_name": "Franco Caracciolo",
+        "popularity": 0.4185,
+        "profile_path": "/krozhumz57kaox4DjInHKswS3QZ.jpg",
+        "cast_id": 41,
+        "character": "Gesuina",
+        "credit_id": "5819c947c3a3680945005f99",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 239655,
+        "known_for_department": "Acting",
+        "name": "Giuseppe Marrocco",
+        "original_name": "Giuseppe Marrocco",
+        "popularity": 0.3449,
+        "profile_path": "/tM6oJt72UIgOslnkIYTrBr0wLmi.jpg",
+        "cast_id": 43,
+        "character": "Colonel",
+        "credit_id": "5819c96cc3a3680945005fa7",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1024364,
+        "known_for_department": "Acting",
+        "name": "Max Turilli",
+        "original_name": "Max Turilli",
+        "popularity": 0.251,
+        "profile_path": "/bZEyJd3a2Jo6PHvcW5GJVZUHXSp.jpg",
+        "cast_id": 45,
+        "character": "General 'Castigo di Dio'",
+        "credit_id": "5819c98c92514133a8005d1e",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1606424,
+        "known_for_department": "Acting",
+        "name": "Luciano Zanussi",
+        "original_name": "Luciano Zanussi",
+        "popularity": 0.2176,
+        "profile_path": "/gGeJtSS8qfp7ke50NN8yhswl9S.jpg",
+        "cast_id": 46,
+        "character": "Colonel",
+        "credit_id": "5819c99dc3a368094f005a95",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1041283,
+        "known_for_department": "Acting",
+        "name": "Milly Corinaldi",
+        "original_name": "Milly Corinaldi",
+        "popularity": 0.5284,
+        "profile_path": "/zrGGF42SQ4WRwdneLiIiCjNbDTv.jpg",
+        "cast_id": 33,
+        "character": "",
+        "credit_id": "5819c8be92514133ae005a10",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1702927,
+        "known_for_department": "Acting",
+        "name": "Enrico Abate",
+        "original_name": "Enrico Abate",
+        "popularity": 0.0154,
+        "profile_path": null,
+        "cast_id": 30,
+        "character": "",
+        "credit_id": "5819c890c3a3680958005b73",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1166738,
+        "known_for_department": "Acting",
+        "name": "Vittorio Zarfati",
+        "original_name": "Vittorio Zarfati",
+        "popularity": 0.234,
+        "profile_path": "/1MqBfnTBQdgnZBkbRzJWL1AqlAh.jpg",
+        "cast_id": 37,
+        "character": "",
+        "credit_id": "5819c8ff92514133a8005cf6",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1169660,
+        "known_for_department": "Acting",
+        "name": "Enzo Maggio",
+        "original_name": "Enzo Maggio",
+        "popularity": 0.2852,
+        "profile_path": "/dOtnUtvnLFECz6qOAKYjeAjJtVd.jpg",
+        "cast_id": 29,
+        "character": "",
+        "credit_id": "5819c888c3a368094f005a39",
+        "order": 32
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 33924,
+        "known_for_department": "Directing",
+        "name": "Nando Cicero",
+        "original_name": "Nando Cicero",
+        "popularity": 0.4554,
+        "profile_path": "/oHMGWfObsyFAX4zpwMfa0CekEHK.jpg",
+        "credit_id": "52fe4af59251416c910cb435",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1176071,
+        "known_for_department": "Writing",
+        "name": "Annie Albert",
+        "original_name": "Annie Albert",
+        "popularity": 0.1034,
+        "profile_path": null,
+        "credit_id": "52fe4af59251416c910cb43b",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91546,
+        "known_for_department": "Sound",
+        "name": "Piero Umiliani",
+        "original_name": "Piero Umiliani",
+        "popularity": 0.6972,
+        "profile_path": "/fvUySwSc1IzL1OmO6biTUWDSzi0.jpg",
+        "credit_id": "555620579251411e5f002d8c",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 33924,
+        "known_for_department": "Directing",
+        "name": "Nando Cicero",
+        "original_name": "Nando Cicero",
+        "popularity": 0.4554,
+        "profile_path": "/oHMGWfObsyFAX4zpwMfa0CekEHK.jpg",
+        "credit_id": "57f166efc3a3685913003efd",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 33924,
+        "known_for_department": "Directing",
+        "name": "Nando Cicero",
+        "original_name": "Nando Cicero",
+        "popularity": 0.4554,
+        "profile_path": "/oHMGWfObsyFAX4zpwMfa0CekEHK.jpg",
+        "credit_id": "57f166f5c3a368593f00370a",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 134213,
+        "known_for_department": "Acting",
+        "name": "Fiorenzo Fiorentini",
+        "original_name": "Fiorenzo Fiorentini",
+        "popularity": 0.3199,
+        "profile_path": "/n3U2gyx9nvzfNvdbW4vXfJyRksq.jpg",
+        "credit_id": "57f166fc9251414abf001cca",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21230,
+        "known_for_department": "Production",
+        "name": "Luciano Martino",
+        "original_name": "Luciano Martino",
+        "popularity": 0.7284,
+        "profile_path": "/hbfPn5q6LRXCudSqfoOMLatzz2.jpg",
+        "credit_id": "57f167049251414abf001cd5",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21232,
+        "known_for_department": "Camera",
+        "name": "Giancarlo Ferrando",
+        "original_name": "Giancarlo Ferrando",
+        "popularity": 0.41,
+        "profile_path": "/mgWf676SJjtPCwqSSgcVb4F43FB.jpg",
+        "credit_id": "57f167169251414af8001aa9",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 59367,
+        "known_for_department": "Editing",
+        "name": "Daniele Alabiso",
+        "original_name": "Daniele Alabiso",
+        "popularity": 0.2063,
+        "profile_path": null,
+        "credit_id": "57f1671f9251414a8d001c34",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1202524,
+        "known_for_department": "Art",
+        "name": "Elio Micheli",
+        "original_name": "Elio Micheli",
+        "popularity": 0.105,
+        "profile_path": null,
+        "credit_id": "57f16726c3a3686891001bcf",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 33861,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Silvio Laurenzi",
+        "original_name": "Silvio Laurenzi",
+        "popularity": 0.2463,
+        "profile_path": "/A92IgQjbtsnPDQ6VM90lGh2nndz.jpg",
+        "credit_id": "57f1672d9251414a8d001c3b",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2003129,
+        "known_for_department": "Production",
+        "name": "Evi Farinelli",
+        "original_name": "Evi Farinelli",
+        "popularity": 0.2846,
+        "profile_path": "/AiPeiTtgBKiF3uR5hPu2bShQEUG.jpg",
+        "credit_id": "5b85cd2d0e0a261116001560",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 924,
+        "name": "italian"
+      },
+      {
+        "id": 6417,
+        "name": "base"
+      },
+      {
+        "id": 13005,
+        "name": "doctor"
+      },
+      {
+        "id": 13065,
+        "name": "soldier"
+      },
+      {
+        "id": 162365,
+        "name": "military"
+      },
+      {
+        "id": 249749,
+        "name": "pretending to be gay"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Avvenente dottoressa deve fare una relazione sul comportamento amatorio dei militari italiani. Ne scopre delle belle. Solita rassegna di barzellette oscene, volgari e disordinato ammasso di gag stravecchie e di una comicità greve che mette spesso a disagio.",
+          "runtime": 96,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Doctor Eva Marini takes up a position at an army base to investigate the sexual behavior of the Italian male soldier and soon finds out she's taken on more than she bargained for.",
+          "runtime": 96,
+          "tagline": "",
+          "title": "The Soldier with Great Maneuvers"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Eva la toubib est enrolée dans l'armée active. La chaleur et l'empressement qu'elle manifestera feront le succès de sa mission. Mais ses conditions de travail sont dures car elle est affectée au camp Z, spécialement réservé aux déserteurs, voleurs, trafiquants et autres gibiers de potence dont l'entrainement est mené à un train d'enfer.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "La Toubib prend du galon"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Eine gutaussehende Ärztin erhält den Auftrag, eine Untersuchung des soldatischen Sexuallebens in einer Kaserne vorzunehmen.",
+          "runtime": 0,
+          "tagline": "Schlag auf Schlag folgt Gag auf Gag",
+          "title": "Die trüben Tassen der Stube 9"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "En el regimiento se estan preparando unas grandes maniobras. Los altos jefes quieren que la tropa responda con valor, abnegación y coraje. Para ello se requiere la presencia de una doctora que revise a los soldados antes de partir... (FILMAFFINITY)",
+          "runtime": 96,
+          "tagline": "",
+          "title": "Las maniobras de la doctora con los soldados"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Een vrouwelijke arts bestudeert het seksuele gedrag van een legereenheid. Zij houdt de gemoederen dermate bezig dat de kolonel er alles aan doet om maar geen promotie te maken.",
+          "runtime": 94,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "医生伊娃·马里尼（Eva Marini）在一个军事基地担任职务，调查这名意大利男士兵的性行为，很快发现她接受的比她预想的更多。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "女军医"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "O Soldado em Manobras"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Медсестра прибывает в военную часть. Лечить здесь есть кого, чуть ли не каждый - ненормальный, и все озабоченные.",
+          "runtime": 96,
+          "tagline": "",
+          "title": "Медсестра и большие маневры"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "A Dra. Eva Marini aceita um cargo em uma base militar para investigar o comportamento sexual de um soldado italiano e logo descobre que se meteu em uma situação muito maior do que imaginava.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "O Soldado em Manobras"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "ES",
+        "title": "Las maniobras de la doctora con los soldados",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0078290",
+    "wikidata_id": "Q3824250",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5rFN70d7gTxJIGW3n833fTkI1xG.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iukrBCvj8kHp403uYYxoVaDboP2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": []
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1979-07-06T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "es",
+            "note": "",
+            "release_date": "1979-03-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "",
+            "release_date": "1978-12-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "T",
+            "descriptors": [],
+            "iso_639_1": "it",
+            "note": "",
+            "release_date": "1978-12-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": []
+  }
+}

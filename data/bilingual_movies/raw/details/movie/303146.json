@@ -1,0 +1,718 @@
+{
+  "adult": false,
+  "backdrop_path": "/hVGveRAjcpamHJknjquMoWbV6CY.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 27,
+      "name": "Horror"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 303146,
+  "imdb_id": "tt0229820",
+  "origin_country": [
+    "JP"
+  ],
+  "original_language": "ja",
+  "original_title": "丑三つの村",
+  "overview": "Rejected by the military and frowned upon by his fellow villagers, a young man nicknamed 'Genius' falls into a series of dangerous love affairs during World War II.",
+  "popularity": 2.3742,
+  "poster_path": "/4sDD1vx2Ks3FBzxKibcfHHAbg7i.jpg",
+  "production_companies": [
+    {
+      "id": 3093,
+      "logo_path": "/dGFLmW8ua4HXmBdRLRQVBPrAnC1.png",
+      "name": "Fuji Eiga Company",
+      "origin_country": "JP"
+    },
+    {
+      "id": 75227,
+      "logo_path": null,
+      "name": "Shochiku Eizo Co., Ltd.",
+      "origin_country": "JP"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "JP",
+      "name": "Japan"
+    }
+  ],
+  "release_date": "1983-01-15",
+  "revenue": 0,
+  "runtime": 115,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Japanese",
+      "iso_639_1": "ja",
+      "name": "日本語"
+    }
+  ],
+  "status": "Released",
+  "tagline": "WHAT'S WRONG WITH BEING A DEVIL?",
+  "title": "Village of Doom",
+  "video": false,
+  "vote_average": 6.7,
+  "vote_count": 16,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 555283,
+        "known_for_department": "Acting",
+        "name": "Masato Furuoya",
+        "original_name": "古尾谷雅人",
+        "popularity": 1.0807,
+        "profile_path": "/a87CTGJjiU2tmkf3O9XCJnEgVeG.jpg",
+        "cast_id": 1,
+        "character": "Tsugio Inumaru",
+        "credit_id": "5706ff459251412b09000ab9",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1237839,
+        "known_for_department": "Acting",
+        "name": "Misako Tanaka",
+        "original_name": "田中美佐子",
+        "popularity": 1.4727,
+        "profile_path": "/b9eCtwWzrVPOLvt4o6ljtIvBzPx.jpg",
+        "cast_id": 2,
+        "character": "Yasuyo Akagi",
+        "credit_id": "5706ff549251412b0e000a6b",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 551584,
+        "known_for_department": "Acting",
+        "name": "Shino Ikenami",
+        "original_name": "池波志乃",
+        "popularity": 0.9377,
+        "profile_path": "/djunJExyCsT2h2fnFuKwlBjX5Yo.jpg",
+        "cast_id": 3,
+        "character": "Eriko Tosaka",
+        "credit_id": "5706ff689251412b09000ac3",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 227079,
+        "known_for_department": "Acting",
+        "name": "Izumi Hara",
+        "original_name": "原泉",
+        "popularity": 0.3738,
+        "profile_path": "/zE0ctwnltuytpC35WAJ2Q5XFjjA.jpg",
+        "cast_id": 4,
+        "character": "Han Inumaru",
+        "credit_id": "5706ff70c3a368651a000a6b",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 63706,
+        "known_for_department": "Acting",
+        "name": "Renji Ishibashi",
+        "original_name": "石橋蓮司",
+        "popularity": 2.1935,
+        "profile_path": "/em79MDorBNKg2iQBl6QrG7Me43t.jpg",
+        "cast_id": 5,
+        "character": "Chuji Akagi",
+        "credit_id": "5706ff80c3a3686506000d0d",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 97343,
+        "known_for_department": "Acting",
+        "name": "Hatsuo Yamaya",
+        "original_name": "山谷初男",
+        "popularity": 1.0062,
+        "profile_path": "/bRwjfh80Pok32QRZIUpjRwTdExH.jpg",
+        "cast_id": 6,
+        "character": "Police Akamatsu",
+        "credit_id": "5706ff8cc3a3686506000d14",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 553339,
+        "known_for_department": "Acting",
+        "name": "Yasuhiro Arai",
+        "original_name": "新井康弘",
+        "popularity": 0.5144,
+        "profile_path": null,
+        "cast_id": 10,
+        "character": "Tesuo Nakayama",
+        "credit_id": "570700a1c3a3686516000c1a",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 236090,
+        "known_for_department": "Acting",
+        "name": "Isao Natsuyagi",
+        "original_name": "夏八木勲",
+        "popularity": 1.321,
+        "profile_path": "/rXsTLTaO69rec7LIWf3d7XqGWCD.jpg",
+        "cast_id": 13,
+        "character": "Yuzo Akagi",
+        "credit_id": "570700e6c3a368650f000be3",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 132766,
+        "known_for_department": "Acting",
+        "name": "Kumiko Ohba",
+        "original_name": "大場久美子",
+        "popularity": 0.997,
+        "profile_path": "/ka6OpgAGQNuy8PRC5DjdKUYZHyz.jpg",
+        "cast_id": 18,
+        "character": "Kazuko Takenaka",
+        "credit_id": "570702169251412b01000c06",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1270575,
+        "known_for_department": "Acting",
+        "name": "Midori Satsuki",
+        "original_name": "五月みどり",
+        "popularity": 1.328,
+        "profile_path": "/j9v1Qr1IduHBWW2oBcKTxax8zqV.jpg",
+        "cast_id": 19,
+        "character": "Mioko Akagi",
+        "credit_id": "5707023ac3a368650f000c4e",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 36075,
+        "known_for_department": "Acting",
+        "name": "Beat Kiyoshi",
+        "original_name": "ビートきよし",
+        "popularity": 0.4365,
+        "profile_path": "/2Maeje6XwtpBMEkrkmsiuN6UZey.jpg",
+        "cast_id": 11,
+        "character": "Soldier",
+        "credit_id": "570700a69251412b0e000acc",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 138434,
+        "known_for_department": "Acting",
+        "name": "Tatsuya Nanjo",
+        "original_name": "南城竜也",
+        "popularity": 0.5592,
+        "profile_path": null,
+        "cast_id": 17,
+        "character": "Fumiaki Hamura",
+        "credit_id": "5707019fc3a3686506000dc7",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 146649,
+        "known_for_department": "Acting",
+        "name": "Moeko Ezawa",
+        "original_name": "絵沢萠子",
+        "popularity": 1.2983,
+        "profile_path": "/rsvXpBSis47TrcBHS50eexwl271.jpg",
+        "cast_id": 8,
+        "character": "Villager",
+        "credit_id": "5706ffe7c3a368650f000ba0",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1602495,
+        "known_for_department": "Acting",
+        "name": "Ryota Mizushima",
+        "original_name": "Ryota Mizushima",
+        "popularity": 0.1923,
+        "profile_path": null,
+        "cast_id": 12,
+        "character": "Villager",
+        "credit_id": "570700bb9251412b03000bc7",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 142535,
+        "known_for_department": "Acting",
+        "name": "Aoi Nakajima",
+        "original_name": "中島葵",
+        "popularity": 1.0595,
+        "profile_path": "/td7dfN0lWMhtPyZ5WFkuBiPMl0t.jpg",
+        "cast_id": 9,
+        "character": "Villager",
+        "credit_id": "5707009c9251412b03000bb9",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1176976,
+        "known_for_department": "Acting",
+        "name": "Tomiko Ishii",
+        "original_name": "石井トミコ",
+        "popularity": 0.5749,
+        "profile_path": "/lndcAEh6fDuD2k07Do2B8BmSKCP.jpg",
+        "cast_id": 7,
+        "character": "Villager",
+        "credit_id": "5706ffb79251412b14000a8e",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1491172,
+        "known_for_department": "Acting",
+        "name": "Akira Sakai",
+        "original_name": "酒井昭",
+        "popularity": 0.2802,
+        "profile_path": null,
+        "cast_id": 14,
+        "character": "Villager",
+        "credit_id": "57070107c3a3686506000d97",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 556796,
+        "known_for_department": "Acting",
+        "name": "Akira Hamada",
+        "original_name": "浜田晃",
+        "popularity": 0.7613,
+        "profile_path": "/5Y3H6rpg03S3xIiEc2W4e0sPcpl.jpg",
+        "cast_id": 16,
+        "character": "Villager",
+        "credit_id": "57070159c3a368650f000c04",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1096212,
+        "known_for_department": "Acting",
+        "name": "Koshiro Asami",
+        "original_name": "浅見小四郎",
+        "popularity": 0.8154,
+        "profile_path": "/sAT5PRZmhReJP6eMZIWzpzhFb6v.jpg",
+        "cast_id": 15,
+        "character": "Doctor",
+        "credit_id": "570701359251412b11000af3",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1602496,
+        "known_for_department": "Acting",
+        "name": "Hiroshi Sumiyoshi",
+        "original_name": "Hiroshi Sumiyoshi",
+        "popularity": 0.0732,
+        "profile_path": null,
+        "cast_id": 20,
+        "character": "Recruit",
+        "credit_id": "57070258c3a3686509000b63",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5994023,
+        "known_for_department": "Acting",
+        "name": "Rinko Saito",
+        "original_name": "Rinko Saito",
+        "popularity": 0.026,
+        "profile_path": null,
+        "cast_id": 37,
+        "character": "",
+        "credit_id": "698807531bbc4e6b5a3a9c00",
+        "order": 20
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 73143,
+        "known_for_department": "Production",
+        "name": "Kazuyoshi Okuyama",
+        "original_name": "奥山和由",
+        "popularity": 0.6679,
+        "profile_path": "/rWXoHT2n21DS2mUQc7oqO3Be6Dl.jpg",
+        "credit_id": "570702849251412b0e000b61",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1090057,
+        "known_for_department": "Writing",
+        "name": "Bō Nishimura",
+        "original_name": "西村望",
+        "popularity": 0.343,
+        "profile_path": null,
+        "credit_id": "5707029fc3a3686511000bdf",
+        "department": "Writing",
+        "job": "Original Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 120524,
+        "known_for_department": "Writing",
+        "name": "Takuya Nishioka",
+        "original_name": "西岡琢也",
+        "popularity": 0.9049,
+        "profile_path": "/rj4SvjJiVuBJovNowubfhA2XfV3.jpg",
+        "credit_id": "570702b39251412b01000c38",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1602497,
+        "known_for_department": "Art",
+        "name": "Kunihiro Inomata",
+        "original_name": "Kunihiro Inomata",
+        "popularity": 0.0617,
+        "profile_path": null,
+        "credit_id": "570702dec3a3686509000b86",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1602500,
+        "known_for_department": "Lighting",
+        "name": "Masahiro Noda",
+        "original_name": "Masahiro Noda",
+        "popularity": 0.0367,
+        "profile_path": null,
+        "credit_id": "570703fc9251412b0b000edc",
+        "department": "Lighting",
+        "job": "Lighting Technician"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 133660,
+        "known_for_department": "Directing",
+        "name": "Noboru Tanaka",
+        "original_name": "田中登",
+        "popularity": 0.5766,
+        "profile_path": "/x8KtJTMJDZ4e8lmuXrDvx50UtCc.jpg",
+        "credit_id": "5707044e9251412b03000ce1",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1200252,
+        "known_for_department": "Camera",
+        "name": "Keiji Maruyama",
+        "original_name": "丸山恵司",
+        "popularity": 0.299,
+        "profile_path": null,
+        "credit_id": "585121819251416fa1014b73",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1450568,
+        "known_for_department": "Sound",
+        "name": "Masanori Sasaji",
+        "original_name": "Masanori Sasaji",
+        "popularity": 0.1356,
+        "profile_path": null,
+        "credit_id": "5bfbf1b3c3a3685c3700d2d8",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1602499,
+        "known_for_department": "Sound",
+        "name": "Tadahiko Yamamoto",
+        "original_name": "山本忠彦",
+        "popularity": 0.2947,
+        "profile_path": null,
+        "credit_id": "5bfbf1be92514169ad008dbd",
+        "department": "Sound",
+        "job": "Sound Recordist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1601045,
+        "known_for_department": "Sound",
+        "name": "Sachio Obi",
+        "original_name": "Sachio Obi",
+        "popularity": 0.2172,
+        "profile_path": null,
+        "credit_id": "5bfbf1c6925141111600cb03",
+        "department": "Sound",
+        "job": "Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1599716,
+        "known_for_department": "Editing",
+        "name": "Hikoji Goto",
+        "original_name": "Hikoji Goto",
+        "popularity": 0.0734,
+        "profile_path": null,
+        "credit_id": "5bfbf1e3c3a3685a4b00e35f",
+        "department": "Editing",
+        "job": "Editor"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": []
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Rejected by the military and frowned upon by his fellow villagers, a young man nicknamed 'Genius' falls into a series of dangerous love affairs during World War II.",
+          "runtime": 115,
+          "tagline": "WHAT'S WRONG WITH BEING A DEVIL?",
+          "title": "Village of Doom"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "由松竹映像、富士映画联合出品，故事原形是1938年发生的“冈山事件”，当时冈山县津山市的苫田郡西加茂村22岁的青年都井睦雄，以火药枪、武士刀不到两个小时的时间内杀死三十人，最后潜逃深山开枪自杀人。创造了在极短时间内大量杀人，日本乃至全世界的犯罪记录。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "末日村庄"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "전쟁의 그림자가 짙게 드리운 1938년, 첩첩산중에 둘러싸인 외딴 마을 히구레다니. 열여덟 살 쓰기오는 마을 제일의 수재로 이름이 높아 마을 사람들의 존경과 기대를 한 몸에 받는다. 하나뿐인 혈육인 할머니를 두고 떠날 수 없어 독학으로 교사의 꿈을 키우지만, 정작 그의 마음은 하루빨리 전장에 나가 나라를 위해 싸우는 데 가 있다. 그러나 철이 들어 갈수록 쓰기오의 눈에는 겉으로는 점잖은 이 마을의 추악한 이면이 보이기 시작한다. 밤마다 남의 아내를 찾아드는 요바이의 풍습, 근친혼으로 얽히고설킨 사람들, 그리고 그 위선의 한가운데에서 쓰기오 역시 점점 욕망에 젖어 든다. 그런 그가 진심으로 마음을 준 사람은 오직 소꿉친구 야스요뿐이다. 그러던 어느 날, 징병 검사를 받은 쓰기오는 당시 불치의 전염병으로 여겨지던 결핵 진단을 받는다. 그 순간 그를 떠받들던 마을 사람들은 하루아침에 등을 돌리고, 차가운 멸시와 따돌림 속에서 쓰기오의 마음은 서서히 무너져 가는데...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "오밤중의 마을"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "戦前の昭和、岡山の寒村に祖母と二人で暮らす青年・犬丸継男（いぬまるつぎお）は、村一番の秀才として名高い。ある日、村の風習である夜這いを知り、彼もこれに溺れるようになる。  徴兵検査を受けた継男は、当時の医学では不治の伝染病として忌み嫌われていた結核と診断され、「名誉の出兵」が叶わなくなる。このことが村人達に知れ渡り、女たちも彼を役立たずと馬鹿にするようになる。  村八分のような状況となった彼から恋人のやすよも離れ、次第に追い詰められた彼は村人達に対して、復讐を決行する。",
+          "runtime": 0,
+          "tagline": "好きにして、かめへんよ... こんなもん減りゃせんもん。",
+          "title": "丑三つの村"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "由松竹映像、富士映畫聯合出品，故事原形是 1938 年發生的“岡山事件”，當時岡山縣津山市的苫田郡西加茂村 22 歲的青年都井睦雄，以火藥槍、武士刀不到兩個小時的時間內殺死三十人，最後潛逃深山開槍自殺人。創造了在極短時間內大量殺人，日本乃至全世界的犯罪記錄。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "醜三之村"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Village of Doom"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "external_ids": {
+    "imdb_id": "tt0229820",
+    "wikidata_id": "Q11361965",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hVGveRAjcpamHJknjquMoWbV6CY.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ctLLmmtLoFvBJhsrXJc0oLZyxgy.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ecbTY0FrNTb4hauoqLGGPPXijH2.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/impvClb2LToEqpEnvBGEOnJ6oeI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4sDD1vx2Ks3FBzxKibcfHHAbg7i.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zI8NHgXRLiDstJp9QgDLENwIljO.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1983-01-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer [Subtitled]",
+        "key": "wKDhvV2tnAE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "6784f40b2256023dfd4e66d2",
+        "published_at": "2024-09-20T16:12:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "『丑三つの村』特報",
+        "key": "r-PFdWCLIsE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "65db8cd88261ee0162c287a8",
+        "published_at": "2023-08-31T05:53:06.000Z"
+      }
+    ]
+  }
+}

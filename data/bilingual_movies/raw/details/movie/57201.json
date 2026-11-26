@@ -1,0 +1,4845 @@
+{
+  "adult": false,
+  "backdrop_path": "/vHd8RTXTGFwexUC2Mj1HOgSy9J3.jpg",
+  "belongs_to_collection": null,
+  "budget": 215000000,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 12,
+      "name": "Adventure"
+    },
+    {
+      "id": 37,
+      "name": "Western"
+    }
+  ],
+  "homepage": "http://disney.go.com/the-lone-ranger/",
+  "id": 57201,
+  "imdb_id": "tt1210819",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "The Lone Ranger",
+  "overview": "The Texas Rangers chase down a gang of outlaws led by Butch Cavendish, but the gang ambushes the Rangers, seemingly killing them all. One survivor is found, however, by an American Indian named Tonto, who nurses him back to health. The Ranger, donning a mask and riding a white stallion named Silver, teams up with Tonto to bring the unscrupulous gang and others of that ilk to justice.",
+  "popularity": 5.6919,
+  "poster_path": "/yDuJGq8biNMW7zM3w95UaDJv0KG.jpg",
+  "production_companies": [
+    {
+      "id": 2,
+      "logo_path": "/wdrCwmRnLFJhEoH8GSfymY85KHT.png",
+      "name": "Walt Disney Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 130,
+      "logo_path": "/c9dVHPOL3cqCr2593Ahk0nEKTEM.png",
+      "name": "Jerry Bruckheimer Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 2691,
+      "logo_path": "/Uas6Nps2Y58s9eRyoTHXgfEuZj.png",
+      "name": "Infinitum Nihil",
+      "origin_country": "US"
+    },
+    {
+      "id": 10262,
+      "logo_path": "/zpPSqldofcdVAsdJrYQbggxFM1F.png",
+      "name": "Blind Wink",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2013-07-03",
+  "revenue": 260502115,
+  "runtime": 149,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Never take off the mask.",
+  "title": "The Lone Ranger",
+  "video": false,
+  "vote_average": 6.138,
+  "vote_count": 6363,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85,
+        "known_for_department": "Acting",
+        "name": "Johnny Depp",
+        "original_name": "Johnny Depp",
+        "popularity": 8.4706,
+        "profile_path": "/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg",
+        "cast_id": 4,
+        "character": "Tonto",
+        "credit_id": "52fe4928c3a36847f818be99",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 53807,
+        "known_for_department": "Acting",
+        "name": "Armie Hammer",
+        "original_name": "Armie Hammer",
+        "popularity": 1.9186,
+        "profile_path": "/4Z5nLW2biRjqstDMKqSaeQYAesK.jpg",
+        "cast_id": 5,
+        "character": "John Reid / The Lone Ranger",
+        "credit_id": "52fe4928c3a36847f818be9d",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 207,
+        "known_for_department": "Acting",
+        "name": "Tom Wilkinson",
+        "original_name": "Tom Wilkinson",
+        "popularity": 1.839,
+        "profile_path": "/d5yLk0PK8q7EKR3E3G2txO758IW.jpg",
+        "cast_id": 7,
+        "character": "Cole",
+        "credit_id": "52fe4928c3a36847f818bea5",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 886,
+        "known_for_department": "Acting",
+        "name": "William Fichtner",
+        "original_name": "William Fichtner",
+        "popularity": 3.6555,
+        "profile_path": "/wWtJOoaNAwPparpzMNuRBjvxwEf.jpg",
+        "cast_id": 9,
+        "character": "Butch Cavendish",
+        "credit_id": "52fe4928c3a36847f818bead",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1283,
+        "known_for_department": "Acting",
+        "name": "Helena Bonham Carter",
+        "original_name": "Helena Bonham Carter",
+        "popularity": 4.3061,
+        "profile_path": "/hJMbNSPJ2PCahsP3rNEU39C8GWU.jpg",
+        "cast_id": 8,
+        "character": "Red Harrington",
+        "credit_id": "52fe4928c3a36847f818bea9",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12834,
+        "known_for_department": "Acting",
+        "name": "Barry Pepper",
+        "original_name": "Barry Pepper",
+        "popularity": 2.4794,
+        "profile_path": "/xBvW4dMoz496rItLQU6TGteYCEP.jpg",
+        "cast_id": 10,
+        "character": "Fuller",
+        "credit_id": "52fe4928c3a36847f818beb1",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 18473,
+        "known_for_department": "Acting",
+        "name": "James Badge Dale",
+        "original_name": "James Badge Dale",
+        "popularity": 2.0288,
+        "profile_path": "/lnm8Jm11btONDU7dzPk9liuMibk.jpg",
+        "cast_id": 6,
+        "character": "Dan Reid",
+        "credit_id": "52fe4928c3a36847f818bea1",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 47720,
+        "known_for_department": "Acting",
+        "name": "Ruth Wilson",
+        "original_name": "Ruth Wilson",
+        "popularity": 2.0836,
+        "profile_path": "/fdFVatb9pt5dfT9tDK8tikKWafS.jpg",
+        "cast_id": 13,
+        "character": "Rebecca Reid",
+        "credit_id": "52fe4928c3a36847f818bebd",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15374,
+        "known_for_department": "Acting",
+        "name": "Leon Rippy",
+        "original_name": "Leon Rippy",
+        "popularity": 1.4852,
+        "profile_path": "/jJfrzZ5BlJoWyU8JHbdnPxyGGf8.jpg",
+        "cast_id": 15,
+        "character": "Collins",
+        "credit_id": "52fe4928c3a36847f818bec5",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 17401,
+        "known_for_department": "Acting",
+        "name": "Stephen Root",
+        "original_name": "Stephen Root",
+        "popularity": 5.4195,
+        "profile_path": "/2Zwi6AydqQQ9InVdhjYcfJXNzkp.jpg",
+        "cast_id": 69,
+        "character": "Habberman",
+        "credit_id": "58a863e092514156ab00a149",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 71467,
+        "known_for_department": "Acting",
+        "name": "Matt O'Leary",
+        "original_name": "Matt O'Leary",
+        "popularity": 1.2571,
+        "profile_path": "/xTjZWML92P7dMrlFTdyHIfaDgTv.jpg",
+        "cast_id": 14,
+        "character": "Skinny",
+        "credit_id": "52fe4928c3a36847f818bec1",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 22063,
+        "known_for_department": "Acting",
+        "name": "James Frain",
+        "original_name": "James Frain",
+        "popularity": 2.7929,
+        "profile_path": "/1KnxsxRbVZkh5bdY3gA8v4YKhKR.jpg",
+        "cast_id": 11,
+        "character": "Barret",
+        "credit_id": "52fe4928c3a36847f818beb5",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 583040,
+        "known_for_department": "Acting",
+        "name": "Mason Cook",
+        "original_name": "Mason Cook",
+        "popularity": 0.8594,
+        "profile_path": "/7w9OSReqRtjp5D2AKgA4Z5EsK82.jpg",
+        "cast_id": 12,
+        "character": "Will",
+        "credit_id": "52fe4928c3a36847f818beb9",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 76857,
+        "known_for_department": "Acting",
+        "name": "Joaquín Cosío",
+        "original_name": "Joaquín Cosío",
+        "popularity": 0.9229,
+        "profile_path": "/ijMo3fMyY4VL1xyIj6ytiJrzaw9.jpg",
+        "cast_id": 61,
+        "character": "Jesus",
+        "credit_id": "58a863dec3a3686685009334",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 62752,
+        "known_for_department": "Acting",
+        "name": "Damon Herriman",
+        "original_name": "Damon Herriman",
+        "popularity": 1.5389,
+        "profile_path": "/hzh9i0BlAEQDAhJxEgkEcBxMlJv.jpg",
+        "cast_id": 18,
+        "character": "Ray",
+        "credit_id": "52fe4928c3a36847f818becd",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 45051,
+        "known_for_department": "Acting",
+        "name": "Harry Treadaway",
+        "original_name": "Harry Treadaway",
+        "popularity": 1.1537,
+        "profile_path": "/sPHrK9AvAYJY3udd9DcdPIyQZaE.jpg",
+        "cast_id": 17,
+        "character": "Frank",
+        "credit_id": "52fe4928c3a36847f818bec9",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 84225,
+        "known_for_department": "Acting",
+        "name": "Gil Birmingham",
+        "original_name": "Gil Birmingham",
+        "popularity": 2.5261,
+        "profile_path": "/bWYOwtq0zUgpbEhTyiJHo2TmVju.jpg",
+        "cast_id": 63,
+        "character": "Red Knee",
+        "credit_id": "58a863dec3a368668d008fb9",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21723,
+        "known_for_department": "Acting",
+        "name": "Robert Baker",
+        "original_name": "Robert Baker",
+        "popularity": 1.3891,
+        "profile_path": "/ef1vpXm0P3BvvnALwyyEzUgvCTB.jpg",
+        "cast_id": 67,
+        "character": "Navarro",
+        "credit_id": "58a863dfc3a368666000a0c2",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 37027,
+        "known_for_department": "Acting",
+        "name": "Lew Temple",
+        "original_name": "Lew Temple",
+        "popularity": 0.8437,
+        "profile_path": "/s8FXAUqIclO4ndI9BsLavrxqQup.jpg",
+        "cast_id": 68,
+        "character": "Hollis",
+        "credit_id": "58a863e0c3a368668d008fbb",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1382010,
+        "known_for_department": "Acting",
+        "name": "Bryant Prince",
+        "original_name": "Bryant Prince",
+        "popularity": 0.3105,
+        "profile_path": "/4IrL9QF0PiL5AnnD49zb4Y3ncDL.jpg",
+        "cast_id": 58,
+        "character": "Danny",
+        "credit_id": "58a863dd9251415671009a09",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1184011,
+        "known_for_department": "Acting",
+        "name": "JD Cullum",
+        "original_name": "JD Cullum",
+        "popularity": 0.74,
+        "profile_path": "/xAOUoUtCeLvLGdVhgTl04pglQ0k.jpg",
+        "cast_id": 59,
+        "character": "Wendell",
+        "credit_id": "58a863ddc3a368668d008fb7",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 126829,
+        "known_for_department": "Acting",
+        "name": "Saginaw Grant",
+        "original_name": "Saginaw Grant",
+        "popularity": 0.4029,
+        "profile_path": "/pQdS21e9ddOcSS2JzKsibdZexbd.jpg",
+        "cast_id": 60,
+        "character": "Chief Big Bear",
+        "credit_id": "58a863ddc3a3686654008fda",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6951,
+        "known_for_department": "Acting",
+        "name": "W. Earl Brown",
+        "original_name": "W. Earl Brown",
+        "popularity": 2.3351,
+        "profile_path": "/oBHcJc65nUmopx6lVc9ZvYYARZz.jpg",
+        "cast_id": 19,
+        "character": "Mustached Ranger",
+        "credit_id": "52fe4928c3a36847f818bed1",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 92949,
+        "known_for_department": "Acting",
+        "name": "Timothy V. Murphy",
+        "original_name": "Timothy V. Murphy",
+        "popularity": 1.6301,
+        "profile_path": "/4WMz4UUMeexgP1ddfC2j7pqf8hU.jpg",
+        "cast_id": 62,
+        "character": "Fritz",
+        "credit_id": "58a863de925141566100987b",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1471922,
+        "known_for_department": "Acting",
+        "name": "Damon Carney",
+        "original_name": "Damon Carney",
+        "popularity": 0.3756,
+        "profile_path": "/4SQ1Zy48o3R9kk9vHQJZtpsVV6u.jpg",
+        "cast_id": 64,
+        "character": "Blaine",
+        "credit_id": "58a863df92514156ab00a145",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1240490,
+        "known_for_department": "Acting",
+        "name": "Kevin Wiggins",
+        "original_name": "Kevin Wiggins",
+        "popularity": 0.6904,
+        "profile_path": "/9wVPnBSwCYEZXS6gWGxaYwxUIVv.jpg",
+        "cast_id": 65,
+        "character": "Clayton",
+        "credit_id": "58a863dfc3a368666000a0be",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 208061,
+        "known_for_department": "Acting",
+        "name": "Chad Brummett",
+        "original_name": "Chad Brummett",
+        "popularity": 0.4948,
+        "profile_path": "/e4Ga0wrAIC3jy9d0aUb4YFnDvpy.jpg",
+        "cast_id": 66,
+        "character": "Martin",
+        "credit_id": "58a863dfc3a368666000a0c0",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3867755,
+        "known_for_department": "Acting",
+        "name": "Joseph E. Foy",
+        "original_name": "Joseph E. Foy",
+        "popularity": 0.0648,
+        "profile_path": null,
+        "cast_id": 117,
+        "character": "Boy Tonto",
+        "credit_id": "63bec01881383100a706fa62",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 102567,
+        "known_for_department": "Acting",
+        "name": "Randy Oglesby",
+        "original_name": "Randy Oglesby",
+        "popularity": 0.5537,
+        "profile_path": "/95ktQ5pD8CuDmRYi4MszTmYCr0U.jpg",
+        "cast_id": 70,
+        "character": "Shareholder",
+        "credit_id": "58a863e092514156910094c6",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 56267,
+        "known_for_department": "Acting",
+        "name": "Brad Greenquist",
+        "original_name": "Brad Greenquist",
+        "popularity": 0.8509,
+        "profile_path": "/kbucYMeLCNUk03HuP9SxQajEBnI.jpg",
+        "cast_id": 71,
+        "character": "Shareholder",
+        "credit_id": "58a863e1c3a368666000a0c7",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 22250,
+        "known_for_department": "Acting",
+        "name": "Rance Howard",
+        "original_name": "Rance Howard",
+        "popularity": 1.6033,
+        "profile_path": "/rYejoZAvgvy0jyRu9fMH9PBKOWM.jpg",
+        "cast_id": 72,
+        "character": "Engineer",
+        "credit_id": "58a863e1925141566d00927f",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 59847,
+        "known_for_department": "Acting",
+        "name": "Leonard Earl Howze",
+        "original_name": "Leonard Earl Howze",
+        "popularity": 0.5125,
+        "profile_path": "/cvfTYHb8qKD97JmBEei0aklRmlb.jpg",
+        "cast_id": 73,
+        "character": "Homer",
+        "credit_id": "58a863e192514156910094c9",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 128560,
+        "known_for_department": "Acting",
+        "name": "Travis Hammer",
+        "original_name": "Travis Hammer",
+        "popularity": 0.8143,
+        "profile_path": "/oiYzy7turdp3GICqprkIBOwaNg.jpg",
+        "cast_id": 74,
+        "character": "Young Cavendish",
+        "credit_id": "58a863e2c3a368667100940f",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1452636,
+        "known_for_department": "Acting",
+        "name": "Steve Corona",
+        "original_name": "Steve Corona",
+        "popularity": 0.3325,
+        "profile_path": "/oTpREkLQMmyHXHd13yfnDMAJBe2.jpg",
+        "cast_id": 75,
+        "character": "Young Cole",
+        "credit_id": "58a863e2925141566d009282",
+        "order": 33
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1094319,
+        "known_for_department": "Acting",
+        "name": "Matthew Page",
+        "original_name": "Matthew Page",
+        "popularity": 0.4666,
+        "profile_path": "/vMI1zxybJONZYqL8MI9gGxyfqfC.jpg",
+        "cast_id": 25,
+        "character": "Soldier #3",
+        "credit_id": "52fe4928c3a36847f818bee7",
+        "order": 34
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 134171,
+        "known_for_department": "Acting",
+        "name": "Jack Axelrod",
+        "original_name": "Jack Axelrod",
+        "popularity": 0.6899,
+        "profile_path": "/AmwJoLaeWV1wk6whuVaqVyK3oM.jpg",
+        "cast_id": 76,
+        "character": "Telegraph Operator",
+        "credit_id": "58a863e292514156ab00a14b",
+        "order": 35
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1112414,
+        "known_for_department": "Acting",
+        "name": "Christopher Hagen",
+        "original_name": "Christopher Hagen",
+        "popularity": 0.6105,
+        "profile_path": "/fgATDH8BSkhFfHD0fg82pnmNVTO.jpg",
+        "cast_id": 77,
+        "character": "Preacher",
+        "credit_id": "58a863e3c3a368666000a0ca",
+        "order": 36
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 51754,
+        "known_for_department": "Acting",
+        "name": "Freda Foh Shen",
+        "original_name": "Freda Foh Shen",
+        "popularity": 1.2493,
+        "profile_path": "/zxEbCZDN1XFaPU2gs5XKPy9dauJ.jpg",
+        "cast_id": 78,
+        "character": "Kai",
+        "credit_id": "58a863e3925141566d009286",
+        "order": 37
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 114977,
+        "known_for_department": "Acting",
+        "name": "Margaret Bowman",
+        "original_name": "Margaret Bowman",
+        "popularity": 0.3464,
+        "profile_path": "/nTWp9QENsmJXEOQhtRLNXtP9qsk.jpg",
+        "cast_id": 79,
+        "character": "Fat Lady",
+        "credit_id": "58a863e39251415671009a0f",
+        "order": 38
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1760466,
+        "known_for_department": "Acting",
+        "name": "Luz P. Mendez",
+        "original_name": "Luz P. Mendez",
+        "popularity": 0.0318,
+        "profile_path": null,
+        "cast_id": 80,
+        "character": "Pilar",
+        "credit_id": "58a863e3c3a368667900942f",
+        "order": 39
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1760467,
+        "known_for_department": "Acting",
+        "name": "Laina Loucks",
+        "original_name": "Laina Loucks",
+        "popularity": 0.0257,
+        "profile_path": null,
+        "cast_id": 81,
+        "character": "Rosalie",
+        "credit_id": "58a863e4c3a368666000a0cd",
+        "order": 40
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1760468,
+        "known_for_department": "Acting",
+        "name": "Devon J. Adams",
+        "original_name": "Devon J. Adams",
+        "popularity": 0.0624,
+        "profile_path": null,
+        "cast_id": 82,
+        "character": "Dancer (Red's)",
+        "credit_id": "58a863e492514156ab00a14f",
+        "order": 41
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1760469,
+        "known_for_department": "Acting",
+        "name": "Desirae Anslover",
+        "original_name": "Desirae Anslover",
+        "popularity": 0.0678,
+        "profile_path": null,
+        "cast_id": 83,
+        "character": "Dancer (Red's)",
+        "credit_id": "58a863e4925141565d009fec",
+        "order": 42
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1760470,
+        "known_for_department": "Acting",
+        "name": "Charlotte Cormier",
+        "original_name": "Charlotte Cormier",
+        "popularity": 0.0605,
+        "profile_path": null,
+        "cast_id": 84,
+        "character": "Dancer (Red's)",
+        "credit_id": "58a863e5c3a3686679009434",
+        "order": 43
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1459004,
+        "known_for_department": "Acting",
+        "name": "Megan Pribyl",
+        "original_name": "Megan Pribyl",
+        "popularity": 0.2716,
+        "profile_path": null,
+        "cast_id": 85,
+        "character": "Dancer (Red's)",
+        "credit_id": "58a863e592514156ab00a154",
+        "order": 44
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1760471,
+        "known_for_department": "Acting",
+        "name": "Briana Van Schuyver",
+        "original_name": "Briana Van Schuyver",
+        "popularity": 0.0118,
+        "profile_path": null,
+        "cast_id": 86,
+        "character": "Dancer (Red's)",
+        "credit_id": "58a863e5c3a36866410091cb",
+        "order": 45
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1760472,
+        "known_for_department": "Acting",
+        "name": "Julie Stracener",
+        "original_name": "Julie Stracener",
+        "popularity": 0.0772,
+        "profile_path": null,
+        "cast_id": 87,
+        "character": "Dancer (Red's)",
+        "credit_id": "58a863e6c3a3686654008fe4",
+        "order": 46
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1391129,
+        "known_for_department": "Crew",
+        "name": "Chad Randall",
+        "original_name": "Chad Randall",
+        "popularity": 0.5453,
+        "profile_path": null,
+        "cast_id": 88,
+        "character": "Pawing Drunk",
+        "credit_id": "58a863e692514156910094cf",
+        "order": 47
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1333907,
+        "known_for_department": "Acting",
+        "name": "Jason E. Hill",
+        "original_name": "Jason E. Hill",
+        "popularity": 0.3015,
+        "profile_path": "/72vwVXFK7tb0IFt22WYQ8X0uPCy.jpg",
+        "cast_id": 89,
+        "character": "Mob Member",
+        "credit_id": "58a863e6c3a368666000a0d4",
+        "order": 48
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1130024,
+        "known_for_department": "Acting",
+        "name": "Todd Anderson",
+        "original_name": "Todd Anderson",
+        "popularity": 0.153,
+        "profile_path": null,
+        "cast_id": 118,
+        "character": "Mob Member",
+        "credit_id": "63bec0e1f8595800ae3460ee",
+        "order": 49
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 967071,
+        "known_for_department": "Acting",
+        "name": "Beth Bailey",
+        "original_name": "Beth Bailey",
+        "popularity": 0.6159,
+        "profile_path": "/eoedvwzfma84LRwfCYhkb69wky7.jpg",
+        "cast_id": 90,
+        "character": "Mob Member",
+        "credit_id": "58a863e6925141566900926d",
+        "order": 50
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1178981,
+        "known_for_department": "Acting",
+        "name": "Joanne Camp",
+        "original_name": "Joanne Camp",
+        "popularity": 0.2442,
+        "profile_path": "/cvIC2VwB0ONyEOjfkNmssOhCKxX.jpg",
+        "cast_id": 91,
+        "character": "Glenda",
+        "credit_id": "58a863e79251415671009a15",
+        "order": 51
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2049724,
+        "known_for_department": "Acting",
+        "name": "John Keating",
+        "original_name": "John Keating",
+        "popularity": 0.2667,
+        "profile_path": "/wkIJoGY7TzzMHueNXhuzwz5Q4ms.jpg",
+        "cast_id": 119,
+        "character": "Young Crier (Hell on Wheels)",
+        "credit_id": "63bec118fc31d317270deeac",
+        "order": 52
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1736738,
+        "known_for_department": "Acting",
+        "name": "Stephen Brodie",
+        "original_name": "Stephen Brodie",
+        "popularity": 0.3157,
+        "profile_path": "/v9kSBXaF584bBYkp2JPuT7pCWbU.jpg",
+        "cast_id": 100,
+        "character": "Soldier #1",
+        "credit_id": "590923fc9251411ce9001ae4",
+        "order": 53
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 502534,
+        "known_for_department": "Acting",
+        "name": "Will Koberg",
+        "original_name": "Will Koberg",
+        "popularity": 0.2661,
+        "profile_path": "/61TN72lNFDTGLAA61EjDLjmCN4V.jpg",
+        "cast_id": 120,
+        "character": "Soldier #2",
+        "credit_id": "63bec142fc31d31708fc7f93",
+        "order": 54
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3867759,
+        "known_for_department": "Acting",
+        "name": "Jack Chang",
+        "original_name": "Jack Chang",
+        "popularity": 0.0635,
+        "profile_path": null,
+        "cast_id": 121,
+        "character": "Huang",
+        "credit_id": "63bec179fa4046007d4eb52c",
+        "order": 55
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1808715,
+        "known_for_department": "Acting",
+        "name": "Tad Jones",
+        "original_name": "Tad Jones",
+        "popularity": 0.1688,
+        "profile_path": "/gX773jeIjdNuXdSYb1LbVZ8oizV.jpg",
+        "cast_id": 122,
+        "character": "VP Colfax",
+        "credit_id": "63bec18ea6e2d2008b3fe72e",
+        "order": 56
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 138611,
+        "known_for_department": "Acting",
+        "name": "Robin McGee",
+        "original_name": "Robin McGee",
+        "popularity": 0.1167,
+        "profile_path": null,
+        "cast_id": 123,
+        "character": "Old Crier",
+        "credit_id": "63bec19b8138310091e51e6b",
+        "order": 57
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 104915,
+        "known_for_department": "Acting",
+        "name": "Bob Rumnock",
+        "original_name": "Bob Rumnock",
+        "popularity": 0.4033,
+        "profile_path": "/vrl0PJupGydqJuoq4gEGk3trsgr.jpg",
+        "cast_id": 92,
+        "character": "Stove Pipe",
+        "credit_id": "58a863e7c3a368666000a0d6",
+        "order": 58
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1319845,
+        "known_for_department": "Acting",
+        "name": "Grover Coulson",
+        "original_name": "Grover Coulson",
+        "popularity": 0.5037,
+        "profile_path": "/2ansjacEB9OOidkZiHdWvYNq6CL.jpg",
+        "cast_id": 124,
+        "character": "Joe",
+        "credit_id": "63bec1c0f8595800f7207761",
+        "order": 59
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1105706,
+        "known_for_department": "Acting",
+        "name": "Tait Fletcher",
+        "original_name": "Tait Fletcher",
+        "popularity": 0.8347,
+        "profile_path": "/zAVsHT2GBLPaQ4RpTopnHvIrCbv.jpg",
+        "cast_id": 93,
+        "character": "Grizzled Soldier",
+        "credit_id": "58a863e7c3a36866410091d2",
+        "order": 60
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 307885,
+        "known_for_department": "Acting",
+        "name": "Alex Knight",
+        "original_name": "Alex Knight",
+        "popularity": 0.501,
+        "profile_path": "/eojFYCdbTnv5VegIMoCVrJXur3K.jpg",
+        "cast_id": 94,
+        "character": "Soldier #4",
+        "credit_id": "58a863e8c3a368661a0095bb",
+        "order": 61
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 569548,
+        "known_for_department": "Acting",
+        "name": "Argos MacCallum",
+        "original_name": "Argos MacCallum",
+        "popularity": 0.2559,
+        "profile_path": null,
+        "cast_id": 95,
+        "character": "Farmer",
+        "credit_id": "58a863e8c3a368661a0095bd",
+        "order": 62
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1039678,
+        "known_for_department": "Acting",
+        "name": "David Midthunder",
+        "original_name": "David Midthunder",
+        "popularity": 1.1584,
+        "profile_path": "/cqNrVNHruKCwNQsjaC6ykEJjeDy.jpg",
+        "cast_id": 116,
+        "character": "Fuller's Native American Scout",
+        "credit_id": "60e5e083a3b5e600458d8430",
+        "order": 63
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1459165,
+        "known_for_department": "Writing",
+        "name": "Allison Marie Volk",
+        "original_name": "Allison Marie Volk",
+        "popularity": 0.1587,
+        "profile_path": null,
+        "cast_id": 125,
+        "character": "Jane",
+        "credit_id": "63bec228813831008aa3df37",
+        "order": 64
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1759932,
+        "known_for_department": "Acting",
+        "name": "Pokey LaFarge",
+        "original_name": "Pokey LaFarge",
+        "popularity": 0.3295,
+        "profile_path": "/xGuZhSIo4SPpimvOjaG7mgLwluz.jpg",
+        "cast_id": 96,
+        "character": "Band at Red's",
+        "credit_id": "58a863e8c3a368666000a0d9",
+        "order": 65
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1760474,
+        "known_for_department": "Acting",
+        "name": "Joey Glynn",
+        "original_name": "Joey Glynn",
+        "popularity": 0.0541,
+        "profile_path": null,
+        "cast_id": 97,
+        "character": "Band at Red's",
+        "credit_id": "58a863e9c3a3686671009418",
+        "order": 66
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1760475,
+        "known_for_department": "Acting",
+        "name": "Adam Hoskins",
+        "original_name": "Adam Hoskins",
+        "popularity": 0.0434,
+        "profile_path": null,
+        "cast_id": 98,
+        "character": "Band at Red's",
+        "credit_id": "58a863e9c3a3686654008fed",
+        "order": 67
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1760476,
+        "known_for_department": "Acting",
+        "name": "Ryan Koenig",
+        "original_name": "Ryan Koenig",
+        "popularity": 0.0263,
+        "profile_path": null,
+        "cast_id": 99,
+        "character": "Band at Red's",
+        "credit_id": "58a863e9c3a368667100941e",
+        "order": 68
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3867767,
+        "known_for_department": "Acting",
+        "name": "Tom E. Kostkowski",
+        "original_name": "Tom E. Kostkowski",
+        "popularity": 0.0449,
+        "profile_path": null,
+        "cast_id": 126,
+        "character": "Man Who Congratulates Cole",
+        "credit_id": "63bec23e5be00e00b090a29d",
+        "order": 69
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2667739,
+        "known_for_department": "Acting",
+        "name": "Malachi Tsoodle-Nelson",
+        "original_name": "Malachi Tsoodle-Nelson",
+        "popularity": 0.0972,
+        "profile_path": null,
+        "cast_id": 127,
+        "character": "Red Knee's Young Warrior",
+        "credit_id": "63bec24ea6e2d200921230e8",
+        "order": 70
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3867768,
+        "known_for_department": "Acting",
+        "name": "Sean Durham",
+        "original_name": "Sean Durham",
+        "popularity": 0.0425,
+        "profile_path": null,
+        "cast_id": 128,
+        "character": "Cavalry Guard",
+        "credit_id": "63bec258813831008046f87f",
+        "order": 71
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3867769,
+        "known_for_department": "Acting",
+        "name": "Anthony R. Burt",
+        "original_name": "Anthony R. Burt",
+        "popularity": 0.0319,
+        "profile_path": null,
+        "cast_id": 129,
+        "character": "Cavalry",
+        "credit_id": "63bec2635be00e00e7a2da99",
+        "order": 72
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3867770,
+        "known_for_department": "Acting",
+        "name": "K.J. Kirkhope",
+        "original_name": "K.J. Kirkhope",
+        "popularity": 0.0287,
+        "profile_path": null,
+        "cast_id": 130,
+        "character": "Cavalry Guard",
+        "credit_id": "63bec26dfc31d31708fc7ffa",
+        "order": 73
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3867771,
+        "known_for_department": "Acting",
+        "name": "Will Kirkhope",
+        "original_name": "Will Kirkhope",
+        "popularity": 0.0415,
+        "profile_path": null,
+        "cast_id": 131,
+        "character": "Cavalry Guard",
+        "credit_id": "63bec278fa404600e63cd90c",
+        "order": 74
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3867772,
+        "known_for_department": "Acting",
+        "name": "Kenneth Love",
+        "original_name": "Kenneth Love",
+        "popularity": 0.0458,
+        "profile_path": null,
+        "cast_id": 132,
+        "character": "Cavalry",
+        "credit_id": "63bec294fa404600e63cd920",
+        "order": 75
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1998622,
+        "known_for_department": "Acting",
+        "name": "James P. Bennett",
+        "original_name": "James P. Bennett",
+        "popularity": 0.3084,
+        "profile_path": "/bfLjWv1d2Lzctaig57KXdB944T4.jpg",
+        "cast_id": 114,
+        "character": "(uncredited)",
+        "credit_id": "5fe9ef2aa14e10003d166a7d",
+        "order": 76
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1429470,
+        "known_for_department": "Acting",
+        "name": "Nick W. Nicholson",
+        "original_name": "Nick W. Nicholson",
+        "popularity": 0.3027,
+        "profile_path": null,
+        "cast_id": 42,
+        "character": "Saloon Guy (uncredited)",
+        "credit_id": "54e7e9ac925141117c000454",
+        "order": 77
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1342054,
+        "known_for_department": "Acting",
+        "name": "Joel Thingvall",
+        "original_name": "Joel Thingvall",
+        "popularity": 0.4311,
+        "profile_path": "/q8TRbCxsDR1k8E75AioBvkmj27D.jpg",
+        "cast_id": 113,
+        "character": "Sheriff Long Johns (uncredited)",
+        "credit_id": "5f805daec8113d0036b4acc7",
+        "order": 78
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2707659,
+        "known_for_department": "Acting",
+        "name": "Ava Wagenman",
+        "original_name": "Ava Wagenman",
+        "popularity": 0.287,
+        "profile_path": null,
+        "cast_id": 112,
+        "character": "Fairground Child (uncredited)",
+        "credit_id": "5f07f63e1f98d10038175bb5",
+        "order": 79
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 7480,
+        "known_for_department": "Editing",
+        "name": "James Haygood",
+        "original_name": "James Haygood",
+        "popularity": 0.1398,
+        "profile_path": null,
+        "credit_id": "52fe4928c3a36847f818bf05",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2445,
+        "known_for_department": "Production",
+        "name": "Eric McLeod",
+        "original_name": "Eric McLeod",
+        "popularity": 0.3509,
+        "profile_path": null,
+        "credit_id": "52fe4928c3a36847f818bf2f",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1704,
+        "known_for_department": "Directing",
+        "name": "Gore Verbinski",
+        "original_name": "Gore Verbinski",
+        "popularity": 1.55,
+        "profile_path": "/vu50X3GaGz1q1xoVfoKHS7hFkiG.jpg",
+        "credit_id": "52fe4928c3a36847f818be95",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85,
+        "known_for_department": "Acting",
+        "name": "Johnny Depp",
+        "original_name": "Johnny Depp",
+        "popularity": 8.4706,
+        "profile_path": "/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg",
+        "credit_id": "52fe4928c3a36847f818bf1d",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 66721,
+        "known_for_department": "Writing",
+        "name": "Justin Haythe",
+        "original_name": "Justin Haythe",
+        "popularity": 0.4726,
+        "profile_path": "/lxZlRe08jJyzyO0uqtJb66mhPIX.jpg",
+        "credit_id": "52fe4928c3a36847f818bee3",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 928657,
+        "known_for_department": "Production",
+        "name": "Eric Ellenbogen",
+        "original_name": "Eric Ellenbogen",
+        "popularity": 0.2569,
+        "profile_path": null,
+        "credit_id": "52fe4928c3a36847f818bf23",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2444,
+        "known_for_department": "Production",
+        "name": "Mike Stenson",
+        "original_name": "Mike Stenson",
+        "popularity": 0.5101,
+        "profile_path": "/70ioHzt1q5o9JDjxyXND0xOJDel.jpg",
+        "credit_id": "52fe4928c3a36847f818bf41",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11699,
+        "known_for_department": "Camera",
+        "name": "Bojan Bazelli",
+        "original_name": "Bojan Bazelli",
+        "popularity": 0.3188,
+        "profile_path": "/9KuVLwgXwRCaPjyQNRqGTGzTBQE.jpg",
+        "credit_id": "52fe4928c3a36847f818beed",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10575,
+        "known_for_department": "Art",
+        "name": "Jess Gonchor",
+        "original_name": "Jess Gonchor",
+        "popularity": 0.5957,
+        "profile_path": "/y1hqQSKyAX9o96NRaw68ZlCPDwr.jpg",
+        "credit_id": "52fe4928c3a36847f818bf17",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1706,
+        "known_for_department": "Writing",
+        "name": "Terry Rossio",
+        "original_name": "Terry Rossio",
+        "popularity": 1.1509,
+        "profile_path": "/2lFWE9cgBcrbhSI0wtlYGs5VKVJ.jpg",
+        "credit_id": "52fe4928c3a36847f818bf3b",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2215,
+        "known_for_department": "Production",
+        "name": "Denise Chamian",
+        "original_name": "Denise Chamian",
+        "popularity": 0.793,
+        "profile_path": "/1v259mA7vaHzDFpe2pat6WUwuxq.jpg",
+        "credit_id": "52fe4928c3a36847f818bf11",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1705,
+        "known_for_department": "Writing",
+        "name": "Ted Elliott",
+        "original_name": "Ted Elliott",
+        "popularity": 1.1868,
+        "profile_path": "/kGW95TZLI1qCvZUmk8gPnlviSqy.jpg",
+        "credit_id": "52fe4928c3a36847f818bf29",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 770,
+        "known_for_department": "Production",
+        "name": "Jerry Bruckheimer",
+        "original_name": "Jerry Bruckheimer",
+        "popularity": 1.4472,
+        "profile_path": "/sYjNrmbMi4DGAPX6Kt8wVy7LNXI.jpg",
+        "credit_id": "52fe4928c3a36847f818bef3",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 947,
+        "known_for_department": "Sound",
+        "name": "Hans Zimmer",
+        "original_name": "Hans Zimmer",
+        "popularity": 3.5035,
+        "profile_path": "/tpQnDeHY15szIXvpnhlprufz4d.jpg",
+        "credit_id": "52fe4928c3a36847f818beff",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1722,
+        "known_for_department": "Editing",
+        "name": "Craig Wood",
+        "original_name": "Craig Wood",
+        "popularity": 0.4663,
+        "profile_path": null,
+        "credit_id": "52fe4928c3a36847f818bf0b",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2446,
+        "known_for_department": "Production",
+        "name": "Chad Oman",
+        "original_name": "Chad Oman",
+        "popularity": 0.6071,
+        "profile_path": "/l84amvUZOrpSU5GRTDYoEkvbh25.jpg",
+        "credit_id": "52fe4928c3a36847f818bf35",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 18889,
+        "known_for_department": "Crew",
+        "name": "Mic Rodgers",
+        "original_name": "Mic Rodgers",
+        "popularity": 0.3641,
+        "profile_path": "/zGhWhiTfzeSzfKt9kK4Bk6ZS0xn.jpg",
+        "credit_id": "652300a2ab5e34011bd6d658",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1535124,
+        "known_for_department": "Crew",
+        "name": "Michael Runyard",
+        "original_name": "Michael Runyard",
+        "popularity": 0.4903,
+        "profile_path": "/45OfE6u2HFb2vsZDgSIwSMX9IjN.jpg",
+        "credit_id": "6529514437806200ffcb1009",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 60665,
+        "known_for_department": "Production",
+        "name": "Jo Edna Boldin",
+        "original_name": "Jo Edna Boldin",
+        "popularity": 0.3622,
+        "profile_path": null,
+        "credit_id": "5456da5c0e0a262977000a20",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1820234,
+        "known_for_department": "Crew",
+        "name": "Danny Wynands",
+        "original_name": "Danny Wynands",
+        "popularity": 0.449,
+        "profile_path": "/wZLIy6s36pbPoV5OvKjuo6ImBlo.jpg",
+        "credit_id": "653ecb2fcc968300c9e48d16",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 186573,
+        "known_for_department": "Crew",
+        "name": "Zack Duhame",
+        "original_name": "Zack Duhame",
+        "popularity": 0.756,
+        "profile_path": "/mI6sdZQaeHDi3jXinS4g1jizywk.jpg",
+        "credit_id": "654999052866fa0138a859c4",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1355894,
+        "known_for_department": "Visual Effects",
+        "name": "Anthony Di Ninno",
+        "original_name": "Anthony Di Ninno",
+        "popularity": 0.1882,
+        "profile_path": null,
+        "credit_id": "5523f0ddc3a36828d100689e",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1457926,
+        "known_for_department": "Crew",
+        "name": "Sandy Berumen",
+        "original_name": "Sandy Berumen",
+        "popularity": 0.4146,
+        "profile_path": "/4XH6PRPD7cjvKWZqcuC1FVbvB3r.jpg",
+        "credit_id": "655a6c82d4fe04011b937ec5",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4605,
+        "known_for_department": "Crew",
+        "name": "Eugene Collier",
+        "original_name": "Eugene Collier",
+        "popularity": 0.3688,
+        "profile_path": "/qRCwUNg3nrGXmQv5qGzKTbYe25D.jpg",
+        "credit_id": "65618914b234b900acfabda4",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1335375,
+        "known_for_department": "Crew",
+        "name": "Ed Duran",
+        "original_name": "Ed Duran",
+        "popularity": 0.5555,
+        "profile_path": "/mzPJkVKg7ve3whmvyf2TyDIuewr.jpg",
+        "credit_id": "655af24f7f054018d343d284",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 139993,
+        "known_for_department": "Acting",
+        "name": "Doc Duhame",
+        "original_name": "Doc Duhame",
+        "popularity": 0.5803,
+        "profile_path": "/kfD8oQ1idxwUFeeJGMiAcLEL3VN.jpg",
+        "credit_id": "657289ba96670e01126ef260",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1105706,
+        "known_for_department": "Acting",
+        "name": "Tait Fletcher",
+        "original_name": "Tait Fletcher",
+        "popularity": 0.8347,
+        "profile_path": "/zAVsHT2GBLPaQ4RpTopnHvIrCbv.jpg",
+        "credit_id": "656cd75e88634800ea4772e1",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 210157,
+        "known_for_department": "Production",
+        "name": "Angelique Midthunder",
+        "original_name": "Angelique Midthunder",
+        "popularity": 0.444,
+        "profile_path": "/8IUR1WPpEdHpT3Ds49fvtX0y8KC.jpg",
+        "credit_id": "656cdab38eda8700ada6546c",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1521185,
+        "known_for_department": "Crew",
+        "name": "Craig Branham",
+        "original_name": "Craig Branham",
+        "popularity": 0.2909,
+        "profile_path": "/aWfSB2ozharGHl91uHEOATlLw6L.jpg",
+        "credit_id": "56195ef192514111c3000056",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1360103,
+        "known_for_department": "Sound",
+        "name": "Addison Teague",
+        "original_name": "Addison Teague",
+        "popularity": 0.4402,
+        "profile_path": "/6vfsvtG5r04I4d2MnRFNHFEPczC.jpg",
+        "credit_id": "5669eff1c3a36834c100280a",
+        "department": "Sound",
+        "job": "Supervising Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 900,
+        "known_for_department": "Sound",
+        "name": "Christopher Boyes",
+        "original_name": "Christopher Boyes",
+        "popularity": 0.8034,
+        "profile_path": "/tRNZcb36mHpVcVXsP1KFEEHJVK1.jpg",
+        "credit_id": "5669f0099251415eed002392",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1322466,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Stacy Horn",
+        "original_name": "Stacy Horn",
+        "popularity": 0.2336,
+        "profile_path": null,
+        "credit_id": "5669ec2ec3a36833b60025b2",
+        "department": "Costume & Make-Up",
+        "job": "Costume Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4032,
+        "known_for_department": "Art",
+        "name": "Cheryl Carasik",
+        "original_name": "Cheryl Carasik",
+        "popularity": 0.2669,
+        "profile_path": null,
+        "credit_id": "5669ef239251415ec5002311",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 8159,
+        "known_for_department": "Sound",
+        "name": "Shannon Mills",
+        "original_name": "Shannon Mills",
+        "popularity": 0.4174,
+        "profile_path": "/tq1cbZWf6DhUYAA3dNkeFEtgmQx.jpg",
+        "credit_id": "5669efd392514173fc006b38",
+        "department": "Sound",
+        "job": "Supervising Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2216,
+        "known_for_department": "Sound",
+        "name": "Gary Rydstrom",
+        "original_name": "Gary Rydstrom",
+        "popularity": 0.7318,
+        "profile_path": "/1DoKaxoJlz6hV9bai43e07GxGQf.jpg",
+        "credit_id": "5669f04e925141664f0021df",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4034,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Penny Rose",
+        "original_name": "Penny Rose",
+        "popularity": 0.41,
+        "profile_path": null,
+        "credit_id": "5669ef159251415eed002376",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1335569,
+        "known_for_department": "Sound",
+        "name": "Peter Oso Snell",
+        "original_name": "Peter Oso Snell",
+        "popularity": 0.1885,
+        "profile_path": null,
+        "credit_id": "5669ef879251415eed002388",
+        "department": "Sound",
+        "job": "Music Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1534197,
+        "known_for_department": "Sound",
+        "name": "Katie Greathouse",
+        "original_name": "Katie Greathouse",
+        "popularity": 0.3197,
+        "profile_path": null,
+        "credit_id": "5669efa3c3a3682647001ba5",
+        "department": "Sound",
+        "job": "Music Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 900,
+        "known_for_department": "Sound",
+        "name": "Christopher Boyes",
+        "original_name": "Christopher Boyes",
+        "popularity": 0.8034,
+        "profile_path": "/tRNZcb36mHpVcVXsP1KFEEHJVK1.jpg",
+        "credit_id": "5669f030925141664f0021d9",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1545540,
+        "known_for_department": "Sound",
+        "name": "Lee Orloff",
+        "original_name": "Lee Orloff",
+        "popularity": 0.5037,
+        "profile_path": "/qjFcbBbU729Y2063SdHOlnew44K.jpg",
+        "credit_id": "5669ef62c3a3683f560017e6",
+        "department": "Sound",
+        "job": "Sound mixer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1456720,
+        "known_for_department": "Crew",
+        "name": "Amy Lynn Tuttle",
+        "original_name": "Amy Lynn Tuttle",
+        "popularity": 0.3448,
+        "profile_path": "/vIkSxYLCDjE6KhYK9UDK0MP7Rav.jpg",
+        "credit_id": "6594d08dea37e0089c4b7a98",
+        "department": "Crew",
+        "job": "Utility Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 92499,
+        "known_for_department": "Crew",
+        "name": "Casey O'Neill",
+        "original_name": "Casey O'Neill",
+        "popularity": 0.6019,
+        "profile_path": "/aoT1prEjm2i4BYk2UUwYYhUtwTZ.jpg",
+        "credit_id": "658f35669ac53546b304ee94",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1582764,
+        "known_for_department": "Crew",
+        "name": "Lisa Hoyle",
+        "original_name": "Lisa Hoyle",
+        "popularity": 0.6265,
+        "profile_path": "/t7WFzuZ3GhpIldoFBWpgYatBHaO.jpg",
+        "credit_id": "659768a85cc11d79097d3253",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1407019,
+        "known_for_department": "Crew",
+        "name": "Mark Edward Wright",
+        "original_name": "Mark Edward Wright",
+        "popularity": 0.1707,
+        "profile_path": null,
+        "credit_id": "57125f21c3a3686678003f0a",
+        "department": "Crew",
+        "job": "Visual Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2701361,
+        "known_for_department": "Visual Effects",
+        "name": "Ferran Domenech",
+        "original_name": "Ferran Domenech",
+        "popularity": 0.2273,
+        "profile_path": "/bzOLc2L5MaQcwalUI3RcjS0U6LF.jpg",
+        "credit_id": "65b3d0df00213401647c100e",
+        "department": "Visual Effects",
+        "job": "Animation Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 68016,
+        "known_for_department": "Sound",
+        "name": "Kevin Kaska",
+        "original_name": "Kevin Kaska",
+        "popularity": 0.3842,
+        "profile_path": "/azlSu8Sz9QGeK3xgQS9p3ZvR9q9.jpg",
+        "credit_id": "579d00a8c3a3683870001023",
+        "department": "Sound",
+        "job": "Orchestrator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 184792,
+        "known_for_department": "Crew",
+        "name": "Gene Hartline",
+        "original_name": "Gene Hartline",
+        "popularity": 0.6838,
+        "profile_path": "/uQ63i9cXIH2rk0NEcF4uqR3szfG.jpg",
+        "credit_id": "65f102806dea3a01637808cc",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1360103,
+        "known_for_department": "Sound",
+        "name": "Addison Teague",
+        "original_name": "Addison Teague",
+        "popularity": 0.4402,
+        "profile_path": "/6vfsvtG5r04I4d2MnRFNHFEPczC.jpg",
+        "credit_id": "661314160bb07601482f6588",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 939869,
+        "known_for_department": "Crew",
+        "name": "Donna Evans",
+        "original_name": "Donna Evans",
+        "popularity": 0.9333,
+        "profile_path": "/sfh8yXTzKrgqjrvFaBFCk8gLTM7.jpg",
+        "credit_id": "641632916a2227010c4b876e",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1582803,
+        "known_for_department": "Crew",
+        "name": "Heidi Moneymaker",
+        "original_name": "Heidi Moneymaker",
+        "popularity": 0.7284,
+        "profile_path": "/9OApdwLrP3mpAwCprebKkZRINDy.jpg",
+        "credit_id": "6417267a0d5d8500e0e6a549",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 19567,
+        "known_for_department": "Crew",
+        "name": "Terry Leonard",
+        "original_name": "Terry Leonard",
+        "popularity": 0.5974,
+        "profile_path": "/iRejgxxjuMXfLLYHXGCInX288B.jpg",
+        "credit_id": "6420b4378d22fc01128a6184",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 999693,
+        "known_for_department": "Crew",
+        "name": "Tracy Keehn-Dashnaw",
+        "original_name": "Tracy Keehn-Dashnaw",
+        "popularity": 0.3951,
+        "profile_path": "/AfAEZ5fx4dbHMb6eTX0m5Mqt2A5.jpg",
+        "credit_id": "64210dbc53466100857a2047",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1645509,
+        "known_for_department": "Crew",
+        "name": "Troy Gilbert",
+        "original_name": "Troy Gilbert",
+        "popularity": 0.2846,
+        "profile_path": "/nlov1g2o5f9kEAYP9xDGtqQiyGS.jpg",
+        "credit_id": "642638249cc67b00b48813d9",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1387252,
+        "known_for_department": "Crew",
+        "name": "Chris O'Hara",
+        "original_name": "Chris O'Hara",
+        "popularity": 0.7479,
+        "profile_path": "/fld3KCrYr9IOTrAiKYPXgybgk1d.jpg",
+        "credit_id": "662bbb206f31af011eb758c6",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1973515,
+        "known_for_department": "Crew",
+        "name": "Annie Ellis",
+        "original_name": "Annie Ellis",
+        "popularity": 0.4508,
+        "profile_path": "/xCh9L6dOj9U2ydQybaVtDEN3WH.jpg",
+        "credit_id": "6432e05e6f53e1009325d2ec",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1444909,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Melissa Yonkey",
+        "original_name": "Melissa Yonkey",
+        "popularity": 0.4693,
+        "profile_path": "/7O1NlyiWOLdiJ43BOsxHFFAWRkY.jpg",
+        "credit_id": "643ac063b6c264046c39e716",
+        "department": "Costume & Make-Up",
+        "job": "Hairstylist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1734564,
+        "known_for_department": "Acting",
+        "name": "Michelle Jubilee Gonzalez",
+        "original_name": "Michelle Jubilee Gonzalez",
+        "popularity": 0.5816,
+        "profile_path": "/rs6h9fvozdaRa2uCFKtPRQb9bFa.jpg",
+        "credit_id": "664a1d4af4cdaeb7667a8322",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 200465,
+        "known_for_department": "Crew",
+        "name": "Diana R. Lupo",
+        "original_name": "Diana R. Lupo",
+        "popularity": 0.5304,
+        "profile_path": "/dv5OWTfTyChhT9eWJhEmO1EENQ0.jpg",
+        "credit_id": "6442aaa0cee2f604c9361dec",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2127760,
+        "known_for_department": "Crew",
+        "name": "Kimberly Shannon Murphy",
+        "original_name": "Kimberly Shannon Murphy",
+        "popularity": 0.407,
+        "profile_path": "/zgpnLxNOC9PhQTJLqWnfe4yWIfG.jpg",
+        "credit_id": "645fe495a67254014366687b",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 122294,
+        "known_for_department": "Crew",
+        "name": "Troy Brown",
+        "original_name": "Troy Brown",
+        "popularity": 0.4964,
+        "profile_path": "/uIO7XoxnbyEv5owbhnSVwwt3WHt.jpg",
+        "credit_id": "646e094bc3514c2b09b4659e",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15850,
+        "known_for_department": "Acting",
+        "name": "Tony Brubaker",
+        "original_name": "Tony Brubaker",
+        "popularity": 0.6093,
+        "profile_path": "/pi2U3iRoMNc4zHvzWdXG8hqMQUn.jpg",
+        "credit_id": "64753a851bf266044026810f",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 16618,
+        "known_for_department": "Crew",
+        "name": "Freddie Hice",
+        "original_name": "Freddie Hice",
+        "popularity": 0.6268,
+        "profile_path": "/7mKMuUuBZ2C6em7qhaKl0ssjY9a.jpg",
+        "credit_id": "64756d796743fa01197a6129",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1866579,
+        "known_for_department": "Crew",
+        "name": "Tad Griffith",
+        "original_name": "Tad Griffith",
+        "popularity": 0.5593,
+        "profile_path": "/izB74udztAJk6qbQSaks8co2Pv2.jpg",
+        "credit_id": "5acc26ab9251410c39002905",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 146352,
+        "known_for_department": "Crew",
+        "name": "Bob Brown",
+        "original_name": "Bob Brown",
+        "popularity": 0.4128,
+        "profile_path": null,
+        "credit_id": "6482962ac9dbf900e3fea3c5",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1409817,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Gloria Pasqua Casny",
+        "original_name": "Gloria Pasqua Casny",
+        "popularity": 0.3687,
+        "profile_path": null,
+        "credit_id": "5b02b9550e0a2623d4017ee6",
+        "department": "Costume & Make-Up",
+        "job": "Hair Department Head"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1373716,
+        "known_for_department": "Visual Effects",
+        "name": "Gary Brozenich",
+        "original_name": "Gary Brozenich",
+        "popularity": 0.4324,
+        "profile_path": "/9D9DtExWhYOzQ5N0ARkZBqAhSah.jpg",
+        "credit_id": "5b02bed70e0a2623c9017532",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1394755,
+        "known_for_department": "Visual Effects",
+        "name": "Edson Williams",
+        "original_name": "Edson Williams",
+        "popularity": 0.2367,
+        "profile_path": null,
+        "credit_id": "5b02bef10e0a2623bf016eee",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10631,
+        "known_for_department": "Visual Effects",
+        "name": "John Frazier",
+        "original_name": "John Frazier",
+        "popularity": 0.4873,
+        "profile_path": "/2hrVioBgGC19rOQdV8LIHdnsLWl.jpg",
+        "credit_id": "5b02bf0a9251410948012a22",
+        "department": "Visual Effects",
+        "job": "Special Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11300,
+        "known_for_department": "Visual Effects",
+        "name": "Tim Alexander",
+        "original_name": "Tim Alexander",
+        "popularity": 0.2449,
+        "profile_path": null,
+        "credit_id": "5b02beb8c3a3686c89023576",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 75375,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Joel Harlow",
+        "original_name": "Joel Harlow",
+        "popularity": 0.5023,
+        "profile_path": "/tC8VpeOUQHkpPintf1Jaao2Igsg.jpg",
+        "credit_id": "5b02b93f0e0a2623d70178e2",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Department Head"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6328,
+        "known_for_department": "Crew",
+        "name": "Jack Gill",
+        "original_name": "Jack Gill",
+        "popularity": 0.7024,
+        "profile_path": "/hYaKOoOqVuaJR5XZAKkuQZmMFFv.jpg",
+        "credit_id": "648e5856c3c891010ca4f20d",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1345608,
+        "known_for_department": "Crew",
+        "name": "Lance Gilbert",
+        "original_name": "Lance Gilbert",
+        "popularity": 0.4695,
+        "profile_path": "/5amEmoYq14P7ndbljvVNeaCZuUF.jpg",
+        "credit_id": "648729a699259c00accde1b9",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1417685,
+        "known_for_department": "Crew",
+        "name": "Gregory J. Barnett",
+        "original_name": "Gregory J. Barnett",
+        "popularity": 1.0554,
+        "profile_path": "/97Gns4ZXSHaVcpMwJSUjH3etjCx.jpg",
+        "credit_id": "6494f6eed5ffcb00ffe804e7",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1826530,
+        "known_for_department": "Crew",
+        "name": "Jeffrey G. Barnett",
+        "original_name": "Jeffrey G. Barnett",
+        "popularity": 0.5231,
+        "profile_path": null,
+        "credit_id": "64986a73eb79c2011c526ae2",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1391697,
+        "known_for_department": "Crew",
+        "name": "Steve M. Davison",
+        "original_name": "Steve M. Davison",
+        "popularity": 0.5784,
+        "profile_path": "/tAiH1jZWRrvp6e2SLyItnYF7hFY.jpg",
+        "credit_id": "6498751beb79c200c56e06c0",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 194654,
+        "known_for_department": "Crew",
+        "name": "John C. Meier",
+        "original_name": "John C. Meier",
+        "popularity": 0.7494,
+        "profile_path": "/kP7rVXlfnKQF9YHEoTJonYiHsBm.jpg",
+        "credit_id": "64a0a209c390c500eb34dd77",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1984513,
+        "known_for_department": "Visual Effects",
+        "name": "Ben O'Brien",
+        "original_name": "Ben O'Brien",
+        "popularity": 0.3085,
+        "profile_path": null,
+        "credit_id": "5ba8a07e9251412f0d04195a",
+        "department": "Visual Effects",
+        "job": "Digital Compositor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2134541,
+        "known_for_department": "Art",
+        "name": "Josh Hayes",
+        "original_name": "Josh Hayes",
+        "popularity": 0.1582,
+        "profile_path": null,
+        "credit_id": "5ba91c7d0e0a2635f0052132",
+        "department": "Art",
+        "job": "Storyboard Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129782,
+        "known_for_department": "Sound",
+        "name": "Arturo Sandoval",
+        "original_name": "Arturo Sandoval",
+        "popularity": 0.3884,
+        "profile_path": "/8JvUqTRHnEcEMb7kUNAPdO90pxq.jpg",
+        "credit_id": "5ba802c19251412f0d031d80",
+        "department": "Sound",
+        "job": "Musician"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 8705,
+        "known_for_department": "Art",
+        "name": "Brad Ricker",
+        "original_name": "Brad Ricker",
+        "popularity": 0.3011,
+        "profile_path": null,
+        "credit_id": "5c7e17d90e0a26430559a3d4",
+        "department": "Art",
+        "job": "Supervising Art Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 161787,
+        "known_for_department": "Crew",
+        "name": "Dick Ziker",
+        "original_name": "Dick Ziker",
+        "popularity": 0.5703,
+        "profile_path": null,
+        "credit_id": "6036787615959f0040861816",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 16344,
+        "known_for_department": "Sound",
+        "name": "Daniel Laurie",
+        "original_name": "Daniel Laurie",
+        "popularity": 0.6043,
+        "profile_path": "/cZjLR3M9PjKRGgHPw5PFbHrZ3l6.jpg",
+        "credit_id": "67086dadee96148587249114",
+        "department": "Sound",
+        "job": "ADR Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2285840,
+        "known_for_department": "Visual Effects",
+        "name": "Vincent Papaix",
+        "original_name": "Vincent Papaix",
+        "popularity": 0.1576,
+        "profile_path": "/jPicNbosb8l7T0N8nyZCdNtNkZt.jpg",
+        "credit_id": "67091f88ee9614858724d14d",
+        "department": "Visual Effects",
+        "job": "Digital Compositor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2014467,
+        "known_for_department": "Visual Effects",
+        "name": "Kevin Martel",
+        "original_name": "Kevin Martel",
+        "popularity": 0.1133,
+        "profile_path": null,
+        "credit_id": "671430a0650248b9db62478e",
+        "department": "Visual Effects",
+        "job": "Animation Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 237920,
+        "known_for_department": "Crew",
+        "name": "Phil Culotta",
+        "original_name": "Phil Culotta",
+        "popularity": 0.7761,
+        "profile_path": "/3K7QmPR9r1Cc6U9skaxuG3pGZrH.jpg",
+        "credit_id": "6734a353c972781b8d73d155",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1771760,
+        "known_for_department": "Crew",
+        "name": "Richard Epper",
+        "original_name": "Richard Epper",
+        "popularity": 0.4307,
+        "profile_path": null,
+        "credit_id": "673b36d2d28043e976e3dd26",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5162213,
+        "known_for_department": "Acting",
+        "name": "Robert Bezanilla",
+        "original_name": "Robert Bezanilla",
+        "popularity": 0.1818,
+        "profile_path": null,
+        "credit_id": "677bed0fa6def0111a74c9c7",
+        "department": "Crew",
+        "job": "Set Medic"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 158825,
+        "known_for_department": "Acting",
+        "name": "Simon Rhee",
+        "original_name": "Simon Rhee",
+        "popularity": 0.6773,
+        "profile_path": "/ffic6wucnGrVdq884RguSQCCXeW.jpg",
+        "credit_id": "678c6123d8a5b0d00c4320ca",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2026577,
+        "known_for_department": "Crew",
+        "name": "Sean Happy",
+        "original_name": "Sean Happy",
+        "popularity": 0.2342,
+        "profile_path": null,
+        "credit_id": "679cb90a3de588d5a00129d1",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1292475,
+        "known_for_department": "Crew",
+        "name": "Nicholas Dashnaw",
+        "original_name": "Nicholas Dashnaw",
+        "popularity": 0.3765,
+        "profile_path": null,
+        "credit_id": "67ac576947051c54beb0d443",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1406873,
+        "known_for_department": "Sound",
+        "name": "Josh Gold",
+        "original_name": "Josh Gold",
+        "popularity": 0.3926,
+        "profile_path": "/h2DkaxXLo6K7EGZ8ouuktxSzR7G.jpg",
+        "credit_id": "67b757dda2284666f1eaf71b",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 79790,
+        "known_for_department": "Lighting",
+        "name": "Rafael E. Sánchez",
+        "original_name": "Rafael E. Sánchez",
+        "popularity": 0.4093,
+        "profile_path": null,
+        "credit_id": "67cbbb8205adfb9eb95b97c7",
+        "department": "Lighting",
+        "job": "Gaffer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2155310,
+        "known_for_department": "Crew",
+        "name": "Scott Koche",
+        "original_name": "Scott Koche",
+        "popularity": 0.1956,
+        "profile_path": null,
+        "credit_id": "67df78dd35bd26a7d94d819e",
+        "department": "Crew",
+        "job": "Set Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1406872,
+        "known_for_department": "Sound",
+        "name": "Nia Hansen",
+        "original_name": "Nia Hansen",
+        "popularity": 0.2613,
+        "profile_path": "/uBXQCbOt5iUl8EmAhR1J9ersvz8.jpg",
+        "credit_id": "67eeadc14909e25b07a7af64",
+        "department": "Sound",
+        "job": "Foley Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1406872,
+        "known_for_department": "Sound",
+        "name": "Nia Hansen",
+        "original_name": "Nia Hansen",
+        "popularity": 0.2613,
+        "profile_path": "/uBXQCbOt5iUl8EmAhR1J9ersvz8.jpg",
+        "credit_id": "67eeadc99c68504cf262a907",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1692754,
+        "known_for_department": "Production",
+        "name": "Tina L. Newman",
+        "original_name": "Tina L. Newman",
+        "popularity": 0.0911,
+        "profile_path": null,
+        "credit_id": "67fd1406c1e0a708cbad1d23",
+        "department": "Production",
+        "job": "Production Executive"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1551896,
+        "known_for_department": "Visual Effects",
+        "name": "Shawn Smolensky",
+        "original_name": "Shawn Smolensky",
+        "popularity": 0.1395,
+        "profile_path": "/7gAiJOIzx4cgOSAgixv3wx0sUvy.jpg",
+        "credit_id": "684cc2bc8c72ca56d31ec125",
+        "department": "Visual Effects",
+        "job": "Visual Effects Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1463510,
+        "known_for_department": "Visual Effects",
+        "name": "Sherry Hitch",
+        "original_name": "Sherry Hitch",
+        "popularity": 0.1457,
+        "profile_path": null,
+        "credit_id": "68be2225fcc5260ee09c0684",
+        "department": "Visual Effects",
+        "job": "Digital Compositor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2021991,
+        "known_for_department": "Crew",
+        "name": "Charlie Estepp",
+        "original_name": "Charlie Estepp",
+        "popularity": 0.3131,
+        "profile_path": "/8Vq3VbVK2DXwqjH4ReDefZhNo7C.jpg",
+        "credit_id": "68c835aa45b18f12e6a0f8de",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1550759,
+        "known_for_department": "Visual Effects",
+        "name": "Amaury Coljon",
+        "original_name": "Amaury Coljon",
+        "popularity": 0.2187,
+        "profile_path": null,
+        "credit_id": "68e3cf8ddd68fcfd46f81e0f",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1420157,
+        "known_for_department": "Visual Effects",
+        "name": "Ryan Tudhope",
+        "original_name": "Ryan Tudhope",
+        "popularity": 0.5059,
+        "profile_path": "/pOpWUaVDlzvEQGPV3H7KoK5UCM.jpg",
+        "credit_id": "692a405e8bdbd5f82c81f8f2",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1388870,
+        "known_for_department": "Visual Effects",
+        "name": "Allison Paul",
+        "original_name": "Allison Paul",
+        "popularity": 0.321,
+        "profile_path": null,
+        "credit_id": "695556d3b00bf43c4e7c83d5",
+        "department": "Visual Effects",
+        "job": "Visual Effects Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2653500,
+        "known_for_department": "Visual Effects",
+        "name": "Pier Lefebvre",
+        "original_name": "Pier Lefebvre",
+        "popularity": 0.3556,
+        "profile_path": null,
+        "credit_id": "69b55a4f313708cd3108e32e",
+        "department": "Visual Effects",
+        "job": "Matte Painter"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1705,
+        "known_for_department": "Writing",
+        "name": "Ted Elliott",
+        "original_name": "Ted Elliott",
+        "popularity": 1.1868,
+        "profile_path": "/kGW95TZLI1qCvZUmk8gPnlviSqy.jpg",
+        "credit_id": "6a46c585e7351d89e5e4c6c7",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1706,
+        "known_for_department": "Writing",
+        "name": "Terry Rossio",
+        "original_name": "Terry Rossio",
+        "popularity": 1.1509,
+        "profile_path": "/2lFWE9cgBcrbhSI0wtlYGs5VKVJ.jpg",
+        "credit_id": "6a46c58e37edc88f65765d63",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1705,
+        "known_for_department": "Writing",
+        "name": "Ted Elliott",
+        "original_name": "Ted Elliott",
+        "popularity": 1.1868,
+        "profile_path": "/kGW95TZLI1qCvZUmk8gPnlviSqy.jpg",
+        "credit_id": "6a46c5a15cfc75068c73c1aa",
+        "department": "Writing",
+        "job": "Screenstory"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1706,
+        "known_for_department": "Writing",
+        "name": "Terry Rossio",
+        "original_name": "Terry Rossio",
+        "popularity": 1.1509,
+        "profile_path": "/2lFWE9cgBcrbhSI0wtlYGs5VKVJ.jpg",
+        "credit_id": "6a46c5ac1456cd35ca765e99",
+        "department": "Writing",
+        "job": "Screenstory"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 66721,
+        "known_for_department": "Writing",
+        "name": "Justin Haythe",
+        "original_name": "Justin Haythe",
+        "popularity": 0.4726,
+        "profile_path": "/lxZlRe08jJyzyO0uqtJb66mhPIX.jpg",
+        "credit_id": "6a46c5b623849775d8d73846",
+        "department": "Writing",
+        "job": "Screenstory"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1704,
+        "known_for_department": "Directing",
+        "name": "Gore Verbinski",
+        "original_name": "Gore Verbinski",
+        "popularity": 1.55,
+        "profile_path": "/vu50X3GaGz1q1xoVfoKHS7hFkiG.jpg",
+        "credit_id": "6a46c5ede23a51760a30f1ef",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2448,
+        "known_for_department": "Production",
+        "name": "Pat Sandston",
+        "original_name": "Pat Sandston",
+        "popularity": 0.1942,
+        "profile_path": null,
+        "credit_id": "6a46c6244f40adf6fe517186",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1771689,
+        "known_for_department": "Production",
+        "name": "Melissa Reid",
+        "original_name": "Melissa Reid",
+        "popularity": 0.2707,
+        "profile_path": null,
+        "credit_id": "6a46c630d3e92b3609d737c4",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1531521,
+        "known_for_department": "Visual Effects",
+        "name": "Shari Hanson",
+        "original_name": "Shari Hanson",
+        "popularity": 0.0617,
+        "profile_path": null,
+        "credit_id": "6a46c63ce7da496280ad0821",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 9185,
+        "known_for_department": "Production",
+        "name": "Tom Engelman",
+        "original_name": "Tom Engelman",
+        "popularity": 0.1867,
+        "profile_path": null,
+        "credit_id": "6a46c6454f70bb6e3830f0f9",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1824941,
+        "known_for_department": "Production",
+        "name": "Morgan Des Groseillers",
+        "original_name": "Morgan Des Groseillers",
+        "popularity": 0.1513,
+        "profile_path": null,
+        "credit_id": "6a46c6671456cd35ca765e9d",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 932836,
+        "known_for_department": "Sound",
+        "name": "Gioachino Rossini",
+        "original_name": "Gioachino Rossini",
+        "popularity": 0.3734,
+        "profile_path": "/rEOcvlxwKQlOgFpzLPp0Qw6Ig7n.jpg",
+        "credit_id": "6a46c7414f40adf6fe51718e",
+        "department": "Sound",
+        "job": "Main Title Theme Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 13611,
+        "known_for_department": "Acting",
+        "name": "Jack White",
+        "original_name": "Jack White",
+        "popularity": 0.824,
+        "profile_path": "/6PqErDcEyAWR4kfjyBSuiQTNqYu.jpg",
+        "credit_id": "6a46c7adbf2d1e5dcead079a",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1733771,
+        "known_for_department": "Directing",
+        "name": "Simon Warnock",
+        "original_name": "Simon Warnock",
+        "popularity": 0.1085,
+        "profile_path": null,
+        "credit_id": "6a46cc385cfc75068c73c1f7",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1463287,
+        "known_for_department": "Directing",
+        "name": "Eric Richard Lasko",
+        "original_name": "Eric Richard Lasko",
+        "popularity": 0.3017,
+        "profile_path": null,
+        "credit_id": "6a46cc465cfc75068c73c1fa",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1344279,
+        "known_for_department": "Production",
+        "name": "Mark Indig",
+        "original_name": "Mark Indig",
+        "popularity": 0.1137,
+        "profile_path": null,
+        "credit_id": "6a46cc5dd3c8d4378ad73854",
+        "department": "Production",
+        "job": "Unit Production Manager"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 10685,
+        "name": "escape"
+      },
+      {
+        "id": 1556,
+        "name": "texas"
+      },
+      {
+        "id": 5901,
+        "name": "texas ranger"
+      },
+      {
+        "id": 2673,
+        "name": "horse"
+      },
+      {
+        "id": 10322,
+        "name": "native american"
+      },
+      {
+        "id": 9104,
+        "name": "partner"
+      },
+      {
+        "id": 9503,
+        "name": "outlaw"
+      },
+      {
+        "id": 10909,
+        "name": "lawyer"
+      },
+      {
+        "id": 13008,
+        "name": "train"
+      },
+      {
+        "id": 178867,
+        "name": "lone ranger"
+      },
+      {
+        "id": 179419,
+        "name": "comanche"
+      },
+      {
+        "id": 228232,
+        "name": "tonto"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "http://disney.go.com/the-lone-ranger/",
+          "overview": "The Texas Rangers chase down a gang of outlaws led by Butch Cavendish, but the gang ambushes the Rangers, seemingly killing them all. One survivor is found, however, by an American Indian named Tonto, who nurses him back to health. The Ranger, donning a mask and riding a white stallion named Silver, teams up with Tonto to bring the unscrupulous gang and others of that ilk to justice.",
+          "runtime": 149,
+          "tagline": "Never take off the mask.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "http://movies.disney.com/the-lone-ranger",
+          "overview": "John Reid è un uomo di legge, educato in città e tornato nel vecchio west per consegnare alla giustizia il pluricriminale Butch Cavendish. Durante la spedizione, però, un'imboscata uccide suo fratello, il Texas Ranger Dan Reid, e gli altri uomini della compagnia. John viene salvato da Tonto, un indiano, e da un cavallo bianco. I tre diverranno inseparabili.",
+          "runtime": 135,
+          "tagline": "Mai togliere la maschera, ragazzo!",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Der kauzige Indianer Tonto erzählt seine ganz eigene Version der sagenhaften Geschichte des maskierten Lone Rangers: Die berühmten Texas-Ranger sorgen für Recht und Ordnung. Meistens jedenfalls. Als die gefürchtete Cavendish-Gang in einem spektakulären Gewaltakt einen Zug überfällt, um ihren Anführer Butch aus den Händen der Ranger zu befreien, nimmt die Sache ein böses Ende und John Reid bleibt dem Tode geweiht in der Wüste zurück, bis Tonto ihn findet und ihm das Leben rettet. Beide sinnen, wenn auch aus unterschiedlichen Beweggründen, auf Rache - leider so ziemlich ihre einzige Gemeinsamkeit. Allen Gegensätzen zum Trotz tun sie sich aber zusammen und der totgeglaubte John gibt sich mit Hilfe einer dunklen Maske nun als Lone Ranger die Ehre. Ab jetzt wird nur noch nach den eigenen Regeln gespielt und im wildesten aller Western mal so richtig aufgeräumt ...",
+          "runtime": 149,
+          "tagline": "Die Legende kehrt zurück!",
+          "title": "Lone Ranger"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Tonto, guerrier indien, raconte l’histoire méconnue qui a transformé John Reid, un ancien défenseur de la loi, en un justicier légendaire. Ces deux héros à part vont devoir apprendre à faire équipe pour affronter le pire de la cupidité et de la corruption.",
+          "runtime": 149,
+          "tagline": "Des rumeurs parlaient d'un homme né dans le désert, un fantôme disaient certains, un homme masqué, un ranger solitaire.",
+          "title": "Lone Ranger, naissance d'un héros"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Estamos ante una prometedora producción repleta de aventuras, no exentas de humor, en la que el popular cowboy enmascarado, que nació como un relato radiofónico, tomará un rostro y una apariencia renovada por completo. Tonto, es un nativo americano, curtido en mil batallas, que narra los increíbles relatos que convirtieron a John Reid, en el brazo ejecutor de la ley, toda una leyenda de los Estados Unidos. Esta insólita pareja se verá obligada a trabajar unida y a luchar contra la codicia y el crimen en una época en la que todavía prima la ley del más fuerte.",
+          "runtime": 149,
+          "tagline": "La leyenda regresa",
+          "title": "El Llanero Solitario"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Tonto, um nativo americano de espírito guerreiro, relata as histórias inéditas que transformaram John Reid, um homem da lei, num lendário justiceiro - levando o público numa corrida desenfreada por entre surpresas épicas e momentos de tensão humorística, enquanto estes dois heróis improváveis, aprendem a trabalhar juntos no combate à ganância e corrupção. Tonto, nativo americano de espírito guerreiro e John Reid, um homem da lei, são opostos que se atraem, unidos pelo destino e juntos no combate à ganância e corrupção.",
+          "runtime": 149,
+          "tagline": "Nunca tire a máscara",
+          "title": "O Mascarilha"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "John Reid is een man van de wet die zich heeft omgevormd tot The Lone Ranger, de gemaskerde legende van rechtvaardigheid. Samen met zijn Indiaanse compagnon Tonto bestrijdt hij hebzucht en corruptie. Beide onwaarschijnlijke helden zullen ook met elkaar moeten leren samenwerken.",
+          "runtime": 149,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "A magányos lovas egy izgalmas akcióval és sok humorral fűszerezett kalandfilm, melyben a hírhedt maszkos hőst friss, mai szemlélettel keltik életre az alkotók. Tonto, az amerikai bennszülött harcos (Johnny Depp) számba veszi a korábban elmondatlan történeteket, amelyek a törvény emberét, John Reidet (Armie Hammer) az igazság jelképévé tették, miközben a nézők, mintha nagy meglepetések és humoros zsörtőlődések elszabadult vonatán ülnének, szemtanúi lehetnek annak, ahogy a két valószínűtlen hős megtanul együtt dolgozni a kapzsiság és a korrupció elleni küzdelmük során.",
+          "runtime": 149,
+          "tagline": "Soha ne vedd le a maszkot",
+          "title": "A Magányos lovas"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "《独行侠》是一部惊心动魄的冒险电影，充满动作与幽默。独行侠这位带面具的著名英雄人物将会被以全新角度演绎。通过土著印第安人武士Tonto（约翰尼·德普饰演）之口，描述了主角约翰·雷德（John Reid，由艾米·汉莫饰演），一位法律的化身，正义的使者的故事——他们两人将带领观众登上逃亡列车，来一次史诗般的惊险之旅。两位主角在逃亡中不断产生各种搞笑的摩擦，他们必须通力合作，对抗贪婪和腐败。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "独行侠"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Tonto (Johnny Depp) to Indianin wywodzący się z plemienia Komanczów. Pewnego dnia ratuje życie stróżowi prawa, Johnowi Reidowi (Armie Hammer), którego wszyscy towarzysze zostali zamordowani przez bandytów. Reid pragnie pomścić ich śmierć. Po powrocie do zdrowia, jako zamaskowany mściciel, postanawia sam wymierzyć sprawiedliwość zabójcom swoich przyjaciół. Z pomocą spieszy mu tajemniczy Indianin.",
+          "runtime": 149,
+          "tagline": "",
+          "title": "Jeździec znikąd"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "История блюстителя закона Джона Рейда, который с помощью индейца Тонто стал легендарным мстителем в маске, стоящим на защите справедливости. Тонто с юмором и небылицами повествует о тех приключениях, которые пришлось пережить двум непохожим друг на друга героям, сведенным судьбой для того чтобы вместе сражаться против общего врага. Им приходится противостоять жадности и коррупции во времена, когда появление первых железных дорог изменило представление о власти и могуществе в мире.",
+          "runtime": 135,
+          "tagline": "",
+          "title": "Одинокий рейнджер"
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "הלוחם הרוחני האינדיאני טונטו מספר את העלילות שהפכו את ג'ון ריד מאזרח שומר חוק לאגדה רודפת צדק. הצופים ימצאו את עצמם על רכבת הרים מלאה בהפתעות והתרחשויות קומיות כששני הגיבורים יוצאי הדופן הללו חייבים ללמוד לעבוד יחדיו ולהלחם בשחיתות.",
+          "runtime": 0,
+          "tagline": "האגדה חוזרת",
+          "title": "הפרש הבודד"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "https://www.facebook.com/TheLoneRanger",
+          "overview": "Μια ομάδα Τεξανών αστυνόμων κυνηγάει τη συμμορία του Μπουτς Κάβεντις. Η συμμορία, όμως, στήνει ενέδρα και πετυχαίνει να σκοτώσει όλους τους διώκτες της. Μόνο ένας επιβιώνει, ο οποίος αναρρώνει υπό τη σωτήρια βοήθεια ενός Ινδιάνου, του Τόντο. Πλέον, ο αστυνόμος φοράει μαύρη μάσκα, καβαλάει το λευκό του άλογο, τον Σίλβερ, και με τον Τόντο πάντα κοντά αποζητά εκδίκηση επί των παρανόμων που παραλίγο να τον σκοτώσουν, αλλά κι επί όσων αψηφούν τον νόμο.",
+          "runtime": 149,
+          "tagline": "Ποτέ χωρίς τη μάσκα.",
+          "title": "Ο Μοναχικός Καβαλάρης"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Asıl adı John Reid olan Lone Ranger lakaplı bir kovboyun, Kızılderili ruhani yardımcısı Tonto ile haksızlıklara karşı verdiği mücadeleyi anlatan ünlü TV dizisinin sinema versiyonuyla beyaz perdeye aktarılıyor. Yapımcılığını Jerry Bruckheimer ve yönetmenliğini Gore Verbinski'nin yaptığı filmin baş rollerini ise Johnny Depp, Armie Hammer ve Tom Wilkinson paylaşıyor.",
+          "runtime": 135,
+          "tagline": "",
+          "title": "Maskeli Süvari"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Бивш тексаски рейнджър и неговият приятел индианец заедно се борят за справедливост в дивия Запад. Индианецът Тонто - воин на духа, разказва непознати истории, които преобразяват човека на закона Джон Рийд.  История за двама аутсайдери, свързани от бедите, които им се случват във време, когато границите между добро и зло все повече се размиват. Без ясни знаци, които да ги водят напред, но и без път назад, те се превръщат в забележителен пример за герои, неудобни за статуквото.",
+          "runtime": 151,
+          "tagline": "Никога не сваляй маската",
+          "title": "Самотният рейнджър"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Indiánský bojovník Tonto se dělí o dosud nevyřčené příběhy, které způsobily proměnu Johna Reida, muže zákona, v legendu spravedlnosti. Vydává se na divokou jízdu plnou velkolepých překvapení a humorných neshod, které musejí oba rozpačití hrdinové překonat, aby dokázali společně bok po boku bojovat s lidskou chamtivostí a korupcí.",
+          "runtime": 149,
+          "tagline": "Příběhy indiánského bojovníka",
+          "title": "Osamělý jezdec"
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "homepage": "http://movies.disney.com/the-lone-ranger",
+          "overview": "Skupina texaských rangerov padne v kaňone do pasce. Po prestrelke sa v plytkom hrobe z celej partie ako jediný preberie John Reid, keď mu život zachráni svojrázny indiánsky bojovník Tonto. S jeho pomocou sa z Reida, radového muža zákona, stáva legendami opradený a spravodlivosť brániaci Osamelý jazdec. Než k tomu však dôjde, divákov čaká divoká jazda s vtipnými nezhodami, ktoré dvojicu nepravdepodobných partnerov naučia spolupracovať a bojovať proti chamtivosti a korupcii",
+          "runtime": 156,
+          "tagline": "",
+          "title": "Osamelý jazdec"
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "On vuosi 1933. Cowboyksi pukeutunut pikkupoika menee sirkuksessa villin lännen näyttelyyn. Yhtäkkiä näyttelyssä esillä oleva “Ylväs Raakalainen” herää henkiin ja alkaa kertoa pojalle uskomatonta tarinaa vuosikymmenten takaa, missä lainoppinut John Reid palaa junalla kotikonnuilleen. Samassa junassa kahlittuina matkaavat hirtettäväksi tuomittu rikollinen Butch Cavendish sekä omituinen intiaani nimeltä Tonto. Butch onnistuu pakenemaan ja muutamien sattumien kautta John ja Tonto päätyvät yhdessä metsästämään tuota pahamaineista murhaajaa. Panoksena ei kuitenkaan ole enää pelkästään yhden ihmisen henki, sillä komanssi-intiaanien omistamalta alueelta on löytynyt hopeaesiintymä, joka kiinnostaa useampaakin tahoa. Luvassa melkoisia yllätyksiä ja hurttia huumoria kaksikon vielä opetellessa yhteistyötä taistelussaan ahneutta ja vääryyttä vastaan.",
+          "runtime": 149,
+          "tagline": "Älä koskaan riisu naamiota.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "I det här spännande äventyret fyllt med action och humor får den maskerade hjälten nytt liv genom nya ögon. Indianen och andekrigaren Tonto återberättar de okända historierna som förvandlade John Reid, en lagens man, till en rättvisans legend. Historier fyllda med stora överraskningar och massor med humor när de två oväntade hjältarna måste lära sig att samarbeta och kämpa mot korruption och girighet.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "Efter endt uddannelse vender den unge sagfører John Reid tilbage til sin texanske hjemby. Her håber han at hjælpe sin storebror, som er ranger, med at sætte skik på nybyggernes voldelige og korrupte fremfærd. Men da Reid såres alvorligt i et baghold, reddes hans liv af den indianske åndekriger Tonto. Dette får Reid til at ændre taktik, og han forvandler sig til en gådefuld helt med en sort maske.",
+          "runtime": 149,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "幼い頃に遭遇した悲しい事件への復讐をもくろむ悪霊ハンターのトントは、そのスピリチュアルな力で死の一歩手前の男、ジョンを救う。正義感の強いジョンは、目的を達成するためならどんな手段も用いるトントと衝突するも、愛する者を奪われたことで豹変。マスクを装着し“ローン・レンジャー”と名乗り、トントと一緒に巨悪に挑む。",
+          "runtime": 149,
+          "tagline": "",
+          "title": "ローン・レンジャー"
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "homepage": "",
+          "overview": "Fra Disney, Jerry Bruckheimer Films og regissøren Gore Verbinski (Pirates Of The Caribbean-fi lmene) kommer nå et storslagent actioneventyr med Johnny Depp og Armie Hammer i hovedrollene. I The Lone Ranger tar den gamle indianerkrigeren Tonto (Depp) oss med på en halsbrekkende reise som forvandler den naive advokaten John Reid (Hammer) til den maskerte legenden, The Lone Ranger. Bli med på det løpske toget, eksplosiv action og overraskende vendinger i den vilde vesten. De to heltene, ved hjelp av humor og en hvit hest, må lære seg å samarbeide, for å bekjempe grådighet og korrupsjon.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "การผจญภัยสุดตื่นเต้นที่เต็มไปด้วยแอ็คชั่นและอารมณ์ขัน  ที่ซึ่งวีรบุรุษภายใต้หน้ากากได้ถูกปลุกชีพขึ้นมาผ่านมุมมองใหม่ ทอนโต้ (จอห์นนี เดปป์) นักรบพื้นเมืองอเมริกันกลับมาอีกครั้ง  กับเรื่องราวของการเปลี่ยนแปลง จอห์น รีด (อาร์มี แฮมเมอร์) ชายผู้ผดุงกฎหมาย ให้กลายเป็นตำนานแห่งความยุติธรรม  ที่จะพาผู้ชมไปสู่มหากาพย์การผจญภัยสุดตื่นเต้น น่าประหลาดใจ และเต็มไปด้วยอารมณ์ขัน ของ 2 วีรบุรุษต่างขั้วที่ต้องเรียนรู้  ในการร่วมมือกันปราบอธรรม ความโลภ และคนโกง",
+          "runtime": 0,
+          "tagline": "",
+          "title": "หน้ากากพิฆาตอธรรม"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "Povestea legendarului călăreț singuratic începe cu un grup de ranger-i texani plecat pe urmele unei bande de nelegiuiți conduse de Butch Cavendish. Prinși în ambuscadă de răufăcători, ranger-ii sunt uciși, dar un supraviețuitor este salvat de un indian comanș pe nume Tonto (Johnny Depp). Deși la început Tonto nu are încredere în cel pe care l-a salvat, acesta va dovedi curând că în Texas poate domni nu lăcomia și corupția, ci dreptatea...",
+          "runtime": 0,
+          "tagline": "Nu-ți scoate niciodată masca.",
+          "title": "Legenda călărețului singuratic"
+        }
+      },
+      {
+        "iso_3166_1": "ID",
+        "iso_639_1": "id",
+        "name": "Bahasa Indonesia",
+        "english_name": "Indonesian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Depois de ser salvo pelo índio guerreiro Tonto de uma emboscada que matou seu irmão, o homem da lei John Reid decide usar uma máscara para se vingar dos assassinos, se transformando no lendário Cavaleiro Solitário.",
+          "runtime": 149,
+          "tagline": "Nunca tire a máscara.",
+          "title": "O Cavaleiro Solitário"
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "homepage": "",
+          "overview": "Pagal to paties pavadinimo 1949-ųjų televizijos serialą sukurtas filmas – įspūdingos gaudynių scenos, susišaudymai, kaskadiniai triukai, draugystė ir kova už teisingumą. Laikais, kai pirmieji geležinkeliai pakeitė žmonių suvokimą apie pasaulio valdžią ir galią, Amerikos žemes ryja korupcija ir godumas... Slėpdamasis po kauke Džonas ir ištikimas jo draugas Tonto tampa pagrindiniais Teksaso žemes apraizgiusių intrigų kovotojais. Du skirtingi vyrai, paties likimo suburti kovai prieš bendrą priešą, privalo išmokti dirbti kaip viena komanda – tik dirbdami išvien jiedu apgins tai, dėl ko kovoja...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Vienišas klajūnas"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Розповідь піде про події далекого часу в Техасі. Загін техаських рейнджерів гнався за бандою злочинців, очолював яку лютий лідер Бутч Кавендіш. Їм вдалося перехитрити охоронців закону, влаштувавши вмілу засідку...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Самотній рейнджер"
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Un groupe de Texans cherche obstinément à attraper une bande de hors-la-loi menée par Butch Cavendish. L'équipe de Cavendish tend une embuscade au groupe de Texans. Par contre, un survivant est trouvé par un Indien, nommé Tonto, qui soigne ses blessures et l'aide, par la suite, à venger sa troupe.",
+          "runtime": 150,
+          "tagline": "Ne retirez jamais le masque.",
+          "title": "The Lone Ranger : Le justicier masqué"
+        }
+      },
+      {
+        "iso_3166_1": "EE",
+        "iso_639_1": "et",
+        "name": "Eesti",
+        "english_name": "Estonian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Uljas ratsanik"
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "homepage": "",
+          "overview": "Ратник Тонто (Џони Деп) присећа се никад испричаних прича које су претвориле Џона Рејда (Арми Хамер), човека који поштује закон, у легенду правде – носећи притом публику на епско путовање препуно изненађења и урнебесних догађаја у којима ово двоје наизглед неспојивих јунака морају научити сарађивати заједно како би се успешно борили против похлепе и корупције.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Усамљени ренџер"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Un grupo de Rangers de Texas sufre el ataque de una banda de forajidos. Un indio llamado Toro encuentra al único superviviente, \"el llanero solitario\". Desde entonces, el héroe, su caballo Silver y su nuevo ayudante, Toro, recorren el estado para vengarse de los forajidos y hacer triunfar la justicia",
+          "runtime": 150,
+          "tagline": "Nunca te quites la máscara",
+          "title": "El Llanero Solitario"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "정체를 알 수 없는 미스테리한 매력의 인디언 악령 헌터 ‘톤토’는 신비로운 힘으로 죽음의 문턱까지 간 ‘존’을 살려낸다. 극적으로 살아난 ‘존’은 블랙 마스크를 쓴 히어로 ‘론 레인저’로 부활하는데… 사방이 적으로 둘러싸인 무법천지에 오로지 복수를 위해 뭉친 ‘톤토’와 ‘론 레인저’ 콤비, 그들이 펼치는 와일드한 액션이 시작된다!  쿨하게 즐기고 짜릿하게 느껴라!",
+          "runtime": 0,
+          "tagline": "",
+          "title": "론 레인저"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "美國印第安勇士Tonto與小鎮警官個性與外貌載然不同，命運讓兩人不得不團結合作對抗邪惡勢力。原本是德州騎警的小鎮警官，在追捕不法之徒時差點喪命，幸好獲得印第安人Tonto的治療才漸漸康復，從此他戴上面具和Tonto一起在西部曠野懲惡揚善……",
+          "runtime": 0,
+          "tagline": "",
+          "title": "獨行俠"
+        }
+      },
+      {
+        "iso_3166_1": "LV",
+        "iso_639_1": "lv",
+        "name": "Latviešu",
+        "english_name": "Latvian",
+        "data": {
+          "homepage": "",
+          "overview": "Aizraujošs piedzīvojumu stāsts, kura centrā ir Amerikas indiānis Tonto un šerifs Džons Rīds. Divi atšķirīgie varoņi apvieno spēkus, lai cīnītos pret korupciju un mantkārību, kas valda sabiedrībā.",
+          "runtime": 150,
+          "tagline": "",
+          "title": "Vientuļais reindžers"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "傳説戴著面具四出行俠仗義的「 獨行俠」是這樣出現的⋯⋯一班騎警在追捕土匪「食人魔」時突遭伏擊，唯一生還者警長弟弟約翰（艾美爾鹹瑪飾演）矢志為兄復仇，碰巧遇上以捉拿「食人魔」為使命的怪雞紅番湯圖（尊尼特普飾演），二人於是成為戰友並肩作戰，但性格和處事方式卻總是唔多合拍。他們走遍千裏追蹤「食人魔」，竟發現橫貫美洲大陸的鐵路原來背後藏有巨大陰謀，更牽涉驚天秘密⋯⋯",
+          "runtime": 0,
+          "tagline": "神秘英雄夥拍怪雞紅番 替天行動 各施各法",
+          "title": "獨行俠"
+        }
+      },
+      {
+        "iso_3166_1": "SI",
+        "iso_639_1": "sl",
+        "name": "slovenščina",
+        "english_name": "Slovenian",
+        "data": {
+          "homepage": "",
+          "overview": "Ustvarjalci zabavne gusarske pustolovščine Pirati s Karibov nas iz morskih prostranstev vabijo na Divji zahod, ki ga spoznamo preko oči čudaškega Indijanca Tonta. Ta v puščavi naleti na napol mrtvega šerifa Johna in ga s pomočjo indijanske magije vrne v svet živih. Da bi se maščeval zlobnim zločincem in podkupljenim uradnikom, si John nadene identiteto skrivnostnega pravičnika Osamljenega jezdeca. S Totom se pogumno spustita v številne vrtoglave dogodivščine in divje spopade, ki jih lahko preživita le s pomočjo neustrašne drznosti, velike mere spretnosti in tudi kančkom neverjetne sreče.",
+          "runtime": 135,
+          "tagline": "",
+          "title": "Osamljeni jezdec"
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "تطارد فرقة من حراس تكساس عصابة من الخارجين عن القانون، لكن العصابة تنصب لها كمينًا يبدو أنه قضى على أفرادها جميعًا. غير أن رجلًا من السكان الأصليين يعثر على ناجٍ وحيد ويعتني به حتى يتعافى، فيرتدي الحارس قناعًا ويمتطي جوادًا أبيض، ويتحالف مع منقذه لتقديم العصابة الفاسدة وأمثالها إلى العدالة.",
+          "runtime": 0,
+          "tagline": "لا تخلع القناع أبدًا",
+          "title": "الحارس الوحيد"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "Indijanski ratnik Tonto (Johnny Depp) i čovjek od zakona John Reid (Armie Hammer) suprotnosti su koje je spojila sudbina te se moraju udružiti protiv pohlepe i korupcije.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Usamljeni osvetnik"
+        }
+      },
+      {
+        "iso_3166_1": "GE",
+        "iso_639_1": "ka",
+        "name": "ქართული",
+        "english_name": "Georgian",
+        "data": {
+          "homepage": "",
+          "overview": "ამბავი სამართალდამცავის ჯონ რიდის შესახებ, რომელიც ინდოელი ტონტოს დახმარებით გახდა ლეგენდარული ნიღბიანი შურისმაძიებელი, რომელიც იცავდა სამართლიანობას. ტონტო იუმორითა და იგავ-არაკებით მოგვითხრობს იმ თავგადასავალზე, რომელიც ორ გმირს უნდა გაევლო, რომლებიც ბედმა შეკრიბა, რათა ერთად ებრძოლათ საერთო მტერს. მათ უნდა დაუპირისპირდნენ სიხარბესა და კორუფციას იმ დროს, როდესაც პირველი რკინიგზის მოსვლამ შეცვალა ძალაუფლებისა და ძალაუფლების იდეა მსოფლიოში.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "მარტოხელა რეინჯერი"
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "homepage": "",
+          "overview": "Đội cảnh sát Texas trên đường truy đuổi một băng nhóm ngoài vòng pháp luật do Butch Cavendish cầm đầu, đã bị phục kích và giết hại. Người duy nhất còn sống sót được một gã thổ dân da đỏ tên Tonto tìm thấy và chăm sóc cho đến khi bình phục. Anh chàng còn sống này, đeo mặt nạ và cưỡi một con ngựa bạch tên Silver, hợp tác với Tonto để quyết đưa băng nhóm bất lương kia ra trước công lý.",
+          "runtime": 149,
+          "tagline": "Đừng bao giờ tháo bỏ mặt nạ",
+          "title": "Kỵ Sĩ Cô Độc"
+        }
+      },
+      {
+        "iso_3166_1": "UG",
+        "iso_639_1": "ug",
+        "name": "",
+        "english_name": "Uighur",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "يىگانە ئەزىمەت"
+        }
+      },
+      {
+        "iso_3166_1": "IR",
+        "iso_639_1": "fa",
+        "name": "فارسی",
+        "english_name": "Persian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "تفنگدار تنها"
+        }
+      },
+      {
+        "iso_3166_1": "AT",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "KZ",
+        "iso_639_1": "kk",
+        "name": "қазақ",
+        "english_name": "Kazakh",
+        "data": {
+          "homepage": "",
+          "overview": "«Жалғыз рейнджер» — бұл аты аңызға айналған бетперделі батырдың оқиғасын жаңа қырынан көрсететін шытырман оқиғалы туынды. Үндіс жауынгері Тонто заң өкілі Джон Ридтің қалай әділдік символына айналғаны туралы белгісіз оқиғаларды баяндайды.",
+          "runtime": 135,
+          "tagline": "",
+          "title": "Жалғыз рейнджер"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "LT",
+        "title": "Vienišų reindžerių",
+        "type": "literal title"
+      },
+      {
+        "iso_3166_1": "PL",
+        "title": "jezdziec znikad",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "HK",
+        "title": "獨行俠",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "TW",
+        "title": "獨行俠",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "IR",
+        "title": "رنجر تنها",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "IR",
+        "title": "تکاور تنها",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "The Lone Ranger, naissance d'un héros",
+        "type": "Disney+ logo title"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt1210819",
+    "wikidata_id": "Q548919",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vHd8RTXTGFwexUC2Mj1HOgSy9J3.jpg",
+        "vote_average": 5.786,
+        "vote_count": 7,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3gx3ls1iJHoSK4qwMVcBk02322p.jpg",
+        "vote_average": 5.25,
+        "vote_count": 8,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2MEqP8IS7o4DTxJR6BTNVlzGhPZ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tdwXdiNMrE8Uhxg5c4UZyz9uVOi.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qksfforuQFh0faMQKgXIa6lCEh0.jpg",
+        "vote_average": 1.562,
+        "vote_count": 8,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2159,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iDPMimDOJbxOaaM9dLJLTwFjiMp.jpg",
+        "vote_average": 1.444,
+        "vote_count": 9,
+        "width": 3839
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5TtF57xHVUjKWjf2HYVhqmjKuCQ.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tO8zrMQ1HE68t1bqI0zqKvJpZdK.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/esxoiZoDQydeyEX1tJcSbuigI3a.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ixta456FfINtLVeSMtsIF605FBA.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rMzEBa2VlLP34SFfWmuYm1IqA6C.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/p1eMxyBAqlIsKxDofz1wnVfbeX7.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2o6pNjwG56MTL1RPZ0xIzYRnkuX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xFPjySNM5IFd5gHh8m2iEzUXlO3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/x44cOZYOeaegW0Qo0PplNkXqp3H.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2Q9rGUWgF8THhRYE3anVgKrBePz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ab4qa5iDL4Ajy4qoR7yrque090F.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qGgiEaxxk0JsQ4ucXg7ntjGnwwR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dsfyj4GC23iaUnU6tB3gFLI8Hff.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aJ4X8PM1FcSeVrCZBM27cnU9RLH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/weH8uMN4A9nLseaSI2mseqzglAD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/thcwuXv9SJS3ysPCppkTIPpTeq0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4kz1IYM0hBAy2EJqf8M9UxKiVT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/Ajv0aRbsQqaf97dB4S8rwoikmuI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ovPGEYmAfqwjQ9spuiPnzR3WjER.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ytUrO2KOCZfJe6GqbHZtrnPi261.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1o3H21Pajh5bM3wCTowqdW1YCAH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kLnW05uhWmk00q3xyvQu2iIs8jz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1f9NlnGn9uF2BUTva9r8pwu7rCa.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mm5r68aBZOaxfvfWDaIcyIF3eSU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7KRxZ3jOtemeNVbL9qG9Q9vEF0z.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iYWPMiezcIcsLxB8VB3PnvlGT6s.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.718,
+        "height": 1231,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oj5ETv24eOr50q53hL3pMOA4qBI.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3346
+      },
+      {
+        "aspect_ratio": 1.765,
+        "height": 422,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/ahULBGcZyTdZpzCT2e3pBE4gI4k.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 745
+      },
+      {
+        "aspect_ratio": 2.229,
+        "height": 620,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mvCeZnHKBIvIuKvLcTxviyNJSFk.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1382
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yDuJGq8biNMW7zM3w95UaDJv0KG.jpg",
+        "vote_average": 5.25,
+        "vote_count": 9,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j2ZyS1EnkWZDmviwtu8UsTUzBtc.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oT1TJgXGoB7NMk84oWB76iz2ulk.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jXlrVmJPklqZy32eI4kVP3Jj0nC.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1MUGJObqOIn3LmZnw5bJ30XivNj.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xRmsqvHnaWmrazJl9bTBqs4LAjp.jpg",
+        "vote_average": 2.542,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4hO0zU6KTolwrGP4nCGCWi5t4At.jpg",
+        "vote_average": 1.75,
+        "vote_count": 6,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/inABvhkFvz54jSEa6qoe8afIHwj.jpg",
+        "vote_average": 1.75,
+        "vote_count": 6,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/p3OvQFa5lhbwSAhPygwnlugie1d.jpg",
+        "vote_average": 1.562,
+        "vote_count": 8,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/f5hyof3hSE3BdqjuxtRd7xDuO5J.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/b2je2ZybNIzAOL1K1WPbbT6zt2M.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/to8NvF7LI9wu3q1yvmgSHtFHzmM.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1501,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9iIToydC1reV5kDR8ADd8oC1B8J.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6WhKsUBzRLhQVL5K660gCsaQF19.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oYzSugn0KNOfwzLLg6ojeWksQrw.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tfHffG2ue7LCS58GZNjDP3SLIin.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tGYs67I5yqhH4BJTOakk3xwdixX.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hLxEciezp3rJTqszX6HAI81mV4p.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2562,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/lITdg0YiUpKc7C59C7xOEeDd3IB.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1708
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1280,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vElG9ZS0KGaurLkSZbT4u9Qbvh7.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 864
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fP51eWFXmUiYFbaVjH8C4g5awZE.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 667
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zkILLH0aemYClNRgz6Bk4cFoEQV.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 675
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xrigqX8AtzSH9kDqzlO6WgEFZLy.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/sC7IFBXfoRxy5f8VBHCTdKgVBUP.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jJtbVMhTkrniDXngb3R65BPzvfq.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2700,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/vOS2vp7OSqj6bOG5SOsENGjvBgM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1800
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9b7GeKmFqZqv6FQeeGTwRSj1Y5o.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1280,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/m9tGFLjiKVEqUZgV0SrKy0gSrxr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 853
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/33zP22DwsgwzrOslQcKYpfccCqo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vDKBJ4zYjsKzqY7BGeUgecKNWeh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/l3jMs7XPibk3dl0S9XyFFhVVyp3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/m2BGs3jWjkjmc7g8yhKzwle3NV0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.679,
+        "height": 1472,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/27JtPp3pq9O8KRqOP0jKqwgm6qc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/aLBbiQDAA5kc6ZnK0FxTxHWt5hv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2GNDI3BceIbUBh2vD5qizSXes8A.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/u4TFQPg0sEWR5KXGxQseOZQwYGW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2250,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/uK1y6STd0EGLJrmOfASiK1k1g4K.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xnrawTLNsFW0tV8ROAzLNfJNGDd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/diuOZtkNC3R4DoOkGMZp1UoEb3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1400
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-08-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "M",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BE",
+        "release_dates": [
+          {
+            "certification": "14",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-08-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BG",
+        "release_dates": [
+          {
+            "certification": "C",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-05T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "14",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CL",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CZ",
+        "release_dates": [
+          {
+            "certification": "15+",
+            "descriptors": [],
+            "iso_639_1": "cs",
+            "note": "",
+            "release_date": "2013-07-04T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "15+",
+            "descriptors": [],
+            "iso_639_1": "cs",
+            "note": "",
+            "release_date": "2013-10-30T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-08-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DK",
+        "release_dates": [
+          {
+            "certification": "11",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "EE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "7",
+            "descriptors": [],
+            "iso_639_1": "es",
+            "note": "",
+            "release_date": "2013-08-23T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FI",
+        "release_dates": [
+          {
+            "certification": "K-12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-08-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "12A",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-08-09T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GR",
+        "release_dates": [
+          {
+            "certification": "Κ-12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-04T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD, Blu-ray",
+            "release_date": "2013-10-21T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HK",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HU",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-11T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IE",
+        "release_dates": [
+          {
+            "certification": "12A",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-08-09T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IL",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "T",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "G",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-08-02T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KH",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-11T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KZ",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "LB",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-08-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "LT",
+        "release_dates": [
+          {
+            "certification": "N-13",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MX",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-05T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MY",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-08-08T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD, Blu ray",
+            "release_date": "2013-12-11T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "SBS 6",
+            "release_date": "2016-01-01T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NO",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-05T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NZ",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-11T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PL",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PT",
+        "release_dates": [
+          {
+            "certification": "M/12",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "2013-08-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "RO",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-05T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "RU",
+        "release_dates": [
+          {
+            "certification": "12+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SE",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SG",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SI",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SK",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-05T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TW",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-19T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "PG-13",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Anaheim, California",
+            "release_date": "2013-06-22T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "PG-13",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-07-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Michael Schlesinger on THE LONE RANGER",
+        "key": "FLuWBk76UF4",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Featurette",
+        "official": false,
+        "id": "66a1487a2de1baaac35daf7d",
+        "published_at": "2024-05-10T04:30:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LONE RANGER | Trailer | Official Disney UK",
+        "key": "LoVhgaj6PiE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec6b3c3a3685448005fac",
+        "published_at": "2012-10-03T14:01:29.000Z"
+      }
+    ]
+  }
+}

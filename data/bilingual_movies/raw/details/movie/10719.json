@@ -1,0 +1,4728 @@
+{
+  "adult": false,
+  "backdrop_path": "/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+  "belongs_to_collection": null,
+  "budget": 32000000,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 10751,
+      "name": "Family"
+    },
+    {
+      "id": 14,
+      "name": "Fantasy"
+    }
+  ],
+  "homepage": "",
+  "id": 10719,
+  "imdb_id": "tt0319343",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Elf",
+  "overview": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
+  "popularity": 13.4583,
+  "poster_path": "/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+  "production_companies": [
+    {
+      "id": 12,
+      "logo_path": "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
+      "name": "New Line Cinema",
+      "origin_country": "US"
+    },
+    {
+      "id": 2645,
+      "logo_path": null,
+      "name": "Guy Walks into a Bar Productions",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2003-11-07",
+  "revenue": 228500000,
+  "runtime": 97,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Discover your inner elf.",
+  "title": "Elf",
+  "video": false,
+  "vote_average": 6.673,
+  "vote_count": 4801,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 23659,
+        "known_for_department": "Acting",
+        "name": "Will Ferrell",
+        "original_name": "Will Ferrell",
+        "popularity": 3.8366,
+        "profile_path": "/yjGbyQzVjpQl8xFkFGa7JxKZWQb.jpg",
+        "cast_id": 1,
+        "character": "Buddy",
+        "credit_id": "52fe43a89251416c7501900d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3085,
+        "known_for_department": "Acting",
+        "name": "James Caan",
+        "original_name": "James Caan",
+        "popularity": 3.5237,
+        "profile_path": "/z2Lz3rtxZ7aJjzBUkCnExvo8stn.jpg",
+        "cast_id": 2,
+        "character": "Walter",
+        "credit_id": "52fe43a89251416c75019011",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 64930,
+        "known_for_department": "Acting",
+        "name": "Bob Newhart",
+        "original_name": "Bob Newhart",
+        "popularity": 1.3887,
+        "profile_path": "/tJUSKC5991cOgk6K7OTLJCzxHni.jpg",
+        "cast_id": 3,
+        "character": "Papa Elf",
+        "credit_id": "52fe43a89251416c75019015",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 68812,
+        "known_for_department": "Acting",
+        "name": "Ed Asner",
+        "original_name": "Ed Asner",
+        "popularity": 2.2464,
+        "profile_path": "/AeVizz1AfAB2TbsfyzgBvqeSR3G.jpg",
+        "cast_id": 4,
+        "character": "Santa",
+        "credit_id": "52fe43a89251416c75019019",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2453,
+        "known_for_department": "Acting",
+        "name": "Mary Steenburgen",
+        "original_name": "Mary Steenburgen",
+        "popularity": 5.2908,
+        "profile_path": "/yJhfuqS3yXW7kLSyvRU6n3b35mq.jpg",
+        "cast_id": 27,
+        "character": "Emily",
+        "credit_id": "52fe43a89251416c75019077",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 11664,
+        "known_for_department": "Acting",
+        "name": "Zooey Deschanel",
+        "original_name": "Zooey Deschanel",
+        "popularity": 3.5846,
+        "profile_path": "/30KQyjsXfrdm4Dcori7bDFTg9Le.jpg",
+        "cast_id": 24,
+        "character": "Jovie",
+        "credit_id": "52fe43a89251416c7501906b",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 27974,
+        "known_for_department": "Acting",
+        "name": "Daniel Tay",
+        "original_name": "Daniel Tay",
+        "popularity": 0.8496,
+        "profile_path": "/fMTHWYfnB6ElioQ1p0mvblaabI4.jpg",
+        "cast_id": 30,
+        "character": "Michael",
+        "credit_id": "52fe43a89251416c75019083",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 62066,
+        "known_for_department": "Acting",
+        "name": "Faizon Love",
+        "original_name": "Faizon Love",
+        "popularity": 1.9025,
+        "profile_path": "/dK3hUGpG3SzmqTCy6rQzyK6YaCy.jpg",
+        "cast_id": 31,
+        "character": "Gimbels Manager",
+        "credit_id": "52fe43a89251416c75019087",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 22970,
+        "known_for_department": "Acting",
+        "name": "Peter Dinklage",
+        "original_name": "Peter Dinklage",
+        "popularity": 5.6215,
+        "profile_path": "/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg",
+        "cast_id": 32,
+        "character": "Miles Finch",
+        "credit_id": "52fe43a89251416c7501908b",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 12110,
+        "known_for_department": "Acting",
+        "name": "Amy Sedaris",
+        "original_name": "Amy Sedaris",
+        "popularity": 2.5195,
+        "profile_path": "/AjVjRYI1PaC11i4FqGSK1TkwOmq.jpg",
+        "cast_id": 25,
+        "character": "Deb",
+        "credit_id": "52fe43a89251416c7501906f",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4250,
+        "known_for_department": "Acting",
+        "name": "Michael Lerner",
+        "original_name": "Michael Lerner",
+        "popularity": 1.129,
+        "profile_path": "/1jRm6TRS5atQrA1VQSef7GoL13g.jpg",
+        "cast_id": 33,
+        "character": "Fulton",
+        "credit_id": "52fe43a89251416c7501908f",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 28637,
+        "known_for_department": "Acting",
+        "name": "Andy Richter",
+        "original_name": "Andy Richter",
+        "popularity": 2.3836,
+        "profile_path": "/5Qr7N6TzC8cI0ULxDm6EC5GpZ4C.jpg",
+        "cast_id": 26,
+        "character": "Morris",
+        "credit_id": "52fe43a89251416c75019073",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 22297,
+        "known_for_department": "Acting",
+        "name": "Kyle Gass",
+        "original_name": "Kyle Gass",
+        "popularity": 1.2327,
+        "profile_path": "/aLeTBMicOFIyBmggxIQ7H5AyjNK.jpg",
+        "cast_id": 28,
+        "character": "Eugene",
+        "credit_id": "52fe43a89251416c7501907b",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 20788,
+        "known_for_department": "Acting",
+        "name": "Artie Lange",
+        "original_name": "Artie Lange",
+        "popularity": 0.831,
+        "profile_path": "/sP1BgW2y1Z1sas3aPu8tvb7rfz5.jpg",
+        "cast_id": 29,
+        "character": "Gimbels Santa",
+        "credit_id": "52fe43a89251416c7501907f",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1267155,
+        "known_for_department": "Acting",
+        "name": "Leon Redbone",
+        "original_name": "Leon Redbone",
+        "popularity": 0.2251,
+        "profile_path": "/eZ23ej3xrB3GYjEWU1ey4maJAsY.jpg",
+        "cast_id": 121,
+        "character": "Leon the Snowman (voice)",
+        "credit_id": "5d924808cee2f60022794393",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 66758,
+        "known_for_department": "Visual Effects",
+        "name": "Ray Harryhausen",
+        "original_name": "Ray Harryhausen",
+        "popularity": 0.6799,
+        "profile_path": "/2P16luNttE7yTltox2kY8htWEQj.jpg",
+        "cast_id": 84,
+        "character": "Polar Bear Cub (voice)",
+        "credit_id": "5843877e92514169d90047a0",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 77096,
+        "known_for_department": "Acting",
+        "name": "Claire Lautier",
+        "original_name": "Claire Lautier",
+        "popularity": 0.5962,
+        "profile_path": "/eFhXJhon5Q9VEAvLJwrcIWFCW8j.jpg",
+        "cast_id": 81,
+        "character": "NY 1 Reporter",
+        "credit_id": "56ab6efc9251417e200028a4",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 80353,
+        "known_for_department": "Acting",
+        "name": "Ted Friend",
+        "original_name": "Ted Friend",
+        "popularity": 0.6383,
+        "profile_path": "/he1W261sjHbeWzOFmRYYvSfCaPW.jpg",
+        "cast_id": 82,
+        "character": "NY 1 Anchor",
+        "credit_id": "56c32e4ec3a36845fe001b80",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 94601,
+        "known_for_department": "Acting",
+        "name": "Patrick Ferrell",
+        "original_name": "Patrick Ferrell",
+        "popularity": 0.5289,
+        "profile_path": "/nDTcinIAqtELxo1bpR8yXvXRVeg.jpg",
+        "cast_id": 88,
+        "character": "Security Guard",
+        "credit_id": "58605f1cc3a3681a6f0245cb",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2666287,
+        "known_for_department": "Acting",
+        "name": "Patrick McCartney",
+        "original_name": "Patrick McCartney",
+        "popularity": 0.6503,
+        "profile_path": "/c5pvp2sEc6no3I8oB7Np3AYxw0u.jpg",
+        "cast_id": 122,
+        "character": "Security Guard",
+        "credit_id": "5f94b3a9bdd5680062231f07",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15277,
+        "known_for_department": "Acting",
+        "name": "Jon Favreau",
+        "original_name": "Jon Favreau",
+        "popularity": 3.8034,
+        "profile_path": "/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg",
+        "cast_id": 123,
+        "character": "Doctor / Mr. Narwhal (voice)",
+        "credit_id": "5f94b3b33ff2df0033af44f0",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 210738,
+        "known_for_department": "Acting",
+        "name": "Lydia Lawson-Baird",
+        "original_name": "Lydia Lawson-Baird",
+        "popularity": 0.3382,
+        "profile_path": "/uJVnIuHP5dY28KLExfN7O7IDsMo.jpg",
+        "cast_id": 124,
+        "character": "Carolyn",
+        "credit_id": "5f94b3bf6e0d720040ffd523",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 61168,
+        "known_for_department": "Acting",
+        "name": "Brenda McDonald",
+        "original_name": "Brenda McDonald",
+        "popularity": 0.6729,
+        "profile_path": "/39yKTAbHI2NZuwaneV5vF1nuMsF.jpg",
+        "cast_id": 125,
+        "character": "Nun",
+        "credit_id": "5f94b3d41b72940059247abc",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 62251,
+        "known_for_department": "Acting",
+        "name": "Annie Brebner",
+        "original_name": "Annie Brebner",
+        "popularity": 0.073,
+        "profile_path": null,
+        "cast_id": 126,
+        "character": "Elf Student",
+        "credit_id": "5f94b3e2f29d6600400cb34f",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2073499,
+        "known_for_department": "Acting",
+        "name": "Luke Pohl",
+        "original_name": "Luke Pohl",
+        "popularity": 0.1471,
+        "profile_path": null,
+        "cast_id": 127,
+        "character": "Elf Student",
+        "credit_id": "5f94b3ecbdd5680053233d6a",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 52510,
+        "known_for_department": "Acting",
+        "name": "Meghan Black",
+        "original_name": "Meghan Black",
+        "popularity": 0.5462,
+        "profile_path": "/6rsRrlhhpD5kpFnApbdnlQx5iRL.jpg",
+        "cast_id": 128,
+        "character": "Elf",
+        "credit_id": "5f94b3f6bdd5680053233d6e",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85503,
+        "known_for_department": "Acting",
+        "name": "Patrick Baynham",
+        "original_name": "Patrick Baynham",
+        "popularity": 0.3779,
+        "profile_path": "/oa7qvjQOVCAiZimvn2uriwPypxe.jpg",
+        "cast_id": 129,
+        "character": "Elf",
+        "credit_id": "5f94b401bdd5680053233d86",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1234355,
+        "known_for_department": "Acting",
+        "name": "Michael Roberds",
+        "original_name": "Michael Roberds",
+        "popularity": 0.5199,
+        "profile_path": "/dzqut45uTHzmNKFfD0TxQLzGq4c.jpg",
+        "cast_id": 130,
+        "character": "Disgruntled Cobbler Elf",
+        "credit_id": "5f94b425bdd5680053233daf",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1934534,
+        "known_for_department": "Acting",
+        "name": "Peter A. Hulne",
+        "original_name": "Peter A. Hulne",
+        "popularity": 0.4712,
+        "profile_path": "/8FfthhsUeAGg73C36NthRAngFZZ.jpg",
+        "cast_id": 131,
+        "character": "Elf Twin",
+        "credit_id": "5f94b43407291c0043f37ada",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2828887,
+        "known_for_department": "Acting",
+        "name": "Patrick Hulne",
+        "original_name": "Patrick Hulne",
+        "popularity": 0.0689,
+        "profile_path": null,
+        "cast_id": 132,
+        "character": "Elf Twin",
+        "credit_id": "5f94b43eb34409004ef6e6b1",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 199863,
+        "known_for_department": "Acting",
+        "name": "Richard Side",
+        "original_name": "Richard Side",
+        "popularity": 0.2921,
+        "profile_path": "/hpfTRA4oKibAmnwQF6fO70EX44B.jpg",
+        "cast_id": 133,
+        "character": "Elf Teacher",
+        "credit_id": "5f94b44c1b7294003f248cc7",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 116049,
+        "known_for_department": "Acting",
+        "name": "David-Paul Grove",
+        "original_name": "David-Paul Grove",
+        "popularity": 0.4405,
+        "profile_path": "/u5ERJwvYZBW1Fnqb4V98ycZx0nu.jpg",
+        "cast_id": 134,
+        "character": "Pom Pom",
+        "credit_id": "5f94b457bdd56800442323fe",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85811,
+        "known_for_department": "Acting",
+        "name": "Kristian Ayre",
+        "original_name": "Kristian Ayre",
+        "popularity": 0.5835,
+        "profile_path": null,
+        "cast_id": 135,
+        "character": "Foom Foom",
+        "credit_id": "5f94b463d11e0e00428fa06c",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1498692,
+        "known_for_department": "Acting",
+        "name": "Lorin Heath",
+        "original_name": "Lorin Heath",
+        "popularity": 0.4048,
+        "profile_path": null,
+        "cast_id": 136,
+        "character": "Perfume Clerk",
+        "credit_id": "5f94b46e3e01ea00400340af",
+        "order": 33
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1296181,
+        "known_for_department": "Camera",
+        "name": "Dillard Brinson",
+        "original_name": "Dillard Brinson",
+        "popularity": 0.2127,
+        "profile_path": null,
+        "cast_id": 137,
+        "character": "Printer",
+        "credit_id": "5f94b47a3ff2df0042af6182",
+        "order": 34
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1397843,
+        "known_for_department": "Acting",
+        "name": "Brad Turner",
+        "original_name": "Brad Turner",
+        "popularity": 0.5631,
+        "profile_path": null,
+        "cast_id": 138,
+        "character": "Office Co-Worker",
+        "credit_id": "5f94b4a62ceb530044d7f661",
+        "order": 35
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 54051,
+        "known_for_department": "Writing",
+        "name": "David Berenbaum",
+        "original_name": "David Berenbaum",
+        "popularity": 0.5661,
+        "profile_path": null,
+        "cast_id": 139,
+        "character": "Office Co-Worker",
+        "credit_id": "5f94b4b3d11e0e00508f82c3",
+        "order": 36
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 60613,
+        "known_for_department": "Acting",
+        "name": "Brenda Crichlow",
+        "original_name": "Brenda Crichlow",
+        "popularity": 1.3834,
+        "profile_path": "/2zdDHbJaTdNDTQQowVSsR3qb751.jpg",
+        "cast_id": 140,
+        "character": "Office Co-Worker",
+        "credit_id": "5f94b4c27dfda6003505a658",
+        "order": 37
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1488644,
+        "known_for_department": "Acting",
+        "name": "Oscar Goncalves",
+        "original_name": "Oscar Goncalves",
+        "popularity": 0.3231,
+        "profile_path": "/swSAYSfLKnfOb6MFfqvcBXCrlCB.jpg",
+        "cast_id": 141,
+        "character": "Francisco",
+        "credit_id": "5f94b4cd988afd006169342e",
+        "order": 38
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 11831,
+        "known_for_department": "Acting",
+        "name": "Mary Black",
+        "original_name": "Mary Black",
+        "popularity": 0.5814,
+        "profile_path": "/enDcsji4K79inZU3LBC2dO1peKo.jpg",
+        "cast_id": 142,
+        "character": "Nurse",
+        "credit_id": "5f94b4dad11e0e00508f8313",
+        "order": 39
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 66107,
+        "known_for_department": "Acting",
+        "name": "John Murray",
+        "original_name": "John Murray",
+        "popularity": 1.9025,
+        "profile_path": "/iWNLOuEkxCHzp9PPYQBLXrFDvtV.jpg",
+        "cast_id": 157,
+        "character": "Man in Elevator",
+        "credit_id": "5fe33f7feb79c2003f44f2a0",
+        "order": 40
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 32751,
+        "known_for_department": "Acting",
+        "name": "Mark Acheson",
+        "original_name": "Mark Acheson",
+        "popularity": 0.8759,
+        "profile_path": "/gY6VEIa7BoLjzMCaO3slSnocuah.jpg",
+        "cast_id": 144,
+        "character": "Mailroom Guy",
+        "credit_id": "5f94b4fdbdd5680053233f92",
+        "order": 41
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1224872,
+        "known_for_department": "Acting",
+        "name": "Robin Mossley",
+        "original_name": "Robin Mossley",
+        "popularity": 0.6895,
+        "profile_path": "/3fYKzwTHkBPmujChh76BJc7Asvh.jpg",
+        "cast_id": 145,
+        "character": "Chuck",
+        "credit_id": "5f94b50f435abd0034760bd6",
+        "order": 42
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2828890,
+        "known_for_department": "Acting",
+        "name": "Paul Schofield",
+        "original_name": "Paul Schofield",
+        "popularity": 0.0905,
+        "profile_path": null,
+        "cast_id": 146,
+        "character": "Kid with Santa",
+        "credit_id": "5f94b51f7dfda6004405c1f9",
+        "order": 43
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 59841,
+        "known_for_department": "Acting",
+        "name": "Matt Walsh",
+        "original_name": "Matt Walsh",
+        "popularity": 1.9707,
+        "profile_path": "/fp1JsNbZyhJ3PHpwZJVDYRz1RGF.jpg",
+        "cast_id": 147,
+        "character": "Matt Walsh",
+        "credit_id": "5f94b52b3ff2df0042af625c",
+        "order": 44
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 78500,
+        "known_for_department": "Acting",
+        "name": "Will McCormack",
+        "original_name": "Will McCormack",
+        "popularity": 0.7906,
+        "profile_path": "/l9ApCcWgtHa3U1zzEC2fzSlnMEh.jpg",
+        "cast_id": 148,
+        "character": "Witness",
+        "credit_id": "5f94b5403e01ea004d0347a0",
+        "order": 45
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2828891,
+        "known_for_department": "Acting",
+        "name": "Gus Michael",
+        "original_name": "Gus Michael",
+        "popularity": 0.068,
+        "profile_path": null,
+        "cast_id": 149,
+        "character": "Witness",
+        "credit_id": "5f94b54d7dfda6004405c23a",
+        "order": 46
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1160251,
+        "known_for_department": "Acting",
+        "name": "Alexandra Michael",
+        "original_name": "Alexandra Michael",
+        "popularity": 0.0745,
+        "profile_path": null,
+        "cast_id": 150,
+        "character": "Child",
+        "credit_id": "5f94b558d11e0e00508f83a4",
+        "order": 47
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2828892,
+        "known_for_department": "Acting",
+        "name": "Terry J. Scarlatos",
+        "original_name": "Terry J. Scarlatos",
+        "popularity": 0.0445,
+        "profile_path": null,
+        "cast_id": 151,
+        "character": "Police Officer",
+        "credit_id": "5f94b5687dfda6004405c24b",
+        "order": 48
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2828893,
+        "known_for_department": "Acting",
+        "name": "Jonathan Bruce",
+        "original_name": "Jonathan Bruce",
+        "popularity": 0.3345,
+        "profile_path": "/uZTBiEfdfwJTWTpi4ZLQNTHWXey.jpg",
+        "cast_id": 152,
+        "character": "Biker",
+        "credit_id": "5f94b59c988afd0045692829",
+        "order": 49
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2828894,
+        "known_for_department": "Acting",
+        "name": "Akeem A. Smith",
+        "original_name": "Akeem A. Smith",
+        "popularity": 0.0298,
+        "profile_path": "/y82NMUPklrMSa9EMxA3O6uf1iqm.jpg",
+        "cast_id": 153,
+        "character": "School Kid",
+        "credit_id": "5f94b5aa391b9c005e276223",
+        "order": 50
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2828895,
+        "known_for_department": "Acting",
+        "name": "Michael Christopher Fischetti",
+        "original_name": "Michael Christopher Fischetti",
+        "popularity": 0.0291,
+        "profile_path": null,
+        "cast_id": 154,
+        "character": "School Kid",
+        "credit_id": "5f94b5b57dfda6004405c2cc",
+        "order": 51
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2828896,
+        "known_for_department": "Acting",
+        "name": "Jane Bradbury",
+        "original_name": "Jane Bradbury",
+        "popularity": 0.1653,
+        "profile_path": null,
+        "cast_id": 155,
+        "character": "Susan Welles",
+        "credit_id": "5f94b5c6435abd005f764141",
+        "order": 52
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12708,
+        "known_for_department": "Acting",
+        "name": "Peter Billingsley",
+        "original_name": "Peter Billingsley",
+        "popularity": 1.1355,
+        "profile_path": "/mgGquIo2diWHkRVbjRVULnMA46x.jpg",
+        "cast_id": 156,
+        "character": "Ming Ming (uncredited)",
+        "credit_id": "5fc33ca9a88587003f075caf",
+        "order": 53
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2042471,
+        "known_for_department": "Production",
+        "name": "Jay Finocchiaro",
+        "original_name": "Jay Finocchiaro",
+        "popularity": 0.0968,
+        "profile_path": null,
+        "cast_id": 158,
+        "character": "Passerby (uncredited)",
+        "credit_id": "5fe33f80eb79c2003f44f2a3",
+        "order": 54
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1116907,
+        "known_for_department": "Acting",
+        "name": "Craig Castaldo",
+        "original_name": "Craig Castaldo",
+        "popularity": 0.7072,
+        "profile_path": "/AiaqiUZSaORGmfEW5N6XlWjhlTn.jpg",
+        "cast_id": 158,
+        "character": "Radioman (uncredited)",
+        "credit_id": "5fe33f8031644b003df53c93",
+        "order": 55
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 116972,
+        "known_for_department": "Acting",
+        "name": "Graeme Duffy",
+        "original_name": "Graeme Duffy",
+        "popularity": 0.7028,
+        "profile_path": "/goVfm94sW0Seegygy7FWDZ6C2C7.jpg",
+        "cast_id": 159,
+        "character": "Orange Elf (uncredited)",
+        "credit_id": "5fe33f80f14dad003ccc962f",
+        "order": 56
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 34521,
+        "known_for_department": "Acting",
+        "name": "Maurice LaMarche",
+        "original_name": "Maurice LaMarche",
+        "popularity": 1.8,
+        "profile_path": "/qCiL3EYAhLcNo0rNj5pczWo9MwG.jpg",
+        "cast_id": 160,
+        "character": "Buddy's Belch (voice) (uncredited)",
+        "credit_id": "5fe33f8031644b003df53c96",
+        "order": 57
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2753487,
+        "known_for_department": "Acting",
+        "name": "Rachel Lana Li",
+        "original_name": "Rachel Lana Li",
+        "popularity": 0.0902,
+        "profile_path": null,
+        "cast_id": 160,
+        "character": "Child (uncredited)",
+        "credit_id": "5fe33f8031644b003ff553b2",
+        "order": 58
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2030417,
+        "known_for_department": "Crew",
+        "name": "Natasha Denis",
+        "original_name": "Natasha Denis",
+        "popularity": 0.1195,
+        "profile_path": "/pzI5D1ecJKURF4gaLkvCvfdZpez.jpg",
+        "cast_id": 161,
+        "character": "Gimbels Elf (uncredited)",
+        "credit_id": "5fe33f8070309f003f7f5387",
+        "order": 59
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1718241,
+        "known_for_department": "Directing",
+        "name": "Nance Nickels",
+        "original_name": "Nance Nickels",
+        "popularity": 0.1017,
+        "profile_path": null,
+        "cast_id": 163,
+        "character": "Extra in crowd (uncredited)",
+        "credit_id": "5fe33f818a0e9b003f0a801a",
+        "order": 60
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2729769,
+        "known_for_department": "Acting",
+        "name": "Albert Precourt",
+        "original_name": "Albert Precourt",
+        "popularity": 0.1039,
+        "profile_path": null,
+        "cast_id": 164,
+        "character": "Passerby (uncredited)",
+        "credit_id": "5fe33f810d417e003c4d82c7",
+        "order": 61
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 7911,
+        "known_for_department": "Writing",
+        "name": "Joe Ranft",
+        "original_name": "Joe Ranft",
+        "popularity": 1.0386,
+        "profile_path": "/f1BoWC2JbCcfP1e5hKfGsxkHzVU.jpg",
+        "cast_id": 165,
+        "character": "Store Owner (uncredited)",
+        "credit_id": "5fe33f828a0e9b003e0acb64",
+        "order": 62
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1790823,
+        "known_for_department": "Acting",
+        "name": "Jamie Vergan",
+        "original_name": "Jamie Vergan",
+        "popularity": 0.1235,
+        "profile_path": "/on97L2xGZHPiBUrRI2W5rsFghJs.jpg",
+        "cast_id": 166,
+        "character": "Ice skater (uncredited)",
+        "credit_id": "5fe33f82160e73003ca7d8cd",
+        "order": 63
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1662562,
+        "known_for_department": "Acting",
+        "name": "Max Favreau",
+        "original_name": "Max Favreau",
+        "popularity": 0.7611,
+        "profile_path": "/sgmhqF0kJ1ZrqG4Eabkn9iyTouq.jpg",
+        "cast_id": 210,
+        "character": "Young Buddy (uncredited)",
+        "credit_id": "666eb29ec9eb48862a8c96a5",
+        "order": 64
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15277,
+        "known_for_department": "Acting",
+        "name": "Jon Favreau",
+        "original_name": "Jon Favreau",
+        "popularity": 3.8034,
+        "profile_path": "/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg",
+        "credit_id": "52fe43a89251416c7501901f",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 65702,
+        "known_for_department": "Production",
+        "name": "Kent Alterman",
+        "original_name": "Kent Alterman",
+        "popularity": 0.5031,
+        "profile_path": "/hdXATGeoEyRzmz4eyHwYNjEt05N.jpg",
+        "credit_id": "52fe43a89251416c7501902b",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 17315,
+        "known_for_department": "Production",
+        "name": "Cale Boyter",
+        "original_name": "Cale Boyter",
+        "popularity": 0.616,
+        "profile_path": "/jeRsKRHuSJcTdciWmkO6LrBULw2.jpg",
+        "credit_id": "52fe43a89251416c75019037",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10830,
+        "known_for_department": "Production",
+        "name": "Toby Emmerich",
+        "original_name": "Toby Emmerich",
+        "popularity": 0.7095,
+        "profile_path": "/gXCYaYIwefc6q660TOWJbIDjHBQ.jpg",
+        "credit_id": "52fe43a89251416c7501903d",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 61397,
+        "known_for_department": "Production",
+        "name": "Jimmy Miller",
+        "original_name": "Jimmy Miller",
+        "popularity": 0.209,
+        "profile_path": null,
+        "credit_id": "52fe43a89251416c7501904f",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 66822,
+        "known_for_department": "Production",
+        "name": "Julie Wixson Darmody",
+        "original_name": "Julie Wixson Darmody",
+        "popularity": 0.1877,
+        "profile_path": null,
+        "credit_id": "52fe43a89251416c75019055",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4500,
+        "known_for_department": "Sound",
+        "name": "John Debney",
+        "original_name": "John Debney",
+        "popularity": 0.7737,
+        "profile_path": "/iUwBpunUEdknzkRpgAyodwIEh4n.jpg",
+        "credit_id": "52fe43a89251416c7501905b",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11455,
+        "known_for_department": "Editing",
+        "name": "Dan Lebental",
+        "original_name": "Dan Lebental",
+        "popularity": 0.3177,
+        "profile_path": "/8OyGl8GpIhcXRDL6BZTNQ8Hwljh.jpg",
+        "credit_id": "52fe43a89251416c75019067",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1235815,
+        "known_for_department": "Crew",
+        "name": "Owen Walstrom",
+        "original_name": "Owen Walstrom",
+        "popularity": 0.3798,
+        "profile_path": "/95b5hRbxXzQx7uDSwDmySwxBJZ8.jpg",
+        "credit_id": "650cfd6df92532010bafef22",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1074163,
+        "known_for_department": "Crew",
+        "name": "G.A. Aguilar",
+        "original_name": "G.A. Aguilar",
+        "popularity": 0.3636,
+        "profile_path": null,
+        "credit_id": "6517736393bd6900fe487a1e",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1366289,
+        "known_for_department": "Visual Effects",
+        "name": "Musa Brooker",
+        "original_name": "Musa Brooker",
+        "popularity": 0.3162,
+        "profile_path": null,
+        "credit_id": "5546755a92514137d30023d0",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1453519,
+        "known_for_department": "Visual Effects",
+        "name": "Teresa Drilling",
+        "original_name": "Teresa Drilling",
+        "popularity": 0.2447,
+        "profile_path": null,
+        "credit_id": "5546776bc3a3680ce60074cd",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1462599,
+        "known_for_department": "Visual Effects",
+        "name": "Hunter Athey",
+        "original_name": "Hunter Athey",
+        "popularity": 0.175,
+        "profile_path": null,
+        "credit_id": "554677839251414c370047fa",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1462600,
+        "known_for_department": "Visual Effects",
+        "name": "Steve Baker",
+        "original_name": "Steve Baker",
+        "popularity": 0.1368,
+        "profile_path": null,
+        "credit_id": "5546779ec3a36816bf00022b",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1404731,
+        "known_for_department": "Visual Effects",
+        "name": "Joe Bauer",
+        "original_name": "Joe Bauer",
+        "popularity": 0.2385,
+        "profile_path": null,
+        "credit_id": "554677b2c3a3680ce8007101",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1408346,
+        "known_for_department": "Visual Effects",
+        "name": "Douglas Bloom",
+        "original_name": "Douglas Bloom",
+        "popularity": 0.1811,
+        "profile_path": null,
+        "credit_id": "554677c0c3a3680ce8007103",
+        "department": "Visual Effects",
+        "job": "Visual Effects"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1462601,
+        "known_for_department": "Crew",
+        "name": "Troy W. Carrington",
+        "original_name": "Troy W. Carrington",
+        "popularity": 0.0277,
+        "profile_path": null,
+        "credit_id": "554677d592514137d3002401",
+        "department": "Crew",
+        "job": "Production Office Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1416171,
+        "known_for_department": "Visual Effects",
+        "name": "Erik De Boer",
+        "original_name": "Erik De Boer",
+        "popularity": 0.3113,
+        "profile_path": null,
+        "credit_id": "554677e39251414c370047ff",
+        "department": "Visual Effects",
+        "job": "Animation Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1461152,
+        "known_for_department": "Visual Effects",
+        "name": "Brian Dowrick",
+        "original_name": "Brian Dowrick",
+        "popularity": 0.1533,
+        "profile_path": null,
+        "credit_id": "554677efc3a368573b00428c",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1462602,
+        "known_for_department": "Visual Effects",
+        "name": "Giovanni Dulay",
+        "original_name": "Giovanni Dulay",
+        "popularity": 0.0884,
+        "profile_path": null,
+        "credit_id": "554677fdc3a3680ce8007108",
+        "department": "Visual Effects",
+        "job": "Modeling"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1462603,
+        "known_for_department": "Visual Effects",
+        "name": "Antoine Durr",
+        "original_name": "Antoine Durr",
+        "popularity": 0.1479,
+        "profile_path": null,
+        "credit_id": "5546781592514119e000459d",
+        "department": "Visual Effects",
+        "job": "Visual Effects"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1462604,
+        "known_for_department": "Visual Effects",
+        "name": "Brian Fisher",
+        "original_name": "Brian Fisher",
+        "popularity": 0.1054,
+        "profile_path": null,
+        "credit_id": "55467822c3a3680cdb007384",
+        "department": "Crew",
+        "job": "Compositors"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1462605,
+        "known_for_department": "Visual Effects",
+        "name": "Dan Foster",
+        "original_name": "Dan Foster",
+        "popularity": 0.1146,
+        "profile_path": null,
+        "credit_id": "554678469251414c92004b2c",
+        "department": "Visual Effects",
+        "job": "Visual Effects Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1462606,
+        "known_for_department": "Crew",
+        "name": "Greg Groenekamp",
+        "original_name": "Greg Groenekamp",
+        "popularity": 0.0504,
+        "profile_path": null,
+        "credit_id": "55467869c3a3680ce8007111",
+        "department": "Crew",
+        "job": "Compositors"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1462607,
+        "known_for_department": "Visual Effects",
+        "name": "Rob Meyers",
+        "original_name": "Rob Meyers",
+        "popularity": 0.1308,
+        "profile_path": null,
+        "credit_id": "5546787bc3a368573b004296",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1448602,
+        "known_for_department": "Visual Effects",
+        "name": "Justin Mitchell",
+        "original_name": "Justin Mitchell",
+        "popularity": 0.0769,
+        "profile_path": null,
+        "credit_id": "554678859251411889000408",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1447143,
+        "known_for_department": "Visual Effects",
+        "name": "Jeremy Oddo",
+        "original_name": "Jeremy Oddo",
+        "popularity": 0.0467,
+        "profile_path": null,
+        "credit_id": "554678a79251413fc00041c4",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1462608,
+        "known_for_department": "Lighting",
+        "name": "John Paszkiewicz",
+        "original_name": "John Paszkiewicz",
+        "popularity": 0.0,
+        "profile_path": null,
+        "credit_id": "554678b59251414c3700480d",
+        "department": "Lighting",
+        "job": "Lighting Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1462609,
+        "known_for_department": "Visual Effects",
+        "name": "Joe Salazar",
+        "original_name": "Joe Salazar",
+        "popularity": 0.1432,
+        "profile_path": null,
+        "credit_id": "554678c6c3a3680cd7007523",
+        "department": "Crew",
+        "job": "Compositors"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1100385,
+        "known_for_department": "Acting",
+        "name": "David Mylrea",
+        "original_name": "David Mylrea",
+        "popularity": 0.1793,
+        "profile_path": null,
+        "credit_id": "655eb67c180dea00ad81c9cc",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2259205,
+        "known_for_department": "Art",
+        "name": "Kelly Canfield",
+        "original_name": "Kelly Canfield",
+        "popularity": 0.1626,
+        "profile_path": null,
+        "credit_id": "61a12a853dc313002d208bf0",
+        "department": "Art",
+        "job": "Set Dresser"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1408182,
+        "known_for_department": "Art",
+        "name": "Allan Galajda",
+        "original_name": "Allan Galajda",
+        "popularity": 0.0538,
+        "profile_path": null,
+        "credit_id": "61a12aa63dc31300917c14d0",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1929359,
+        "known_for_department": "Art",
+        "name": "Amrit Laura Gunhouse",
+        "original_name": "Amrit Laura Gunhouse",
+        "popularity": 0.0409,
+        "profile_path": null,
+        "credit_id": "61a12ab3d71fb400659b53a7",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2045878,
+        "known_for_department": "Art",
+        "name": "Todd Lawley",
+        "original_name": "Todd Lawley",
+        "popularity": 0.0574,
+        "profile_path": null,
+        "credit_id": "61a12afec5c1ef002e8cf0b5",
+        "department": "Art",
+        "job": "Set Dresser"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1394936,
+        "known_for_department": "Art",
+        "name": "Jay Mitchell",
+        "original_name": "Jay Mitchell",
+        "popularity": 0.1557,
+        "profile_path": null,
+        "credit_id": "61a12b393e2ec800298fa01c",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 34887,
+        "known_for_department": "Art",
+        "name": "Geoff Wallace",
+        "original_name": "Geoff Wallace",
+        "popularity": 0.1439,
+        "profile_path": null,
+        "credit_id": "61a12b62134d58008ebaa05d",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2516631,
+        "known_for_department": "Art",
+        "name": "Barbara Wilson",
+        "original_name": "Barbara Wilson",
+        "popularity": 0.1309,
+        "profile_path": null,
+        "credit_id": "61a12b6ec5c1ef002e8cf1a2",
+        "department": "Art",
+        "job": "Assistant Art Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1081488,
+        "known_for_department": "Crew",
+        "name": "Doug Chapman",
+        "original_name": "Doug Chapman",
+        "popularity": 0.831,
+        "profile_path": "/woJlBx2I4Hv1nKkC8f1G5cXqvXu.jpg",
+        "credit_id": "635e5b1f0c3ec80090b4b542",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 22219,
+        "known_for_department": "Production",
+        "name": "Susie Farris",
+        "original_name": "Susie Farris",
+        "popularity": 0.3203,
+        "profile_path": null,
+        "credit_id": "658a42415aba3266b0ba87c2",
+        "department": "Production",
+        "job": "Casting Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 52000,
+        "known_for_department": "Writing",
+        "name": "Todd Komarnicki",
+        "original_name": "Todd Komarnicki",
+        "popularity": 0.3269,
+        "profile_path": "/lTIHWrCvB9PcJ9FtFsnfnOy1NmN.jpg",
+        "credit_id": "569ecb8292514138490002b0",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 9645,
+        "known_for_department": "Camera",
+        "name": "Greg Gardiner",
+        "original_name": "Greg Gardiner",
+        "popularity": 0.2786,
+        "profile_path": "/hWs1ZgyIHgFZwvifHcB97fGdVSt.jpg",
+        "credit_id": "569ecb92c3a36858c30078d3",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 41076,
+        "known_for_department": "Production",
+        "name": "Shauna Robertson",
+        "original_name": "Shauna Robertson",
+        "popularity": 0.5329,
+        "profile_path": "/yAnGVGZTgRa8HRlIVY0Yk2PO72K.jpg",
+        "credit_id": "569ecba5c3a36858c60082df",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 66821,
+        "known_for_department": "Production",
+        "name": "Jon Berg",
+        "original_name": "Jon Berg",
+        "popularity": 0.2141,
+        "profile_path": null,
+        "credit_id": "569ecbf092514149bc0000cf",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1378728,
+        "known_for_department": "Directing",
+        "name": "Jessica Clothier",
+        "original_name": "Jessica Clothier",
+        "popularity": 0.1092,
+        "profile_path": null,
+        "credit_id": "569ecc28c3a36858c30078f0",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 9551,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Laura Jean Shannon",
+        "original_name": "Laura Jean Shannon",
+        "popularity": 0.3659,
+        "profile_path": "/e7Cmmphpmw5SBwg5ypCY8zsI77o.jpg",
+        "credit_id": "569ecc77c3a36858e5008207",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10396,
+        "known_for_department": "Art",
+        "name": "Rusty Smith",
+        "original_name": "Rusty Smith",
+        "popularity": 0.1326,
+        "profile_path": null,
+        "credit_id": "569ecc85c3a36858ce007d88",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 22147,
+        "known_for_department": "Art",
+        "name": "Johanne Hubert",
+        "original_name": "Johanne Hubert",
+        "popularity": 0.1706,
+        "profile_path": null,
+        "credit_id": "569eccc092514149bc0000e4",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1325907,
+        "known_for_department": "Art",
+        "name": "Kelvin Humenny",
+        "original_name": "Kelvin Humenny",
+        "popularity": 0.1522,
+        "profile_path": null,
+        "credit_id": "569ecce2c3a36858ce007d94",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1407028,
+        "known_for_department": "Camera",
+        "name": "Alan Markfield",
+        "original_name": "Alan Markfield",
+        "popularity": 0.0433,
+        "profile_path": null,
+        "credit_id": "569eccf9c3a36858dc007af9",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1426751,
+        "known_for_department": "Camera",
+        "name": "Carey Toner",
+        "original_name": "Carey Toner",
+        "popularity": 0.1809,
+        "profile_path": null,
+        "credit_id": "569ecd219251415e67007c92",
+        "department": "Camera",
+        "job": "Steadicam Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1426751,
+        "known_for_department": "Camera",
+        "name": "Carey Toner",
+        "original_name": "Carey Toner",
+        "popularity": 0.1809,
+        "profile_path": null,
+        "credit_id": "569ecd3392514138490002e8",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141788,
+        "known_for_department": "Directing",
+        "name": "William Waring",
+        "original_name": "William Waring",
+        "popularity": 0.1835,
+        "profile_path": null,
+        "credit_id": "569ecd489251412ec700042f",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1565964,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Nancy Duggan",
+        "original_name": "Nancy Duggan",
+        "popularity": 0.1183,
+        "profile_path": null,
+        "credit_id": "569ecd629251415e5e007ca2",
+        "department": "Costume & Make-Up",
+        "job": "Costume Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1565965,
+        "known_for_department": "Art",
+        "name": "Victoria Balharry",
+        "original_name": "Victoria Balharry",
+        "popularity": 0.1223,
+        "profile_path": null,
+        "credit_id": "569ecd87c3a36858cb007205",
+        "department": "Art",
+        "job": "Art Department Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1552537,
+        "known_for_department": "Camera",
+        "name": "David E. Baron",
+        "original_name": "David E. Baron",
+        "popularity": 0.071,
+        "profile_path": null,
+        "credit_id": "569ecda5c3a36858c3007917",
+        "department": "Camera",
+        "job": "First Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1561340,
+        "known_for_department": "Camera",
+        "name": "Doug Lavender",
+        "original_name": "Doug Lavender",
+        "popularity": 0.107,
+        "profile_path": null,
+        "credit_id": "569ecdc6c3a36858cb00720f",
+        "department": "Camera",
+        "job": "First Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1565967,
+        "known_for_department": "Camera",
+        "name": "Patrick Stepien",
+        "original_name": "Patrick Stepien",
+        "popularity": 0.4149,
+        "profile_path": null,
+        "credit_id": "569ecdefc3a36858d2007a1f",
+        "department": "Camera",
+        "job": "First Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1399861,
+        "known_for_department": "Sound",
+        "name": "Brad Sherman",
+        "original_name": "Brad Sherman",
+        "popularity": 0.4106,
+        "profile_path": null,
+        "credit_id": "569edbe6c3a36858c60087d5",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1394131,
+        "known_for_department": "Sound",
+        "name": "Jon Taylor",
+        "original_name": "Jon Taylor",
+        "popularity": 0.495,
+        "profile_path": null,
+        "credit_id": "569edbefc3a36858c3007c96",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1413451,
+        "known_for_department": "Sound",
+        "name": "John Leveque",
+        "original_name": "John Leveque",
+        "popularity": 0.2641,
+        "profile_path": null,
+        "credit_id": "569edc249251415e5e008044",
+        "department": "Sound",
+        "job": "Supervising Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1555702,
+        "known_for_department": "Sound",
+        "name": "Wade Wilson",
+        "original_name": "Wade Wilson",
+        "popularity": 0.2073,
+        "profile_path": null,
+        "credit_id": "569edc43c3a36858dc007ec1",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 230134,
+        "known_for_department": "Sound",
+        "name": "Kelly Zombor",
+        "original_name": "Kelly Zombor",
+        "popularity": 0.1196,
+        "profile_path": null,
+        "credit_id": "569edcd6c3a36858c600880f",
+        "department": "Sound",
+        "job": "Boom Operator"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1636428,
+        "known_for_department": "Production",
+        "name": "Penny Gibbs",
+        "original_name": "Penny Gibbs",
+        "popularity": 0.1045,
+        "profile_path": null,
+        "credit_id": "638c478a7d5db5101e55f9ac",
+        "department": "Production",
+        "job": "Unit Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 61107,
+        "known_for_department": "Production",
+        "name": "David B. Householter",
+        "original_name": "David B. Householter",
+        "popularity": 0.2228,
+        "profile_path": "/42vuhQG58hZqZRArKjXJ1GUQnhC.jpg",
+        "credit_id": "638c47937d5db50fb78c172b",
+        "department": "Production",
+        "job": "Unit Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1798471,
+        "known_for_department": "Directing",
+        "name": "Jim Brebner",
+        "original_name": "Jim Brebner",
+        "popularity": 0.2375,
+        "profile_path": null,
+        "credit_id": "638c479b1283e9008322f07a",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1798472,
+        "known_for_department": "Directing",
+        "name": "Andrew M. Robinson",
+        "original_name": "Andrew M. Robinson",
+        "popularity": 0.3017,
+        "profile_path": null,
+        "credit_id": "638c47ce15376c00834b96c2",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 197930,
+        "known_for_department": "Crew",
+        "name": "Scott J. Ateah",
+        "original_name": "Scott J. Ateah",
+        "popularity": 0.2936,
+        "profile_path": null,
+        "credit_id": "638c47ed420228007b02932d",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 29211,
+        "known_for_department": "Crew",
+        "name": "Jay Vinitsky",
+        "original_name": "Jay Vinitsky",
+        "popularity": 0.2454,
+        "profile_path": null,
+        "credit_id": "638c47f58d77c400989a3e38",
+        "department": "Crew",
+        "job": "Post Production Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3814587,
+        "known_for_department": "Art",
+        "name": "Jennifer Silvertand",
+        "original_name": "Jennifer Silvertand",
+        "popularity": 0.0163,
+        "profile_path": null,
+        "credit_id": "638c4838c3aa3f00c89c9495",
+        "department": "Art",
+        "job": "Assistant Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1344255,
+        "known_for_department": "Sound",
+        "name": "Anthony Milch",
+        "original_name": "Anthony Milch",
+        "popularity": 0.2643,
+        "profile_path": null,
+        "credit_id": "638c48968a84d2008c4bfd60",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1413453,
+        "known_for_department": "Sound",
+        "name": "Stephen P. Robinson",
+        "original_name": "Stephen P. Robinson",
+        "popularity": 0.203,
+        "profile_path": null,
+        "credit_id": "638c48ac8d77c40086b10a2f",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1407878,
+        "known_for_department": "Sound",
+        "name": "Steve Mann",
+        "original_name": "Steve Mann",
+        "popularity": 0.4805,
+        "profile_path": null,
+        "credit_id": "638c48c78a84d20079afbc73",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 112656,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Victoria Down",
+        "original_name": "Victoria Down",
+        "popularity": 0.2062,
+        "profile_path": null,
+        "credit_id": "638c48ea1283e9007c7484cb",
+        "department": "Costume & Make-Up",
+        "job": "Key Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 21257,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Gitte Axen",
+        "original_name": "Gitte Axen",
+        "popularity": 0.2675,
+        "profile_path": null,
+        "credit_id": "638c48f27d5db50fb78c17b9",
+        "department": "Costume & Make-Up",
+        "job": "Special Effects Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 223992,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Rebeccah Delchambre",
+        "original_name": "Rebeccah Delchambre",
+        "popularity": 0.2062,
+        "profile_path": null,
+        "credit_id": "638c48fb7d5db50fbf00c923",
+        "department": "Costume & Make-Up",
+        "job": "Special Effects Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1426761,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Sherry Linder-Gygli",
+        "original_name": "Sherry Linder-Gygli",
+        "popularity": 0.2183,
+        "profile_path": null,
+        "credit_id": "638c4905420228009f8af66a",
+        "department": "Costume & Make-Up",
+        "job": "Key Hair Stylist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1421693,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Donna Bis",
+        "original_name": "Donna Bis",
+        "popularity": 0.1739,
+        "profile_path": null,
+        "credit_id": "638c490f8a84d2009651bc5c",
+        "department": "Costume & Make-Up",
+        "job": "First Assistant Hairstylist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1410327,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Ian C. Ballard",
+        "original_name": "Ian C. Ballard",
+        "popularity": 0.2125,
+        "profile_path": null,
+        "credit_id": "638c491b1283e9009766ee10",
+        "department": "Costume & Make-Up",
+        "job": "First Assistant Hairstylist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1391689,
+        "known_for_department": "Crew",
+        "name": "Tony Lazarowich",
+        "original_name": "Tony Lazarowich",
+        "popularity": 0.2851,
+        "profile_path": null,
+        "credit_id": "638c49530e64af00adaad549",
+        "department": "Crew",
+        "job": "Special Effects Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1404722,
+        "known_for_department": "Visual Effects",
+        "name": "Joseph B. Conmy IV",
+        "original_name": "Joseph B. Conmy IV",
+        "popularity": 0.1282,
+        "profile_path": null,
+        "credit_id": "638c49778a84d20079afbcba",
+        "department": "Visual Effects",
+        "job": "Visual Effects Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1336715,
+        "known_for_department": "Visual Effects",
+        "name": "Lauren Ritchie",
+        "original_name": "Lauren Ritchie",
+        "popularity": 0.1815,
+        "profile_path": null,
+        "credit_id": "638c498b0e64af007e861293",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1449178,
+        "known_for_department": "Visual Effects",
+        "name": "Bill Westenhofer",
+        "original_name": "Bill Westenhofer",
+        "popularity": 0.3297,
+        "profile_path": "/zVQkursGfypjJf18Wdgvp0pC8f6.jpg",
+        "credit_id": "638c4995420228007b0293ab",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1552808,
+        "known_for_department": "Crew",
+        "name": "Mark Rodahl",
+        "original_name": "Mark Rodahl",
+        "popularity": 0.0524,
+        "profile_path": null,
+        "credit_id": "638c49b94202280086ce66d4",
+        "department": "Crew",
+        "job": "Digital Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 74505,
+        "known_for_department": "Visual Effects",
+        "name": "Craig Seitz",
+        "original_name": "Craig Seitz",
+        "popularity": 0.0921,
+        "profile_path": null,
+        "credit_id": "638c49c8c3aa3f0084ccfb23",
+        "department": "Visual Effects",
+        "job": "Compositing Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1569835,
+        "known_for_department": "Lighting",
+        "name": "Arthur Jeppe",
+        "original_name": "Arthur Jeppe",
+        "popularity": 0.0348,
+        "profile_path": null,
+        "credit_id": "638c4a3f1283e9007c748543",
+        "department": "Visual Effects",
+        "job": "Visual Effects"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 80247,
+        "known_for_department": "Visual Effects",
+        "name": "Stephen Chiodo",
+        "original_name": "Stephen Chiodo",
+        "popularity": 0.4787,
+        "profile_path": "/o0SvYV65c27h7KvalhPNdOyxTA5.jpg",
+        "credit_id": "638c4a720e64af008859aa46",
+        "department": "Visual Effects",
+        "job": "Animation Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1400372,
+        "known_for_department": "Crew",
+        "name": "Mickey Gilbert",
+        "original_name": "Mickey Gilbert",
+        "popularity": 0.217,
+        "profile_path": null,
+        "credit_id": "638c4ac70e64af009e8f6e93",
+        "department": "Directing",
+        "job": "Second Unit Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1413587,
+        "known_for_department": "Camera",
+        "name": "Christopher Woods",
+        "original_name": "Christopher Woods",
+        "popularity": 0.0662,
+        "profile_path": null,
+        "credit_id": "638c4b138d77c400b80eb80d",
+        "department": "Directing",
+        "job": "Second Unit Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1534484,
+        "known_for_department": "Art",
+        "name": "Charles E. McCarry",
+        "original_name": "Charles E. McCarry",
+        "popularity": 0.1197,
+        "profile_path": null,
+        "credit_id": "638c4b408d77c40083ed9719",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1409819,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Angel De Angelis",
+        "original_name": "Angel De Angelis",
+        "popularity": 0.1966,
+        "profile_path": null,
+        "credit_id": "638c4b538d77c400989a3f5e",
+        "department": "Costume & Make-Up",
+        "job": "Key Hair Stylist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1421237,
+        "known_for_department": "Costume & Make-Up",
+        "name": "James Sarzotti",
+        "original_name": "James Sarzotti",
+        "popularity": 0.143,
+        "profile_path": null,
+        "credit_id": "638c4b601283e900c77c0dcc",
+        "department": "Costume & Make-Up",
+        "job": "Key Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 54051,
+        "known_for_department": "Writing",
+        "name": "David Berenbaum",
+        "original_name": "David Berenbaum",
+        "popularity": 0.5661,
+        "profile_path": null,
+        "credit_id": "6614744c04863801631a56b8",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21264,
+        "known_for_department": "Acting",
+        "name": "Garvin Cross",
+        "original_name": "Garvin Cross",
+        "popularity": 0.8116,
+        "profile_path": "/voCrYes5zQ4G0zMyCqAbOzwygUF.jpg",
+        "credit_id": "664d477b5cc84de27b9ab05e",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1561882,
+        "known_for_department": "Sound",
+        "name": "David Husby",
+        "original_name": "David Husby",
+        "popularity": 0.3542,
+        "profile_path": null,
+        "credit_id": "5ad85d929251413cc400e9ac",
+        "department": "Sound",
+        "job": "Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 83088,
+        "known_for_department": "Sound",
+        "name": "Kimberly Lowe Voigt",
+        "original_name": "Kimberly Lowe Voigt",
+        "popularity": 0.2362,
+        "profile_path": null,
+        "credit_id": "5ad85dafc3a368719600ed00",
+        "department": "Sound",
+        "job": "Supervising ADR Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 83088,
+        "known_for_department": "Sound",
+        "name": "Kimberly Lowe Voigt",
+        "original_name": "Kimberly Lowe Voigt",
+        "popularity": 0.2362,
+        "profile_path": null,
+        "credit_id": "5ad85db70e0a26433f00efd7",
+        "department": "Sound",
+        "job": "Dialogue Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1401395,
+        "known_for_department": "Art",
+        "name": "Bryan Korenberg",
+        "original_name": "Bryan Korenberg",
+        "popularity": 0.1347,
+        "profile_path": null,
+        "credit_id": "5ad85dd80e0a26434500f89b",
+        "department": "Art",
+        "job": "Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1127740,
+        "known_for_department": "Art",
+        "name": "James Mazzola",
+        "original_name": "James Mazzola",
+        "popularity": 0.1464,
+        "profile_path": null,
+        "credit_id": "5ad85de80e0a26433c00f200",
+        "department": "Art",
+        "job": "Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1339459,
+        "known_for_department": "Sound",
+        "name": "Tanya Noel Hill",
+        "original_name": "Tanya Noel Hill",
+        "popularity": 0.2478,
+        "profile_path": null,
+        "credit_id": "5ad85e519251413cc100e2b4",
+        "department": "Sound",
+        "job": "Music Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15277,
+        "known_for_department": "Acting",
+        "name": "Jon Favreau",
+        "original_name": "Jon Favreau",
+        "popularity": 3.8034,
+        "profile_path": "/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg",
+        "credit_id": "676b6e9f3260bc061b7ec03c",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1560110,
+        "known_for_department": "Editing",
+        "name": "Michael Hatzer",
+        "original_name": "Michael Hatzer",
+        "popularity": 0.7695,
+        "profile_path": null,
+        "credit_id": "679a5f8b49fbe46901c0e0d5",
+        "department": "Editing",
+        "job": "Color Timer"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 603,
+        "name": "elves"
+      },
+      {
+        "id": 604,
+        "name": "dwarf"
+      },
+      {
+        "id": 65,
+        "name": "holiday"
+      },
+      {
+        "id": 2393,
+        "name": "adoption"
+      },
+      {
+        "id": 1991,
+        "name": "santa claus"
+      },
+      {
+        "id": 2466,
+        "name": "sarcasm"
+      },
+      {
+        "id": 6230,
+        "name": "looking for  birth parents"
+      },
+      {
+        "id": 9840,
+        "name": "romance"
+      },
+      {
+        "id": 11860,
+        "name": "fish out of water"
+      },
+      {
+        "id": 13014,
+        "name": "orphan"
+      },
+      {
+        "id": 34154,
+        "name": "north pole"
+      },
+      {
+        "id": 193048,
+        "name": "christmas spirit"
+      },
+      {
+        "id": 207317,
+        "name": "christmas"
+      },
+      {
+        "id": 207850,
+        "name": "workshop"
+      },
+      {
+        "id": 240119,
+        "name": "father son relationship"
+      },
+      {
+        "id": 288816,
+        "name": "lighthearted"
+      },
+      {
+        "id": 324713,
+        "name": "whimsical"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
+          "runtime": 97,
+          "tagline": "Discover your inner elf.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Einst landete das Waisenkind Buddy zufällig im Geschenksack des Weihnachtsmanns und somit in Santas Werkstatt am Nordpol. Dort wurde er von seinen Adoptiveltern zum Elfen ausgebildet. Leider ist er inzwischen dreimal so groß wie sein Ersatzvater; und damit Buddy kein Außenseiter-Dasein unter den Elfen fristen muss, schickt man auf die Erde, wo er nach seiner wahren Familie suchen soll. Kein leichtes Unterfangen, schließlich kennt sich Buddy im Großstadtdschungel ganz und gar nicht aus, was zu jeder Menge Turbulenzen führt.",
+          "runtime": 97,
+          "tagline": "Entdecke in diesen Ferien deinen inneren Elfen.",
+          "title": "Buddy - Der Weihnachtself"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Buddy è un bambino curioso che vive in un orfanotrofio. La notte di Natale si infila nel sacco di Babbo Natale, che però se ne accorge solo una volta tornato al Polo Nord. Qui il barbuto Santa Claus diviene una specie di padre adottivo del bambino, che cresce assieme agli altri elfi. O meglio, lui cresce, mentre gli altri restano... elfi. Divenuto chiaro che Buddy non può vivere nel mondo degli elfi, viene rimandato dove è nato, alla ricerca dei suoi veri genitori. Ben presto però si accorgerà che la grande città non è fatta solo di pattinaggio sul ghiaccio e zucchero filato.",
+          "runtime": 95,
+          "tagline": "",
+          "title": "Elf - Un elfo di nome Buddy"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Buddy, un être humain, est élevé par les lutins du Père Noël depuis sa plus tendre enfance. Lorsqu'il atteint l'âge et la taille adulte, ces derniers s'aperçoivent que cette différence physique commence à poser quelques problèmes : anormalement grand pour ce lieu légendaire, l'homme provoque en effet un joli scandale au Pôle Nord ! Renvoyé dans son pays d'origine, il se lance à la recherche de son père biologique, un sinistre éditeur, à New York.",
+          "runtime": 97,
+          "tagline": "Retrouvez la magie de Noël !",
+          "title": "Elfe"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Много лет назад игривый малыш спрятался в мешке Санта-Клауса и отправился на далёкий Северный Полюс.Очутившись среди эльфов, бедный мальчуган был усыновлён одним из них, получил имя Бадди и спустя годы пытается утвердиться в сложном мире волшебных пигмеев. Одна проблема — слишком уж он высок и заметен, чтобы стать настоящим эльфом…",
+          "runtime": 97,
+          "tagline": "",
+          "title": "Эльф"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
+          "runtime": 97,
+          "tagline": "Estas vacaciones, descubre tu Elfo interior.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Nadat hij als baby in het weeshuis in de zak met cadeautjes is gekropen, wordt Buddy door de Kerstman geadopteerd en opgevoed tussen de elfjes op de Noordpool. Jaren later zorgt de inmiddels volwassen man - doordat hij niet goed meekomt met het werk en zijn lengte - voor problemen tussen de andere elfen. Hij ontdekt dat hij geen echte elf is en besluit terug te gaan naar New York om zijn echte vader te zoeken.",
+          "runtime": 95,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "En julafton för länge sedan fick jultomten en överraskning när han återvände till Nordpolen... ett litet barn från ett barnhem hade krypit ner i julklappssäcken. Buddy adopterades av en godhjärtad tomtenisse som uppfostrade honom i sann nisseanda. Men när man är tre gånger så stor som alla andra och usel på paketinslagning är det inte lätt att känna att man platsar i tomtenissarnas värld. För någonstans där ute finns Buddys biologiska familj och den här julen är han fast besluten att hitta dem. Men New York är en tuff stad för en kille som tror sig vara tomtenisse – alla hårdhudade människor verkar ha glömt bort den sanna meningen med julen!",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Az árva Buddy az Északi-sarkon nevelkedett a Mikulás főmanójának a felügyelete alatt. De egy nap neki is észre kell vennie, hogy kétméteres magasságával kilóg a manók sorából. Amikor a Mikulástól megtudja az igazságot, felkerekedik, hogy megtalálja az igazi apját, Waltert, aki New Yorkban él a családjával és mit sem sejt létezéséről. A találkozás fergetegesre sikerül, Walter ugyanis meg van győződve róla, hogy a manóruhás óriáscsecsemő, azaz Buddy csak egy karácsonyi tréfa.",
+          "runtime": 0,
+          "tagline": "Idén karácsonykor fedezd fel a benned lakó manót.",
+          "title": "Mi a manó"
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "homepage": "",
+          "overview": "En Juleaften for lenge siden, krøp et lite barn opp i sekken til Julenissen da han besøkte et barnehjem. Uten at Julenissen oppdaget det, ble barnet med tilbake til Nordpolen. Når de så oppdaget det, ble han tatt vare på av en av Julenissens beste hjelpere og oppfostret som alv. Men etterhvert som han vokser seg til og blir tre ganger så stor som de andre alvene skjønner han at han ikke passer inn i alvenes verden. Så Elf bestemmer seg for å dra til New York for å finne tilbake til røttene sine og finne sin biologiske far. Men alle i New York har mistet troen på både Julenissen og alvene.",
+          "runtime": 93,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IS",
+        "iso_639_1": "is",
+        "name": "Íslenska",
+        "english_name": "Icelandic",
+        "data": {
+          "homepage": "",
+          "overview": "Buddy var á munaðarleysingjahæli sem barn en stalst í burtu í poka jólasveinsins og endaði á norðurpólnum. Seinna, þegar hann er orðinn fullvaxinn maður, sem óvart var alinn upp af álfum, þá leyfir jólasveinninn honum að koma með sér til New York til að finna föður sinn, Walter Hobbs. Hobbs, sem er á svörtum lista jólasveinsins fyrir að vera samviskulaus durtur, vissi ekkert um tilvist Buddy. Buddy, nýtur hinsvegar lífsins í New York, eins og álfi einum er lagið. Þegar Buddy fer að trufla vinnuna hjá Walter, þá neyðist hann til að endurskoða forgansröðunina hjá sér.",
+          "runtime": 97,
+          "tagline": "",
+          "title": "Álfur"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Há 30 anos um bebê acabou indo parar num vilarejo de duendes no Pólo Norte. Sob os cuidados de um pai adotivo, o garoto foi criado com os outros habitantes locais, tornando-se um deles. Hoje Buddy é um adulto e descobriu que é humano. Ele decide, então, se a",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Elf - O Falso Duende"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "Ο Μπάντι είναι ένα αγόρι που μεγάλωσε πλάι στον Άγιο Βασίλη! Όταν ήταν μικρός κρύφτηκε σε έναν από τους σάκους με τα δώρα και ο Άγιος Βασίλης τον πήρε κατά λάθος μαζί του στο Βόρειο Πόλο. Εκεί υιοθετήθηκε από ένα ξωτικό και προσπάθησε να ενταχθεί στην κοινωνία τους και να δουλέψει στο εργαστήριο των μαγικών παιχνιδιών. Μάταια, όμως, καθώς μεγαλώνοντας φάνηκε η ανθρώπινη φύση του και κόντεψε να καταστρέψει το εργαστήριο με τις απροσεξίες του. Αποφασίζει, λοιπόν, να επιστρέψει στον κόσμο των ανθρώπων και να βρει τους πραγματικούς του γονείς.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Το Ξωτικό των Χριστουγέννων"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "平安夜，圣诞老人（爱德华·阿斯纳 Edward Asner 饰）来到一家孤儿院给无家可归的孩子们送圣诞礼物。然而一个淘气的小婴孩不小心爬进了圣诞老人的玩具袋子里，居然被圣诞老人带回了北极。仁慈的圣诞老人收留了这个意外的小访客，并在小精灵们的帮助下，一同抚养他长大成人。可随着年龄的增长，渐渐成年的他（威尔·法瑞尔 Will Ferrell 饰）长得却比其他精灵们大出三倍之多，大家由此给他取了个绰号“大个巴迪”。偶然间，巴迪得知自己并非精灵种族而是人类。于是巴迪踏上了前赴纽约寻找家人的旅程。终于，巴迪找到了失散已久的生父沃尔特（詹姆斯·凯恩 James Caan 饰）和素未蒙面的新家人。可正在筹划圣诞图书而忙得不可开交的沃尔特，并不知道儿子巴迪的存在。面对陌生的现实世界以及冷漠的人情世故，巴迪显得有些举足无措。马上又是圣诞节了，巴迪决定用自己的方式，给他的新家人以及整个世界一份最惊奇的圣诞礼物。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "圣诞精灵"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Jako malého ho odvezli na Severní pól, kde ho vychoval táta skřítek (Bob Newhart). Ale Buddy (Will Ferrell) časem zjistí, že je jiný než ostatní skřítci. Aby našel místo, kam vlastně patří, vydá se hledat svého pravého otce do New Yorku. Právě zde se Buddy dozvídá, proč je jeho otec na seznamu zlobivých. Především ale přijde na to, že příčinou všech Santových problémů je nedostatek vánoční nálady a klidu. Buddy se snaží svému otci a celému světu navrátit vánočního ducha a pohodu, s čímž mu pomáhá půvabná Zooey Deschanel, která je Santovým skřítkem v obchodním domě. Podaří se Buddymu všechny přesvědčit, že Santa (Ed Asner) opravdu existuje?",
+          "runtime": 0,
+          "tagline": "vánoce",
+          "title": "Vánoční skřítek"
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "Han er menneske, men er blevet opdraget som en alf. Det hele starter, da et børnehjemsbarn kravler ned i julemandens sæk og havner i alfeland. De venlige alfer tager godt imod lille Buddy, men som voksen begynder han at længes efter at finde sine rødder. Så Buddy sætter kurs mod New York - og mødet med den pulserende storby bliver lidt af et kulturchok for den rare menneskealf.",
+          "runtime": 95,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "בעיר בה אף אדם לא זוכר את המשמעות של חג המולד, גודל לו תינוק אנושי כשדון. ויל פארל משחק כ\"באדי\", בנאדם אנושי שגדל בקוטב הצפוני על מנת להיות שדון. אחרי שעשה בלגן בקהילת השדונים בגלל גודלו, \"באדי\" מגיע לניו-יורק למצוא את מקומו בעולם, ולאתר את אביו. אבל החיים בעיר הגדולה הם לא כמו סוכרייה על מקל, אבא שלו \"קמצן\" והאח החורג שלו לא מאמין בסנטה ואפילו איש השלג לא חברותי בניו-יורק... בעצם, הם אפילו לא מדברים. ואם לא די בכך, כולם שם כבר שכחו את המשמעות של חג המולד, כעת זה רק תלוי בבאדי ודרכי השדון הפשוטים שלו למצוא את משפחתו, להבין את גורלו ובסופו של דבר, להציל את חג המולד בניו יורק ובעולם.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "קטן עליו"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Buddy (Will Ferrell) foi criado no Pólo Norte e, apesar de ser um humano, acaba se transformando em um elfo. Após ter problemas na comunidade em que vive, Buddy decide largar tudo e partir rumo a Nova York. Seu objetivo é encontrar Walter (James Caan), seu pai, mas logo se decepciona ao saber que ele é um grande sovina e não acredita em Papai Noel.",
+          "runtime": 97,
+          "tagline": "A maior cidade do planeta virar de cabeça pra baixo!",
+          "title": "Um Duende em Nova York"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "Când tânărul Buddy cade în sacul de cadou al lui Moș Crăciun în Ajunul Crăciunului, el este transportat înapoi la Polul Nord și ridicat ca elf de jucărie de către ajutoarele Moșului. Dar, pe măsură ce crește la maturitate, nu poate scăpa de sentimentul că nu-i de acolo. Buddy promite să viziteze cartierul Manhattan și să-l găsească pe tatăl său adevărat, un editor obsedat de muncă.",
+          "runtime": 0,
+          "tagline": "În această sărbătoare, descoperă-ți elful interior.",
+          "title": "Elful"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "크리스마스 이브, 고아원의 한 아기가 산타의 선물 자루에 몰래 기어들어가 그대로 북극까지 실려 간다. 버디라는 이름을 얻고 파파 엘프의 손에 자란 그는 동료들보다 키가 훨씬 커져도 자신이 엘프라는 사실을 한 번도 의심하지 않았다. 그러나 어른이 된 어느 날, 자신이 사실은 인간이며 친아버지 월터가 뉴욕 엠파이어 스테이트 빌딩의 출판사에서 일하고 있다는 사실을 알게 된다. 초록색 엘프 복장 그대로 뉴욕에 도착한 버디는 아들의 존재조차 몰랐던 아버지 앞에 나타나고, 백화점에서 만난 무뚝뚝한 점원 조비에게 첫눈에 반한다. 크리스마스 정신을 잃어버린 대도시 한복판에서 순수하기 그지없는 버디의 좌충우돌 적응기가 시작된다.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "엘프"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Едно време в Коледната вечер, едно бебе пропълзяло в торбата с подаръците на дядо Коледа и се оказало на Северния полюс. Отгледан от татко Елф, Бъди стига до прозрението, че не е точно като останалите елфи. Решен да открие къде му е мястото, Бъди се впуска в търсене на истинския си баща – в Ню Йорк!",
+          "runtime": 95,
+          "tagline": "Открийте вътрешния си елф.",
+          "title": "Елф"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Kuzey Kutbu’nda yaşayan ve bir elf olduğunu sanan Buddy kendi hakkında ki gerçeği öğrendikten sonra gerçek babasını bulmak için New York’a gelir.",
+          "runtime": 97,
+          "tagline": "Bu tatil, içinizdeki Elf'i keşfedin.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Buddy, un être humain, est élevé par les lutins du Père Noël depuis sa plus tendre enfance. Lorsqu'il atteint l'âge et la taille adulte, ces derniers s'aperçoivent que cette différence physique commence à poser quelques problèmes : anormalement grand pour ce lieu légendaire, l'homme provoque en effet un joli scandale au Pôle Nord ! Renvoyé dans son pays d'origine, il se lance à la recherche de son père biologique, un sinistre éditeur, à New York.",
+          "runtime": 97,
+          "tagline": "Pour les fêtes de fin d'année, découvrez le lutin qui sommeille en vous.",
+          "title": "Le lutin"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Podczas świąt Bożego Narodzenia Mikołaj tradycyjnie rozdaje prezenty w domach wszystkich dzieci. Nie zauważył jednak, że w jednym z mieszkań do jego worka wkrada się malutki chłopczyk, który odlatuje razem z nim. Chłopak szybko dorasta i przystosowana dla małych elfów siedziba św. Mikołaja staje się dla niego za ciasna. Nasz bohater wyrusza więc, (już jako mężczyzna) z powrotem do rodzinnego miasta, by na nowo odkryć swoje korzenie.",
+          "runtime": 97,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Багато років тому грайливий малюк сховався в мішку Санта-Клауса і вирушив на далекий Північний Полюс. Опинившись серед ельфів, бідний хлопчисько був усиновлений одним з них, отримав ім'я Бадді і через роки намагається затвердитися в складному світі чарівних піґмеїв. Одна проблема – надто вже він високий і помітний, щоб стати справжнім ельфом...",
+          "runtime": 0,
+          "tagline": "У це свято відкрий ельфа у собі",
+          "title": "Ельф"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Cuando Buddy joven cae al saco de regalo de Santa durante la Nochebuena, ha transportado atrás al Polo Norte y ha levantado como un elfo que hace el juguete por los ayudantes de Santa. Pero ya que se convierte en la adultez, no puede sacudir el fastidio sintiendo que no pertenece. Buddy jura de visitar Manhattan y encontrar a su verdadero papá, un editor del adicto al trabajo.",
+          "runtime": 97,
+          "tagline": "",
+          "title": "Elf, el duende"
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "homepage": "",
+          "overview": "Elfų mokykloje tarp mažiukų, “normalių” elfukų, tokių kaip vaikai sutinka sapnuose ir realybėje, kėdėje pūpso milžiniškas žaliakelnis aukšta kepure. Kas jis toks? Kaip čia atsidūrė? Juk tokių elfų nebūna! O istorija čia paprasta: prieš daug metų mažylis įsiropštė į Kalėdų Senelio dovanų maišą. Senelis grįžo į gimtuosius namus, priklydėlį įsivaikino elfų šeimynėlė, pavadino jį švelniu Bičiulio vardu ir augino kaip savo vaikelį. Tačiau, kai mažiukas išaugo į normalaus ūgio žmogėną, atsirado galybė problemų. Tiesiog jis niekur nebetilpo! Miniatiūriniai elfų namai jam tapo per ankšti, jis kliūdavo visur, kur tik pasisukdavo, pridarydavo galybę nemalonumų visai pasakiškai bendruomenei. Tada Bičiulį užauginęs elfas patarė netikram sūnui keliauti pas žmones, rasti biologinius tėvus ir bandyti prisitaikyti Niujorke.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Elfas"
+        }
+      },
+      {
+        "iso_3166_1": "SI",
+        "iso_639_1": "sl",
+        "name": "slovenščina",
+        "english_name": "Slovenian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Škrat"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "Jednog Badnjaka prije mnogo, mnogo godina, jedna se beba uvukla u torbu Djeda Mraza punu poklona i igračaka, a da on to uopće nije primijetio. Odgajan kao vilenjak, Buddy (Will Ferrell) naposljetku ipak odrasta u čovjeka tri puta većeg i od najvećeg vilenjaka te uviđa kako se nikada neće uklopiti u život na Sjevernom polu. Ove godine Buddy odluči pronaći svoje pravo mjesto u svijetu, točnije - New Yorku. On uspije pronaći svoga pravog oca, Waltera (James Caan), koji se nalazi na listi zločestih Djeda Mraza, i desetogodišnjeg brata koji uopće ne vjeruje u djedicu s poklonima i vilenjake! Buddy shvaća kako je njegov zadatak spasiti Božić za svoju obitelj.",
+          "runtime": 0,
+          "tagline": "Ovog praznika, otkrijte vilenjaka u sebi.",
+          "title": "Vilenjak"
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "Olipa kerran jouluaatto, jona orpovauva ryömi Joulupukin lahjasäkkiin ja päätyi Pohjoisnavalle. Isä Elfin kasvattama Buddy toteaa, ettei hän kuulu muiden keijujen joukkoon. Buddy päättää löytää paikkansa maailmassa ja lähtee etsimään oikeaa isäänsä – New Yorkiin! Isossa Omenassa Buddy saa selville syyn miksi hänen isänsä nimi on tuhmien listalla! Ja mikä tärkeintä, hän huomaa maailman kärsivän vakavasta joulumielen puutteesta, mikä taas aiheuttaa Joulupukille monenmoista päänvaivaa! Kauniin tavaratalokeijun avustuksella Buddy yrittää opettaa isälleen ja maailmalle joulun merkityksen ja todistaa että Joulupukki on oikeasti olemassa!",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "homepage": "",
+          "overview": "Không hòa nhập được với những chú lùn khác ở Bắc Cực, chú lùn Buddy bèn đến New York để tìm cha ruột của mình và truyền chút không khí Giáng sinh.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Chàng Tiên Đáng Yêu"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "赤ちゃんのパディは、偶然にもサンタクロースの袋に紛れ込んでしまう。そのまま北極まで連れて行かれた彼は、エルフ(妖精)として育てられる。しかし、エルフの2倍以上に成長したバディは自分が人間であることを知り…。『奥さまは魔女』のウィル・フェレル主演、『アイアンマン』のジョン・ファヴロー監督によるファンタジー・コメディ。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "エルフ 〜サンタの国からやってきた〜"
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "บั๊ดดี้ ชาวเอลฟ์ดูจะไม่เหมาะกับเอลฟ์ตัวอื่นๆ ที่ขั้วโลกเหนือ เขาจึงเดินทางไปยังนิวยอร์กเพื่อตามหาพ่อที่แท้จริง และนำความสุขสันต์ของคริสต์มาสต์ไปแจก",
+          "runtime": 0,
+          "tagline": "",
+          "title": "ปาฏิหาริย์เทวดาตัวบิ๊ก"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "homepage": "",
+          "overview": "Una nit de Nadal, en un orfenat, un nadó gateja dins el sac de regals de Santa Claus i acaba al taller d'aquest al Pol Nord. Encara que allí és adoptat i educat com un elf, en créixer, es fa tres vegades més gran que els habitants de la regió. Sembla clar que mai no encaixarà en el món dels elfs; el que necessita és trobar la seva veritable família. Amb aquesta intenció viatja a Nova York, on descobrirà que la vida no consisteix només a patinar i menjar dolços; així que torna a sentir-se una altra vegada fora lloc. Aconsegueix, no obstant, trobar el seu pare, Walter (James Caan), un editor de llibres infantils addicte a la feina i als diners que figura a la llista negra de Santa Claus. Buddy també troba una nova mare (Mary Steenburgen) i descobreix que el seu germanastre de deu anys (Daniel Tay) no creu en els elfs ni a Santa Claus ni per Nadal. En realitat tothom sembla haver oblidat el veritable significat del Nadal.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "GE",
+        "iso_639_1": "ka",
+        "name": "ქართული",
+        "english_name": "Georgian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "ელფი"
+        }
+      },
+      {
+        "iso_3166_1": "EE",
+        "iso_639_1": "et",
+        "name": "Eesti",
+        "english_name": "Estonian",
+        "data": {
+          "homepage": "",
+          "overview": "Aastaid tagasi ronis väike poiss Jõuluvana kingikotti ja jõudis sedasi Põhjapoolusele. Seal kasvas ta kahe päkapiku juures üles. Peagi oli ta tunduvalt suurem kui tema kasuvanemad - kõigile on selge, et Buddy (Will Ferrell) ei saa nende juurde jääda. Ta peab leidma oma tegeliku pere. Kui jõulud on lähenemas, asub Buddy New Yorki poole teele, et oma juured leida. Peagi taipab ta, et selles täiesti tundmatus maailmas ei ole samuti kerge kohaneda. Ta leiab tõepoolest oma isa, kuid avastab kohkudes, et see on Jõuluvana pahade laste nimekirjas. Ka ülejäänud linnaelanikud ei paista enam jõuludest eriti hoolivat. Kuid Jõuluvana vajab inimesi, kes temasse usuvad ja Buddy asub otsustavalt jõulumeeleolu levitama.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Päkapikk"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "平安夜，聖誕老人（愛德華·阿斯納 Edward Asner 飾）來到一家孤兒院給無家可歸的孩子們送聖誕禮物。然而一個淘氣的小嬰孩不小心爬進了聖誕老人的玩具袋子裏，居然被聖誕老人帶回了北極。仁慈的聖誕老人收留了這個意外的小訪客，並在小精靈們的幫助下，一同撫養他長大成人。可隨著年齡的增長，漸漸成年的他（威爾·法瑞爾 Will Ferrell 飾）長得卻比其他精靈們大出三倍之多，大家由此給他取了個綽號“大個巴迪”。偶然間，巴迪得知自己並非精靈種族而是人類。於是巴迪踏上了前赴紐約尋找家人的旅程。終於，巴迪找到了失散已久的生父沃爾特（詹姆斯·凱恩 James Caan 飾）和素未蒙面的新家人。可正在籌劃聖誕圖書而忙得不可開交的沃爾特，並不知道兒子巴迪的存在。面對陌生的現實世界以及冷漠的人情世故，巴迪顯得有些舉足無措。馬上又是聖誕節了，巴迪決定用自己的方式，給他的新家人以及整個世界一份最驚奇的聖誕禮物。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "聖誕精靈"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "傳說中的精靈總是很「小」的，他們就像白雪公主裡的七矮人一樣，即使年紀大了，看起來還是像小朋友。《精靈總動員》裡的小巴弟從小就意外到了北極後，就被精靈收養著，他一直以為他自己也是隻精靈（其實其他精靈也是這樣以為），直到 . . . . . . .他長「大」了！長得比一般精靈大三倍的巴弟，他的身高已說明了他並不是精靈一族。巴弟只得黯然離開他生長的北極（聖誕老公公的家），來到「人」煙繁盛的大都市－紐約。他要找到他的爸爸，一起過個快樂溫馨的聖誕節。  巴弟很快發現大城市是一個嶄新又充滿生趣的世界。他找到了他的爸爸華特，他在一個兒童讀物出版社工作，正在出版「頑皮聖誕」叢書，忙得不可開交。華特雖然懷疑他是巴弟的爸爸，但還是帶巴弟回家。巴弟終於看到他的”媽媽”，和十歲的”弟弟”。但是巴弟的弟弟並不知道聖誕節的由來，也懷疑聖誕老人和聖誕精靈的存在。而事實上，似乎大家也快忘了過聖誕節的真正意義。  聖誕節就快來了。巴弟以聖誕精靈的身分向家人宣佈他的想法，他想送給全世界的及紐約的人們，一個最驚奇的聖誕禮物 . . . . . .",
+          "runtime": 0,
+          "tagline": "",
+          "title": "精靈總動員"
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "homepage": "",
+          "overview": "Ale Buddy časom zistí, že je iný ako ostatní škriatkovia. Aby našiel miesto, kam vlastne patrí, vyberie sa hľadať svojho pravého otca do New Yorku. A práve vo veľkomeste sa Buddy dozvedá, prečo je jeho otec Walter Hobbs na zozname neposlušných – pre svoju bezcitnosť a nemilosrdnosť. Dozvie sa aj to, že jeho otec nemal poňatia, že sa Buddy vôbec narodil. Hlavne však príde na to, že príčinou všetkých problémov, s ktorými sa potýka Santa, je nedostatok vianočnej nálady a pohody. Buddy, ktorý stihol veľmi rýchlo spoznať všetky pôvaby a čaro nielen New Yorku, ale aj ľudskej kultúry, sa snaží svojmu otcovi a celému svetu vrátiť vianočnú atmosféru, vianočného ducha a rodinnú pohodu, v čom mu veľmi ochotne pomáha pôvabná Jovie.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Vianočný škriatok"
+        }
+      },
+      {
+        "iso_3166_1": "LV",
+        "iso_639_1": "lv",
+        "name": "Latviešu",
+        "english_name": "Latvian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Elfs"
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "homepage": "",
+          "overview": "Бади је беба из сиротишта која се на Бадње вече случајно увуче у врећу са поклонима Деда Мраза, након чега завршава на Северном полу где га усвајају и одгајају као вилењака. Како одраста у човека који је три пута већи од своје околине, Бади коначно сазнаје истину о свом пореклу и одлучује да отпутује у Њујорк како би пронашао свог биолошког оца. На његово разочарање, његов отац Волтер Хобс је цинични издавач дечијих књига који уопште нема празничног духа. Ова комедија прати Бадијеве покушаје да се прилагоди суровом животу на Менхетну и својом искреном радошћу врати веру у божићна чуда својој новој породици.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Вилењак"
+        }
+      },
+      {
+        "iso_3166_1": "BY",
+        "iso_639_1": "be",
+        "name": "Беларуская",
+        "english_name": "Belarusian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "Адкрый у сабе эльфа",
+          "title": "Эльф"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "JP",
+        "title": "エルフ サンタのくにからやってきた",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "CL",
+        "title": "Enchantada Christmas",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "CZ",
+        "title": "Vánocní skrítek",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DK",
+        "title": "Alf",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "IN",
+        "title": "एल्फ़",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "JP",
+        "title": "エルフ　サンタの国からやってきた",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "Enchanted",
+        "type": "working title"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0319343",
+    "wikidata_id": "Q949879",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+        "vote_average": 8.362,
+        "vote_count": 7,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lKkKaGnKdahSGPMOngMIGM1fNJN.jpg",
+        "vote_average": 6.722,
+        "vote_count": 6,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/imOYO9i6sWcpkfNPVuFuBL4WsLN.jpg",
+        "vote_average": 5.25,
+        "vote_count": 8,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/f7y3Odr2syHgZOgSVfgiWlnaorG.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1l7TKul68KJZlQifoaQMIpAoh7o.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/17F5lk9fk64mYwxxmne5hMgsbkO.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/e4JvCnNzH4dEgIdDHx0BRxn76n8.jpg",
+        "vote_average": 2.542,
+        "vote_count": 4,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1688,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2KOIXbYdqnZhKNTbl4lvRD8oznQ.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lmjjlXwNeRqmKBuA0a6jqOyTnZG.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/boyEVp9PcKO3YBiATVE7hQQaYql.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/q4PpHOCDmWnkgLqSxyl6bijBg5T.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aGyAmRrfXvj1E2isyEw908ecw12.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/70IkmVGiWKwZj0BmQahLlwSLJja.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ndYhtgh0B3PlAD1sa37rZ4KX6TF.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iQlNJHvPwO85tbqKgXIUZnOKsYC.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kavoNYkljVW3939jmIw5zYsuokJ.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.78,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/p6kn1hc1gy6L5bNmRpzKbqcquUu.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2670
+      },
+      {
+        "aspect_ratio": 1.776,
+        "height": 1830,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nmM0wAwbeH8d4dgVcK4Wg1w6RGl.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 3250
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1687,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/16y6iJFzGckzuMpUsJDwHeh1XL4.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1732,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/db2AqRef77klp8lykk6xRUJryKQ.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3078
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 2076,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uXkQz2yh7zpa07MBIhXLYE13yD0.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3690
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 2076,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zdGDJO8ESJp3QJ9AxIIIsqDpEg4.jpg",
+        "vote_average": 1.75,
+        "vote_count": 3,
+        "width": 3690
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 2076,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/55Rr2NCejwlBdD5gXOP4vKgHS4O.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3690
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 2076,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7v41zV3w1S41iLkGPX155s0XlWp.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3690
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 2076,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yya4rIqercMtL8ujibjpmbMdHwF.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3690
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xeEWwSwE2P9ZmfTmIrz4r4rIbIw.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fD9foXdVMAW8Oku4y6WcBQ3mXeD.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pYts70IKrYMZ1CWehrTfq7lGdvn.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yNr7tuh3Ka3XLaVniaDmt6wXUho.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ubyzjA2gLyqU8HIlHXdMpUoxXu8.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zhruPkR9Y1SMFGr6n4wJSeGxjm1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/uqG1dFWZnR4cu4EmT04sQEXmNQR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/de8ZekT9HLhVM8mBmW2AliX6XQd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8uTWPSWPF4GpJ9Jem1PBeDNemss.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rseUbI16XAWlwIhHCmFp96hNh7l.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/76qjwzIKVXBTqhkE6gmxWUYTvBp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ugJVUUetAksoenq1T5WVAotpBU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/o4ofaPudOfDELSYvIimEaqWIbmk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uSBNuz5EzuQZiGzsCvmCsOMp1fM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tk9EaEr4QRlesetlDEveuyVlAwi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1403,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wbtLhGunK0LiEzudQ5GG4uaZCHt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2494
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2dsieAsbogrPNpGHwK7fMRMTWd1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 1295,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gbhWTGutq1aDst9c7AUJbypWVZ2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2304
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gOx3tlSvpRH661qX6NPUHxQnSSS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/behiQvwyoDI2g3hLduM6r8QHi2i.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rE6LEYL8BTEb7Vtodkn3zScgF9v.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6NyjITea1Tn5Elt0tJhD2lNYrbr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fU0LTNDohZUpyl6XSIq1JeOy7yB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/odmNYUIpq3KM0LeJXL62HCRODHe.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8msY27paDYbMh2fFsogBwtFn3g1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/384X98SkR0hgJony79uVYnCs5QI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kvEKIJzdhP58T6JQlZDuhvRFJ58.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1waMFhSzr6PgZ3xdNQda09fLJGe.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vNGGrhMqyJO3xJknvqff4Gy5E0J.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/f8apzP5bA7DbR7wn3vj2d2dL0My.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wqbd4oIOKcXq5awGvpU7smUXg3o.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nFvaHuheKy3TJHAZVhZLtDJNGZY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lavI1MuVp7wUdMKOFA18nzWj8HB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cLnapU5nyM9rl9GnRhHlRPSDkq0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/osJQkpJw5o7ekynCiqh4WbtJm9W.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kxBfRtoqpDF5gUC3wAbqKtYXU8n.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uzEQIRsjzXYysdcEM2VsEa8zFYH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/o4T9bmLcPv5vYxKY9Sr5Db4olVa.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pE64YgIDr1KQ07mcJeyfnUq793C.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zYMBtHOpD9bFEVqOzX5yxsJN0kJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aIZ4uoHJ5plQTWDlFyzErliToaH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qi353RIzSolzLPEadTLe90tHh8s.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dqlopB7oWjdLMltBlO6wuKw6RtP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AsGVbZNfG3UmsnEaU7g7bgBtmJ4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uz2PMvxIM9vzge5Z3zKmQUEPdF0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1170,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/puQAfGBIoByhQIOgMhyefsoRRNr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2080
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.081,
+        "height": 798,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fql5HO5YFe3eafqOhMWwbelWiMl.png",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 863
+      },
+      {
+        "aspect_ratio": 1.066,
+        "height": 783,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gOUkJPUDgUbfvjeroloHlLnDpPw.png",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 835
+      },
+      {
+        "aspect_ratio": 1.068,
+        "height": 1300,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zaaNsgX7Ov2hcl8cCsLh580gqSS.png",
+        "vote_average": 1.75,
+        "vote_count": 3,
+        "width": 1388
+      },
+      {
+        "aspect_ratio": 0.712,
+        "height": 534,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/87HZrFIhYFelEV6NrvRaBnczoGv.png",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 380
+      },
+      {
+        "aspect_ratio": 0.699,
+        "height": 302,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ujKjJ40IWNvWr6Wszy3gcCsVvMJ.png",
+        "vote_average": 1.066,
+        "vote_count": 5,
+        "width": 211
+      },
+      {
+        "aspect_ratio": 1.071,
+        "height": 1214,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/79ty8rClhATtefHXu0l3ltkXnZp.png",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 1300
+      },
+      {
+        "aspect_ratio": 1.068,
+        "height": 1300,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yqOEXtaUHejjSJsHsvkZc7IRgOL.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1388
+      },
+      {
+        "aspect_ratio": 1.621,
+        "height": 591,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tNjZqwReKqnoVKH0B0eg6j4Rpa2.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 958
+      },
+      {
+        "aspect_ratio": 1.071,
+        "height": 1143,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yGIkeXHK2Mog6I1WT5RMFdaWzU5.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1224
+      },
+      {
+        "aspect_ratio": 1.496,
+        "height": 385,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/htQ4BRlVrQRJhgGK4lYWnVzRZY2.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 576
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+        "vote_average": 8.034,
+        "vote_count": 5,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qRRcvUsc7rCtXp4MLmpvNVMZls4.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xmk6DZxRdDsJBQkfNFN3R9Lu594.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xEluGdq0ebUPeBTtSaIU58gx0wK.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fYVKLze1doqQLBAQPIZ84vI8On4.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bHSBJpKEVfWT3OZgeasBHskVH5g.jpg",
+        "vote_average": 1.75,
+        "vote_count": 6,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/d4WH9ReRrxMD8kekSeVLefHQnu8.jpg",
+        "vote_average": 1.75,
+        "vote_count": 5,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/lJktM3MCmQYwxmfzOp6onWSvyRD.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vX7yHzQbwSjsDR4VChQ0k5g0KjD.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hUTfUE0zJ9JiNMK5Gh4eWRah4pf.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/v7aHQHSIP2h0oSDt9OhtN74iWRL.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zDHFQmaxlTIJGQDfTrLTL9RK2tQ.jpg",
+        "vote_average": 1.714,
+        "vote_count": 7,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tFlDcj1iDpkqG6SLt6dRYQhUWdH.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/lZapGZjAQeMhwBzJ0QmMNKaiNXR.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ziTXiLl7r03lsh4vj3yKBcBXexe.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/iGIjksGc9Ud5owXwtVvPih6NJN6.jpg",
+        "vote_average": 0.5,
+        "vote_count": 4,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vLPcbYn4CEliFXf58y6F9rL15dD.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pEfIlmapieCWFnOprmBaG45tQC6.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zThtwXoRtyxrFjjBa5N3fIsv33S.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tOLSzqCYhU534MwMv83rPd4aBfQ.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 951
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mGS3DoRunlP2Q9a7qMf7HDLgeAg.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pIswg1hO4AHl5gGJcb6RlL1QoZP.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fWFhAOLSs9JKcugpBvgRusyU5le.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zsKO3CblaLtJumWLsjEBPX8dP5P.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yMhdJKEJ01BNbFGmXdQXxT0GukI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/emSGfR83K5N0jSNL5p7jZ6GW4VX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aJE65LfBM7vggNFufYG201PJeW8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/80E342HVzCkBgMLSh1vJsJRZezs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/w9kSN75ZeKhlt2OGlEybq4Oe7Wd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1474,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/wcsgf9JLuFvkuwVznPllVdLAqH2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 983
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2999,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5YVQGAeh6zr0q3Yd3W6QjpCxTy3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2937,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hfbjvFrI2jLWMLiRxfp1eNDZxha.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1958
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gx8ZFGmQc5abG3jPRW1MfXJ6zkr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/njVUoovS9LC7ND4sdp4780cExso.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 750,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/wmaAJQ0q1SLu0KSzvGGrAtmXkG7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 525
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2700,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/d4U9xSw5oeqHBt1BmAyv0Rgy1Yu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1800
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AT",
+        "release_dates": [
+          {
+            "certification": "6",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-12-12T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "G",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-11-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "L",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-11-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "G",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-11-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CZ",
+        "release_dates": [
+          {
+            "certification": "12+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2004-03-04T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "6",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-12-11T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "EE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2004-02-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "TP",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-12-03T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "UMD",
+            "release_date": "2005-12-08T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2004-11-25T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-11-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HU",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2004-12-07T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IE",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-11-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-11-23T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "G",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2005-12-09T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2004-12-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "LT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2004-02-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "AL",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-12-18T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "AL",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2004-11-24T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "AL",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Net 5",
+            "release_date": "2006-12-21T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PH",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-12-10T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "HBO Max",
+            "release_date": "2026-12-01T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PL",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2004-01-16T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SE",
+        "release_dates": [
+          {
+            "certification": "Btl",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2004-12-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SK",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Markíza",
+            "release_date": "2025-12-27T00:00:00.000Z",
+            "type": 6
+          },
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Markíza",
+            "release_date": "2006-12-26T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-11-07T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "4K UHD",
+            "release_date": "2013-11-05T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "4K UHD / Blu-ray",
+            "release_date": "2022-11-01T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Original Costume Drawing Behind ‘Elf’!",
+        "key": "oIBBUzuDe8A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "696391bcb6b74e9a89171d36",
+        "published_at": "2025-12-26T17:01:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "“Baby, It’s Cold Outside”",
+        "key": "vYU-YjgsrNc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6942c3776409c1d224ab18bb",
+        "published_at": "2025-12-13T18:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Not the Real Santa",
+        "key": "SrxRRZ04274",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "69469c8ff159144b35fb0b4c",
+        "published_at": "2025-12-12T13:01:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Buddy The Elf Arrives in New York City - Movie Clip",
+        "key": "HO1TvGX5Bt0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "6939b9855b7641671bae9e0e",
+        "published_at": "2025-12-10T13:00:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Meet Buddy The Elf - Full Movie Preview",
+        "key": "KspODj6Q4D0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "6933984aaf7a103a92d1f6d4",
+        "published_at": "2025-12-05T13:00:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Buddy The Elf Helps Santa",
+        "key": "_JVXon7WkVE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "676e3d1c62ba310fc012c48e",
+        "published_at": "2024-12-26T15:00:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Buddy the Elf Exposes Santa",
+        "key": "Kh3bbC_CbAk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6768483852ab12dfea5e451c",
+        "published_at": "2024-12-21T23:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Buddy Accidentally Insults His Dad’s Boss",
+        "key": "j_jws3etmaQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "674dbebe7473778bbd9af609",
+        "published_at": "2024-11-29T20:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Story Behind Will Ferrell's Epic 12 Second Burp in \"Elf\"",
+        "key": "HEjN0BUThZ0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "696391dcb12b3cff613d73c7",
+        "published_at": "2024-08-30T16:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Buddy Calls Santa a Liar",
+        "key": "v0hjtq-ffu8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "658a9efd68b76669502d4524",
+        "published_at": "2023-12-22T16:00:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Scene - Buddy Meets Fake Santa",
+        "key": "azAaS-gbQws",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65817ffd0e64af0858a8cd43",
+        "published_at": "2023-12-17T15:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Buddy The Elf Discovers New York City",
+        "key": "kofNjSIBdpI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6583b195180dea52c38c3d20",
+        "published_at": "2023-12-16T00:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "“Santa Here? I Know Him!” Clip",
+        "key": "HebbNljYRzE",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "63912cd77d550400897f5497",
+        "published_at": "2022-12-05T16:59:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "vIS3L9wSUQY",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "63920cd11cc4ff00897cafa5",
+        "published_at": "2022-12-01T16:59:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "4K Trailer",
+        "key": "14o38xfHlXc",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "636142ba0c3ec80090b59965",
+        "published_at": "2022-11-01T14:59:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elf (2003) Original Trailer [FHD]",
+        "key": "BMlmu18gIDM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62d2e81deec5b5032ba8f45a",
+        "published_at": "2021-10-08T10:53:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "How They Made Elf | The Holiday Movies That Made Us",
+        "key": "rYPJYxEoPCg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "5fcc38e6813831003f80a232",
+        "published_at": "2020-11-30T16:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2019",
+        "key": "W4NIrWgRfrA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "638397492e06970245e69f67",
+        "published_at": "2019-11-25T16:58:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elf - Trailer",
+        "key": "LMPyILBePfI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "590d0ef1c3a36864fc004c09",
+        "published_at": "2016-12-15T23:13:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "GA8EcNisRvA",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "636142f61b72940083144165",
+        "published_at": "2014-07-08T23:28:53.000Z"
+      }
+    ]
+  }
+}

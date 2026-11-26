@@ -1,0 +1,943 @@
+{
+  "adult": false,
+  "backdrop_path": "/cqWFXLqrFINrGPhxCCbcUKWBYtQ.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
+  "homepage": "",
+  "id": 62752,
+  "imdb_id": "tt0075849",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Cinderella",
+  "overview": "Cinderella, with the help of her \"fairy\" godmother, is granted heightened sexual prowess to win over Prince Charming. After a blindfolded orgy at the royal castle, the nerdy Prince must sleep with every willing woman in his kingdom until he finds that one, mysterious lover who so \"stood out\" on the night of the sex Ball.",
+  "popularity": 1.7733,
+  "poster_path": "/nLP4FSHXRTNRbMy6PYPxEAX1xkm.jpg",
+  "production_companies": [
+    {
+      "id": 1295,
+      "logo_path": null,
+      "name": "Charles Band Productions",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1977-05-01",
+  "revenue": 0,
+  "runtime": 94,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "What the prince slipped Cinderella was not a slipper",
+  "title": "Cinderella",
+  "video": false,
+  "vote_average": 5.4,
+  "vote_count": 45,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 45480,
+        "known_for_department": "Acting",
+        "name": "Cheryl Smith",
+        "original_name": "Cheryl Smith",
+        "popularity": 0.963,
+        "profile_path": "/jSMYqOGNrNqiCmE1IJMvPdkPwT7.jpg",
+        "cast_id": 3,
+        "character": "Cinderella",
+        "credit_id": "52fe468cc3a368484e096a5b",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 157461,
+        "known_for_department": "Acting",
+        "name": "Yana Nirvana",
+        "original_name": "Yana Nirvana",
+        "popularity": 0.3157,
+        "profile_path": "/kE6aYbENIeUDRyFFkCiyLU8VaR.jpg",
+        "cast_id": 4,
+        "character": "Drucella",
+        "credit_id": "52fe468cc3a368484e096a5f",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 235944,
+        "known_for_department": "Acting",
+        "name": "Jennifer Stace",
+        "original_name": "Jennifer Stace",
+        "popularity": 0.2011,
+        "profile_path": "/1PAW4wqPy6F9ayTxGZ0HgnYwhVQ.jpg",
+        "cast_id": 5,
+        "character": "Stepmother",
+        "credit_id": "52fe468cc3a368484e096a63",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 235945,
+        "known_for_department": "Acting",
+        "name": "Marilyn Corwin",
+        "original_name": "Marilyn Corwin",
+        "popularity": 0.0849,
+        "profile_path": "/8njQCbd9eUsTeIm8g6dFIzuXs19.jpg",
+        "cast_id": 6,
+        "character": "Marbella",
+        "credit_id": "52fe468cc3a368484e096a67",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 58623,
+        "known_for_department": "Acting",
+        "name": "Sy Richardson",
+        "original_name": "Sy Richardson",
+        "popularity": 0.5976,
+        "profile_path": "/jxZkTx1sGh3AkPvezh62cBJhbat.jpg",
+        "cast_id": 7,
+        "character": "Fairy Godmother",
+        "credit_id": "52fe468cc3a368484e096a6b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1680816,
+        "known_for_department": "Acting",
+        "name": "Brett Smiley",
+        "original_name": "Brett Smiley",
+        "popularity": 0.0868,
+        "profile_path": "/jzjthgJVJnR6gClHuNSD7v8PLba.jpg",
+        "cast_id": 19,
+        "character": "Prince",
+        "credit_id": "57dda8d3c3a3681414002663",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 29752,
+        "known_for_department": "Acting",
+        "name": "Kirk Scott",
+        "original_name": "Kirk Scott",
+        "popularity": 0.4772,
+        "profile_path": "/bptdTPicDKBJNHQMYVKeFbpS0wR.jpg",
+        "cast_id": 23,
+        "character": "Lord Chamberlain",
+        "credit_id": "58f2c5fcc3a368085a00673b",
+        "order": 6
+      },
+      {
+        "adult": true,
+        "gender": 1,
+        "id": 2350190,
+        "known_for_department": "Acting",
+        "name": "Pamela Stonebrook",
+        "original_name": "Pamela Stonebrook",
+        "popularity": 0.0,
+        "profile_path": null,
+        "cast_id": 27,
+        "character": "Queen",
+        "credit_id": "5d16fb75ca0e17001b6ce01f",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1169443,
+        "known_for_department": "Acting",
+        "name": "Ray Myles",
+        "original_name": "Ray Myles",
+        "popularity": 0.3267,
+        "profile_path": null,
+        "cast_id": 20,
+        "character": "Swedish Ambassador",
+        "credit_id": "57dda8ffc3a368141f002201",
+        "order": 8
+      },
+      {
+        "adult": true,
+        "gender": 1,
+        "id": 104947,
+        "known_for_department": "Acting",
+        "name": "Brenda Fogarty",
+        "original_name": "Brenda Fogarty",
+        "popularity": 0.0,
+        "profile_path": "/r8Zpt44uU9HjGXTi7SRAnINYOkw.jpg",
+        "cast_id": 21,
+        "character": "Swedish Ambassador's Wife",
+        "credit_id": "57dda920c3a368142800226e",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1680817,
+        "known_for_department": "Acting",
+        "name": "Linda Gildersleeve",
+        "original_name": "Linda Gildersleeve",
+        "popularity": 0.1136,
+        "profile_path": null,
+        "cast_id": 24,
+        "character": "Farm Girl",
+        "credit_id": "58f2c652c3a36807bd0060a0",
+        "order": 10
+      },
+      {
+        "adult": true,
+        "gender": 1,
+        "id": 104950,
+        "known_for_department": "Acting",
+        "name": "Mariwin Roberts",
+        "original_name": "Mariwin Roberts",
+        "popularity": 0.0,
+        "profile_path": "/1NK4Hz5ltpS2m0xekxIcbbzRQsD.jpg",
+        "cast_id": 22,
+        "character": "Trapper's Daughter",
+        "credit_id": "57dda930c3a368141b00252d",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1332745,
+        "known_for_department": "Writing",
+        "name": "Bobby Herbeck",
+        "original_name": "Bobby Herbeck",
+        "popularity": 0.1513,
+        "profile_path": "/A73r4m1u9pSKvkBaVkOPVk1bNNV.jpg",
+        "cast_id": 25,
+        "character": "Court Jester",
+        "credit_id": "58f2c661c3a36807df0067f9",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 29745,
+        "known_for_department": "Writing",
+        "name": "Frank Ray Perilli",
+        "original_name": "Frank Ray Perilli",
+        "popularity": 0.4577,
+        "profile_path": "/zBnDFSkEZYXGpnWIq8okQciMOdh.jpg",
+        "cast_id": 26,
+        "character": "Italian Ambassador",
+        "credit_id": "58f2c66ec3a36807df006807",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 42090,
+        "known_for_department": "Acting",
+        "name": "Jimmy Williams",
+        "original_name": "Jimmy Williams",
+        "popularity": 0.2854,
+        "profile_path": "/artkCCvx9D2MlcKLfmw2rg8Mzvf.jpg",
+        "cast_id": 28,
+        "character": "Red Ambassador (uncredited)",
+        "credit_id": "5da34f951967570017aaea05",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3387519,
+        "known_for_department": "Acting",
+        "name": "Roberta Tapley",
+        "original_name": "Roberta Tapley",
+        "popularity": 0.0348,
+        "profile_path": null,
+        "cast_id": 29,
+        "character": "Trapper's Daughter",
+        "credit_id": "61e641e0f5c8240068b43a33",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2602088,
+        "known_for_department": "Acting",
+        "name": "Elizabeth Halsey",
+        "original_name": "Elizabeth Halsey",
+        "popularity": 0.2365,
+        "profile_path": "/imPWe9jG0eHzvYRZgJnqxQt25iA.jpg",
+        "cast_id": 30,
+        "character": "Farm Girl",
+        "credit_id": "61e641fa07a80800678390f7",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4175760,
+        "known_for_department": "Acting",
+        "name": "Liz Crawford",
+        "original_name": "Liz Crawford",
+        "popularity": 0.0194,
+        "profile_path": null,
+        "cast_id": 32,
+        "character": "Queen's Handmaid",
+        "credit_id": "64bc7fda58efd300ace1b4bd",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4175761,
+        "known_for_department": "Acting",
+        "name": "Dei Silver",
+        "original_name": "Dei Silver",
+        "popularity": 0.0447,
+        "profile_path": null,
+        "cast_id": 33,
+        "character": "Prince's Dancing Girl",
+        "credit_id": "64bc8045ac6c7908dcbf4845",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4175762,
+        "known_for_department": "Acting",
+        "name": "Susan Hill",
+        "original_name": "Susan Hill",
+        "popularity": 0.0194,
+        "profile_path": null,
+        "cast_id": 34,
+        "character": "Prince's Dancing Girl",
+        "credit_id": "64bc805ae9da6900ecea168a",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2821887,
+        "known_for_department": "Acting",
+        "name": "Lois Owens",
+        "original_name": "Lois Owens",
+        "popularity": 0.0432,
+        "profile_path": null,
+        "cast_id": 35,
+        "character": "Prince's Dancing Girl",
+        "credit_id": "64bc806feb79c200e28d3e5f",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4175763,
+        "known_for_department": "Acting",
+        "name": "Jamie Lynn",
+        "original_name": "Jamie Lynn",
+        "popularity": 0.0129,
+        "profile_path": null,
+        "cast_id": 36,
+        "character": "Prince's Dancing Girl",
+        "credit_id": "64bc810085c0a201060fd92d",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4175764,
+        "known_for_department": "Acting",
+        "name": "Jenny Charles",
+        "original_name": "Jenny Charles",
+        "popularity": 0.0118,
+        "profile_path": null,
+        "cast_id": 37,
+        "character": "Prince's Dancing Girl",
+        "credit_id": "64bc8112eb79c200ac816ecf",
+        "order": 22
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15993,
+        "known_for_department": "Acting",
+        "name": "Michael Pataki",
+        "original_name": "Michael Pataki",
+        "popularity": 1.028,
+        "profile_path": "/sBhGgVS3o8oWiD85lmh4W3n15OK.jpg",
+        "credit_id": "52fe468cc3a368484e096a51",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 29745,
+        "known_for_department": "Writing",
+        "name": "Frank Ray Perilli",
+        "original_name": "Frank Ray Perilli",
+        "popularity": 0.4577,
+        "profile_path": "/zBnDFSkEZYXGpnWIq8okQciMOdh.jpg",
+        "credit_id": "52fe468cc3a368484e096a57",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1552892,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Lola Bullion Chambers",
+        "original_name": "Lola Bullion Chambers",
+        "popularity": 0.0438,
+        "profile_path": null,
+        "credit_id": "567ac76f92514106f9002d64",
+        "department": "Costume & Make-Up",
+        "job": "Costume Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 74681,
+        "known_for_department": "Writing",
+        "name": "J. Larry Carroll",
+        "original_name": "J. Larry Carroll",
+        "popularity": 0.3896,
+        "profile_path": null,
+        "credit_id": "567ac6d092514106ef002c5b",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": true,
+        "gender": 2,
+        "id": 140886,
+        "known_for_department": "Camera",
+        "name": "Joseph Mangine",
+        "original_name": "Joseph Mangine",
+        "popularity": 0.0,
+        "profile_path": null,
+        "credit_id": "567ac6fb92514106e5002e9c",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1051836,
+        "known_for_department": "Crew",
+        "name": "Russell Clark",
+        "original_name": "Russell Clark",
+        "popularity": 0.2897,
+        "profile_path": "/y1CE1Q33dog8getmJCFcUJTUdIg.jpg",
+        "credit_id": "567ac7a1c3a3685bd2002cb2",
+        "department": "Crew",
+        "job": "Choreographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 19707,
+        "known_for_department": "Production",
+        "name": "Charles Band",
+        "original_name": "Charles Band",
+        "popularity": 0.7952,
+        "profile_path": "/1pqtGXcgBZEc4rxK6FcjLZsEBzp.jpg",
+        "credit_id": "567ac6bbc3a3685bbc002f7b",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 19708,
+        "known_for_department": "Production",
+        "name": "Albert Band",
+        "original_name": "Albert Band",
+        "popularity": 0.4243,
+        "profile_path": "/plDhVSw65LCv4GMI8yhVql8LFfC.jpg",
+        "credit_id": "567ac670c3a3685bb60027c7",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1552893,
+        "known_for_department": "Directing",
+        "name": "Melody Greene",
+        "original_name": "Melody Greene",
+        "popularity": 0.0472,
+        "profile_path": null,
+        "credit_id": "567ac7b892514106f9002d6d",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1552891,
+        "known_for_department": "Art",
+        "name": "Sherman Loudermilk",
+        "original_name": "Sherman Loudermilk",
+        "popularity": 0.1076,
+        "profile_path": null,
+        "credit_id": "567ac73992514106ef002c76",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 29746,
+        "known_for_department": "Sound",
+        "name": "Andrew Belling",
+        "original_name": "Andrew Belling",
+        "popularity": 0.1755,
+        "profile_path": null,
+        "credit_id": "567ac6e492514106f5002bce",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 406204,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Ve Neill",
+        "original_name": "Ve Neill",
+        "popularity": 0.6833,
+        "profile_path": "/gNYwxuK5Z7Nr3tWtSWv0qAueUIs.jpg",
+        "credit_id": "567ac74ec3a3685bbc002f90",
+        "department": "Costume & Make-Up",
+        "job": "Hairstylist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 406204,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Ve Neill",
+        "original_name": "Ve Neill",
+        "popularity": 0.6833,
+        "profile_path": "/gNYwxuK5Z7Nr3tWtSWv0qAueUIs.jpg",
+        "credit_id": "644b2681596a9102fc57927c",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 3205,
+        "name": "fairy tale"
+      },
+      {
+        "id": 2150,
+        "name": "cocaine"
+      },
+      {
+        "id": 4344,
+        "name": "musical"
+      },
+      {
+        "id": 5921,
+        "name": "stepmother"
+      },
+      {
+        "id": 33841,
+        "name": "incest"
+      },
+      {
+        "id": 155477,
+        "name": "softcore"
+      },
+      {
+        "id": 193262,
+        "name": "jester"
+      },
+      {
+        "id": 264386,
+        "name": "lesbian"
+      },
+      {
+        "id": 267122,
+        "name": "sex"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Cinderella, with the help of her \"fairy\" godmother, is granted heightened sexual prowess to win over Prince Charming. After a blindfolded orgy at the royal castle, the nerdy Prince must sleep with every willing woman in his kingdom until he finds that one, mysterious lover who so \"stood out\" on the night of the sex Ball.",
+          "runtime": 94,
+          "tagline": "What the prince slipped Cinderella was not a slipper",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Una adaptación del famoso cuento de hadas, que retrata las desventuras de Cenicienta, que, a través de la ayuda de su \"hada\" (es decir, gay) madrina, se le concede la destreza sexual aumentado sus probabilidades de ganar al príncipe azul. Después de una orgía con los ojos vendados en el castillo real, el príncipe quiere dormir con cada mujer dispuesta en su reino, hasta que descubra a una amante que destaque en el sexo.",
+          "runtime": 94,
+          "tagline": "",
+          "title": "La otra Cenicienta"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Die wunderschöne Cinderella lebt bei ihrer bösen Stiefmutter und ihren ebenso bösen wie hässlichen Stiefschwestern. Der junge Prinz vergnügt sich seinen zahlreichen hemmungslosen Gespielinnen im Schloss. Die Königin hat genug vom sündigen Treiben, der Prinz soll endlich heiraten. Alle heiratsfähigen Mädchen aus dem ganzen Land werden zu einem rauschenden Ball eingeladen. Die arme Cinderella bleibt alleine zurück, doch dank einer guten männlichen Fee erscheint sie strahlend und verführerisch auf dem Ball. Dort fallen gerade alle Hüllen und alle Hemmungen, eine Schönheit nach der anderen hat die Gelegenheit der Prinzen im Schlafgemach von ihren Vorzügen zu überzeugen. Cinderella ist an der Reihe, und der verwöhnte Prinz erfährt nie gekannte Lust und Ekstase. Aber plötzlich ist die mysteriöse Schönheit verschwunden, eine wilde Reise durch alle Betten beginnt um sie wiederzufinden.",
+          "runtime": 94,
+          "tagline": "",
+          "title": "Die tolle Geschichte der C."
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Rivisitazione, in chiave erotico-musicale, della fiaba “Cenerentola”. Orfana di madre, Cinderella vive con la matrigna e le sorellastre Drucella e Marbella che, gelose della sua bellezza e dolcezza di carattere, la tormentano in ogni modo.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Cinderella nel regno del sesso"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Пепеляшка"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "改编自童话故事的灰姑娘讲述了我们女主人公的不幸遭遇，在她的“仙女”（即同性恋）教母的帮助下，她被赋予了更高的性能力来赢得白马王子。在皇宫的一次蒙着眼睛的狂欢之后，书呆子王子必须和王国里所有愿意的女人睡在一起，直到他找到一个神秘的情人，在性爱舞会的夜晚如此“出类拔萃”。",
+          "runtime": 94,
+          "tagline": "",
+          "title": "灰姑娘"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Uma adaptação do conto de fadas, Cinderela traça as desventuras de nossa heroína, que, com a ajuda de sua madrinha \"fada\" (ou seja, gay), recebe proezas sexuais intensificadas para conquistar o Príncipe Encantado. Depois de uma orgia com os olhos vendados no castelo real, o príncipe nerd deve dormir com todas as mulheres dispostas em seu reino até encontrar aquela amante misteriosa que tanto \"se destacou\" na noite do baile sexual.",
+          "runtime": 94,
+          "tagline": "O que o príncipe escorregou para a Cinderela não foi um chinelo",
+          "title": "O Lado Erótico Da Cinderela"
+        }
+      },
+      {
+        "iso_3166_1": "MY",
+        "iso_639_1": "my",
+        "name": "",
+        "english_name": "Burmese",
+        "data": {
+          "homepage": "",
+          "overview": "ဒီဇာတ်ကားလေးက စင်ဒရဲလားလေးရဲ့လူကြီးကြိုက် နောက်ထပ်ဇာတ်လမ်းတစ်ပုဒ်ဒီထဲမှာ စင်ဒရဲလားလေး ကြင်ယာဖြစ်သွားပုံက ထူးဆန်းတယ်\r အစောင့်ရှောက်ကလဲ ထူးဆန်းတယ်စင်ဒရဲလားလေးကလှတယ်ငယ်ရွယ်တယ် နုပျိုတယ် ဖြူစင်တယ်စင်ဒရဲလားလေးက မယားပါသမီးနဲ့ မိထွေးတို့ရဲ့ အနှိမ်ခံဘဝနဲ့အစပျိုးထားပါတယ်ဘုရင့်သားတော်ရဲ့ မွေးနေ့ ကြင်ယာရွေးပွဲ ဖိတ်စာရပေမဲ့တက်လို့မရအောင် မိထွေးနဲ့ မယားပါသမီးတွေကဖျက်ဆီးပါတယ်အဲဒီကြင်ယာရွေးပွဲကထူးဆန်းပါတယ်မိန်းမတွေအကြောင်းပေါင်းကြည့်မှသိဆိုသလိုပဲကံစမ်းမဲနှိုက်ပြီး ခဏတာ ပေါင်းကြည့်တာပါပဲစင်ဒရဲလားလေးကတော့ သူ့ဖြူစင်တဲ့စေတနာအတိုင်းအချိန်တန်တော့ သူမရဲ့ ကိုယ်စောင့်နတ်နဲ့တွေ့ပြီးအကူညီရပါတော့တယ်အကူညီကလဲ အတော်ထိရောက်ပါတယ်မိန်းမတစ်ယောက်ရဲ့ အဓိကကိုပါ ပြောင်းပေးလိုက်ပါတယ်မိန်းမ တစ်‌ထောင်မှာ တစ်ယောက်မရှိတဲ့ အရာမျိုးပါအဲဒါကို မင်းသားလေးက စွဲလန်းသွားတဲ့အခါမှာတော့မင်းသားလေးရဲ့ရှာပုံတော်ကြင်ရာရွေးပွဲစတာတွေက DS Fans တွေအကြိုက်ဖြစ်နေတာကြောင့်စင်ဒရဲလားရဲ့ ရသတမျိုးကို တင်ဆက်လိုက်ပါတယ်",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Assepoester krijgt, met de hulp van haar 'fee'-meter, meer seksuele bekwaamheid om Prins Charming voor zich te winnen. Na een geblinddoekte orgie in het koninklijk kasteel moet de nerdy Prins met elke gewillige vrouw in zijn koninkrijk slapen totdat hij die ene, mysterieuze minnaar vindt die zo 'opviel' op de avond van het seksbal.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Popelka s pomocí své „víly“ kmotry získá zvýšenou sexuální zdatnost, aby si získala prince na bílém koni. Po orgiích se zavázanýma očima v královském zámku musí nerdovský princ spát s každou ochotnou ženou ve svém království, dokud nenajde tu jedinou, tajemnou milenku, která tak „vynikala“ v noci sexuálního plesu.",
+          "runtime": 0,
+          "tagline": "To, co princ podstrčil Popelce, nebyl střevíček.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "改編自童話故事的灰姑娘講述了我們女主人公的不幸遭遇，在她的“仙女”（即同性戀）教母的幫助下，她被賦予了更高的性能力來贏得白馬王子。在皇宮的一次蒙着眼睛的狂歡之後，書呆子王子必須和王國裏所有願意的女人睡在一起，直到他找到一個神秘的情人，在性愛舞會的夜晚如此“出類拔萃”。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "灰姑娘"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "GB",
+        "title": "The Other Cinderella",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DE",
+        "title": "Cinderellas unmoralische Abenteuer",
+        "type": "DVD title"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0075849",
+    "wikidata_id": "Q2972720",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1328,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cqWFXLqrFINrGPhxCCbcUKWBYtQ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2361
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xfijjFRb0rjuqQ4rl1MsCsRlJuz.jpg",
+        "vote_average": 0.166,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b57nrhLnQUEUrFaExSb2VVVxt3D.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9MOHj54730IQGFvXkGEOX3E9NA8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pyZP3Og94rbjeIknMGURALYRZ6H.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ayr1VWualjFzsLnjSEv9JuyOjAH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kI8xBL1JPXbW9tqXsCne9xKmHFA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 5.119,
+        "height": 201,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/csXYtFxIlVS3Js2o89rly309JxK.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1029
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1586,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nLP4FSHXRTNRbMy6PYPxEAX1xkm.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1057
+      },
+      {
+        "aspect_ratio": 0.75,
+        "height": 1333,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/q9ETBvi2bOucAXO1gkWZwgQR0pV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.75,
+        "height": 2665,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4EaIA1efWM7hZwhWTSo63rlWV6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 2916,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8Fr0Npu4GXNmX0KXmXazqDudGC8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1947
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zpxHn6Aq0cKEouGLXXBIaSqmEYX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 1200
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1979-08-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1978-10-24T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1977-05-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": []
+  }
+}

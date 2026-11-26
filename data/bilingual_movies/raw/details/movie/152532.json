@@ -1,0 +1,4241 @@
+{
+  "adult": false,
+  "backdrop_path": "/sbVKj98cq0FztCukzu47bu0H8o7.jpg",
+  "belongs_to_collection": null,
+  "budget": 5000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 36,
+      "name": "History"
+    }
+  ],
+  "homepage": "",
+  "id": 152532,
+  "imdb_id": "tt0790636",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Dallas Buyers Club",
+  "overview": "Loosely based on the true-life tale of Ron Woodroof, a drug-taking, women-loving, homophobic man who in 1986 was diagnosed with HIV/AIDS and given thirty days to live.",
+  "popularity": 8.9013,
+  "poster_path": "/7Fdh7gUq3plvQqxRbNYhWvDABXA.jpg",
+  "production_companies": [
+    {
+      "id": 19631,
+      "logo_path": null,
+      "name": "Truth Entertainment",
+      "origin_country": "US"
+    },
+    {
+      "id": 6626,
+      "logo_path": "/y1PsXJOr4fSUk948lftHFUw67hs.png",
+      "name": "Voltage Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 126735,
+      "logo_path": null,
+      "name": "CE",
+      "origin_country": "US"
+    },
+    {
+      "id": 14636,
+      "logo_path": null,
+      "name": "Evolution Independent",
+      "origin_country": "US"
+    },
+    {
+      "id": 126736,
+      "logo_path": null,
+      "name": "R² Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 137902,
+      "logo_path": null,
+      "name": "Rainmaker Films",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2013-11-01",
+  "revenue": 55736588,
+  "runtime": 117,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Japanese",
+      "iso_639_1": "ja",
+      "name": "日本語"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Dare to live.",
+  "title": "Dallas Buyers Club",
+  "video": false,
+  "vote_average": 7.901,
+  "vote_count": 9412,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10297,
+        "known_for_department": "Acting",
+        "name": "Matthew McConaughey",
+        "original_name": "Matthew McConaughey",
+        "popularity": 5.5421,
+        "profile_path": "/lCySuYjhXix3FzQdS4oceDDrXKI.jpg",
+        "cast_id": 1,
+        "character": "Ron Woodroof",
+        "credit_id": "52fe4b239251416c910d1107",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 9278,
+        "known_for_department": "Acting",
+        "name": "Jennifer Garner",
+        "original_name": "Jennifer Garner",
+        "popularity": 3.6384,
+        "profile_path": "/eiX083VOa0RCGSgwENZgVi5MgDi.jpg",
+        "cast_id": 2,
+        "character": "Eve",
+        "credit_id": "52fe4b239251416c910d110b",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 7499,
+        "known_for_department": "Acting",
+        "name": "Jared Leto",
+        "original_name": "Jared Leto",
+        "popularity": 4.0767,
+        "profile_path": "/ca3x0OfIKbJppZh8S1Alx3GfUZO.jpg",
+        "cast_id": 3,
+        "character": "Rayon",
+        "credit_id": "52fe4b239251416c910d110f",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 81681,
+        "known_for_department": "Acting",
+        "name": "Denis O'Hare",
+        "original_name": "Denis O'Hare",
+        "popularity": 1.562,
+        "profile_path": "/zMim5sdMnyd2GFfPd9Jh59Vcog3.jpg",
+        "cast_id": 15,
+        "character": "Dr. Sevard",
+        "credit_id": "52fe4b239251416c910d1141",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 18324,
+        "known_for_department": "Acting",
+        "name": "Steve Zahn",
+        "original_name": "Steve Zahn",
+        "popularity": 3.673,
+        "profile_path": "/rwrPdKGwXnByxUVMxMf8Y7oswi3.jpg",
+        "cast_id": 9,
+        "character": "Tucker",
+        "credit_id": "52fe4b239251416c910d112d",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21710,
+        "known_for_department": "Acting",
+        "name": "Michael O'Neill",
+        "original_name": "Michael O'Neill",
+        "popularity": 1.7476,
+        "profile_path": "/u9Ejl9iS4ZJ36Y653UCe8huLaOn.jpg",
+        "cast_id": 14,
+        "character": "Richard Barkley",
+        "credit_id": "52fe4b239251416c910d113d",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 424,
+        "known_for_department": "Acting",
+        "name": "Dallas Roberts",
+        "original_name": "Dallas Roberts",
+        "popularity": 3.3716,
+        "profile_path": "/b7jMTaNJ9aBTXXy7gdwqn9jb6EF.jpg",
+        "cast_id": 6,
+        "character": "David Wayne",
+        "credit_id": "52fe4b239251416c910d111f",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2171,
+        "known_for_department": "Acting",
+        "name": "Griffin Dunne",
+        "original_name": "Griffin Dunne",
+        "popularity": 1.422,
+        "profile_path": "/oZeAznfOHgK1Kvy9TknkQhag1Um.jpg",
+        "cast_id": 12,
+        "character": "Dr. Vass",
+        "credit_id": "52fe4b239251416c910d1135",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 114000,
+        "known_for_department": "Acting",
+        "name": "Kevin Rankin",
+        "original_name": "Kevin Rankin",
+        "popularity": 1.9785,
+        "profile_path": "/fOW5R6BSgRvMrt2R7KAxSk7L4H2.jpg",
+        "cast_id": 11,
+        "character": "T.J.",
+        "credit_id": "52fe4b239251416c910d1131",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 230995,
+        "known_for_department": "Acting",
+        "name": "Donna DuPlantier",
+        "original_name": "Donna DuPlantier",
+        "popularity": 0.503,
+        "profile_path": "/zZrD0lrmifjtHxOjPX0jQxG7w4o.jpg",
+        "cast_id": 35,
+        "character": "Nurse Frazin",
+        "credit_id": "531bbf2b92514177b100488c",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 29933,
+        "known_for_department": "Acting",
+        "name": "Deneen Tyler",
+        "original_name": "Deneen Tyler",
+        "popularity": 0.5921,
+        "profile_path": "/bNe71eFG8nfyH4ip1tvHd3cd5L3.jpg",
+        "cast_id": 36,
+        "character": "Denise",
+        "credit_id": "531bbfcf92514177bc00482b",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129868,
+        "known_for_department": "Acting",
+        "name": "J.D. Evermore",
+        "original_name": "J.D. Evermore",
+        "popularity": 0.9599,
+        "profile_path": "/bTLrDTIj9DNnYP8afZXPTo31CJA.jpg",
+        "cast_id": 37,
+        "character": "Clint",
+        "credit_id": "531bc0c392514177ab004918",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1299674,
+        "known_for_department": "Acting",
+        "name": "Ian Casselberry",
+        "original_name": "Ian Casselberry",
+        "popularity": 0.6117,
+        "profile_path": "/oDaDxzQsiAsE5fMr5HtoGT51Irl.jpg",
+        "cast_id": 38,
+        "character": "Hispanic Orderly",
+        "credit_id": "531bc24e92514177b1004904",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2487741,
+        "known_for_department": "Acting",
+        "name": "Noelle Wilcox",
+        "original_name": "Noelle Wilcox",
+        "popularity": 0.1049,
+        "profile_path": null,
+        "cast_id": 58,
+        "character": "Kelly",
+        "credit_id": "5dfeaca526dac1001760c57a",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2001500,
+        "known_for_department": "Acting",
+        "name": "Bradford Cox",
+        "original_name": "Bradford Cox",
+        "popularity": 0.2235,
+        "profile_path": "/pDjdiPin2flN2iVNinUvDFPev71.jpg",
+        "cast_id": 42,
+        "character": "Sunny",
+        "credit_id": "5aaebcbf92514116ae02a33e",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 111029,
+        "known_for_department": "Acting",
+        "name": "Rick Espaillat",
+        "original_name": "Rick Espaillat",
+        "popularity": 0.2524,
+        "profile_path": "/rYdiMdBg7HDpr6RWRUIMWqlDuXz.jpg",
+        "cast_id": 59,
+        "character": "Michael",
+        "credit_id": "5dfeace8d1a893001988b087",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 112285,
+        "known_for_department": "Acting",
+        "name": "Lawrence Turner",
+        "original_name": "Lawrence Turner",
+        "popularity": 0.4045,
+        "profile_path": "/dQKjluBSgfnVaFObJnpzSwyaCRF.jpg",
+        "cast_id": 60,
+        "character": "Foreman",
+        "credit_id": "5dfeacff26dac10012603180",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1375265,
+        "known_for_department": "Acting",
+        "name": "Lucius Falick",
+        "original_name": "Lucius Falick",
+        "popularity": 0.1936,
+        "profile_path": "/9mHc7mgKaWd1VyCZCxIC33qEXyj.jpg",
+        "cast_id": 61,
+        "character": "Freddie",
+        "credit_id": "5dfead1cd1a893001988b0b6",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 97446,
+        "known_for_department": "Acting",
+        "name": "James DuMont",
+        "original_name": "James DuMont",
+        "popularity": 1.0376,
+        "profile_path": "/8DLNFj3a4SJWdtw5daPBQm0qrOO.jpg",
+        "cast_id": 62,
+        "character": "Rayon's Father",
+        "credit_id": "5dfead3a65686e001893597e",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1078610,
+        "known_for_department": "Acting",
+        "name": "Jane McNeill",
+        "original_name": "Jane McNeill",
+        "popularity": 0.6457,
+        "profile_path": "/A5fLMhpA4ytrDZk4zeRmN9NVrUX.jpg",
+        "cast_id": 7,
+        "character": "Francine Suskind",
+        "credit_id": "52fe4b239251416c910d1123",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 60883,
+        "known_for_department": "Acting",
+        "name": "Don Brady",
+        "original_name": "Don Brady",
+        "popularity": 0.2828,
+        "profile_path": null,
+        "cast_id": 63,
+        "character": "Tucker's Father",
+        "credit_id": "5dfead8d9824c80013e06407",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 105728,
+        "known_for_department": "Acting",
+        "name": "Matthew Thompson",
+        "original_name": "Matthew Thompson",
+        "popularity": 0.1894,
+        "profile_path": "/xrLYD1l3M5LlZwgJoiArANj4bhn.jpg",
+        "cast_id": 64,
+        "character": "Effeminate Man",
+        "credit_id": "5dfeadf79824c80017e0bf5b",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 120253,
+        "known_for_department": "Acting",
+        "name": "Tony Bentley",
+        "original_name": "Tony Bentley",
+        "popularity": 0.4195,
+        "profile_path": "/B9yTYyLEtxEkPdDSJ5J1dVeUgE.jpg",
+        "cast_id": 65,
+        "character": "Judge",
+        "credit_id": "5dfeae0a26dac10012603348",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 86276,
+        "known_for_department": "Acting",
+        "name": "Sean Boyd",
+        "original_name": "Sean Boyd",
+        "popularity": 0.4322,
+        "profile_path": "/kmcfU9S7ajCBVhCbNvTztHS2OJL.jpg",
+        "cast_id": 66,
+        "character": "Border Agent",
+        "credit_id": "5dfeae4626dac10012603377",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1377678,
+        "known_for_department": "Acting",
+        "name": "Rachel Wulff",
+        "original_name": "Rachel Wulff",
+        "popularity": 0.2138,
+        "profile_path": "/zq8dYX0Wgy0AanLGQG6KXKIh1OL.jpg",
+        "cast_id": 67,
+        "character": "News Anchor",
+        "credit_id": "5dfeae5bd1a893001287c2a9",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1581199,
+        "known_for_department": "Acting",
+        "name": "Neeona Neal",
+        "original_name": "Neeona Neal",
+        "popularity": 0.0753,
+        "profile_path": "/3wkmKhmCiZ3L8M3KJs3PhTlpu4d.jpg",
+        "cast_id": 68,
+        "character": "Stripper",
+        "credit_id": "5dfeae7026dac1001760c8f1",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1439204,
+        "known_for_department": "Acting",
+        "name": "Scott Takeda",
+        "original_name": "Scott Takeda",
+        "popularity": 0.4174,
+        "profile_path": "/5pJYULoxEHGb54vrut96c3dJ51J.jpg",
+        "cast_id": 45,
+        "character": "Mr. Yamata",
+        "credit_id": "5b1896770e0a261f9f002791",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1514481,
+        "known_for_department": "Acting",
+        "name": "Jonathan Tabler",
+        "original_name": "Jonathan Tabler",
+        "popularity": 0.1324,
+        "profile_path": null,
+        "cast_id": 69,
+        "character": "Rick Ferris",
+        "credit_id": "5dfeaef126dac1001760ca27",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1331643,
+        "known_for_department": "Acting",
+        "name": "Joji Yoshida",
+        "original_name": "Joji Yoshida",
+        "popularity": 0.228,
+        "profile_path": "/fqrbjWhK4TeuGESwGfPSitp6CTd.jpg",
+        "cast_id": 70,
+        "character": "Dr. Hiroshi",
+        "credit_id": "5dfeaf589824c80015e07c1f",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 164105,
+        "known_for_department": "Acting",
+        "name": "Carl Palmer",
+        "original_name": "Carl Palmer",
+        "popularity": 0.632,
+        "profile_path": "/lemNIhvuXhdKMJoRYQslTRNuNxY.jpg",
+        "cast_id": 71,
+        "character": "FDA Customs Agent",
+        "credit_id": "5dfeaf9c65686e0015936b89",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1939706,
+        "known_for_department": "Acting",
+        "name": "Martin Covert",
+        "original_name": "Martin Covert",
+        "popularity": 0.2963,
+        "profile_path": "/1aG46YTpob1UVlFA1izF4jm6HKs.jpg",
+        "cast_id": 72,
+        "character": "Ian",
+        "credit_id": "5dfeafaf65686e0018936005",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 60881,
+        "known_for_department": "Acting",
+        "name": "Douglas M. Griffin",
+        "original_name": "Douglas M. Griffin",
+        "popularity": 0.4175,
+        "profile_path": "/nCq4E6erWLPxC5woxQJu46mqyr.jpg",
+        "cast_id": 39,
+        "character": "Rog",
+        "credit_id": "56bdf7479251417347003ba2",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2487745,
+        "known_for_department": "Acting",
+        "name": "David Lichtenstein",
+        "original_name": "David Lichtenstein",
+        "popularity": 0.0284,
+        "profile_path": null,
+        "cast_id": 73,
+        "character": "Cop",
+        "credit_id": "5dfeb00a65686e0018936073",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1133294,
+        "known_for_department": "Writing",
+        "name": "Craig Borten",
+        "original_name": "Craig Borten",
+        "popularity": 0.4443,
+        "profile_path": "/ipwwwNFlWalAFbjxmw09RIxBaNS.jpg",
+        "cast_id": 74,
+        "character": "Quicksilver Cowboy",
+        "credit_id": "5dfeb01d65686e00189360c8",
+        "order": 33
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1371237,
+        "known_for_department": "Acting",
+        "name": "Henry Frost",
+        "original_name": "Henry Frost",
+        "popularity": 0.149,
+        "profile_path": "/bCxr8jEbSXrhWf7H3sUbY2PAeBA.jpg",
+        "cast_id": 75,
+        "character": "Gay Cowboy",
+        "credit_id": "5dfeb03e26dac1001760cf10",
+        "order": 34
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4469374,
+        "known_for_department": "Acting",
+        "name": "Arthur Smith",
+        "original_name": "Arthur Smith",
+        "popularity": 0.0107,
+        "profile_path": null,
+        "cast_id": 134,
+        "character": "Rodeo Announcer",
+        "credit_id": "669fc2cadf0005effd98fb5e",
+        "order": 35
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1514316,
+        "known_for_department": "Acting",
+        "name": "Adam Dunn",
+        "original_name": "Adam Dunn",
+        "popularity": 0.0595,
+        "profile_path": null,
+        "cast_id": 79,
+        "character": "Neddie Jay (uncredited)",
+        "credit_id": "625a47d5e0ec51195bbf922f",
+        "order": 36
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 103290,
+        "known_for_department": "Acting",
+        "name": "Juliet Reeves London",
+        "original_name": "Juliet Reeves London",
+        "popularity": 0.426,
+        "profile_path": "/tsb8lr6O62bWZj7g8Pr5FUCniPn.jpg",
+        "cast_id": 13,
+        "character": "Rodeo Girl (uncredited)",
+        "credit_id": "52fe4b239251416c910d1139",
+        "order": 37
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3128873,
+        "known_for_department": "Acting",
+        "name": "Jeanine Hill",
+        "original_name": "Jeanine Hill",
+        "popularity": 0.1886,
+        "profile_path": "/pqIVM2nmJxU6SmmVBpR3CiMpkve.jpg",
+        "cast_id": 76,
+        "character": "Rodeo Girl (uncredited)",
+        "credit_id": "60ccfa213a340b002939d4de",
+        "order": 38
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2075575,
+        "known_for_department": "Acting",
+        "name": "Sarah Eilts",
+        "original_name": "Sarah Eilts",
+        "popularity": 0.0769,
+        "profile_path": null,
+        "cast_id": 129,
+        "character": "Ron's Hooker (uncredited)",
+        "credit_id": "64e19c604a52f800e43968e6",
+        "order": 39
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1485916,
+        "known_for_department": "Acting",
+        "name": "Lily Virginia Filson",
+        "original_name": "Lily Virginia Filson",
+        "popularity": 0.0655,
+        "profile_path": "/5Rw5UcuAdBCkxaNUlQLQueN738C.jpg",
+        "cast_id": 130,
+        "character": "Dancer (uncredited)",
+        "credit_id": "64e19ca4371097011c546539",
+        "order": 40
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1272905,
+        "known_for_department": "Acting",
+        "name": "Steffie Grote",
+        "original_name": "Steffie Grote",
+        "popularity": 0.3641,
+        "profile_path": "/6kUkQOSoH393xpPiQEbS25UhrIU.jpg",
+        "cast_id": 131,
+        "character": "The Girl With The Snake Tattoo (uncredited)",
+        "credit_id": "64e19d825ab81a011c2f6bd5",
+        "order": 41
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 69371,
+        "known_for_department": "Directing",
+        "name": "Jean-Marc Vallée",
+        "original_name": "Jean-Marc Vallée",
+        "popularity": 0.5161,
+        "profile_path": "/2qeYBWtDDnkUDOiSsE43wwViwSt.jpg",
+        "credit_id": "52fe4b239251416c910d1115",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 59700,
+        "known_for_department": "Production",
+        "name": "Robbie Brenner",
+        "original_name": "Robbie Brenner",
+        "popularity": 0.4234,
+        "profile_path": "/9IBAfdNFLybTC0YBdiLV3VioIh4.jpg",
+        "credit_id": "52fe4b239251416c910d1147",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 63993,
+        "known_for_department": "Production",
+        "name": "Rachel Winter",
+        "original_name": "Rachel Winter",
+        "popularity": 0.1626,
+        "profile_path": null,
+        "credit_id": "52fe4b239251416c910d114d",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1287614,
+        "known_for_department": "Editing",
+        "name": "Martin Pensa",
+        "original_name": "Martin Pensa",
+        "popularity": 0.152,
+        "profile_path": null,
+        "credit_id": "52fe4b239251416c910d1159",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 69371,
+        "known_for_department": "Directing",
+        "name": "Jean-Marc Vallée",
+        "original_name": "Jean-Marc Vallée",
+        "popularity": 0.5161,
+        "profile_path": "/2qeYBWtDDnkUDOiSsE43wwViwSt.jpg",
+        "credit_id": "52fe4b239251416c910d115f",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5328,
+        "known_for_department": "Production",
+        "name": "Kerry Barden",
+        "original_name": "Kerry Barden",
+        "popularity": 0.5027,
+        "profile_path": "/yTEw7B4Cjxb3REemAHmCsmBm1U2.jpg",
+        "credit_id": "52fe4b239251416c910d1165",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 928272,
+        "known_for_department": "Production",
+        "name": "Rich Delia",
+        "original_name": "Rich Delia",
+        "popularity": 0.7849,
+        "profile_path": "/UiNvcLDmStXxpEmx6JrGKRI7UF.jpg",
+        "credit_id": "52fe4b239251416c910d116b",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 19689,
+        "known_for_department": "Production",
+        "name": "Paul Schnee",
+        "original_name": "Paul Schnee",
+        "popularity": 0.4524,
+        "profile_path": null,
+        "credit_id": "52fe4b239251416c910d1171",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21268,
+        "known_for_department": "Art",
+        "name": "John Paino",
+        "original_name": "John Paino",
+        "popularity": 0.597,
+        "profile_path": "/nyxXZK2bit8lJtG4LZusrPul64n.jpg",
+        "credit_id": "52fe4b239251416c910d1177",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1287615,
+        "known_for_department": "Art",
+        "name": "Javiera Varas",
+        "original_name": "Javiera Varas",
+        "popularity": 0.1652,
+        "profile_path": null,
+        "credit_id": "52fe4b239251416c910d117d",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 56759,
+        "known_for_department": "Production",
+        "name": "David L. Bushell",
+        "original_name": "David L. Bushell",
+        "popularity": 0.157,
+        "profile_path": null,
+        "credit_id": "52fe4b239251416c910d1183",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1031200,
+        "known_for_department": "Production",
+        "name": "Nicolas Chartier",
+        "original_name": "Nicolas Chartier",
+        "popularity": 0.3522,
+        "profile_path": "/59ptYCph60CtAtLmWuC9dASHhsp.jpg",
+        "credit_id": "52fe4b239251416c910d1189",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 64058,
+        "known_for_department": "Production",
+        "name": "Cassian Elwes",
+        "original_name": "Cassian Elwes",
+        "popularity": 0.2611,
+        "profile_path": null,
+        "credit_id": "52fe4b239251416c910d118f",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1128684,
+        "known_for_department": "Production",
+        "name": "Zev Foreman",
+        "original_name": "Zev Foreman",
+        "popularity": 0.3779,
+        "profile_path": "/9TrYoHiu7tqydG7BXZQh0Odip15.jpg",
+        "credit_id": "52fe4b239251416c910d1195",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1281376,
+        "known_for_department": "Production",
+        "name": "Logan Levy",
+        "original_name": "Logan Levy",
+        "popularity": 0.1389,
+        "profile_path": null,
+        "credit_id": "52fe4b239251416c910d119b",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1287616,
+        "known_for_department": "Production",
+        "name": "Joe Newcomb",
+        "original_name": "Joe Newcomb",
+        "popularity": 0.0118,
+        "profile_path": null,
+        "credit_id": "52fe4b239251416c910d11a1",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1287617,
+        "known_for_department": "Production",
+        "name": "Tony Notargiacomo",
+        "original_name": "Tony Notargiacomo",
+        "popularity": 0.0,
+        "profile_path": null,
+        "credit_id": "52fe4b239251416c910d11a7",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 16831,
+        "known_for_department": "Production",
+        "name": "Holly Wiersma",
+        "original_name": "Holly Wiersma",
+        "popularity": 0.1269,
+        "profile_path": null,
+        "credit_id": "52fe4b239251416c910d11b3",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2627085,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Kurt Swanson",
+        "original_name": "Kurt Swanson",
+        "popularity": 0.194,
+        "profile_path": null,
+        "credit_id": "61048f19d100b6002fa6261d",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2627086,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Bart Mueller",
+        "original_name": "Bart Mueller",
+        "popularity": 0.2301,
+        "profile_path": null,
+        "credit_id": "61048f217719d7002c98e101",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1867530,
+        "known_for_department": "Crew",
+        "name": "Alex Terzieff",
+        "original_name": "Alex Terzieff",
+        "popularity": 0.4901,
+        "profile_path": null,
+        "credit_id": "62c78c1458361b00555b9b4a",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1697578,
+        "known_for_department": "Production",
+        "name": "Parry Creedon",
+        "original_name": "Parry Creedon",
+        "popularity": 0.2261,
+        "profile_path": null,
+        "credit_id": "62c78e07b7abb5036bedd410",
+        "department": "Production",
+        "job": "Production Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1527008,
+        "known_for_department": "Art",
+        "name": "Jessica Lee",
+        "original_name": "Jessica Lee",
+        "popularity": 0.1255,
+        "profile_path": null,
+        "credit_id": "62c78e34706b9f004d350535",
+        "department": "Art",
+        "job": "Art Department Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2817286,
+        "known_for_department": "Art",
+        "name": "Roger Johnson",
+        "original_name": "Roger Johnson",
+        "popularity": 0.0732,
+        "profile_path": null,
+        "credit_id": "62c78e52a0b6b50725e48f21",
+        "department": "Art",
+        "job": "Graphic Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1020060,
+        "known_for_department": "Art",
+        "name": "Robert Covelman",
+        "original_name": "Robert Covelman",
+        "popularity": 0.1039,
+        "profile_path": null,
+        "credit_id": "62c78e6dc68b69004cdeb7cb",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1407729,
+        "known_for_department": "Art",
+        "name": "Gus Coto",
+        "original_name": "Gus Coto",
+        "popularity": 0.1657,
+        "profile_path": null,
+        "credit_id": "62c78e8ef056d5005429ac17",
+        "department": "Art",
+        "job": "Leadman"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1324792,
+        "known_for_department": "Art",
+        "name": "Selina van den Brink",
+        "original_name": "Selina van den Brink",
+        "popularity": 0.1581,
+        "profile_path": null,
+        "credit_id": "62c78f2da0b6b50725e48f94",
+        "department": "Art",
+        "job": "Set Decoration Buyer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1406281,
+        "known_for_department": "Camera",
+        "name": "Luis Lopez DeVictoria",
+        "original_name": "Luis Lopez DeVictoria",
+        "popularity": 0.1166,
+        "profile_path": null,
+        "credit_id": "62c78f55cf62cd0051091220",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1578002,
+        "known_for_department": "Camera",
+        "name": "Nicolas Marion",
+        "original_name": "Nicolas Marion",
+        "popularity": 0.1964,
+        "profile_path": null,
+        "credit_id": "62c922d7cddbbc004cddb267",
+        "department": "Camera",
+        "job": "First Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2477518,
+        "known_for_department": "Camera",
+        "name": "Jose Figueroa-Baez",
+        "original_name": "Jose Figueroa-Baez",
+        "popularity": 0.0304,
+        "profile_path": null,
+        "credit_id": "62c922ed95665800fe10da65",
+        "department": "Camera",
+        "job": "Second Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1407739,
+        "known_for_department": "Camera",
+        "name": "Anne Marie Fox",
+        "original_name": "Anne Marie Fox",
+        "popularity": 0.1289,
+        "profile_path": null,
+        "credit_id": "62c923343d4d96004c9f4a01",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1555495,
+        "known_for_department": "Sound",
+        "name": "Dick Hansen",
+        "original_name": "Dick Hansen",
+        "popularity": 0.1472,
+        "profile_path": null,
+        "credit_id": "62c9238a4b9bae00502cd7a6",
+        "department": "Sound",
+        "job": "Production Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1929516,
+        "known_for_department": "Sound",
+        "name": "Leonard Suwalski",
+        "original_name": "Leonard Suwalski",
+        "popularity": 0.1022,
+        "profile_path": null,
+        "credit_id": "62c9239e13a3200067ec2e09",
+        "department": "Sound",
+        "job": "Boom Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1818096,
+        "known_for_department": "Directing",
+        "name": "Mona Medawar",
+        "original_name": "Mona Medawar",
+        "popularity": 0.038,
+        "profile_path": null,
+        "credit_id": "62c92484595a5600d91bc933",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1936188,
+        "known_for_department": "Production",
+        "name": "John R.C. Davis",
+        "original_name": "John R.C. Davis",
+        "popularity": 0.1727,
+        "profile_path": null,
+        "credit_id": "62c924b9076ce8004e084349",
+        "department": "Production",
+        "job": "Production Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1814010,
+        "known_for_department": "Production",
+        "name": "Ian D. Navran",
+        "original_name": "Ian D. Navran",
+        "popularity": 0.1241,
+        "profile_path": null,
+        "credit_id": "62c924d7eea34d00504c8e8d",
+        "department": "Production",
+        "job": "Assistant Production Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2408127,
+        "known_for_department": "Production",
+        "name": "Brian Evans",
+        "original_name": "Brian Evans",
+        "popularity": 0.038,
+        "profile_path": null,
+        "credit_id": "62c92503df294500505bccb7",
+        "department": "Production",
+        "job": "Production Accountant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1612850,
+        "known_for_department": "Production",
+        "name": "Kolie Wegner",
+        "original_name": "Kolie Wegner",
+        "popularity": 0.0578,
+        "profile_path": null,
+        "credit_id": "62c92518498bc20692319250",
+        "department": "Production",
+        "job": "First Assistant Accountant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1827825,
+        "known_for_department": "Production",
+        "name": "Diana Ascher",
+        "original_name": "Diana Ascher",
+        "popularity": 0.092,
+        "profile_path": null,
+        "credit_id": "62c9253bcddbbc004cddb357",
+        "department": "Production",
+        "job": "Post Production Accountant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1920365,
+        "known_for_department": "Camera",
+        "name": "Richard Ball",
+        "original_name": "Richard Ball",
+        "popularity": 0.0855,
+        "profile_path": null,
+        "credit_id": "62c9259ceea34d00504c8eec",
+        "department": "Camera",
+        "job": "Key Grip"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2247755,
+        "known_for_department": "Lighting",
+        "name": "Renaldo Jackson",
+        "original_name": "Renaldo Jackson",
+        "popularity": 0.065,
+        "profile_path": null,
+        "credit_id": "62c9261e3d4d96004c9f4b35",
+        "department": "Lighting",
+        "job": "Gaffer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1538032,
+        "known_for_department": "Lighting",
+        "name": "Sidney Brisco",
+        "original_name": "Sidney Brisco",
+        "popularity": 0.1064,
+        "profile_path": null,
+        "credit_id": "62c9262d076ce80056629bd4",
+        "department": "Lighting",
+        "job": "Gaffer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1388484,
+        "known_for_department": "Art",
+        "name": "Andrew Wert",
+        "original_name": "Andrew Wert",
+        "popularity": 0.2046,
+        "profile_path": null,
+        "credit_id": "62c9266205f9cf004fddec5f",
+        "department": "Art",
+        "job": "Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2717183,
+        "known_for_department": "Art",
+        "name": "Hunter Wert",
+        "original_name": "Hunter Wert",
+        "popularity": 0.0489,
+        "profile_path": null,
+        "credit_id": "62c9267339a1a605164229de",
+        "department": "Art",
+        "job": "Assistant Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3237238,
+        "known_for_department": "Crew",
+        "name": "Katie Riggs",
+        "original_name": "Katie Riggs",
+        "popularity": 0.1276,
+        "profile_path": null,
+        "credit_id": "62c926dbc8113d00547957be",
+        "department": "Crew",
+        "job": "Special Effects Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1324809,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Linda Gardar",
+        "original_name": "Linda Gardar",
+        "popularity": 0.1035,
+        "profile_path": null,
+        "credit_id": "62c92703e8d028004f1858cd",
+        "department": "Costume & Make-Up",
+        "job": "Costume Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1322011,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Jennifer Kamrath",
+        "original_name": "Jennifer Kamrath",
+        "popularity": 0.2177,
+        "profile_path": null,
+        "credit_id": "62c9271bdf294500505bce18",
+        "department": "Costume & Make-Up",
+        "job": "Key Set Costumer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1512725,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Kat Percy",
+        "original_name": "Kat Percy",
+        "popularity": 0.2254,
+        "profile_path": null,
+        "credit_id": "62c927f939a1a60515bb9d19",
+        "department": "Costume & Make-Up",
+        "job": "Key Hair Stylist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3203973,
+        "known_for_department": "Production",
+        "name": "Leonard Reynolds III",
+        "original_name": "Leonard Reynolds III",
+        "popularity": 0.0994,
+        "profile_path": null,
+        "credit_id": "62c9281ec8113d004f9179f3",
+        "department": "Production",
+        "job": "Location Manager"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2191848,
+        "known_for_department": "Production",
+        "name": "Les Arceneaux",
+        "original_name": "Les Arceneaux",
+        "popularity": 0.0715,
+        "profile_path": null,
+        "credit_id": "62c9283edf29450068f4c698",
+        "department": "Production",
+        "job": "Assistant Location Manager"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2791841,
+        "known_for_department": "Art",
+        "name": "Scot Middleton",
+        "original_name": "Scot Middleton",
+        "popularity": 0.0761,
+        "profile_path": null,
+        "credit_id": "62c92863eea34d0055641cda",
+        "department": "Art",
+        "job": "Construction Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2188460,
+        "known_for_department": "Art",
+        "name": "David Dorretto",
+        "original_name": "David Dorretto",
+        "popularity": 0.0545,
+        "profile_path": null,
+        "credit_id": "62c9287a4b9bae0065eb4074",
+        "department": "Art",
+        "job": "Construction Foreman"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2862431,
+        "known_for_department": "Directing",
+        "name": "Kevin Lum",
+        "original_name": "Kevin Lum",
+        "popularity": 0.1465,
+        "profile_path": null,
+        "credit_id": "62c928ca3d4d960054373a48",
+        "department": "Directing",
+        "job": "Second Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1919837,
+        "known_for_department": "Production",
+        "name": "Justin Coulter",
+        "original_name": "Justin Coulter",
+        "popularity": 0.1929,
+        "profile_path": null,
+        "credit_id": "62c928fd595a5600db7e0713",
+        "department": "Production",
+        "job": "Extras Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1421255,
+        "known_for_department": "Crew",
+        "name": "A. Welch Lambeth",
+        "original_name": "A. Welch Lambeth",
+        "popularity": 0.3061,
+        "profile_path": null,
+        "credit_id": "62c9292905f9cf00678593de",
+        "department": "Crew",
+        "job": "Transportation Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1950641,
+        "known_for_department": "Crew",
+        "name": "Rick Davis",
+        "original_name": "Rick Davis",
+        "popularity": 0.0808,
+        "profile_path": null,
+        "credit_id": "62c92942e8d0280057a5ee89",
+        "department": "Crew",
+        "job": "Transportation Captain"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1648036,
+        "known_for_department": "Crew",
+        "name": "Jeanmarie Murphy-Burke",
+        "original_name": "Jeanmarie Murphy-Burke",
+        "popularity": 0.1044,
+        "profile_path": null,
+        "credit_id": "62c9296d4b9bae0065eb40d1",
+        "department": "Crew",
+        "job": "Unit Publicist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1177048,
+        "known_for_department": "Crew",
+        "name": "Pierre Thériault",
+        "original_name": "Pierre Thériault",
+        "popularity": 0.1539,
+        "profile_path": null,
+        "credit_id": "62c92a003d4d96004fa767d0",
+        "department": "Crew",
+        "job": "Post Production Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1425356,
+        "known_for_department": "Sound",
+        "name": "Martin Pinsonnault",
+        "original_name": "Martin Pinsonnault",
+        "popularity": 0.1547,
+        "profile_path": "/2mbqqSxFZ8madIS4KWjBmRXGXBy.jpg",
+        "credit_id": "62c92a75c8113d004c7b1d05",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1425356,
+        "known_for_department": "Sound",
+        "name": "Martin Pinsonnault",
+        "original_name": "Martin Pinsonnault",
+        "popularity": 0.1547,
+        "profile_path": "/2mbqqSxFZ8madIS4KWjBmRXGXBy.jpg",
+        "credit_id": "62c92a85eea34d004d73663b",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1577946,
+        "known_for_department": "Sound",
+        "name": "Claire Pochon",
+        "original_name": "Claire Pochon",
+        "popularity": 0.2355,
+        "profile_path": null,
+        "credit_id": "62c92aab05f9cf004fddedd8",
+        "department": "Sound",
+        "job": "Dialogue Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1724966,
+        "known_for_department": "Sound",
+        "name": "Mireille Morin",
+        "original_name": "Mireille Morin",
+        "popularity": 0.0669,
+        "profile_path": null,
+        "credit_id": "62c92ac8c8113d004f917b37",
+        "department": "Sound",
+        "job": "ADR Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1891010,
+        "known_for_department": "Sound",
+        "name": "Anton Fischlin",
+        "original_name": "Anton Fischlin",
+        "popularity": 0.1054,
+        "profile_path": null,
+        "credit_id": "62c92ae790b87e07586381ba",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1891010,
+        "known_for_department": "Sound",
+        "name": "Anton Fischlin",
+        "original_name": "Anton Fischlin",
+        "popularity": 0.1054,
+        "profile_path": null,
+        "credit_id": "62c92af9e8d0280052f067e3",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1891011,
+        "known_for_department": "Sound",
+        "name": "Paul Col",
+        "original_name": "Paul Col",
+        "popularity": 0.1707,
+        "profile_path": null,
+        "credit_id": "62c92b22e8d0280057a5ef3e",
+        "department": "Sound",
+        "job": "First Assistant Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2106878,
+        "known_for_department": "Sound",
+        "name": "Samuel Gagnon-Thibodeau",
+        "original_name": "Samuel Gagnon-Thibodeau",
+        "popularity": 0.2398,
+        "profile_path": null,
+        "credit_id": "62c92b5e39a1a605141669bd",
+        "department": "Sound",
+        "job": "Assistant Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1536195,
+        "known_for_department": "Sound",
+        "name": "Simon Meilleur",
+        "original_name": "Simon Meilleur",
+        "popularity": 0.2897,
+        "profile_path": null,
+        "credit_id": "62c92b7ce8131d068a9b7778",
+        "department": "Sound",
+        "job": "Foley Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1650728,
+        "known_for_department": "Sound",
+        "name": "Jo Caron",
+        "original_name": "Jo Caron",
+        "popularity": 0.4321,
+        "profile_path": "/2wQ2rlpWoyiJpwjxtDdlukW1KjB.jpg",
+        "credit_id": "62c92b8e8a88b2004c421482",
+        "department": "Sound",
+        "job": "Foley Recording Engineer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1891011,
+        "known_for_department": "Sound",
+        "name": "Paul Col",
+        "original_name": "Paul Col",
+        "popularity": 0.1707,
+        "profile_path": null,
+        "credit_id": "62c92ba14b9bae00502cdaf4",
+        "department": "Sound",
+        "job": "Foley Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1304298,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Melanie Deforrest",
+        "original_name": "Melanie Deforrest",
+        "popularity": 0.149,
+        "profile_path": null,
+        "credit_id": "5723e667c3a3681347000f36",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1414984,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Adruitha Lee",
+        "original_name": "Adruitha Lee",
+        "popularity": 0.3429,
+        "profile_path": "/rBaJQex09HKKBqh2SQOhjP6gR37.jpg",
+        "credit_id": "5b02b86b0e0a2623ec01629e",
+        "department": "Costume & Make-Up",
+        "job": "Hair Department Head"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 13152,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Robin Mathews",
+        "original_name": "Robin Mathews",
+        "popularity": 0.2714,
+        "profile_path": null,
+        "credit_id": "5b02b887c3a3686c860132f3",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Department Head"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2152713,
+        "known_for_department": "Camera",
+        "name": "Yves Bélanger",
+        "original_name": "Yves Bélanger",
+        "popularity": 0.3322,
+        "profile_path": null,
+        "credit_id": "5bc6960d92514136be0020a1",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1133294,
+        "known_for_department": "Writing",
+        "name": "Craig Borten",
+        "original_name": "Craig Borten",
+        "popularity": 0.4443,
+        "profile_path": "/ipwwwNFlWalAFbjxmw09RIxBaNS.jpg",
+        "credit_id": "5dfea899d236e600128d3b8e",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 74342,
+        "known_for_department": "Writing",
+        "name": "Melisa Wallack",
+        "original_name": "Melisa Wallack",
+        "popularity": 0.4687,
+        "profile_path": null,
+        "credit_id": "5dfea8a59824c80017e0accc",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1394489,
+        "known_for_department": "Production",
+        "name": "Nathan Ross",
+        "original_name": "Nathan Ross",
+        "popularity": 0.2419,
+        "profile_path": null,
+        "credit_id": "5dfea9bf65686e0015935e6e",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1511588,
+        "known_for_department": "Production",
+        "name": "Michael Sledd",
+        "original_name": "Michael Sledd",
+        "popularity": 0.1212,
+        "profile_path": null,
+        "credit_id": "5dfeaa0326dac100146138fd",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1697578,
+        "known_for_department": "Production",
+        "name": "Parry Creedon",
+        "original_name": "Parry Creedon",
+        "popularity": 0.2261,
+        "profile_path": null,
+        "credit_id": "5dfeaa10d1a8930014883c38",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1425356,
+        "known_for_department": "Sound",
+        "name": "Martin Pinsonnault",
+        "original_name": "Martin Pinsonnault",
+        "popularity": 0.1547,
+        "profile_path": "/2mbqqSxFZ8madIS4KWjBmRXGXBy.jpg",
+        "credit_id": "5dfeaa6fd1a893001287bb87",
+        "department": "Sound",
+        "job": "Sound Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1470535,
+        "known_for_department": "Visual Effects",
+        "name": "Marc Cote",
+        "original_name": "Marc Cote",
+        "popularity": 0.2068,
+        "profile_path": null,
+        "credit_id": "5dfeaa929824c80013e05ee6",
+        "department": "Visual Effects",
+        "job": "VFX Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1511588,
+        "known_for_department": "Production",
+        "name": "Michael Sledd",
+        "original_name": "Michael Sledd",
+        "popularity": 0.1212,
+        "profile_path": null,
+        "credit_id": "5dfeab39d236e600168d0c50",
+        "department": "Production",
+        "job": "Unit Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1837277,
+        "known_for_department": "Directing",
+        "name": "Urs Hirschbiegel",
+        "original_name": "Urs Hirschbiegel",
+        "popularity": 0.1762,
+        "profile_path": null,
+        "credit_id": "5dfeab539824c80015e077f1",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1938435,
+        "known_for_department": "Directing",
+        "name": "Mark C. Stevens",
+        "original_name": "Mark C. Stevens",
+        "popularity": 0.1159,
+        "profile_path": null,
+        "credit_id": "5dfeab8c65686e0013942471",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6339047,
+        "known_for_department": "Sound",
+        "name": "AA. VV.",
+        "original_name": "AA. VV.",
+        "popularity": 0.0652,
+        "profile_path": null,
+        "credit_id": "6a510512d6316ae73166c07d",
+        "department": "Sound",
+        "job": "Music"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 740,
+        "name": "aids"
+      },
+      {
+        "id": 1013,
+        "name": "homophobia"
+      },
+      {
+        "id": 1019,
+        "name": "rodeo"
+      },
+      {
+        "id": 1556,
+        "name": "texas"
+      },
+      {
+        "id": 5565,
+        "name": "biography"
+      },
+      {
+        "id": 5720,
+        "name": "dallas, texas"
+      },
+      {
+        "id": 9672,
+        "name": "based on true story"
+      },
+      {
+        "id": 9766,
+        "name": "hiv"
+      },
+      {
+        "id": 14964,
+        "name": "drugs"
+      },
+      {
+        "id": 158718,
+        "name": "lgbt"
+      },
+      {
+        "id": 160929,
+        "name": "treatment"
+      },
+      {
+        "id": 208289,
+        "name": "1980s"
+      },
+      {
+        "id": 208788,
+        "name": "medical drama"
+      },
+      {
+        "id": 208798,
+        "name": "trans woman"
+      },
+      {
+        "id": 325768,
+        "name": "apologetic"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Loosely based on the true-life tale of Ron Woodroof, a drug-taking, women-loving, homophobic man who in 1986 was diagnosed with HIV/AIDS and given thirty days to live.",
+          "runtime": 117,
+          "tagline": "Dare to live.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Losjes gebaseerd op het waargebeurde verhaal rond Ron Woodroof, een drugsgebruiker, vrouwenversierder en homofoob die in 1986 de diagnose HIV en Aids gesteld kreeg en nog slechts dertig dagen te leven zou hebben.",
+          "runtime": 117,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "http://www.focusfeatures.com/dallas_buyers_club",
+          "overview": "Basada en la vida real de Ron Woodroof, un cowboy de rodeo texano, drogadicto y mujeriego, al que en 1986 le diagnosticaron SIDA y le pronosticaron un mes de vida. Empezó entonces a tomar AZT, el único medicamento disponible en aquella época para luchar contra tan terrible enfermedad",
+          "runtime": 117,
+          "tagline": "Atrévete a vivir.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Реальная история Рона Вудруфа, техасского электрика, у которого в 1985 году обнаружили СПИД. Врачи отвели ему всего 30 дней, но он не пожелал смириться со смертным приговором и сумел продлить свою жизнь, принимая нетрадиционные лекарства, а затем наладил подпольный бизнес по продаже их другим больным.",
+          "runtime": 118,
+          "tagline": "Осмелиться жить",
+          "title": "Далласский клуб покупателей"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Ron Woodroof é um electricista que descobre ser portador do vírus da SIDA e tem apenas seis meses de vida. Frustrado com os tratamentos disponíveis, começa a usar drogas alternativas que provam ter melhor resultado e cria um mercado alternativo de medicamentos para seropositivos.",
+          "runtime": 117,
+          "tagline": "Luta pela tua vida.",
+          "title": "O Clube de Dallas"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "https://www.voltagepictures.com/library/detail?id=131e77c6-d02a-e211-a8d1-d4ae527c3b65",
+          "overview": "1986, Dallas, Texas. Ron Woodroof, cow‐boy de 35 ans, des bottes, un Stetson. Sa vie: sexe, drogue et rodéo. Tout bascule quand le sida (VIH) est diagnostiqué avec une espérance de vie de trente jours. Soulevé par l’impuissance du corps médical qui n'a le droit qu'à l'inefficace AZT, il recourt à des traitements alternatifs de l'Étranger non officiels. Au fil du temps, il rassemble d’autres malades en quête de guérison : le « Dallas Buyers Club » est né. Mais son succès gêne les lobbies, Ron doit s’engager dans une bataille contre les laboratoires et les autorités fédérales. C’est son combat pour une nouvelle cause et pour sa propre vie.  Film librement inspiré de la vie de Ron Woodroof (1950 - 1992).",
+          "runtime": 116,
+          "tagline": "Oser vivre!",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Film, uyuşturucu bağımlısı ve HIV taşıyıcısı Ron Woodroof'un hayatından esinleniyor. Ron Woodroof'a 1986 yılında AIDS yüzünden 30 günlük ömür biçilir. Teşhis sonrası FDA kurumundan yasal onaylı olarak kullanabileceği tek ilaç olan AZT'yi almaya başlayan Ron hızla ölümün eşiğine doğru sürüklendiğini fark eder. Çareyi ABD'de yasal olmayan ama dünyanın dört bir yanında bulunan, doğal ilaçlara başvurmakta bulur. Kendisiyle ilgilenen doktorlardan biri olan arkadaşı Eve Saks'ın da yardımıyla Ron farkında olmadan çevresindeki hastalar içinde bir iletişim ve satış ağı kurmuş olur. \"Dallas Buyers Club\" olarak bilinen bu oluşum FDA'nın tedavisi yerine alternatif tıbbı tercih edenlerin çaresi olur ve dahası hastalar üzerinde onaylı AZT'den daha çok işe yarar. Fakat durum çok geçmeden fark edilir ve ilaç firmaları ve FDA Ron'a karşı büyük bir savaş açar.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Sınırsızlar Kulübü"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "„The Dallas Buyers Club” to prawdziwa historia elektryka z Teksasu - Rona Woodroofa, u którego w 1986 roku zdiagnozowano AIDS. Biorąc pod uwagę zaledwie parę miesięcy życia oraz brak dostępnych opcji leczenia, sfrustrowany podjął się radykalnych działań. Aby przetrwać, zaczął przemycać z całego świata nietoksyczne i antywirusowe leki, nielegalne w USA. Gdy okazały się one alternatywnym i skutecznym rozwiązaniem, Ron stworzył lukratywny biznes przemytników i tak powstał tytułowy Dallas Buyers Club. Klub, których członkowie czyli chorzy na AIDS za określoną sumę pieniędzy mieli dostęp do tej nowatorskiej formy kuracji.",
+          "runtime": 117,
+          "tagline": "",
+          "title": "Witaj w Klubie"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "1986-ban járunk, amikor egy Texasban élő villanyszerelőnél AIDS-et diagnosztizálnak. Ő ezt követően Mexikóba utazik, hogy illegális gyógyszert csempésszen és adjon el sorstársainak. Igaz történet alapján.",
+          "runtime": 117,
+          "tagline": "",
+          "title": "Mielőtt meghaltam"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Сюжетът на филма е по истински случай и разказва историята на електротехник от Далас, Рон Уудфор, който е с диагноза СПИН. Той отказва да приеме, че няма шансове за спасение и предприема нелегален внос на алтернативни лекарства за лечението на болестта. Скоро създава \"Клубът на купувачите\" от където и други хора могат да се снабдят с алтернативните лекарства. Много скоро обаче той става мишена на могъщите фармацевтични компании и американското правителство.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Клубът на купувачите от Далас"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "Baserad på den sanna historien om Ron Woodroof, en homofobisk narkoman som 1986 fick diagnosen fullt utvecklad HIV/AIDS, och beskedet att han bara hade trettio dagar kvar att leva. För att överleva började han smuggla ett läkemedel som fortfarande var olagligt i USA. Med hjälp av hans läkare och andra patienter skapade han Dallas Buyers Club, den första av flera som spreds över landet och erbjöd betalande medlemmar alternativa behandlingsmetoder.",
+          "runtime": 117,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "http://dallasbuyersclub.de/",
+          "overview": "Dallas, 1985: Der Cowboy Ron Woodroof führt ein exzessives Leben auf der Überholspur. Rodeos, Alkohol, Koks und Frauen bestimmen seinen Alltag. Als Woodroof wegen einer Schlägerei im Krankenhaus landet, eröffnet ihm der Arzt nach einer Routineuntersuchung, dass er HIV-positiv ist und nur noch 30 Tage zu leben hat. Die Welt des homophoben Texaners bricht zusammen. Nachdem ihm das von seiner Ärztin Dr. Eve Saks verschriebene, einzige legale Medikament AZT mehr schadet als nutzt, sucht er nach Alternativen. Ron wird in Mexiko fündig und beginnt, die in den USA illegalen Medikamente im großen Stil ins Land zu schmuggeln. Um sein Geschäft noch lukrativer zu machen, lässt er sich auf einen Deal mit dem homosexuellen Rayon ein: Gemeinsam gründen sie den „Dallas Buyers Club“.",
+          "runtime": 117,
+          "tagline": "Trau dich zu leben",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "La storia vera di Ron Woodroof, un elettricista/cowboy ribelle del Texas al quale, nel 1986, viene diagnosticato l’AIDS, con una prognosi di pochi giorni di vita. Frustrato dalla mancanza di opzioni mediche disponibili e tutt’altro che rassegnato a questa sorta di condanna a morte, Ron trova un’ancora di salvezza nei farmaci alternativi e in un mix di vitamine di sua invenzione. Entra così in contatto con altri ammalati e familiarizza con loro, superando l’iniziale omofobia e ritrovandosi al centro di un cospicuo business di contrabbando. Inizia così una tesissima partita a scacchi con la legge che vieta i farmaci da lui usati e con la polizia.",
+          "runtime": 117,
+          "tagline": "A volte ci vuole un truffatore per cambiare il mondo",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "1986年美国达拉斯市，恐同的德州电工罗恩·伍德鲁夫（马修·麦康纳 Matthew McConaughey 饰）发现自己患上“同志病”——艾滋，生命只剩30天。他使用的AZT（叠氮胸苷）是当时美国药管局唯一批准面市的抗艾药物，但毒性极大。为了活下去，罗恩开始研究各种抗艾处方和替代疗法，甚至走私来自世界各地未经批准的药物。在医生萨克斯（詹妮弗·加纳 Jennifer Garner 饰）和异装癖同性恋雷蒙（杰瑞德·莱托 Jared Leto 饰）的帮助下，罗恩开始成立了一个叫做“达拉斯买家俱乐部”的地下组织，为艾滋病人提供更多“非常规疗法”，很多患病的男女同性恋亦求助于他。他的举动自然受到了药管局和药商的阻挠和施压。罗恩最终在1992年9月去世，离他被告知只剩30天可活已经过去了2557天。在这近7年时间里，他坚持不懈的与病魔、与药管局及制药商进行艰苦的斗争，享受真正活过的人生...... 本片根据真人真事改编，讲述一个绝症病人如何努力求生并拯救成千上万面临同样境遇的人的故事，提名金球奖剧情类最佳男主/男配以及获得大小29个奖项。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "达拉斯买家俱乐部"
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "Du har tredive dage tilbage at leve i! Det er den besked rodeocowboyen og stofmisbrugeren Ron Woodroof får, da han får konstateret AIDS i 1986.",
+          "runtime": 117,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "homepage": "",
+          "overview": "Píše sa rok 1985. Elektrikár a príležitostný jazdec rodea Ron Woodroof sa od lekárov dozvedá, že má AIDS a že mu neostáva viac ako 30 dní života. Doktori si s dovtedy novou smrteľnou chorobou nevedia dať rady a tak Ronovi viac-menej dokážu poradiť jediné – pošlú ho domov zomrieť. Ale Ron sa nevzdáva, púšťa sa do bitky o svoj život s lekármi, farmaceutickými firmami, úradníkmi a hľadá cestu ako prežiť.",
+          "runtime": 117,
+          "tagline": "Za svoj život musíš bojovať",
+          "title": "Klub poslednej nádeje"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "http://m.focusfeatures.com/dallas_buyers_club/",
+          "overview": "Το 1986, ο Ron Woodrοοf, ένας ομοφοβικός καουμπόι από το Ντάλας διαγνώστηκε με AIDS. Ενώ οι γιατροί του έδιναν μόνο τριάντα μέρες ζωής, ο Woodroοf ήταν αποφασισμένος να παλέψει για τη ζωή του. Έτσι, ίδρυσε το Dallas Buyers Club και νομιμοποίησε τη διακίνηση εναλλακτικών θεραπειών από το εξωτερικό, εξασφαλίζοντας τη χορήγησή τους σε όποιον τις είχε ανάγκη. Ο Woodroof κατάφερε όχι μόνο να ζήσει πολύ περισσότερο από τις προβλέψεις των γιατρών -6 χρόνια για την ακρίβεια- αλλά και να γίνει ένας καλύτερος άνθρωπος.",
+          "runtime": 0,
+          "tagline": "Πάλεψε για τη ζωή σου",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "방탕한 생활을 하며 로데오를 즐기는 전기 기술자 론 우드루프는 어느 날 의사로부터 에이즈진단을 받게 된다. 그에게 남은 시간은 단 30일…! 죽음을 맞이할 준비가 되어있지 않던 론은 치료제로 복용했던 약물이 효과가 없다는 사실을 알게 된 후, 자국에서는 금지된 약물을 다른 나라에서 밀수해 들여오기 시작한다. 그러던 중 우연히 알게 된 에이즈 감염자 레이언과 함께 달라스 바이어스 클럽을 만들고, 회원제로 자신과 같은 병을 앓는 환자들에게 밀수한 치료 약물을 판매하기 시작하는데…",
+          "runtime": 0,
+          "tagline": "달라스 바이어스 클럽에 오신 것을 환영합니다!",
+          "title": "달라스 바이어스 클럽"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Píše se rok 1985. Elektrikář a příležitostný jezdec rodea Ron Woodroof se od lékařů dozvídá, že má AIDS a že mu nezbývá více než 30 dnů života. Doktoři si s tehdy novou smrtelnou nemocí nevědí rady, a tak Ronovi víceméně dokážou poradit jediné – pošlou jej domů umřít. Ale Ron to nevzdává, pouští se do bitvy o svůj život s lékaři, farmaceutickými firmami, úředníky a hledá cestu jak přežít. Vyráží do Mexika, ale nehledá tam drogové bosse, hledá alternativní možnosti léčby AIDS, a jeho šancí se tak stane mezinárodní černý trh s neschválenými léky. A protože nemá jinou možnost ani co ztratit, začne tyto léky pašovat přes hranice do USA. Zvláštního spojence Ron najde v Rayonovi (Jared Leto), transsexuálovi, který má stejnou touhu po životě i stejnou diagnózu. Naštěstí Rayon sdílí Ronova podnikatelského ducha, a tak spolu začnou hledat cestu, jak se vyhnout vládním sankcím namířeným proti prodeji neschválených léků. Film Klub poslední naděje je inspirován skutečnými událostmi.",
+          "runtime": 117,
+          "tagline": "",
+          "title": "Klub poslední naděje"
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "Ron Woodroof on teksasilainen sähköinsinööri, joka rakastaa rodeota, naisia ja päihdyttäviä aineita. Woodroof elää villiä ja vapaata poikamieselämää vailla huolta huomisesta. Kaikki muuttuu, kun Ron sairastuu. Vuosi on 1985 ja Ron saa kuulla saaneensa HIV-infektion. Lääkärit antavat hänelle 30 päivää elinaikaa. Aikana, jolloin sairaudesta luultiin enemmän kuin tiedettiin, diagnoosi tarkoitti lyhyttä, tuskien ja häpeän täyttämää elämää ennen nopeasti koittavaa, kivuliasta kuolemaa.  Woodroof ei tyydy kohtaloonsa. Edes tieto hoitokeinojen ja lääkkeiden puuttumisesta ei lannista miestä, vaan hän ryhtyy aktiivisesti etsimään vaihtoehtoisia hoitokeinoja ja parasta mahdollista lääkitystä itselleen ja kohtalotovereilleen.",
+          "runtime": 117,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "דרמה המבוססת על סיפורו האמיתי של רון וודרוף, חשמלאי ורוכב רודיאו מפוקפק והומופוב מדאלאס, המגלה יום אחד כי הוא חולה באיידס. אחרי ניסיון כושל בטיפול ניסיוני הוא מחפש נחמה במקסיקו ומגלה שקיים טיפול יעיל בהרבה שאינו חוקי בארה\"ב. במוחו הקודח עולה הרעיון להבריח את התרופות ולמכור אותן לחולים נוספים, ויחד עם טרנסווסטיט שפגש הוא פותח את \"מועדון הקונים של דאלאס\". מת'יו מקונהיי וג'ארד לטו (\"רקוויאם לחלום\") זכו בפרס האוסקר על תפקידם בסרט.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "מועדון הלקוחות של דאלאס"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "În Texasul anilor ’80, electricianul Ron Woodroof este diagnosticat cu HIV și primește un prognostic sumbru. Refuzând să se resemneze, pornește o luptă cu sistemul medical și companiile farmaceutice și creează o rețea prin care pacienții pot avea acces la tratamente alternative.",
+          "runtime": 117,
+          "tagline": "Ce nu te omoară te face mai puternic",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "1985年、電気工でロデオカウボーイのロン・ウッドルーフは、HIV陽性と診断され余命が30日だと言い渡される。アメリカには認可治療薬が少ないことを知った彼は代替薬を探すためメキシコへ向かい、本国への密輸を試みる。偶然出会った性同一性障害でエイズを患うレイヨンと一緒に、国内未承認の薬を販売する「ダラス・バイヤーズクラブ」を設立するが……。＜1980年代当時無認可だったHIV代替治療薬を密輸販売し、アメリカのHIV患者が特効薬を手にできるよう奔走した実在のカウボーイの半生を映画化した人間ドラマ。HIV陽性と診断されたカウボーイをマシュー・マコノヒーが演じ、21キロも減量しエイズ患者という難役に挑んだ。＞",
+          "runtime": 117,
+          "tagline": "「くたばれ！」と社会は言った。 「くたばるか！」と男はたった一人で戦いを挑んだ。",
+          "title": "ダラス・バイヤーズクラブ"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Ron Woodroof, um eletricista heterossexual de Dallas, foi diagnosticado com AIDS em 1986, durante uma das épocas mais obscuras da doença. Embora os médicos tenham lhe dado apenas alguns meses de vida, Woodroof se recusou a aceitar o prognóstico e, procurando tratamentos alternativos, ele passa a contrabandear drogas ilegais do México.",
+          "runtime": 116,
+          "tagline": "Às vezes, é preciso um vigarista para mudar o mundo.",
+          "title": "Clube de Compras Dallas"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "1985年，朗伍羅夫被診斷出愛滋病，恐怕來日無多。不願輕易放棄的他在墨西哥找到控制病情方法，決定與病友將這些未經許可的藥品偷渡給同樣在掙扎的人們，攜手為了生命奮鬥。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "藥命俱樂部"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "1985 рік. Техаському ковбою, гравцеві і хулігану ставлять страшний діагноз СНІД і дають не більше місяця життя. Але підприємливий головний герой не здається. Разом з новим другом, він налагоджує вигідний бізнес — контрабанду нелегальних ліків — і організовує \"Далласький клуб покупців\".",
+          "runtime": 0,
+          "tagline": "Не бійтеся жити",
+          "title": "Далласький клуб покупців"
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "homepage": "",
+          "overview": "Basert på sann historie om Ron Woodroof, en narkotikabrukende, kvinne-kjær, homofob mann som i 1986 ble diagnostisert med hiv / aids og gitt tretti dager igjen å leve.",
+          "runtime": 117,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "homepage": "",
+          "overview": "L'any 1986, Ron Woodroof, un cowboy drogoaddicte i faldiller, queda del tot sorprès quan li anuncien que és seropositiu. Ell és un home molt home i veu la sida com una malaltia d'homosexuals. Els metges li donen trenta dies de vida, però ell es rebel·la contra el tractament que li proposen i busca alternatives. Les que troba tenen l'inconvenient que no són aprovades als Estats Units, però ell no es dona per vençut i prova totes les vies dins i fora de la llei per fer arribar medicaments a qui està com ell.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Dallas Buyers Club"
+        }
+      },
+      {
+        "iso_3166_1": "LV",
+        "iso_639_1": "lv",
+        "name": "Latviešu",
+        "english_name": "Latvian",
+        "data": {
+          "homepage": "",
+          "overview": "Teksasas kovboja Rona Vudrūfa dzīvi satricina pēkšņa diagnoze - HIV pozitīvs. Dzīvot viņam atlikušas 30 dienas. Tolaik, 1985.gadā tikai sāka apzināties AIDS izplatību un to, kā cīnīties ar šo vīrusu. Rons, no kura novērsās daudzi viņa kādreizējie draugi, sāk pats meklēt legālus un nelegālus ārstēšanās veidus...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Dalasas pircēju klubs"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "故事發生在 80 年代的美國，電工 Ron 生活荒唐靡爛，更被驗出對愛滋病毒呈陽性反應。醫生告訴他只能多活 30 天，由於當時美國的合法藥物非但昂貴，而且效用成疑。不甘心回家等死的 Ron，開始尋求替代療法為自己續命。皇天不負有心人，Ron 在墨西哥找到實驗新藥，並把藥物走私到美國，成立「買傢俱樂部」，為有需要的人士供藥，更成為意外梟雄。從歧視到挺身而出，由自救到救人，向僵化的醫療制度説「不」，為生命爭取最後一口氣。",
+          "runtime": 0,
+          "tagline": "多一秒 多一分 多一年 不屈服 不認輸 不妥協",
+          "title": "續命梟雄"
+        }
+      },
+      {
+        "iso_3166_1": "BS",
+        "iso_639_1": "bs",
+        "name": "Bosanski",
+        "english_name": "Bosnian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "Dallas 1985. Električar i povremeni jahač bikova- Ron Woodroof voli“ težak“ život: previše puši, pije, uzima kokain i naravno uživa u seksu. On je također i tipičan „seljak“ sa rasističkom i homofobnom ideologijom. Kad se na poslu ozlijedi i završi u bolnici doznaje da ima HIV i da će umrijeti u roku 30 dana. Ljut je i gnjevan, pogotovo zato jer ima „ pedersku“ bolest.",
+          "runtime": 117,
+          "tagline": "Istinita priča o muškarcu koji je pružio novu šansu oboljelima od HIV-a",
+          "title": "Dobri dileri iz Dallasa"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "En 1985 Dallas, el electricista y estafador Ron Woodroof trabaja en todo el sistema para ayudar a los pacientes de SIDA a obtener la medicación que necesitan después de que se le diagnostica la enfermedad.",
+          "runtime": 0,
+          "tagline": "Atrévete a vivir",
+          "title": "El Club de los Desahuciados"
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "homepage": "",
+          "overview": "Tikrais faktais paremtas, 3 „Oskarus“ pelnęs, filmas pasakoja apie Roną Vudrufą, kuris iš gyvenimo ėmė viską – svaigalus, kvaišalus, nesibaigiančius lošimus ir lengvai prieinamą seksą. Kartą apsilankęs pas gydytoją vyras sužino turintis ŽIV, medikai sako, kad gyventi jam liko ne daugiau kaip trisdešimt dienų. Jis ima skaityti viską, ką tik randa apie savo ligą. Sužinojęs, kad yra bandomieji vaistai šiai ligai gydyti, jis nedvejodamas ryžtasi pabandyti. Kartą Amerikoje negavęs vartojamų medikamentų, jis išsiruošia į Meksiką pas gydytoją Vasą, o šis jam pasiūlo dar vieną alternatyvą.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Dalaso klubas"
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "يرصد الفيلم قصة رون وودروف (ماثيو ماكونهي)، رون كان مدخنًا ومعاقرًا للخمر وللمخدرات بالإضافة إلى أنه كان كثير العلاقات وعنصريًا. بعد أن يصاب رون في العمل يذهب للمستشفى وهناك يخبره الأطباء بأنه مصاب بمرض نقص المناعة المكتسبة (الإيدز) وربما سيموت خلال شهر. في البداية يعيش رون في حالة إنكار ممزوجة بالغضب ويكتشف أنه لن يقدر تحمل تكلفة الدواء. يقرر رون بذل كل السبل المتاحة من أجل إنقاذ حياته ليجد نفسه يساعد من كان يبغضهم.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "نادي دالاس للمشترين"
+        }
+      },
+      {
+        "iso_3166_1": "BE",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Ron Woodroof weigert het doodvonnis van zijn arts te aanvaarden na zijn AIDS-diagnose in 1986 en smokkelt medicijnen uit het buitenland.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "ID",
+        "iso_639_1": "id",
+        "name": "Bahasa Indonesia",
+        "english_name": "Indonesian",
+        "data": {
+          "homepage": "",
+          "overview": "Menolak menerima vonis mati dari dokternya setelah didiagnosis mengidap AIDS pada tahun 1986, Ron Woodroof menyelundupkan obat-obatan dari luar negeri.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "AT",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Ron Woodroof will das AIDS-bedingte Todesurteil seines Arztes im Jahr 1986 nicht akzeptieren und beschließt, Medikamente aus dem Ausland in die USA zu schmuggeln.",
+          "runtime": 0,
+          "tagline": "Trau dich zu leben",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CH",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Ron Woodroof will das AIDS-bedingte Todesurteil seines Arztes im Jahr 1986 nicht akzeptieren und beschließt, Medikamente aus dem Ausland in die USA zu schmuggeln.",
+          "runtime": 117,
+          "tagline": "Ich habe nur ein Leben. Es soll was bedeuten.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "homepage": "",
+          "overview": "Dallas Buyers Club là bộ phim tâm lí với chủ đề về căn bênh thế kỉ HIV, lấy cảm hứng từ câu chuyện có thật vào năm 1986, Ron Woodroof với cuộc sống đầy rẫy khó khăn, phải chiến đấu với căn bệnh thế kỉ AIDS. Thất vọng vì không được hỗ trợ nhiều về y tế nhưng Woodroof không muốn chấp nhận cái chết, vì vậy ông đã sử dụng các loại thuốc, ngay cả hàng tồn kho, kém chất lượng và tình cờ phát hiện ra phương thuốc có thể điều trị cho người người đang chịu đựng căn bệnh HIV giống mình.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Căn Bệnh Thế Kỷ"
+        }
+      },
+      {
+        "iso_3166_1": "IR",
+        "iso_639_1": "fa",
+        "name": "فارسی",
+        "english_name": "Persian",
+        "data": {
+          "homepage": "",
+          "overview": "بر اساس داستان واقعی زندگی ران وودروف در سال ۱۹۸۶،  او مردی زن‌دوست، معتاد به مواد مخدر و ضد همجنس‌گراها است. که تشخیص داده شد مبتلا به ایدز است و دکترها او را نا امید کرده و به او می‌گویند تنها ۳۰ روز دیگر زنده هستی، اما او قبول نمی‌کند...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "باشگاه خریداران دالاس"
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "สอนโลกให้รู้จักกล้า"
+        }
+      },
+      {
+        "iso_3166_1": "EE",
+        "iso_639_1": "et",
+        "name": "Eesti",
+        "english_name": "Estonian",
+        "data": {
+          "homepage": "",
+          "overview": "Matthew McConaughey (kes kaotas rolli jaoks üle kahekümne kilo!) mängib tõsielul põhinevas linateoses Texase kauboid Ron Woodroofi, kelle pöörane elu muutus 1985. aastal, mil tal diagnoositi HIV ning arstide sõnul jäi tal elada vaid 30 päeva. Tegemist oli AIDSi-epideemia varajaste päevadega ning USA ametnikud polnud ühel meelel, kuidas viirusega võidelda. Ron nakatus 1986. aastal AIDSi ning veetis järgnevad kuus aastat USAsse ravimeid smugeldades, et endasuguseid aidata.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Elujanu"
+        }
+      },
+      {
+        "iso_3166_1": "SI",
+        "iso_639_1": "sl",
+        "name": "slovenščina",
+        "english_name": "Slovenian",
+        "data": {
+          "homepage": "",
+          "overview": "Biografska drama o Teksašanu Ronu Woodroofu, električarju, rodeo kavboju, ženskarju in klenem homofobu, ki soočen z lastno diagnozo tako rekoč čez noč postane svetnik, aktivist za pravice obolelih za aidsom, borec proti farmacevtskim gigantom, političnim lobijem in birokraciji.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Klub zdravja Dallas"
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "homepage": "",
+          "overview": "Електричар и јахач родеа из Тексаса сазнаје да је заражен ХИВ-ом и да му је преостало свега тридесет дана живота, због чега одлучује да заобиђе строге државне законе и сам пронађе алтернативне лекове. Након што преко границе прокријумчари неодобрене, али ефикасне препарате, он удружује снаге са трансродном женом како би основао илегални клуб преко којег оболелима продаје спасоносну терапију. Овај тријумфални двојац убрзо улази у немилосрдни и дуготрајни сукоб са моћним фармацеутским компанијама и државним здравственим инспекцијама које желе да затворе њихов посао.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Пословни клуб Далас"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IL",
+        "title": "Mo'adon ha'lakokhot shel Dallas",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RS",
+        "title": "Poslovni klub Dalas",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "TR",
+        "title": "Sınırsızlar Kulübü",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "AM",
+        "title": "Գնորդների դալասյան ակումբը",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0790636",
+    "wikidata_id": "Q3520498",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sbVKj98cq0FztCukzu47bu0H8o7.jpg",
+        "vote_average": 2.542,
+        "vote_count": 4,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jHwASc8hBtdfRGUmxS6pq5mHiyN.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bYo99KUhunvMdD1OjvAuAP2LiN1.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/l44aUpuHMyp0NctwUdTh2ztVL8X.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j4B40hp0GC2mCLEIiBi9PSe2gEq.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/28POTJOV9RBk7UrAomf7i5oOCtQ.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wAJFlWWOmQ5mBEFwPw8f184TwVt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/f0Af4qTzZIl9mqmuAjJp7Ivb5BD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fX766ur9juYOUJ76PDDMF61QuH7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/i1Hufw6ifANwEmm9ONxGnSACeCS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1sL0agBlr3lmfqPRCuWjIHO2UyK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/c6NM2FnGRvvtRME7jfghut6dxbv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jDVqnEBlDzDJPcHcY5dSX7le1cV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/d5keJlcl8IpVi3dRKZHSCkVyvSK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bbCVxO7J6P6saVqSv0RbXBxBIE1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5V6Gc7XgrKTpkoK46Fs0OZQUUcK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hXSLOvwqyNYxqw4BDTqAzz2rZac.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ocBrWSXiLbxN88x9GBTlkIYSo90.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yPtHIQ3v0ZBMrl4WM12u7HZmnQi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wk8xqNen0zhu7YrAxcb85pARNCT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vRRQYvfbbl8Xjfxv7g9e2TnzndS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yzFLsYqp2IUEyra15SEVKrY0iRx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4tFBYcRwQpD7ZSWLh5Pkw8cVSEp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nRqWWvk9dmyPDf3LjQiKBSS38bK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hLFhSMB8G5q64Xbk1Dof2uDir6G.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1EGqWX9pMgvDM6eD9ElQ6qPGCxK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ctJaGUHkh4cPLdDOHuBfinBEXfF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/n0ryHtReCwiXcva61qurTeLmMFO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yhDeuSDshFQIFMctq8BzS3Mllzo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/u0WuaG4rniFJN3yIJc4dS0sR1Lm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2sUYRb9PwPHYAJqbl3X4ERydGf6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ciE33GFXIw02W7oTHFdet7XNqxZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oiC8zj5TiRFYdUEjZOTVmTYrkJb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yWKj9VQbo4Eydug49eRl9AFBsSb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/301ZgAjWz8mFnBNFYM4dLFhGhfw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ra9L3lX1pmhgwwkmEGNLBoa4y8U.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rGvIkAG5euAUIHvMVdmrV8YPZrR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4T9fJFC7K4CD6wBbXzfjicuG2BA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yPf1ToxNXFS9C3uLQpGMUv7DcmC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wyl4eI5EewWSUyGOVGVqThT4HOA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1376,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gReH3PeEQE3lguYlaKTU3roLFCp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2446
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.245,
+        "height": 2340,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tBCEsNStgdxJ1xQiqHPJIuXTEcQ.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2913
+      },
+      {
+        "aspect_ratio": 1.468,
+        "height": 538,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/c602sL1l1yZfNqupL9Yqea4VHZF.png",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 790
+      },
+      {
+        "aspect_ratio": 1.246,
+        "height": 1943,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tN9X12xIn6ssPLU2w3d5hNlAby6.png",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2421
+      },
+      {
+        "aspect_ratio": 4.486,
+        "height": 389,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5zX4enoec28xvBWgT3xugyZRDrl.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1745
+      },
+      {
+        "aspect_ratio": 4.497,
+        "height": 388,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/eBWOMLgRX0ZjtnGjUoXFXyZ93Le.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1745
+      },
+      {
+        "aspect_ratio": 1.963,
+        "height": 540,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dTQO3k8pHW768281GwD7qNQfG9b.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1060
+      },
+      {
+        "aspect_ratio": 0.854,
+        "height": 1290,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9jqmeWKSi52zSf53kjeEem4reGQ.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1102
+      },
+      {
+        "aspect_ratio": 0.835,
+        "height": 522,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/wFNTFz0nfFLkLkXIONe8rXi3uvx.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 436
+      },
+      {
+        "aspect_ratio": 1.244,
+        "height": 467,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kwAalV3EYn6hPlCYUoPXoxyVO78.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 581
+      },
+      {
+        "aspect_ratio": 1.093,
+        "height": 1227,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9360eHUeaXx2ZUnVAybBx2ariO.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1341
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7Fdh7gUq3plvQqxRbNYhWvDABXA.jpg",
+        "vote_average": 8.362,
+        "vote_count": 12,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 889,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rCTNroK20s4v6JcI7COPqtec38I.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pgOnF0bPtgX0bQ5SeheJG2kOaLT.jpg",
+        "vote_average": 1.75,
+        "vote_count": 6,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pxVvpAuD2E2LA90ZPk66dfF3eLB.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2250,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/h5uUU7yOOtyA4QeDG85i8nOVoG.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2250,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yQKdzAy9pYTwI0kZGUM6PbHD4wg.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 889,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4EBKTUQW7ZzIc8uDMnNh5iiQjs1.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/d3QCvZT8DilZm7qQ5moHMJa1jeC.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nLRBbXftzdO2XovTNJ8p59wybnB.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5FoAWx0hjAEhYePXYmzrwk8rsnI.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gdyEJXNOXaYluCqEmAYQDI9If8X.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qCQZ91yBwuF0vokNrJgQoZRzsnJ.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ukfOErkjR0hGgFfsqTqxTysCX3o.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1012
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2034,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/5KBwiHtGOqb4Moeti89IKvyNfpy.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1356
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7v7q85zRNJzs3uvpnqVVWhmeDi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rEo860V07AXZGUJByxe3wA8hf9J.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 750,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/blmFqHHlwLoyRlfSMknI9YnDAh2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 526
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/cAmjby12zi9tfPXl82rMJKhHWRF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tVz7yEujAauIKnJnJ67MyxkbjdZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 540
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu-ray",
+            "release_date": "2014-07-09T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "MA15+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-05T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BO",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "14",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-21T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "18A",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Toronto International Film Festival",
+            "release_date": "2013-09-07T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-11-01T00:00:00.000Z",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CH",
+        "release_dates": [
+          {
+            "certification": "14",
+            "descriptors": [],
+            "iso_639_1": "de",
+            "note": "",
+            "release_date": "2014-02-20T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "14",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "",
+            "release_date": "2014-02-19T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "14",
+            "descriptors": [],
+            "iso_639_1": "it",
+            "note": "",
+            "release_date": "2014-02-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CL",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-03-06T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CO",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-01-24T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-06T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "de",
+            "note": "Das Erste",
+            "release_date": "2016-09-27T00:00:00.000Z",
+            "type": 6
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Sky Cinema",
+            "release_date": "2015-02-22T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DK",
+        "release_dates": [
+          {
+            "certification": "11",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-06T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "EE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "es",
+            "note": "Donostia-San Sebastián International Film Festival",
+            "release_date": "2013-09-25T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "es",
+            "note": "",
+            "release_date": "2014-03-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FI",
+        "release_dates": [
+          {
+            "certification": "K-16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-01-31T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-01-29T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "France 4",
+            "release_date": "2017-03-26T00:00:00.000Z",
+            "type": 6
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "Canal+",
+            "release_date": "2015-03-23T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "London",
+            "release_date": "2014-01-29T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GR",
+        "release_dates": [
+          {
+            "certification": "Κ-18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-13T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD, Blu-ray",
+            "release_date": "2014-05-12T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HK",
+        "release_dates": [
+          {
+            "certification": "III",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HU",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-01-22T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ID",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-03-01T00:00:00.000Z",
+            "type": 2
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-03-05T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IE",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IL",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-01-30T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "T",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-01-30T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-22T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "19",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-03-06T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "LT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Vilniaus Tarptautinis Kino Festivalis",
+            "release_date": "2014-03-20T00:00:00.000Z",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "LV",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-01-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MX",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-01-23T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD, Blu ray",
+            "release_date": "2014-05-07T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "NPO 3",
+            "release_date": "2016-02-26T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NO",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-03-21T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD & Blu-ray",
+            "release_date": "2014-07-09T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NZ",
+        "release_dates": [
+          {
+            "certification": "R16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PH",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-05-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PL",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Camerimage Film Festival",
+            "release_date": "2013-11-17T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-03-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PT",
+        "release_dates": [
+          {
+            "certification": "M/16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-01-16T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PY",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "RS",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Belgrade Film Festival",
+            "release_date": "2014-03-06T00:00:00.000Z",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "RU",
+        "release_dates": [
+          {
+            "certification": "18+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-27T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "18+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2014-04-08T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SE",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Göteborg International Film Festival",
+            "release_date": "2014-01-28T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-03-07T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-07-23T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SG",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-01-23T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SK",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TH",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-01-23T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TW",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-21T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "UA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-03-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Mill Valley Film Festival",
+            "release_date": "2013-10-10T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-11-22T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-04T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "VE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-21T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ZA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2014-02-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Matthew McConaughey as 'Ron Woodroof' | Crafting An Oscar-Winning Performance",
+        "key": "C2pZ2-63Mhw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "656089a63679a109752802da",
+        "published_at": "2023-11-22T16:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Story of the Dallas Buyers Club Costumes",
+        "key": "_Q108e7WZt8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "670e05f0f58a9206aa41c6cf",
+        "published_at": "2014-11-17T17:55:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "On Blu-ray, DVD & Download 2nd June 2014",
+        "key": "-Y5zePSzlmc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6560957c2b113d012d0257d8",
+        "published_at": "2014-05-30T11:02:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Matthew McConaughey winning Best Actor | 86th Oscars (2014)",
+        "key": "wD2cVhC-63I",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "63d311af66ae4d007bf6db6d",
+        "published_at": "2014-03-11T19:48:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jared Leto winning Best Supporting Actor | 86th Oscars (2014)",
+        "key": "VCtch3DzLRs",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "63d311bd66ae4d009e9ef0d1",
+        "published_at": "2014-03-11T19:48:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Dallas Buyers Club\" winning the Oscar® for Makeup and Hairstyling",
+        "key": "5zmNb9ix_JE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "63d311de5a07f500dc9ea254",
+        "published_at": "2014-03-11T19:48:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'This Is My Patient'",
+        "key": "l7HaFvu99HY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "65608bc9a6c104011bdce1fd",
+        "published_at": "2014-02-14T18:30:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Inside Look: The Story",
+        "key": "Yky2vfmATfM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "65608c233679a10975280467",
+        "published_at": "2014-02-12T15:44:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Inside Look: Crusader",
+        "key": "vqHrL4QldNE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "65608c343679a10977dff825",
+        "published_at": "2014-02-12T15:44:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'To Wildflowers'",
+        "key": "MquSNRg-AwE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "65608bf02b113d00ca502967",
+        "published_at": "2014-02-08T18:30:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Just Promise Me'",
+        "key": "2DGkpLy0_AQ",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "65608baa24418200ca7657b0",
+        "published_at": "2014-02-07T16:21:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official International Trailer",
+        "key": "KDvPcBeOn8E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65608a682b113d014eae05eb",
+        "published_at": "2014-01-31T12:43:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK \"Dealer\" TV Spot",
+        "key": "fg49ze7Rc0E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65608c6d7dfda600ac21f988",
+        "published_at": "2014-01-24T15:29:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK \"One Life\" TV Spot",
+        "key": "oBqI4Ucdf80",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65608d2d244182014e887471",
+        "published_at": "2014-01-24T11:45:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK \"Hustler\" TV Spot",
+        "key": "ngfDyYMCZ4s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65608c7fa6c10400aca6dd72",
+        "published_at": "2014-01-24T11:45:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Academy Conversations: Dallas Buyers Club",
+        "key": "wQmsWYv65Z4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "63d3120e66ae4d0096b73311",
+        "published_at": "2013-11-05T17:33:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK Trailer",
+        "key": "g2okPc8kObI",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "65608ad6706e56011b492e15",
+        "published_at": "2013-11-05T11:58:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Featurette",
+        "key": "huQkhv0xQEk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6659d1261cf1646515940d4b",
+        "published_at": "2013-10-24T16:00:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot:  Critics Agree",
+        "key": "gfs8nPJCEnU",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "6659d11f68635a7fb17524af",
+        "published_at": "2013-10-18T16:24:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dallas Cowboys",
+        "key": "lQTDDWyYhe4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6659d10a11d90c75a4286dea",
+        "published_at": "2013-09-30T18:25:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "ety5kOjlXoU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b74fc910e0a265c1f009a62",
+        "published_at": "2013-08-28T15:15:54.000Z"
+      }
+    ]
+  }
+}

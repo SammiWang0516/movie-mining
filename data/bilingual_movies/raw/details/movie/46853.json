@@ -1,0 +1,942 @@
+{
+  "adult": false,
+  "backdrop_path": "/n2vDijWsVtYi4yki0rMEtmKCd3V.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 46853,
+  "imdb_id": "tt0076749",
+  "origin_country": [
+    "DE",
+    "IT"
+  ],
+  "original_language": "it",
+  "original_title": "Maladolescenza",
+  "overview": "Laura and Fabrizio have been meeting every summer in the forest by her parent's summer home. Fabrizio is a solitary boy with only his dog for company; Laura a sweet but unconfident child. This summer new aspects enter into their story as both are growing up. Laura is falling in love with Fabrizio, while he displays a new sexual awareness of her masked by his malice. Things develop further when they meet Sylvia who, unlike the innocent Laura, is confident and assertive. Fabrizio develops a fascination with her, eventually bribing Laura to fetch her to the forest to join them in play.",
+  "popularity": 6.749,
+  "poster_path": "/f1RFRmPnPdFNcQd1ez0ifiU93u2.jpg",
+  "production_companies": [
+    {
+      "id": 6148,
+      "logo_path": null,
+      "name": "Cinema 23 Film",
+      "origin_country": ""
+    },
+    {
+      "id": 6149,
+      "logo_path": null,
+      "name": "Monarex",
+      "origin_country": ""
+    },
+    {
+      "id": 6150,
+      "logo_path": null,
+      "name": "Petra Cinematografica",
+      "origin_country": ""
+    },
+    {
+      "id": 6151,
+      "logo_path": null,
+      "name": "Seven Star Film",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IT",
+      "name": "Italy"
+    },
+    {
+      "iso_3166_1": "DE",
+      "name": "Germany"
+    }
+  ],
+  "release_date": "1977-05-06",
+  "revenue": 0,
+  "runtime": 94,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Playing with Love",
+  "video": false,
+  "vote_average": 5.245,
+  "vote_count": 94,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 32915,
+        "known_for_department": "Acting",
+        "name": "Lara Wendel",
+        "original_name": "Lara Wendel",
+        "popularity": 1.0369,
+        "profile_path": "/qsyeG0DpjRuE342SuItNYXqvoRd.jpg",
+        "cast_id": 5,
+        "character": "Laura",
+        "credit_id": "52fe4710c3a36847f81217af",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 137567,
+        "known_for_department": "Acting",
+        "name": "Éva Ionesco",
+        "original_name": "Éva Ionesco",
+        "popularity": 0.8304,
+        "profile_path": "/7P2YRHENz5XgmjkpKn6GumNjJxj.jpg",
+        "cast_id": 6,
+        "character": "Silvia",
+        "credit_id": "52fe4710c3a36847f81217b3",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 137568,
+        "known_for_department": "Acting",
+        "name": "Martin Loeb",
+        "original_name": "Martin Loeb",
+        "popularity": 0.3053,
+        "profile_path": null,
+        "cast_id": 7,
+        "character": "Fabrizio",
+        "credit_id": "52fe4710c3a36847f81217b7",
+        "order": 2
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 28136,
+        "known_for_department": "Writing",
+        "name": "Pier Giuseppe Murgia",
+        "original_name": "Pier Giuseppe Murgia",
+        "popularity": 0.2463,
+        "profile_path": null,
+        "credit_id": "52fe4710c3a36847f8121799",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 18405,
+        "known_for_department": "Acting",
+        "name": "Peter Berling",
+        "original_name": "Peter Berling",
+        "popularity": 0.7046,
+        "profile_path": "/oAlkmJ99mC8KfARMiaSDm4kn9nj.jpg",
+        "credit_id": "52fe4710c3a36847f812179f",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 32049,
+        "known_for_department": "Production",
+        "name": "Dieter Geissler",
+        "original_name": "Dieter Geissler",
+        "popularity": 0.3526,
+        "profile_path": "/eyAb4FZhxy01NOEGtailbkt7xQk.jpg",
+        "credit_id": "52fe4710c3a36847f81217a5",
+        "department": "Writing",
+        "job": "Dialogue"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 28136,
+        "known_for_department": "Writing",
+        "name": "Pier Giuseppe Murgia",
+        "original_name": "Pier Giuseppe Murgia",
+        "popularity": 0.2463,
+        "profile_path": null,
+        "credit_id": "52fe4710c3a36847f81217ab",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1996691,
+        "known_for_department": "Production",
+        "name": "Franco Cancellieri",
+        "original_name": "Franco Cancellieri",
+        "popularity": 0.0836,
+        "profile_path": null,
+        "credit_id": "668a54d234a543904f1d2869",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 587452,
+        "known_for_department": "Acting",
+        "name": "Jürgen Drews",
+        "original_name": "Jürgen Drews",
+        "popularity": 0.2431,
+        "profile_path": "/fZup0sBr2sB9rU3n6TdgeRF7HRD.jpg",
+        "credit_id": "668a54e427cfb8d19d5e49b5",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 37339,
+        "known_for_department": "Camera",
+        "name": "Lothar E. Stickelbrucks",
+        "original_name": "Lothar E. Stickelbrucks",
+        "popularity": 0.1436,
+        "profile_path": null,
+        "credit_id": "668a54eff5c4b16dda5e4f23",
+        "department": "Crew",
+        "job": "Cinematography"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1645837,
+        "known_for_department": "Acting",
+        "name": "Inga Seyric",
+        "original_name": "Inga Seyric",
+        "popularity": 0.0937,
+        "profile_path": null,
+        "credit_id": "668a54f8261675fc242ba96d",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4815400,
+        "known_for_department": "Art",
+        "name": "Helga Wandl",
+        "original_name": "Helga Wandl",
+        "popularity": 0.011,
+        "profile_path": null,
+        "credit_id": "668a55115f3c3d152361843e",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1423976,
+        "known_for_department": "Production",
+        "name": "Isolde Jovine",
+        "original_name": "Isolde Jovine",
+        "popularity": 0.1273,
+        "profile_path": null,
+        "credit_id": "668a551d81f60510d2892bb4",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4245218,
+        "known_for_department": "Production",
+        "name": "Günter Prantl",
+        "original_name": "Günter Prantl",
+        "popularity": 0.0316,
+        "profile_path": null,
+        "credit_id": "668a552863cb113b669f1fdc",
+        "department": "Production",
+        "job": "Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4815403,
+        "known_for_department": "Directing",
+        "name": "Anita Rakosi",
+        "original_name": "Anita Rakosi",
+        "popularity": 0.0954,
+        "profile_path": null,
+        "credit_id": "668a5532c713387e393fd257",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4815404,
+        "known_for_department": "Sound",
+        "name": "Alexander Hillebrand",
+        "original_name": "Alexander Hillebrand",
+        "popularity": 0.0275,
+        "profile_path": null,
+        "credit_id": "668a553dad7b53bf91893067",
+        "department": "Sound",
+        "job": "Sound"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2637352,
+        "known_for_department": "Camera",
+        "name": "Wolf Bachmann",
+        "original_name": "Wolf Bachmann",
+        "popularity": 0.0407,
+        "profile_path": null,
+        "credit_id": "668a554a2f8134724b892c17",
+        "department": "Camera",
+        "job": "Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4815407,
+        "known_for_department": "Camera",
+        "name": "Horst Zagolla",
+        "original_name": "Horst Zagolla",
+        "popularity": 0.0118,
+        "profile_path": null,
+        "credit_id": "668a555434a543904f1d2874",
+        "department": "Camera",
+        "job": "Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1769439,
+        "known_for_department": "Sound",
+        "name": "Maurizio Guarini",
+        "original_name": "Maurizio Guarini",
+        "popularity": 0.0809,
+        "profile_path": "/e7wtHOWsFVNs9WH2fLypDJ2xHm5.jpg",
+        "credit_id": "668a555e7c42fc10729f0b6c",
+        "department": "Sound",
+        "job": "Musician"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 18838,
+        "known_for_department": "Writing",
+        "name": "Barbara Alberti",
+        "original_name": "Barbara Alberti",
+        "popularity": 0.354,
+        "profile_path": "/ei3ay5F0yHQmOjawiRjBxGUw1eH.jpg",
+        "credit_id": "668a557567e1b52c3c1d30f0",
+        "department": "Writing",
+        "job": "Adaptation"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 18839,
+        "known_for_department": "Production",
+        "name": "Amedeo Pagani",
+        "original_name": "Amedeo Pagani",
+        "popularity": 0.3308,
+        "profile_path": null,
+        "credit_id": "668a557eeb2a264fcf644823",
+        "department": "Writing",
+        "job": "Adaptation"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1151351,
+        "known_for_department": "Writing",
+        "name": "Edith Bruck",
+        "original_name": "Edith Bruck",
+        "popularity": 0.1759,
+        "profile_path": null,
+        "credit_id": "668a55895f3c3d1523618442",
+        "department": "Crew",
+        "job": "Translator"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 128,
+        "name": "love triangle"
+      },
+      {
+        "id": 1964,
+        "name": "cave"
+      },
+      {
+        "id": 2085,
+        "name": "summer residence"
+      },
+      {
+        "id": 5774,
+        "name": "forest"
+      },
+      {
+        "id": 10683,
+        "name": "coming of age"
+      },
+      {
+        "id": 9825,
+        "name": "growing up"
+      },
+      {
+        "id": 14624,
+        "name": "cruelty"
+      },
+      {
+        "id": 14714,
+        "name": "summer vacation"
+      },
+      {
+        "id": 156777,
+        "name": "teenage sexuality"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Laura and Fabrizio have been meeting every summer in the forest by her parent's summer home. Fabrizio is a solitary boy with only his dog for company; Laura a sweet but unconfident child. This summer new aspects enter into their story as both are growing up. Laura is falling in love with Fabrizio, while he displays a new sexual awareness of her masked by his malice. Things develop further when they meet Sylvia who, unlike the innocent Laura, is confident and assertive. Fabrizio develops a fascination with her, eventually bribing Laura to fetch her to the forest to join them in play.",
+          "runtime": 94,
+          "tagline": "",
+          "title": "Playing with Love"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Laura (12) und Fabrizio (14) haben sich bereits in den Sommerferien des Vorjahres immer wieder im Wald getroffen. Laura bemerkt nun allerdings, dass sich in ihrer Beziehung etwas verändert hat: Aus den kindlichen Spielen der Vergangenheit ist etwas ganz Neues entstanden, das schon bald zu einer sklavischen Hingabe von Laura an Fabrizio führt. Dieser beginnt Laura mit teilweise drastischen Methoden zu quälen. Trotzdem kommt Laura immer wieder zu Fabrizio zurück. Schließlich führt die Neugierde beider zu ihren ersten sexuellen Kontakten untereinander.",
+          "runtime": 94,
+          "tagline": "Sie lieben und sie quälen sich!",
+          "title": "Spielen wir Liebe"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Лес, его таинственными местами: развалинами, пещерами, водопадом, озером, становится местом постоянных встреч 12-летний Лауры с несколько чудаковатым мальчиком Фабрицио, который испытывает серьезные проблемы кризиса переходного возраста. Первая близость, и ей кажется, что она самая счастливая на белом свете и их совместное счастье неразрушимо. Однако любовь, подчеркнутая сексом, приносит плоды проблем и изрядную долю разочарования.  Мальчик, в буквальном смысле слова, начинает измываться над несчастной Лаурой, над ее привязанностью и ее чувствами. Он демонстративно унижает ее. Игра принимает жесткий и даже жестокий характер. Лаура оказывается поставлена в положение рабыни, безмерно любящей своего повелителя. И в этом спектакле Фабрицио активно подыгрывает Сильвия, столь же юная как и Лаура, но более дерзкая и нахальная. Обеим девушкам нравится Фабрицио. Напряженность между тремя персонажами любовного треугольника возрастает и достигнув пика — разрывается трагедией.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Распутное детство"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Een tienerjongen en -meisje zijn op seksueel gebied aan het verkennen. Het gaat mis wanneer een ander meisje op het toneel verschijnt. De jongen raakt verleid door deze jongedame, waardoor de andere genegeerd wordt. De spanning tussen de drie loopt op...",
+          "runtime": 93,
+          "tagline": "",
+          "title": "Maladolescenza"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Trois adolescents Fabrizio, Laura et Silvia, seuls dans une forêt, se livrent à des jeux érotiques.",
+          "runtime": 94,
+          "tagline": "",
+          "title": "Jeux interdits de l'adolescence"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Casal de adolescentes vive em local paradisíaco momentos de intensa felicidade e descobertas amorosas e sexuais, até que uma nova amiga surge para confundir e desestruturar a relação entre os dois.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "　　在西德一片美丽古老的森林中，隐居这一对神仙眷侣般的小夫妻——法布里兹奥（Martin Loeb 马丁•劳伯 饰）和劳拉（Lara Wendel 拉拉•温德尔 饰）。他们俩在此优哉游哉，好不快活。  　　少女希尔维娅（Eva Ionesco 伊娃•爱洛尼斯科 饰）假期回到了森林附近的古堡家中，她在林中邂逅了法布里兹奥，两人迅速陷入热恋。他们的关系引起了劳拉的注意，三人在这感情的漩涡中逐渐失去了控制……  　　本片是意大利女导演穆尔吉亚（Pier Giuseppe Murgia）的第一部电影作品，影片因展现了少年性爱而被禁长达20年，1999年影片解冻后由日本购买版权，发行了精装版VHS。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "春之森林"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "3 genç bulundukları yaz tatilinde hayatlarını tümden değiştirecek deneyimlere tanık olurlar",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Laura a nyári szünetben megismerkedik a 14 éves Fabrizio-val, aki farkaskutyájával egész nap az erdőben bolyong. A két kamaszlány felfedez egy barlangot, ahol egy fiú elcsábítja Laurát, de rövid idő elteltével egyre agresszívebben bánik a lánnyal. A helyzet tovább romlik, amikor megismerkednek Sylviával. Sylvia, Laurával ellentétben egyáltalán nem naiv, ráadásul szexuális téren is elég tapasztalt és kegyetlenkedésben, erőszakosságban még Fabrizio-val is felveszi a versenyt. Hármójuk erőszakos és cseppet sem ártatlan játszadozása, feltartózhatatlanul közeledik a tragikus végkifejlet felé.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Serdülőkori játékok"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Laura y Fabrizio, una pareja de adolescentes, pasan el verano en la casa de verano familiar de uno de ellos. Juntos pasan el día en el bosque de los alrededores, disfrutando de la naturaleza y amándose. Pero la irrupción de Silvia provoca en Fabrizio un cambio de actitud en su relación con Laura.",
+          "runtime": 93,
+          "tagline": "",
+          "title": "Maladolescencia"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Лаура і Фабріціо зустрічалися щоліта в лісі в літньому будиночку її батьків. Фабріціо — 14-річний хлопець-одинак, компанію якому складала лише його собака; Лаура — 11-літня мила, але не впевнена в собі дитина, від її особи ведеться розповідь у фільмі.",
+          "runtime": 94,
+          "tagline": "",
+          "title": "Розпусне дитинство"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "《유년의 사랑》은 이탈리아에서 제작된 피에르 쥬세페 무르기아 감독의 1977년 드라마, 멜로/로맨스 영화이다. 라라 웬델 등이 주연으로 출연하였다.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "유년의 사랑"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "在西德一片美麗古老的森林中，隱居這一對神仙眷侶般的小夫妻——法布里茲奧（Martin Loeb 馬丁•勞伯飾）和勞拉（Lara Wendel 拉拉•溫德爾飾） 。他們倆在此優哉游哉，好不快活。\r 　　少女希爾維婭（Eva Ionesco 伊娃•愛洛尼斯科 飾）假期回到了森林附近的古堡家中，她在林中邂逅了法布里茲奧，兩人迅速陷入熱戀。他們的關係引起了勞拉的注意，三人在這感情的漩渦中逐漸失去了控制……\r 本片是意大利女導演穆爾吉亞（Pier Giuseppe Murgia）的第一部電影作品，影片因展現了少年性愛而被禁長達20年，1999年影片解凍後由日本購買版權，發行了精裝版VHS。",
+          "runtime": 93,
+          "tagline": "",
+          "title": "春之森林"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Um adolescente cresce brincando e brigando com seu cão pastor alemão e fazendo jogos de adultos com duas igualmente jovens meninas  em uma floresta de sonho que, eventualmente, fica estranha e sombria.",
+          "runtime": 93,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Fin dall'infanzia, Fabrizio e Laura si godono insieme le vacanze estive nel loro luogo preferito, in una foresta della Boemia che Fabrizio considera come il proprio regno. Quest'estate però Fabrizio e Laura sono cresciuti e non sono più gli stessi spensierati bambini di un tempo, ma due adolescenti alle prese con i primi turbamenti del sesso.",
+          "runtime": 94,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Laura (Lara Wendel) od lat wakacje spędza wraz z rodzicami na prowincji w domu położonymobok lasu. Okres letni zawsze upływa jej na zabawach z rówieśnikiem Fabrizio (Martin Loeb). Tego roku Laura odkrywa że w zachowaniu i zwyczajach chłopca nastąpiły znaczące zmiany. Fabrizio nabywa skłonności do nieuzasadnionego okrucieństwa, jest władczy i wymaga od dziewczynki całkowitego posłuszeństwa. Wykorzystuje uczucie jakim ona go obdarza i skłania do kontaktów seksualnych. Wkrótce do owej sytuacji wkroczy postać pewnej siebie Silvii (Eva Ionesco), która zajmie pozycję towarzyszki Fabrizia. Od tej pory nieśmiała i zamknięta w sobie Laura coraz częściej pada ofiarą bezlitosnych gier dwójki swych towarzyszy.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Maladolescenza"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "少女ラウラは毎夏、避暑ですごす山村で一人の少年を遊び友達に、王と王妃を気取るのだが、その年は少年の様子が違う。明らかに性的好奇の目が注がれ、態度も横暴。悩む少女に少年は、森の外れの別荘に暮らす少女シルヴィアを仲間に誘うよう命令する。そして、その娘が王女として君臨。美しいカップルを前に奴隷のように屈従するしかないラウラ。しかし、シルヴィアの高慢さは少年にも手に負えないものだった…。",
+          "runtime": 0,
+          "tagline": "思春の森は危険な恋",
+          "title": "思春の森"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 94,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "ID",
+        "iso_639_1": "id",
+        "name": "Bahasa Indonesia",
+        "english_name": "Indonesian",
+        "data": {
+          "homepage": "",
+          "overview": "Laura dan Fabrizio bertemu setiap musim panas di hutan dekat rumah musim panas orang tuanya. Fabrizio adalah seorang anak laki-laki penyendiri yang hanya ditemani oleh anjingnya; Laura anak yang manis tapi tidak percaya diri. Musim panas ini, aspek-aspek baru masuk ke dalam kisah mereka seiring keduanya tumbuh dewasa. Laura jatuh cinta dengan Fabrizio, sementara dia menunjukkan kesadaran seksual baru tentang Fabrizio yang ditutupi oleh kebenciannya. Segalanya berkembang lebih jauh ketika mereka bertemu Sylvia yang, tidak seperti Laura yang lugu, percaya diri dan tegas. Fabrizio mulai tertarik padanya, akhirnya menyuap Laura untuk menjemputnya ke hutan untuk bergabung dengan mereka bermain.",
+          "runtime": 94,
+          "tagline": "Hutan masa muda adalah cinta yang berbahaya",
+          "title": "Bermain dengan Cinta"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "在西德一片美麗古老的森林中，隱居這一對神仙眷侶般的小夫妻——法布裏茲奧（Martin Loeb 馬丁•勞伯飾）和勞拉（Lara Wendel 拉拉•温德爾飾） 。他們倆在此優哉遊哉，好不快活。\r 少女希爾維婭（Eva Ionesco 伊娃•愛洛尼斯科 飾）假期回到了森林附近的古堡家中，她在林中邂逅了法布裏茲奧，兩人迅速陷入熱戀。他們的關係引起了勞拉的注意，三人在這感情的漩渦中逐漸失去了控制…… 本片是義大利女導演穆爾吉亞（Pier Giuseppe Murgia）的第一部電影作品，影片因展現了少年性愛而被禁長達 20 年，1999 年影片解凍後由日本購買版權，發行了精裝版 VHS。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "春之森林"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "ES",
+        "title": "Maladolescencia",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "IT",
+        "title": "Maladolescenza",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "CA",
+        "title": "Jeux interdits de l'adolescence",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DE",
+        "title": "Verbotene Spiele",
+        "type": "alternative title"
+      },
+      {
+        "iso_3166_1": "DE",
+        "title": "Spielen wir Liebe",
+        "type": "alternative title"
+      },
+      {
+        "iso_3166_1": "DE",
+        "title": "Maladolescenza - Sie lieben und sie quälen sich",
+        "type": "long new title"
+      },
+      {
+        "iso_3166_1": "HU",
+        "title": "Serdülökori játékok",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RU",
+        "title": "Распутное детство",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "Puppy Love",
+        "type": "alternative title"
+      },
+      {
+        "iso_3166_1": "CN",
+        "title": "春之森林",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "JP",
+        "title": "思春の森",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "ID",
+        "title": "Cinta monyet",
+        "type": "judul alternatif"
+      },
+      {
+        "iso_3166_1": "CN",
+        "title": "春的森林",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "CN",
+        "title": "思春的森林",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0076749",
+    "wikidata_id": "Q566406",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/n2vDijWsVtYi4yki0rMEtmKCd3V.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2AI3pSt5sbAEav6isVDIeCuiZql.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/caM4j0JHCMDBdd47KMDJUB663l7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lhbBsep1nnBNWjUiBFWKol9JtDX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3kfRu1CjAZSnkuKloAe7gcvDIxB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2070,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qeVTw1svczuExFLqSHLJeDhtUKN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3680
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8vvLeQGn2BOcvAEkbKYcML11rpK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xI9ueCS29r7w2qVkP8Yw1AK9m0F.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 3.821,
+        "height": 235,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/q2zJqNmDhWoBV8PA3Q32HB0ByI1.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 898
+      }
+    ],
+    "posters": []
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "de",
+            "note": "",
+            "release_date": "1977-06-24T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "de",
+            "note": "DVD, X-Rated Kult DVD / Bertucci Film Entertainment (placeholder)",
+            "release_date": "2004-06-30T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "es",
+            "note": "",
+            "release_date": "1979-09-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1977-05-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1977-05-17T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "it",
+            "note": "Roma",
+            "release_date": "1977-05-06T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1977-07-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": []
+  }
+}

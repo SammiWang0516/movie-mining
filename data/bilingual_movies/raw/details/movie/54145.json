@@ -1,0 +1,860 @@
+{
+  "adult": false,
+  "backdrop_path": "/9omb4xddBvVcYOONZwtQ5pf5Wvk.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "",
+  "id": 54145,
+  "imdb_id": "tt0079449",
+  "origin_country": [
+    "FR"
+  ],
+  "original_language": "fr",
+  "original_title": "Laura, les ombres de l'été",
+  "overview": "A blinded French sculptor completes a statue of a friend's daughter by using his sense of touch.",
+  "popularity": 2.1372,
+  "poster_path": "/tMe9eKcaOXNLGkM01KAB4sGpKfP.jpg",
+  "production_companies": [
+    {
+      "id": 51385,
+      "logo_path": null,
+      "name": "Les Films de l'Alma",
+      "origin_country": "FR"
+    },
+    {
+      "id": 23124,
+      "logo_path": null,
+      "name": "Coral Films",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    }
+  ],
+  "release_date": "1979-11-28",
+  "revenue": 0,
+  "runtime": 95,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "français"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Laura",
+  "video": false,
+  "vote_average": 5.0,
+  "vote_count": 36,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 10342,
+        "known_for_department": "Acting",
+        "name": "Maud Adams",
+        "original_name": "Maud Adams",
+        "popularity": 1.6002,
+        "profile_path": "/iJMwjbngYgfh4LELSV8HPI9QeJT.jpg",
+        "cast_id": 1,
+        "character": "Sarah",
+        "credit_id": "52fe488ec3a36847f816da61",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 127609,
+        "known_for_department": "Acting",
+        "name": "Dawn Dunlap",
+        "original_name": "Dawn Dunlap",
+        "popularity": 0.6868,
+        "profile_path": "/vSGbf7O8XcMmM3Kiq5S4b2VtaqU.jpg",
+        "cast_id": 2,
+        "character": "Laura",
+        "credit_id": "52fe488ec3a36847f816da65",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 150014,
+        "known_for_department": "Acting",
+        "name": "James Mitchell",
+        "original_name": "James Mitchell",
+        "popularity": 0.1175,
+        "profile_path": null,
+        "cast_id": 3,
+        "character": "Paul Thomas Wyler",
+        "credit_id": "52fe488ec3a36847f816da69",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 24390,
+        "known_for_department": "Acting",
+        "name": "Maureen Kerwin",
+        "original_name": "Maureen Kerwin",
+        "popularity": 0.2518,
+        "profile_path": "/mJET0sFAFPbzp8thUnXph5RVjyi.jpg",
+        "cast_id": 6,
+        "character": "Marline Royer",
+        "credit_id": "52fe488ec3a36847f816da73",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 583985,
+        "known_for_department": "Acting",
+        "name": "Anja Schüte",
+        "original_name": "Anja Schüte",
+        "popularity": 0.844,
+        "profile_path": null,
+        "cast_id": 8,
+        "character": "Tänzerin",
+        "credit_id": "57f92b4b925141244700794d",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 70167,
+        "known_for_department": "Acting",
+        "name": "Pierre Londiche",
+        "original_name": "Pierre Londiche",
+        "popularity": 0.41,
+        "profile_path": "/xDPTz7qCa9Yl37hI2NoqpQ6fVaB.jpg",
+        "cast_id": 9,
+        "character": "Richard Moore",
+        "credit_id": "60e923c79979d20025a81722",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1098453,
+        "known_for_department": "Acting",
+        "name": "Thierry Redler",
+        "original_name": "Thierry Redler",
+        "popularity": 0.1854,
+        "profile_path": "/9bUBCogisqR7O7zkVp7vQtkeSwI.jpg",
+        "cast_id": 10,
+        "character": "Costa",
+        "credit_id": "60e923d522e480005f13053a",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 185265,
+        "known_for_department": "Acting",
+        "name": "Louise Vincent",
+        "original_name": "Louise Vincent",
+        "popularity": 0.3407,
+        "profile_path": "/ghMHfoWSQKyez7JzpgSiWriByKx.jpg",
+        "cast_id": 11,
+        "character": "Madame Flory",
+        "credit_id": "60e923e212b10e0046bb054d",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3152175,
+        "known_for_department": "Crew",
+        "name": "William Milié",
+        "original_name": "William Milié",
+        "popularity": 0.0792,
+        "profile_path": null,
+        "cast_id": 12,
+        "character": "Le chorégraphe",
+        "credit_id": "60e923ef8de0ae005d55f156",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3152177,
+        "known_for_department": "Acting",
+        "name": "Gunilla Astrom",
+        "original_name": "Gunilla Astrom",
+        "popularity": 0.0254,
+        "profile_path": null,
+        "cast_id": 13,
+        "character": "Diane",
+        "credit_id": "60e9240643250f00765d25c6",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 20939,
+        "known_for_department": "Camera",
+        "name": "Bernard Daillencourt",
+        "original_name": "Bernard Daillencourt",
+        "popularity": 0.2606,
+        "profile_path": null,
+        "cast_id": 14,
+        "character": "Docteur Benoît",
+        "credit_id": "60e9241da3d02700308130a1",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3152178,
+        "known_for_department": "Acting",
+        "name": "Katia Kofet",
+        "original_name": "Katia Kofet",
+        "popularity": 0.0257,
+        "profile_path": null,
+        "cast_id": 15,
+        "character": "Claudie",
+        "credit_id": "60e9243b3344c6007fad7768",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3152179,
+        "known_for_department": "Acting",
+        "name": "Luciano",
+        "original_name": "Luciano",
+        "popularity": 0.0319,
+        "profile_path": null,
+        "cast_id": 16,
+        "character": "Timothez Sega",
+        "credit_id": "60e924618de0ae0046a05b6b",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1532220,
+        "known_for_department": "Production",
+        "name": "Michael Pochna",
+        "original_name": "Michael Pochna",
+        "popularity": 0.0602,
+        "profile_path": null,
+        "cast_id": 17,
+        "character": "Gérard",
+        "credit_id": "60e9246f43250f00765d26e5",
+        "order": 13
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 188517,
+        "known_for_department": "Directing",
+        "name": "David Hamilton",
+        "original_name": "David Hamilton",
+        "popularity": 0.6219,
+        "profile_path": "/1YZ2YR4Gz25kKNmZ8jRJt5RXdH0.jpg",
+        "credit_id": "52fe488ec3a36847f816da6f",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 188517,
+        "known_for_department": "Directing",
+        "name": "David Hamilton",
+        "original_name": "David Hamilton",
+        "popularity": 0.6219,
+        "profile_path": "/1YZ2YR4Gz25kKNmZ8jRJt5RXdH0.jpg",
+        "credit_id": "52fe488ec3a36847f816da79",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 32295,
+        "known_for_department": "Art",
+        "name": "Eric Simon",
+        "original_name": "Eric Simon",
+        "popularity": 0.125,
+        "profile_path": null,
+        "credit_id": "60e92519b76cbb004620df2e",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1145440,
+        "known_for_department": "Sound",
+        "name": "Jonathan Liebling",
+        "original_name": "Jonathan Liebling",
+        "popularity": 0.1749,
+        "profile_path": null,
+        "credit_id": "60e9253f3344c6001d00a8b7",
+        "department": "Sound",
+        "job": "Foley Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 235822,
+        "known_for_department": "Directing",
+        "name": "Malcolm J. Thomson",
+        "original_name": "Malcolm J. Thomson",
+        "popularity": 0.0621,
+        "profile_path": null,
+        "credit_id": "60e924a74d6791002d8e0f78",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 84649,
+        "known_for_department": "Production",
+        "name": "Jean-Claude Fleury",
+        "original_name": "Jean-Claude Fleury",
+        "popularity": 0.0779,
+        "profile_path": null,
+        "credit_id": "60e924854d67910046bcde58",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 64910,
+        "known_for_department": "Production",
+        "name": "Alain Terzian",
+        "original_name": "Alain Terzian",
+        "popularity": 0.2758,
+        "profile_path": null,
+        "credit_id": "60e9249bb7d352002fa9cce1",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 84651,
+        "known_for_department": "Production",
+        "name": "Serge Laski",
+        "original_name": "Serge Laski",
+        "popularity": 0.0816,
+        "profile_path": null,
+        "credit_id": "60e9249012b10e005d7a0443",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 23348,
+        "known_for_department": "Editing",
+        "name": "Joële Van Effenterre",
+        "original_name": "Joële Van Effenterre",
+        "popularity": 0.0776,
+        "profile_path": "/7t7ewTPSFEF6kF3PhM4cLnYQfj6.jpg",
+        "credit_id": "60e924f922e4800076754d90",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1300465,
+        "known_for_department": "Sound",
+        "name": "Bernard Ortion",
+        "original_name": "Bernard Ortion",
+        "popularity": 0.1091,
+        "profile_path": null,
+        "credit_id": "60e9254a4ca67600750f19fe",
+        "department": "Sound",
+        "job": "Sound"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 20939,
+        "known_for_department": "Camera",
+        "name": "Bernard Daillencourt",
+        "original_name": "Bernard Daillencourt",
+        "popularity": 0.2606,
+        "profile_path": null,
+        "credit_id": "684071d70b8cc35aca7f50eb",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1964420,
+        "known_for_department": "Acting",
+        "name": "Patrick Juvet",
+        "original_name": "Patrick Juvet",
+        "popularity": 0.225,
+        "profile_path": "/lV7jZvoEjHCrd6DJEyCCHIwvm6l.jpg",
+        "credit_id": "684071f01c6baae1417f4f60",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 1664,
+        "name": "eroticism"
+      },
+      {
+        "id": 155477,
+        "name": "softcore"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "A blinded French sculptor completes a statue of a friend's daughter by using his sense of touch.",
+          "runtime": 95,
+          "tagline": "",
+          "title": "Laura"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Der Bildhauer Paul begegnet durch einen Zufall seiner Jugendliebe Valérie und deren 16-jährigen Tochter Laura, einer wunderschönen und anmutigen Balletttänzerin. Sofort fühlt er eine innige Zuneigung zu der blutjungen Laura, die ihrer Mutter so sehr ähnelt. Auch Laura ist in eine tiefe, träumerische Liebe zu ihm verfallen. Als Paul unbedingt eine Skulptur von Laura anfertigen möchte, willigt die eifersüchtige Valérie nur unter der Bedingung ein, dass Paul Photos als Vorlage verwendet. Erst ein schicksalhaftes Ereignis bringt die zwei sehnsüchtig Liebenden zusammen und lässt Paul sein Werk endgültig vollenden. Die Geschichte der Laura M. stammt aus dem Hause Alive AG.",
+          "runtime": 90,
+          "tagline": "",
+          "title": "Die Geschichte der Laura M"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "40 летний скульптор Поль влюбляется в 15 летнюю Лору, дочь своей давней знакомой и любовницы. Лора учится в балетной школе. Поль упрашивает ее позировать для своей работы, но сначала много ее фотографирует в обнаженном виде. Лора неожиданно тоже влюбляется в Поля. В фильме много крупных и портретных планов и обнаженной натуры.",
+          "runtime": 95,
+          "tagline": "",
+          "title": "Лора, тень лета"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Paul es escultor que reencuentra con un gran amor del pasado al que hacía mucho tiempo que no veía. Al conocer a la hija de ésta, Laura, una chica de 15 años, queda impresionado por el parecido que guarda con la madre cuando tenía su edad y estaba enamorado de ella. Laura se siente también atraída por el escultor, pero su madre, celosa, evita cualquier encuentro entre ambos. Permite que le haga una escultura a su hija, pero únicamente utilizando unas fotos.",
+          "runtime": 95,
+          "tagline": "",
+          "title": "Laura, las sombras del verano"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Paul Thomas Wyler, sculpteur, rencontre Sara Moore, un ancien grand amour qu'il n'a pas vu depuis longtemps. Il est rapidement très attiré par la fille de celle-ci, Laura, 15 ans, qui ressemble à sa mère à l'époque où il était avec elle. Cette attirance est visiblement réciproque, mais Sara, jalouse, empêche tout contact entre eux. Elle lui permet juste de faire une sculpture de Laura, mais seulement à partir de photos. Il va alors naître une histoire passionnée entre Laura et Paul…",
+          "runtime": 95,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "一个雕塑家帕罗在很久以后遇到了他以前的恋人阿克·劳拉。但是他却被她15岁的女儿劳拉 Laura(道恩·邓莱普 Dawn Dunlap 饰)深深吸引，她长相酷似其母，当帕罗爱上她的时候，女儿劳拉也很喜欢他。但她母亲出于忌妒，阻止他们继续联系，她只允许帕罗用劳拉的裸体艺术照片为她雕像……",
+          "runtime": 95,
+          "tagline": "",
+          "title": "劳拉"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "デビッド・ハミルトン監督、モード・アダムス主演による青春エロスムービー。少女とその母親が1度に同じ男を愛してしまう淫欲の日々が繰り広げられる。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "愛と追憶のセレナーデ"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Okouzlen půvabem neznámé dívky při hodině baletu, věhlasný sochař Paul Wyler seznává, že náctiletá Laura je dcerou jeho dávné lásky. Sarah ovšem dobře zná umělcovu slabost pro poupata rozvíjející se v růže, a dovolí svému bývalému milenci modelovat sochu Laury jen podle fotografií. Laura, od prvního očního kontaktu zamilovaná, ale touží Paulovi pózovat. Matčinou úpornou žárlivostí je však nejpečlivěji střeženou perlou. Pak během Paulovy vernisáži dojde k nehodě...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Laura, les ombres de l'été"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Paul Wyler, é um escultor de sucesso, mais conhecido por esculpir meninas nuas. Quando ele encontra uma antiga paixão, Sarah ele se apaixona por sua linda filha Laura, de 15 anos de idade. Laura também se sente atraida por ele, mas sua mãe ciumenta impede qualquer contato. Ela lhe permite fazer uma escultura de Laura, mas apenas a partir de fotos. Depois de um incêndio em uma exposição de arte, Paul fica cego e não consegue concluir a escultura. No final, Laura, lhe permite terminar o seu trabalho, sentindo seu corpo e para terminar a escultura. Isto leva a um encontro sexual entre os dois, e na manhã seguinte a mãe de Laura trata de levá-la embora.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Escultor se paixona por Laura uma menina de 15 anos. Ele tem 40 anos e ela 15 , dançarina e filha, de sua velha amiga lyubovnitsy. Mas sua mãe ciumenta impede qualquer contato posterior. Ela lhe permite fazer uma escultura de Laura, mas só a partir de fotos.",
+          "runtime": 95,
+          "tagline": "",
+          "title": "Laura"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "一個雕塑家帕羅在很久以後遇到了他以前的戀人阿克·蘿拉。但是他卻被她15歲的女兒蘿拉 Laura(道恩·鄧萊普 Dawn Dunlap 飾)深深吸引，她長相酷似其母，當帕羅愛上她的時候，女兒蘿拉也很喜歡他。但她母親出於忌妒，阻止他們繼續聯繫，她只允許帕羅用蘿拉的照片(裸體寫真藝術照片)，為她塑像！\r 　　這部影片屬於唯美情色的經典電影之一，導演是大衛·漢密爾頓 David Hamilton，著名的唯美情色電影導演，本片是一部由他導演的劇情很不錯的唯美情色電影代表作！",
+          "runtime": 95,
+          "tagline": "",
+          "title": "蘿拉，夏天的陰影"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Uno scultore famoso incontra una bellissima adolescente a una scuola di ballo e decide di farne la sua modella preferita. E anche la sua amante, secondo una prassi che segue da molti anni. Per combinazione, tra le sue modelle-amanti ci fu la madre della ragazza, che, ancora innamorata dell'artista, ostacola la love story della figlia (con la scusa delle preoccupazioni materne). Ma dovrà rassegnarsi.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Laura, primizie d'amore"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "조각가 폴은 옛 연인 사라의 딸 로라에게 영감을 느끼고, 로라를 모델로 새로운 조각을 만들고 싶어 한다. 로라도 폴의 작업에 관심을 보이지만, 딸을 바라보는 옛 연인의 시선이 불편한 사라는 그 제안을 선뜻 받아들이지 못한다. 폴과 딸이 가까워지지 못하게 하려는 사라는 직접 촬영한 사진을 건네는 것으로 모델 제안을 대신한다. 사진 속 모습을 조각으로 옮기는 동안, 로라의 동경과 사라의 질투는 서로에게 말하기 어려운 감정으로 쌓인다. 전시장에서 일어난 화재로 폴이 시력을 잃으면서, 작품을 통해 이어지던 세 사람의 관계도 예기치 못한 국면에 놓인다. 멈춰버린 작업 앞에서 로라는 그를 도울 방법을 고민하고, 사라는 딸과 옛 연인 사이에 세워둔 거리를 다시 마주한다.",
+          "runtime": 95,
+          "tagline": "",
+          "title": "슬픈 로라"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Wanneer beeldhouwer Paul Wyler de jonge Laura ontmoet is hij toch wel van slag. Niet zo gek, want ze is het evenbeeld van haar moeder Sarah, de grote jeugdliefde van Paul. Hij wil graag een beeld van haar maken. Sarah is jaloers en stemt toe op voorwaarde dat hij vanaf foto's werkt. Dan krijgt Paul een ongeluk waardoor het beeld nooit af zal komen. Maar daar heeft Laura een oplossing voor.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Laura, las sombras del verano"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Laura o les ombres de l’estiu"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "一個雕塑家帕羅在很久以後遇到了他以前的戀人阿克·蘿拉。但是他卻被她 15 歲的女兒蘿拉 Laura (道恩·鄧萊普 Dawn Dunlap 飾) 深深吸引，她長相酷似其母，當帕羅愛上她的時候，女兒蘿拉也很喜歡他。但她母親出於忌妒，阻止他們繼續聯繫，她只允許帕羅用蘿拉的照片 (裸體寫真藝術照片)，為她塑像！\r 這部影片屬於唯美情色的經典電影之一，導演是大衞·漢密爾頓 David Hamilton，著名的唯美情色電影導演，本片是一部由他導演的劇情很不錯的唯美情色電影代表作！",
+          "runtime": 0,
+          "tagline": "",
+          "title": "蘿拉，夏天的陰影"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "GB",
+        "title": "Laura, Shadows of a Summer",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "BR",
+        "title": "Laura",
+        "type": "Filme"
+      },
+      {
+        "iso_3166_1": "CN",
+        "title": "盗情者劳拉",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "SE",
+        "title": "Laura - Skugga av sommaren",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0079449",
+    "wikidata_id": "Q449449",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9omb4xddBvVcYOONZwtQ5pf5Wvk.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hA3vYy59ER0MWTOGgF5TFScQSrz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1UXgFR2azcCE1sDFel3xLosLeto.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7fuB5F4BgyQgv1fO5FKQtGYaY1p.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 1012,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hDdEHHN2MKZcr8O2cfKnFy00iUx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1800
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zjie56f5JCeEe6X2BbtbpnBFWcb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.524,
+        "height": 328,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tg55Vc97qpTLCs2Cz5rNzeE9Woq.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 828
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tMe9eKcaOXNLGkM01KAB4sGpKfP.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/s0LcKPVoI4WVXwDnbeEYaxod9Gg.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1400
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1980-12-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1979-11-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1979-11-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1979-12-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": []
+  }
+}

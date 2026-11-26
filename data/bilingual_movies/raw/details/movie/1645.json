@@ -1,0 +1,4641 @@
+{
+  "adult": false,
+  "backdrop_path": "/bwLQCW6LqmrJ6aJsevypcg93JCU.jpg",
+  "belongs_to_collection": null,
+  "budget": 40000000,
+  "genres": [
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "",
+  "id": 1645,
+  "imdb_id": "tt0117913",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "A Time to Kill",
+  "overview": "A young lawyer defends a black man accused of murdering two white men who raped his 10-year-old daughter, sparking a rebirth of the KKK.",
+  "popularity": 8.7849,
+  "poster_path": "/w8UCke112E9jrhjKcwG32kyhTx5.jpg",
+  "production_companies": [
+    {
+      "id": 508,
+      "logo_path": "/4sGWXoboEkWPphI6es6rTmqkCBh.png",
+      "name": "Regency Enterprises",
+      "origin_country": "US"
+    },
+    {
+      "id": 174,
+      "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name": "Warner Bros. Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1996-07-24",
+  "revenue": 152266007,
+  "runtime": 149,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Experience a time you'll never forget.",
+  "title": "A Time to Kill",
+  "video": false,
+  "vote_average": 7.391,
+  "vote_count": 3182,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10297,
+        "known_for_department": "Acting",
+        "name": "Matthew McConaughey",
+        "original_name": "Matthew McConaughey",
+        "popularity": 5.5421,
+        "profile_path": "/lCySuYjhXix3FzQdS4oceDDrXKI.jpg",
+        "cast_id": 1,
+        "character": "Jake Brigance",
+        "credit_id": "52fe4308c3a36847f80353c7",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 18277,
+        "known_for_department": "Acting",
+        "name": "Sandra Bullock",
+        "original_name": "Sandra Bullock",
+        "popularity": 7.5933,
+        "profile_path": "/4rfjISL3Flx16jfiusXoHbpt87X.jpg",
+        "cast_id": 2,
+        "character": "Ellen Roark",
+        "credit_id": "52fe4308c3a36847f80353cb",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2231,
+        "known_for_department": "Acting",
+        "name": "Samuel L. Jackson",
+        "original_name": "Samuel L. Jackson",
+        "popularity": 6.898,
+        "profile_path": "/AiAYAqwpM5xmiFrAIeQvUXDCVvo.jpg",
+        "cast_id": 3,
+        "character": "Carl Lee Hailey",
+        "credit_id": "52fe4308c3a36847f80353cf",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1979,
+        "known_for_department": "Acting",
+        "name": "Kevin Spacey",
+        "original_name": "Kevin Spacey",
+        "popularity": 3.8817,
+        "profile_path": "/nPrUZDEbGQe6jwpVbHKJCXsMd7r.jpg",
+        "cast_id": 4,
+        "character": "Rufus Buckley",
+        "credit_id": "52fe4308c3a36847f80353d3",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 15852,
+        "known_for_department": "Acting",
+        "name": "Ashley Judd",
+        "original_name": "Ashley Judd",
+        "popularity": 2.0898,
+        "profile_path": "/5771ZxVIs5rQbI1SV8TOlAFcF15.jpg",
+        "cast_id": 10,
+        "character": "Carla Brigance",
+        "credit_id": "52fe4308c3a36847f80353eb",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 55636,
+        "known_for_department": "Acting",
+        "name": "Donald Sutherland",
+        "original_name": "Donald Sutherland",
+        "popularity": 2.9749,
+        "profile_path": "/t9rN5Vni7GYmqqNi9nANCZbmewx.jpg",
+        "cast_id": 6,
+        "character": "Lucien Wilbanks",
+        "credit_id": "52fe4308c3a36847f80353db",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 17485,
+        "known_for_department": "Acting",
+        "name": "Oliver Platt",
+        "original_name": "Oliver Platt",
+        "popularity": 2.8528,
+        "profile_path": "/ipBzOzgWRdxxYoM5xNN1cfenFaC.jpg",
+        "cast_id": 5,
+        "character": "Harry Rex Vonner",
+        "credit_id": "52fe4308c3a36847f80353d7",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 17764,
+        "known_for_department": "Acting",
+        "name": "Charles S. Dutton",
+        "original_name": "Charles S. Dutton",
+        "popularity": 1.5686,
+        "profile_path": "/eNLs4JLILqSY50Tq5QMkrlBxD0H.jpg",
+        "cast_id": 8,
+        "character": "Ozzie Walls",
+        "credit_id": "52fe4308c3a36847f80353e3",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 18345,
+        "known_for_department": "Acting",
+        "name": "Brenda Fricker",
+        "original_name": "Brenda Fricker",
+        "popularity": 1.6261,
+        "profile_path": "/qE1d7gjcH0dvrS5RViNmagCjb85.jpg",
+        "cast_id": 9,
+        "character": "Ethel Twitty",
+        "credit_id": "52fe4308c3a36847f80353e7",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2628,
+        "known_for_department": "Acting",
+        "name": "Kiefer Sutherland",
+        "original_name": "Kiefer Sutherland",
+        "popularity": 3.5158,
+        "profile_path": "/tK5zjdvao2NELns3bqT7PPqPeJI.jpg",
+        "cast_id": 7,
+        "character": "Freddie Lee Cobb",
+        "credit_id": "52fe4308c3a36847f80353df",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2463,
+        "known_for_department": "Acting",
+        "name": "Patrick McGoohan",
+        "original_name": "Patrick McGoohan",
+        "popularity": 1.5426,
+        "profile_path": "/xtUMgFYGF7KmJg1KqiYQuwYTTe3.jpg",
+        "cast_id": 32,
+        "character": "Judge Omar Noose",
+        "credit_id": "53b7bfec0e0a2676c7007301",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 18346,
+        "known_for_department": "Acting",
+        "name": "Rae'Ven Larrymore Kelly",
+        "original_name": "Rae'Ven Larrymore Kelly",
+        "popularity": 0.507,
+        "profile_path": null,
+        "cast_id": 11,
+        "character": "Tonya Hailey",
+        "credit_id": "52fe4308c3a36847f80353ef",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 18347,
+        "known_for_department": "Acting",
+        "name": "Tonea Stewart",
+        "original_name": "Tonea Stewart",
+        "popularity": 0.6294,
+        "profile_path": "/wWmYTgwq6Llqhy4IoLC6FCUFQlq.jpg",
+        "cast_id": 12,
+        "character": "Gwen Hailey",
+        "credit_id": "52fe4308c3a36847f80353f3",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4942,
+        "known_for_department": "Acting",
+        "name": "John Diehl",
+        "original_name": "John Diehl",
+        "popularity": 1.9007,
+        "profile_path": "/fSaOexgc31Xmp4koMu0HvlkJMr4.jpg",
+        "cast_id": 23,
+        "character": "Tim Nunley",
+        "credit_id": "52fe4308c3a36847f8035433",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2955,
+        "known_for_department": "Acting",
+        "name": "Chris Cooper",
+        "original_name": "Chris Cooper",
+        "popularity": 2.3744,
+        "profile_path": "/sJKghcu9wRDIvKM0cI7kqNXYRfS.jpg",
+        "cast_id": 24,
+        "character": "Dwayne Looney",
+        "credit_id": "52fe4308c3a36847f8035437",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 18070,
+        "known_for_department": "Acting",
+        "name": "Nicky Katt",
+        "original_name": "Nicky Katt",
+        "popularity": 1.0901,
+        "profile_path": "/9OY1D1WXJsqC7OnrKErc3mFfly5.jpg",
+        "cast_id": 25,
+        "character": "Billy Ray Cobb",
+        "credit_id": "52fe4308c3a36847f803543b",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6806,
+        "known_for_department": "Acting",
+        "name": "Doug Hutchison",
+        "original_name": "Doug Hutchison",
+        "popularity": 1.5348,
+        "profile_path": "/a32hLANC5LIqT0Pk2nyV7dGdh23.jpg",
+        "cast_id": 26,
+        "character": "Pete Willard",
+        "credit_id": "52fe4308c3a36847f803543f",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2115,
+        "known_for_department": "Acting",
+        "name": "Kurtwood Smith",
+        "original_name": "Kurtwood Smith",
+        "popularity": 2.2296,
+        "profile_path": "/7dqsk4NYbNZNnmppv2zPuf1hKBn.jpg",
+        "cast_id": 27,
+        "character": "Stump Sisson",
+        "credit_id": "52fe4308c3a36847f8035443",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 65171,
+        "known_for_department": "Acting",
+        "name": "Tim Parati",
+        "original_name": "Tim Parati",
+        "popularity": 0.3775,
+        "profile_path": "/tWV81s3dBacZMFnPzWhICE89s34.jpg",
+        "cast_id": 28,
+        "character": "Winston",
+        "credit_id": "52fe4308c3a36847f8035447",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5151,
+        "known_for_department": "Acting",
+        "name": "Beth Grant",
+        "original_name": "Beth Grant",
+        "popularity": 2.5649,
+        "profile_path": "/6THLoPYhIu422TqUmQDgnQRfYxA.jpg",
+        "cast_id": 29,
+        "character": "Cora Mae Cobb",
+        "credit_id": "52fe4308c3a36847f803544b",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 16293,
+        "known_for_department": "Acting",
+        "name": "Anthony Heald",
+        "original_name": "Anthony Heald",
+        "popularity": 1.3134,
+        "profile_path": "/e0E6Z1Y0debr4mAHgj0HO7MYyXG.jpg",
+        "cast_id": 30,
+        "character": "Wilbert Rodeheaver",
+        "credit_id": "52fe4308c3a36847f803544f",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 588,
+        "known_for_department": "Acting",
+        "name": "M. Emmet Walsh",
+        "original_name": "M. Emmet Walsh",
+        "popularity": 1.7728,
+        "profile_path": "/fVWvBxvwyk4aTA9vKZOV9qHRNNk.jpg",
+        "cast_id": 31,
+        "character": "Willard Tyrell Bass (uncredited)",
+        "credit_id": "53b68a57c3a3685ec1002379",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6944,
+        "known_for_department": "Acting",
+        "name": "Octavia Spencer",
+        "original_name": "Octavia Spencer",
+        "popularity": 3.1558,
+        "profile_path": "/zDGydyM1fmvNWzQlTAns9IZjNxT.jpg",
+        "cast_id": 37,
+        "character": "Roark's Nurse",
+        "credit_id": "587c5ca7c3a3684a6501700a",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099025,
+        "known_for_department": "Acting",
+        "name": "Darrin Mitchell",
+        "original_name": "Darrin Mitchell",
+        "popularity": 0.1268,
+        "profile_path": null,
+        "cast_id": 107,
+        "character": "Skip Hailey",
+        "credit_id": "5b645e0ac3a368189d0517c6",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099026,
+        "known_for_department": "Acting",
+        "name": "LaConte McGrew",
+        "original_name": "LaConte McGrew",
+        "popularity": 0.0779,
+        "profile_path": null,
+        "cast_id": 108,
+        "character": "Slim Hailey",
+        "credit_id": "5b645e0ac3a368188d04e1b9",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099027,
+        "known_for_department": "Acting",
+        "name": "Devin Lloyd",
+        "original_name": "Devin Lloyd",
+        "popularity": 0.0526,
+        "profile_path": null,
+        "cast_id": 109,
+        "character": "Willie Hailey",
+        "credit_id": "5b645e0a925141404f0497d1",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 61560,
+        "known_for_department": "Acting",
+        "name": "Mark W. Johnson",
+        "original_name": "Mark W. Johnson",
+        "popularity": 0.1017,
+        "profile_path": null,
+        "cast_id": 110,
+        "character": "Willie Hastings",
+        "credit_id": "5b645e0bc3a368189406373c",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 51546,
+        "known_for_department": "Acting",
+        "name": "Joe Seneca",
+        "original_name": "Joe Seneca",
+        "popularity": 0.5837,
+        "profile_path": "/aFQMZdbawo7tQHnPMk1ififirwZ.jpg",
+        "cast_id": 111,
+        "character": "Reverend Isaiah Street",
+        "credit_id": "5b645e0b925141405404ec1d",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 196954,
+        "known_for_department": "Acting",
+        "name": "Thomas Merdis",
+        "original_name": "Thomas Merdis",
+        "popularity": 0.2043,
+        "profile_path": null,
+        "cast_id": 112,
+        "character": "Reverend Ollie Agee",
+        "credit_id": "5b645e0bc3a368188d04e1be",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 157108,
+        "known_for_department": "Acting",
+        "name": "Alexandra Kyle",
+        "original_name": "Alexandra Kyle",
+        "popularity": 0.942,
+        "profile_path": "/tb4TYvNEnobfKIjlbuwZlHGiaD1.jpg",
+        "cast_id": 113,
+        "character": "Hannah Brigance",
+        "credit_id": "5b645e0b925141405c04d0ad",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 74587,
+        "known_for_department": "Acting",
+        "name": "Terry Loughlin",
+        "original_name": "Terry Loughlin",
+        "popularity": 0.3881,
+        "profile_path": "/7s0d17HbzF6tfBzgbYwoW5tK3NZ.jpg",
+        "cast_id": 114,
+        "character": "Jury Foreman",
+        "credit_id": "5b645e0cc3a368189d0517d1",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21083,
+        "known_for_department": "Acting",
+        "name": "Andy Stahl",
+        "original_name": "Andy Stahl",
+        "popularity": 0.48,
+        "profile_path": "/nJHyBpX7lVwEGJLaR8KOvn0FdZ0.jpg",
+        "cast_id": 115,
+        "character": "Reluctant Male Juror",
+        "credit_id": "5b645e0cc3a368189904c282",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099028,
+        "known_for_department": "Acting",
+        "name": "Joe Bullen",
+        "original_name": "Joe Bullen",
+        "popularity": 0.079,
+        "profile_path": null,
+        "cast_id": 116,
+        "character": "Joe Frank Perryman",
+        "credit_id": "5b645e0c0e0a267ef6052733",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099029,
+        "known_for_department": "Acting",
+        "name": "Lorraine Middleton",
+        "original_name": "Lorraine Middleton",
+        "popularity": 0.0561,
+        "profile_path": null,
+        "cast_id": 117,
+        "character": "Blonde Woman Juror",
+        "credit_id": "5b645e0d925141406004f88c",
+        "order": 33
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 101283,
+        "known_for_department": "Acting",
+        "name": "Graham Timbes",
+        "original_name": "Graham Timbes",
+        "popularity": 0.2641,
+        "profile_path": "/9I29cWj0evYqsCig0atI1xlcyA6.jpg",
+        "cast_id": 118,
+        "character": "Male Juror",
+        "credit_id": "5b645e0dc3a368189d0517d6",
+        "order": 34
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 122245,
+        "known_for_department": "Acting",
+        "name": "Jonathan Hadary",
+        "original_name": "Jonathan Hadary",
+        "popularity": 0.3762,
+        "profile_path": "/9ikYXdB1omDIq1CimU319wd2pkO.jpg",
+        "cast_id": 119,
+        "character": "Norman Reinfield",
+        "credit_id": "5b645e0d925141406a050955",
+        "order": 35
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10488,
+        "known_for_department": "Acting",
+        "name": "Benjamin Mouton",
+        "original_name": "Benjamin Mouton",
+        "popularity": 0.5827,
+        "profile_path": "/gkJLl8hlOFFNqX9eLk8SudcGtD0.jpg",
+        "cast_id": 120,
+        "character": "Klan Bomber",
+        "credit_id": "5b645e0dc3a3681894063747",
+        "order": 36
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 941524,
+        "known_for_department": "Acting",
+        "name": "Byron Jennings",
+        "original_name": "Byron Jennings",
+        "popularity": 0.5421,
+        "profile_path": "/2I51lhM3Ya5Cp5aMIp6OxBDUgkv.jpg",
+        "cast_id": 121,
+        "character": "Brent Musgrove",
+        "credit_id": "5b645e0e0e0a267ee50508d1",
+        "order": 37
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099030,
+        "known_for_department": "Acting",
+        "name": "Patrick Sutton",
+        "original_name": "Patrick Sutton",
+        "popularity": 0.0662,
+        "profile_path": null,
+        "cast_id": 122,
+        "character": "Militant Teenager",
+        "credit_id": "5b645e0e925141406004f897",
+        "order": 38
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 141573,
+        "known_for_department": "Acting",
+        "name": "Greg Lauren",
+        "original_name": "Greg Lauren",
+        "popularity": 0.493,
+        "profile_path": "/DnpwJRK2TnJWvvmQkG2FOPgPIO.jpg",
+        "cast_id": 123,
+        "character": "Taylor",
+        "credit_id": "5b645e0e0e0a267ee50508d5",
+        "order": 39
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 84683,
+        "known_for_department": "Acting",
+        "name": "Danny Nelson",
+        "original_name": "Danny Nelson",
+        "popularity": 0.4734,
+        "profile_path": "/vjvKs3Z1zry16MVa20XYHPvUQTN.jpg",
+        "cast_id": 124,
+        "character": "Bud Twitty",
+        "credit_id": "5b645e0f925141406a05095d",
+        "order": 40
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 65423,
+        "known_for_department": "Acting",
+        "name": "Mike Pniewski",
+        "original_name": "Mike Pniewski",
+        "popularity": 0.951,
+        "profile_path": "/aQz8I1lPjTFsxsrITaJQJH8P6zW.jpg",
+        "cast_id": 125,
+        "character": "Deputy Tatum",
+        "credit_id": "5b645e0f925141405c04d0b1",
+        "order": 41
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1478907,
+        "known_for_department": "Acting",
+        "name": "Elizabeth Omilami",
+        "original_name": "Elizabeth Omilami",
+        "popularity": 0.2999,
+        "profile_path": "/qZiZZ4i3T5NWcq3DeW3OnAleAZf.jpg",
+        "cast_id": 126,
+        "character": "Woman Angry at Klan",
+        "credit_id": "5b645e0fc3a368189406374b",
+        "order": 42
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099031,
+        "known_for_department": "Acting",
+        "name": "Lukas Cain",
+        "original_name": "Lukas Cain",
+        "popularity": 0.0802,
+        "profile_path": null,
+        "cast_id": 127,
+        "character": "Looney's Son",
+        "credit_id": "5b645e10925141405404ec2c",
+        "order": 43
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099032,
+        "known_for_department": "Acting",
+        "name": "Stacy Rae Toyon",
+        "original_name": "Stacy Rae Toyon",
+        "popularity": 0.0884,
+        "profile_path": null,
+        "cast_id": 128,
+        "character": "Looney's Wife",
+        "credit_id": "5b645e10c3a368188f054e0f",
+        "order": 44
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1193431,
+        "known_for_department": "Acting",
+        "name": "Wayne Dehart",
+        "original_name": "Wayne Dehart",
+        "popularity": 0.247,
+        "profile_path": "/lvSDWQ0TpkhsTmk9obaZLIxU0j2.jpg",
+        "cast_id": 129,
+        "character": "Claude",
+        "credit_id": "5b645e10925141405c04d0b6",
+        "order": 45
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099033,
+        "known_for_department": "Acting",
+        "name": "Helen E. Floyd",
+        "original_name": "Helen E. Floyd",
+        "popularity": 0.0517,
+        "profile_path": null,
+        "cast_id": 130,
+        "character": "Waitress at Claude's",
+        "credit_id": "5b645e11c3a368189904c28d",
+        "order": 46
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099034,
+        "known_for_department": "Acting",
+        "name": "David Brian Williams",
+        "original_name": "David Brian Williams",
+        "popularity": 0.0548,
+        "profile_path": null,
+        "cast_id": 131,
+        "character": "Customer at Claude's",
+        "credit_id": "5b645e11c3a368188606354d",
+        "order": 47
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 174133,
+        "known_for_department": "Acting",
+        "name": "Rebecca Koon",
+        "original_name": "Rebecca Koon",
+        "popularity": 0.5289,
+        "profile_path": "/thC89HTJU0JxerX4s1HMbEsV9mC.jpg",
+        "cast_id": 132,
+        "character": "Dell",
+        "credit_id": "5b645e11925141405c04d0b9",
+        "order": 48
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1746563,
+        "known_for_department": "Crew",
+        "name": "James M. Crumley Jr.",
+        "original_name": "James M. Crumley Jr.",
+        "popularity": 0.0836,
+        "profile_path": null,
+        "cast_id": 133,
+        "character": "Guardsman Mackenvale",
+        "credit_id": "5b645e119251414056048c5b",
+        "order": 49
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2000934,
+        "known_for_department": "Production",
+        "name": "Jim Ritchie",
+        "original_name": "Jim Ritchie",
+        "popularity": 0.0552,
+        "profile_path": null,
+        "cast_id": 134,
+        "character": "Tom Hardy",
+        "credit_id": "5b645e129251414064051332",
+        "order": 50
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099035,
+        "known_for_department": "Acting",
+        "name": "Perry Ritchie",
+        "original_name": "Perry Ritchie",
+        "popularity": 0.0642,
+        "profile_path": null,
+        "cast_id": 135,
+        "character": "Sarah Hardy",
+        "credit_id": "5b645e12c3a368188d04e1cd",
+        "order": 51
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099036,
+        "known_for_department": "Acting",
+        "name": "Mike McLaren",
+        "original_name": "Mike McLaren",
+        "popularity": 0.0621,
+        "profile_path": null,
+        "cast_id": 136,
+        "character": "Administrator at Whitfield",
+        "credit_id": "5b645e12c3a3681894063757",
+        "order": 52
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 13050,
+        "known_for_department": "Crew",
+        "name": "Tim Monich",
+        "original_name": "Tim Monich",
+        "popularity": 0.5156,
+        "profile_path": "/aNnsk9fgilBmU2iYy2osOfYBWBs.jpg",
+        "cast_id": 137,
+        "character": "Reverend Fink",
+        "credit_id": "5b645e13925141406004f89d",
+        "order": 53
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15537,
+        "known_for_department": "Acting",
+        "name": "Leonard L. Thomas",
+        "original_name": "Leonard L. Thomas",
+        "popularity": 0.6517,
+        "profile_path": "/tz9fJ5O7aa3a1vBt52bIZKYdaSK.jpg",
+        "cast_id": 138,
+        "character": "Man in Lumberyard",
+        "credit_id": "5b645e13c3a368189406375b",
+        "order": 54
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099037,
+        "known_for_department": "Acting",
+        "name": "Brance H. Beamon",
+        "original_name": "Brance H. Beamon",
+        "popularity": 0.0125,
+        "profile_path": null,
+        "cast_id": 139,
+        "character": "Noose's Butler",
+        "credit_id": "5b645e13c3a368188d04e1d5",
+        "order": 55
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099038,
+        "known_for_department": "Acting",
+        "name": "Mildred J. Gilbreath",
+        "original_name": "Mildred J. Gilbreath",
+        "popularity": 0.0104,
+        "profile_path": null,
+        "cast_id": 140,
+        "character": "Noose's Housekeeper",
+        "credit_id": "5b645e14925141404f0497e3",
+        "order": 56
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099039,
+        "known_for_department": "Acting",
+        "name": "Will Crapps",
+        "original_name": "Will Crapps",
+        "popularity": 0.026,
+        "profile_path": null,
+        "cast_id": 141,
+        "character": "Minister",
+        "credit_id": "5b645e14c3a368189d0517e7",
+        "order": 57
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2099040,
+        "known_for_department": "Acting",
+        "name": "David U. Hodges",
+        "original_name": "David U. Hodges",
+        "popularity": 0.3352,
+        "profile_path": null,
+        "cast_id": 142,
+        "character": "Bailiff",
+        "credit_id": "5b645e14c3a36818880544cd",
+        "order": 58
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099041,
+        "known_for_department": "Acting",
+        "name": "Maggie Wade Dixon",
+        "original_name": "Maggie Wade Dixon",
+        "popularity": 0.0926,
+        "profile_path": null,
+        "cast_id": 143,
+        "character": "T.V. Anchor",
+        "credit_id": "5b645e140e0a267eed05934e",
+        "order": 59
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099042,
+        "known_for_department": "Acting",
+        "name": "Russell Hambline",
+        "original_name": "Russell Hambline",
+        "popularity": 0.0276,
+        "profile_path": null,
+        "cast_id": 144,
+        "character": "Old Man Bates",
+        "credit_id": "5b645e15925141405c04d0cc",
+        "order": 60
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099043,
+        "known_for_department": "Acting",
+        "name": "Robert Chapman",
+        "original_name": "Robert Chapman",
+        "popularity": 0.0531,
+        "profile_path": null,
+        "cast_id": 145,
+        "character": "Young Fisherman",
+        "credit_id": "5b645e150e0a267ef6052749",
+        "order": 61
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099044,
+        "known_for_department": "Acting",
+        "name": "Robert R. Bell Jr.",
+        "original_name": "Robert R. Bell Jr.",
+        "popularity": 0.0577,
+        "profile_path": null,
+        "cast_id": 146,
+        "character": "Fisherman",
+        "credit_id": "5b645e15925141405c04d0d3",
+        "order": 62
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099045,
+        "known_for_department": "Acting",
+        "name": "Tommy McCullough",
+        "original_name": "Tommy McCullough",
+        "popularity": 0.0897,
+        "profile_path": null,
+        "cast_id": 147,
+        "character": "Old Fisherman",
+        "credit_id": "5b645e16925141405404ec3d",
+        "order": 63
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2099046,
+        "known_for_department": "Acting",
+        "name": "Ryk St. Vincent",
+        "original_name": "Ryk St. Vincent",
+        "popularity": 0.0666,
+        "profile_path": "/zspHz6BcXB6Xd95mKIvMOsMr7ix.jpg",
+        "cast_id": 148,
+        "character": "Deputy",
+        "credit_id": "5b645e16925141406004f8ad",
+        "order": 64
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1170979,
+        "known_for_department": "Acting",
+        "name": "Bettina Rose",
+        "original_name": "Bettina Rose",
+        "popularity": 0.0707,
+        "profile_path": null,
+        "cast_id": 149,
+        "character": "Evelyn",
+        "credit_id": "5b645e16925141406405133d",
+        "order": 65
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099047,
+        "known_for_department": "Acting",
+        "name": "Linda Calvin Johnson",
+        "original_name": "Linda Calvin Johnson",
+        "popularity": 0.1035,
+        "profile_path": null,
+        "cast_id": 150,
+        "character": "Sugar",
+        "credit_id": "5b645e170e0a267ef6052752",
+        "order": 66
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099048,
+        "known_for_department": "Acting",
+        "name": "Terrance Freeman",
+        "original_name": "Terrance Freeman",
+        "popularity": 0.0306,
+        "profile_path": null,
+        "cast_id": 151,
+        "character": "Court Deputy",
+        "credit_id": "5b645e170e0a267ef6052759",
+        "order": 67
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099049,
+        "known_for_department": "Acting",
+        "name": "Alice Julius-Scott",
+        "original_name": "Alice Julius-Scott",
+        "popularity": 0.0711,
+        "profile_path": null,
+        "cast_id": 152,
+        "character": "N.A.A.C.P. Woman",
+        "credit_id": "5b645e170e0a267ee70578f9",
+        "order": 68
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099050,
+        "known_for_department": "Acting",
+        "name": "William Truly Jr.",
+        "original_name": "William Truly Jr.",
+        "popularity": 0.0763,
+        "profile_path": null,
+        "cast_id": 153,
+        "character": "N.A.A.C.P. Man #1",
+        "credit_id": "5b645e17c3a368188d04e1e3",
+        "order": 69
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099051,
+        "known_for_department": "Acting",
+        "name": "Walter L. Hutchins",
+        "original_name": "Walter L. Hutchins",
+        "popularity": 0.0503,
+        "profile_path": null,
+        "cast_id": 154,
+        "character": "N.A.A.C.P. Man #2",
+        "credit_id": "5b645e180e0a267ef6052760",
+        "order": 70
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099052,
+        "known_for_department": "Acting",
+        "name": "Jerry Hunt",
+        "original_name": "Jerry Hunt",
+        "popularity": 0.0514,
+        "profile_path": null,
+        "cast_id": 155,
+        "character": "John",
+        "credit_id": "5b645e180e0a267ef6052769",
+        "order": 71
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099053,
+        "known_for_department": "Acting",
+        "name": "Howard Ballou",
+        "original_name": "Howard Ballou",
+        "popularity": 0.0188,
+        "profile_path": null,
+        "cast_id": 156,
+        "character": "Reporter #1 with Hastings",
+        "credit_id": "5b645e180e0a267eed059360",
+        "order": 72
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099054,
+        "known_for_department": "Acting",
+        "name": "Todd Demers",
+        "original_name": "Todd Demers",
+        "popularity": 0.0766,
+        "profile_path": null,
+        "cast_id": 157,
+        "character": "Reporter #1 with Jake",
+        "credit_id": "5b645e190e0a267ee7057901",
+        "order": 73
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099055,
+        "known_for_department": "Acting",
+        "name": "Stephanie Strickland",
+        "original_name": "Stephanie Strickland",
+        "popularity": 0.0409,
+        "profile_path": null,
+        "cast_id": 158,
+        "character": "Stephanie (Reporter #1 with Buckley)",
+        "credit_id": "5b645e19c3a368188d04e1ef",
+        "order": 74
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099056,
+        "known_for_department": "Acting",
+        "name": "Kim Hendrix",
+        "original_name": "Kim Hendrix",
+        "popularity": 0.0513,
+        "profile_path": null,
+        "cast_id": 159,
+        "character": "Kim (Reporter #2 with Buckley)",
+        "credit_id": "5b645e199251414056048c69",
+        "order": 75
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099057,
+        "known_for_department": "Acting",
+        "name": "Rob Jay",
+        "original_name": "Rob Jay",
+        "popularity": 0.0434,
+        "profile_path": null,
+        "cast_id": 160,
+        "character": "Reporter #3 with Buckley",
+        "credit_id": "5b645e1ac3a36818880544da",
+        "order": 76
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099058,
+        "known_for_department": "Acting",
+        "name": "Sherri Hilton",
+        "original_name": "Sherri Hilton",
+        "popularity": 0.0382,
+        "profile_path": null,
+        "cast_id": 161,
+        "character": "Reporter #2 with Jake",
+        "credit_id": "5b645e1a9251414064051347",
+        "order": 77
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 80619,
+        "known_for_department": "Acting",
+        "name": "Steve Coulter",
+        "original_name": "Steve Coulter",
+        "popularity": 1.5284,
+        "profile_path": "/ng01ren9pCYPIsIwRqC1xHzD5IG.jpg",
+        "cast_id": 162,
+        "character": "Klansman",
+        "credit_id": "5b645e1a925141406004f8b8",
+        "order": 78
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2099059,
+        "known_for_department": "Acting",
+        "name": "Jackie Stewart",
+        "original_name": "Jackie Stewart",
+        "popularity": 0.0545,
+        "profile_path": null,
+        "cast_id": 163,
+        "character": "Fire Chief",
+        "credit_id": "5b645e1ac3a3681897050b07",
+        "order": 79
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2099060,
+        "known_for_department": "Acting",
+        "name": "Rosebud Dixon-Green",
+        "original_name": "Rosebud Dixon-Green",
+        "popularity": 0.044,
+        "profile_path": null,
+        "cast_id": 164,
+        "character": "Woman at Rally",
+        "credit_id": "5b645e1bc3a3681897050b0e",
+        "order": 80
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 17629,
+        "known_for_department": "Camera",
+        "name": "Peter Menzies Jr.",
+        "original_name": "Peter Menzies Jr.",
+        "popularity": 0.2609,
+        "profile_path": "/jp1zdpTY4A2Qjdaf7MzK34aVbrF.jpg",
+        "credit_id": "52fe4308c3a36847f8035417",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 376,
+        "known_for_department": "Production",
+        "name": "Arnon Milchan",
+        "original_name": "Arnon Milchan",
+        "popularity": 0.9341,
+        "profile_path": "/b2hBExX4NnczNAnLuTBF4kmNhZm.jpg",
+        "credit_id": "52fe4308c3a36847f803542f",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 18350,
+        "known_for_department": "Production",
+        "name": "Hunt Lowry",
+        "original_name": "Hunt Lowry",
+        "popularity": 0.3465,
+        "profile_path": null,
+        "credit_id": "52fe4308c3a36847f803540b",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5575,
+        "known_for_department": "Writing",
+        "name": "Akiva Goldsman",
+        "original_name": "Akiva Goldsman",
+        "popularity": 1.1173,
+        "profile_path": "/7dWsuEUrC7AmAzZAeNstZ2zg1M8.jpg",
+        "credit_id": "52fe4308c3a36847f80353ff",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2241,
+        "known_for_department": "Editing",
+        "name": "William Steinkamp",
+        "original_name": "William Steinkamp",
+        "popularity": 0.1727,
+        "profile_path": null,
+        "credit_id": "52fe4308c3a36847f8035423",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11060,
+        "known_for_department": "Writing",
+        "name": "John Grisham",
+        "original_name": "John Grisham",
+        "popularity": 0.7061,
+        "profile_path": "/AliW0YITIDoNmzS9yeanPBgCfzN.jpg",
+        "credit_id": "52fe4308c3a36847f8035411",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11620,
+        "known_for_department": "Art",
+        "name": "Larry Fulton",
+        "original_name": "Larry Fulton",
+        "popularity": 0.2138,
+        "profile_path": null,
+        "credit_id": "52fe4308c3a36847f803541d",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5572,
+        "known_for_department": "Directing",
+        "name": "Joel Schumacher",
+        "original_name": "Joel Schumacher",
+        "popularity": 0.8824,
+        "profile_path": "/ttXniaNjekrOBjLQpZqTv89AakA.jpg",
+        "credit_id": "52fe4308c3a36847f80353f9",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 18349,
+        "known_for_department": "Production",
+        "name": "Michael G. Nathanson",
+        "original_name": "Michael G. Nathanson",
+        "popularity": 0.2025,
+        "profile_path": "/skF5TJgEol5LTQKG7GVVrx21Y3m.jpg",
+        "credit_id": "52fe4308c3a36847f8035405",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 35665,
+        "known_for_department": "Production",
+        "name": "Bill Johnson",
+        "original_name": "Bill Johnson",
+        "popularity": 0.093,
+        "profile_path": "/n1Us3wpNc9tIox58ABKfxeFM330.jpg",
+        "credit_id": "62779b96713ea632866a7334",
+        "department": "Production",
+        "job": "Unit Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5581,
+        "known_for_department": "Sound",
+        "name": "Elliot Goldenthal",
+        "original_name": "Elliot Goldenthal",
+        "popularity": 0.3359,
+        "profile_path": "/9FOePwrekBTTuSSBmgVVeKKO8cR.jpg",
+        "credit_id": "551f07749251415c8400009f",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1262,
+        "known_for_department": "Production",
+        "name": "Mali Finn",
+        "original_name": "Mali Finn",
+        "popularity": 0.4309,
+        "profile_path": null,
+        "credit_id": "551f07a8c3a3684dc30000e9",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 35664,
+        "known_for_department": "Directing",
+        "name": "William M. Elvin",
+        "original_name": "William M. Elvin",
+        "popularity": 0.1764,
+        "profile_path": null,
+        "credit_id": "551f07659251415c870000cb",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11060,
+        "known_for_department": "Writing",
+        "name": "John Grisham",
+        "original_name": "John Grisham",
+        "popularity": 0.7061,
+        "profile_path": "/AliW0YITIDoNmzS9yeanPBgCfzN.jpg",
+        "credit_id": "551f07889251415c840000a2",
+        "department": "Writing",
+        "job": "Novel"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1645509,
+        "known_for_department": "Crew",
+        "name": "Troy Gilbert",
+        "original_name": "Troy Gilbert",
+        "popularity": 0.2846,
+        "profile_path": "/nlov1g2o5f9kEAYP9xDGtqQiyGS.jpg",
+        "credit_id": "64263a05960cde0077120d5a",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1446658,
+        "known_for_department": "Art",
+        "name": "Richard Toyon",
+        "original_name": "Richard Toyon",
+        "popularity": 0.3522,
+        "profile_path": "/lXr40YfvHvNYKPTn3BRwYRgcOEb.jpg",
+        "credit_id": "5b1c0181c3a36848f801e9fa",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1371063,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Ingrid Ferrin",
+        "original_name": "Ingrid Ferrin",
+        "popularity": 0.1929,
+        "profile_path": null,
+        "credit_id": "5b1c01ca9251414ba8015bf2",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 37429,
+        "known_for_department": "Art",
+        "name": "Dorree Cooper",
+        "original_name": "Dorree Cooper",
+        "popularity": 0.1122,
+        "profile_path": null,
+        "credit_id": "5b1c01af0e0a261fac01e75c",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1619077,
+        "known_for_department": "Camera",
+        "name": "Chris Centrella",
+        "original_name": "Chris Centrella",
+        "popularity": 0.2064,
+        "profile_path": null,
+        "credit_id": "5b1c34179251414bc1027206",
+        "department": "Camera",
+        "job": "Key Grip"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1416093,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Janine Rath-Thompson",
+        "original_name": "Janine Rath-Thompson",
+        "popularity": 0.2948,
+        "profile_path": null,
+        "credit_id": "5b1c347a9251414bcd01d12c",
+        "department": "Costume & Make-Up",
+        "job": "Key Hair Stylist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1648120,
+        "known_for_department": "Lighting",
+        "name": "Rex Anson Rhorer",
+        "original_name": "Rex Anson Rhorer",
+        "popularity": 0.0418,
+        "profile_path": null,
+        "credit_id": "5b1c36f39251414bc102738b",
+        "department": "Lighting",
+        "job": "Rigging Grip"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1609385,
+        "known_for_department": "Sound",
+        "name": "D. G. Fisher",
+        "original_name": "D. G. Fisher",
+        "popularity": 0.0394,
+        "profile_path": null,
+        "credit_id": "5b1c34ea0e0a26750a004784",
+        "department": "Crew",
+        "job": "Cableman"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2060897,
+        "known_for_department": "Crew",
+        "name": "William Hogue",
+        "original_name": "William Hogue",
+        "popularity": 0.0281,
+        "profile_path": null,
+        "credit_id": "5b1c351fc3a368490101e587",
+        "department": "Crew",
+        "job": "Driver"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1621235,
+        "known_for_department": "Crew",
+        "name": "Steve Galich",
+        "original_name": "Steve Galich",
+        "popularity": 0.154,
+        "profile_path": null,
+        "credit_id": "5b1c35a6c3a36848eb01a20e",
+        "department": "Crew",
+        "job": "Special Effects Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1945075,
+        "known_for_department": "Lighting",
+        "name": "Kevin Murphy",
+        "original_name": "Kevin Murphy",
+        "popularity": 0.1313,
+        "profile_path": null,
+        "credit_id": "5b1c36bc0e0a261fa3021a0d",
+        "department": "Lighting",
+        "job": "Gaffer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1833853,
+        "known_for_department": "Sound",
+        "name": "Robert Bradshaw",
+        "original_name": "Robert Bradshaw",
+        "popularity": 0.1534,
+        "profile_path": null,
+        "credit_id": "5b1c37bdc3a36848ff02ccb6",
+        "department": "Sound",
+        "job": "Dialogue Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1746555,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Zandra Harding",
+        "original_name": "Zandra Harding",
+        "popularity": 0.0873,
+        "profile_path": null,
+        "credit_id": "5b1c34b89251412f71008d40",
+        "department": "Costume & Make-Up",
+        "job": "Seamstress"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1627720,
+        "known_for_department": "Editing",
+        "name": "Michael T. Wilson",
+        "original_name": "Michael T. Wilson",
+        "popularity": 0.2488,
+        "profile_path": null,
+        "credit_id": "5b1c36740e0a261fa7020fb1",
+        "department": "Editing",
+        "job": "Additional Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1885535,
+        "known_for_department": "Production",
+        "name": "Julianna Arenson",
+        "original_name": "Julianna Arenson",
+        "popularity": 0.0716,
+        "profile_path": null,
+        "credit_id": "5b1c37550e0a261f9f021abb",
+        "department": "Production",
+        "job": "Production Accountant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1586929,
+        "known_for_department": "Crew",
+        "name": "Michael Denering",
+        "original_name": "Michael Denering",
+        "popularity": 0.1772,
+        "profile_path": null,
+        "credit_id": "5b1c356b9251414bc602573c",
+        "department": "Crew",
+        "job": "Scenic Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1439872,
+        "known_for_department": "Sound",
+        "name": "Lee Lemont",
+        "original_name": "Lee Lemont",
+        "popularity": 0.2008,
+        "profile_path": null,
+        "credit_id": "5b1c37cd0e0a261f9d022aa6",
+        "department": "Sound",
+        "job": "Foley Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 9775,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Marietta Carter-Narcisse",
+        "original_name": "Marietta Carter-Narcisse",
+        "popularity": 0.096,
+        "profile_path": null,
+        "credit_id": "5b1c3490c3a36848f2027c39",
+        "department": "Costume & Make-Up",
+        "job": "Key Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2060902,
+        "known_for_department": "Lighting",
+        "name": "Eric Wycoff",
+        "original_name": "Eric Wycoff",
+        "popularity": 0.0885,
+        "profile_path": null,
+        "credit_id": "5b1c36d10e0a261f8802244d",
+        "department": "Lighting",
+        "job": "Lighting Technician"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1413124,
+        "known_for_department": "Lighting",
+        "name": "Dennis J. Lootens",
+        "original_name": "Dennis J. Lootens",
+        "popularity": 0.0961,
+        "profile_path": null,
+        "credit_id": "5b1c36e00e0a261fac02069a",
+        "department": "Lighting",
+        "job": "Rigging Gaffer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1406905,
+        "known_for_department": "Sound",
+        "name": "Michael Connell",
+        "original_name": "Michael Connell",
+        "popularity": 0.1972,
+        "profile_path": null,
+        "credit_id": "5b1c37e69251414b96018c8c",
+        "department": "Sound",
+        "job": "Music Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1531884,
+        "known_for_department": "Camera",
+        "name": "Randy Feemster",
+        "original_name": "Randy Feemster",
+        "popularity": 0.147,
+        "profile_path": null,
+        "credit_id": "5b1c33d70e0a261f9402259e",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 55246,
+        "known_for_department": "Camera",
+        "name": "Christine M. Loss",
+        "original_name": "Christine M. Loss",
+        "popularity": 0.1821,
+        "profile_path": null,
+        "credit_id": "5b1c342ec3a36849040216e6",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1405422,
+        "known_for_department": "Crew",
+        "name": "Gary Duncan",
+        "original_name": "Gary Duncan",
+        "popularity": 0.1819,
+        "profile_path": null,
+        "credit_id": "5b1c35329251414bc6025714",
+        "department": "Crew",
+        "job": "Picture Car Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1404235,
+        "known_for_department": "Crew",
+        "name": "Michael Singer",
+        "original_name": "Michael Singer",
+        "popularity": 0.3286,
+        "profile_path": null,
+        "credit_id": "5b1c361b9251414b9201f3aa",
+        "department": "Crew",
+        "job": "Unit Publicist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 16994,
+        "known_for_department": "Sound",
+        "name": "Roland N. Thai",
+        "original_name": "Roland N. Thai",
+        "popularity": 0.3199,
+        "profile_path": null,
+        "credit_id": "5b1c382ac3a36848f8020885",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1413451,
+        "known_for_department": "Sound",
+        "name": "John Leveque",
+        "original_name": "John Leveque",
+        "popularity": 0.2641,
+        "profile_path": null,
+        "credit_id": "5b1c3aecc3a368490101e7f3",
+        "department": "Sound",
+        "job": "Supervising Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1855773,
+        "known_for_department": "Crew",
+        "name": "Bonnie Daniels",
+        "original_name": "Bonnie Daniels",
+        "popularity": 0.0753,
+        "profile_path": null,
+        "credit_id": "5b1c354a9251414bc6025726",
+        "department": "Crew",
+        "job": "Production Controller"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1320397,
+        "known_for_department": "Crew",
+        "name": "Matt Byrne",
+        "original_name": "Matt Byrne",
+        "popularity": 0.0932,
+        "profile_path": null,
+        "credit_id": "5b1c362e0e0a261f9a021ff6",
+        "department": "Crew",
+        "job": "Utility Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1620931,
+        "known_for_department": "Art",
+        "name": "Asahel Cooper",
+        "original_name": "Asahel Cooper",
+        "popularity": 0.0495,
+        "profile_path": null,
+        "credit_id": "5b1c339fc3a368490e0254a6",
+        "department": "Costume & Make-Up",
+        "job": "Set Dressing Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2060898,
+        "known_for_department": "Crew",
+        "name": "Dominik Dugandzic",
+        "original_name": "Dominik Dugandzic",
+        "popularity": 0.0601,
+        "profile_path": null,
+        "credit_id": "5b1c3598c3a36848ed01cd90",
+        "department": "Crew",
+        "job": "Special Effects"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1345608,
+        "known_for_department": "Crew",
+        "name": "Lance Gilbert",
+        "original_name": "Lance Gilbert",
+        "popularity": 0.4695,
+        "profile_path": "/5amEmoYq14P7ndbljvVNeaCZuUF.jpg",
+        "credit_id": "5b1c35da0e0a261fa7020f6a",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 22059,
+        "known_for_department": "Production",
+        "name": "Emily Schweber",
+        "original_name": "Emily Schweber",
+        "popularity": 0.4976,
+        "profile_path": "/6IU90Qj0JPysGHlU9BeZvTRLrne.jpg",
+        "credit_id": "5b1c370a9251414b8e0234d1",
+        "department": "Production",
+        "job": "Casting Associate"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1342654,
+        "known_for_department": "Sound",
+        "name": "Carl Fischer",
+        "original_name": "Carl Fischer",
+        "popularity": 0.142,
+        "profile_path": null,
+        "credit_id": "5b1c37a40e0a261f9a02209c",
+        "department": "Sound",
+        "job": "Boom Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1334779,
+        "known_for_department": "Art",
+        "name": "Brad Einhorn",
+        "original_name": "Brad Einhorn",
+        "popularity": 0.3243,
+        "profile_path": "/2SJbR2WEuTMsfQ3jFlYjqdprHng.jpg",
+        "credit_id": "5b1c32f8c3a368490e02543d",
+        "department": "Art",
+        "job": "Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21568,
+        "known_for_department": "Art",
+        "name": "Keith P. Cunningham",
+        "original_name": "Keith P. Cunningham",
+        "popularity": 0.3718,
+        "profile_path": null,
+        "credit_id": "5b1c33750e0a261f9d0228a7",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1790025,
+        "known_for_department": "Camera",
+        "name": "Hugh McCallum",
+        "original_name": "Hugh McCallum",
+        "popularity": 0.1569,
+        "profile_path": null,
+        "credit_id": "5b1c3403c3a36848f80206a3",
+        "department": "Camera",
+        "job": "Grip"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 32487,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Robert L. Stevenson",
+        "original_name": "Robert L. Stevenson",
+        "popularity": 0.1658,
+        "profile_path": null,
+        "credit_id": "5b1c34619251414b9201f2cc",
+        "department": "Costume & Make-Up",
+        "job": "Hairstylist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1596328,
+        "known_for_department": "Crew",
+        "name": "Margaret L. Schlaifer",
+        "original_name": "Margaret L. Schlaifer",
+        "popularity": 0.0973,
+        "profile_path": null,
+        "credit_id": "5b1c35b79251414bc10272ef",
+        "department": "Crew",
+        "job": "Studio Teacher"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2060901,
+        "known_for_department": "Crew",
+        "name": "Ken Nevin",
+        "original_name": "Ken Nevin",
+        "popularity": 0.0833,
+        "profile_path": null,
+        "credit_id": "5b1c35fc9251414bd401ef9e",
+        "department": "Crew",
+        "job": "Transportation Co-Captain"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1552027,
+        "known_for_department": "Sound",
+        "name": "Petur Hliddal",
+        "original_name": "Petur Hliddal",
+        "popularity": 0.2622,
+        "profile_path": "/ofO26iev0O0VxL6pL6no188RKi7.jpg",
+        "credit_id": "5b1c3abf0e0a261f940228e7",
+        "department": "Sound",
+        "job": "Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 572624,
+        "known_for_department": "Art",
+        "name": "Ronald Cox",
+        "original_name": "Ronald Cox",
+        "popularity": 0.026,
+        "profile_path": null,
+        "credit_id": "5b1c355b0e0a26764e00a8df",
+        "department": "Crew",
+        "job": "Propmaker"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1395290,
+        "known_for_department": "Directing",
+        "name": "Sharron Reynolds-Enriquez",
+        "original_name": "Sharron Reynolds-Enriquez",
+        "popularity": 0.2699,
+        "profile_path": null,
+        "credit_id": "5b1c357fc3a36848f6028a7b",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2060900,
+        "known_for_department": "Crew",
+        "name": "Lee Garibaldi",
+        "original_name": "Lee Garibaldi",
+        "popularity": 0.1388,
+        "profile_path": null,
+        "credit_id": "5b1c35f19251414ba8017210",
+        "department": "Crew",
+        "job": "Transportation Captain"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5524,
+        "known_for_department": "Production",
+        "name": "Andrew Adamson",
+        "original_name": "Andrew Adamson",
+        "popularity": 1.4776,
+        "profile_path": "/qqIAVKAe5LHRbPyZUlptsqlo4Kb.jpg",
+        "credit_id": "5b1c3b160e0a261f8a0221d4",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10837,
+        "known_for_department": "Art",
+        "name": "James F. Truesdale",
+        "original_name": "James F. Truesdale",
+        "popularity": 0.3128,
+        "profile_path": null,
+        "credit_id": "5b1c32800e0a261faa022094",
+        "department": "Art",
+        "job": "Assistant Art Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2060893,
+        "known_for_department": "Art",
+        "name": "Lucy Weber",
+        "original_name": "Lucy Weber",
+        "popularity": 0.0439,
+        "profile_path": null,
+        "credit_id": "5b1c32e6c3a36848ed01cc78",
+        "department": "Art",
+        "job": "Painter"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 13050,
+        "known_for_department": "Crew",
+        "name": "Tim Monich",
+        "original_name": "Tim Monich",
+        "popularity": 0.5156,
+        "profile_path": "/aNnsk9fgilBmU2iYy2osOfYBWBs.jpg",
+        "credit_id": "5b1c350a0e0a261fa7020edb",
+        "department": "Crew",
+        "job": "Dialect Coach"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1568652,
+        "known_for_department": "Crew",
+        "name": "Martin Weight",
+        "original_name": "Martin Weight",
+        "popularity": 0.0554,
+        "profile_path": null,
+        "credit_id": "5b1c363f0e0a261fa7020f93",
+        "department": "Crew",
+        "job": "Video Assist Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2005290,
+        "known_for_department": "Production",
+        "name": "Bill Daly",
+        "original_name": "Bill Daly",
+        "popularity": 0.0886,
+        "profile_path": "/x74njxh1G9blFCoifNXtyqEuOSo.jpg",
+        "credit_id": "5b1c3743c3a36848f2027de5",
+        "department": "Production",
+        "job": "Post Production Accountant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1748479,
+        "known_for_department": "Sound",
+        "name": "Steven Gerrior",
+        "original_name": "Steven Gerrior",
+        "popularity": 0.0655,
+        "profile_path": null,
+        "credit_id": "5b1c37949251412f71008ea4",
+        "department": "Sound",
+        "job": "Assistant Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2007692,
+        "known_for_department": "Sound",
+        "name": "John Moses",
+        "original_name": "John Moses",
+        "popularity": 0.2787,
+        "profile_path": null,
+        "credit_id": "5b1c37ff0e0a261f88022532",
+        "department": "Sound",
+        "job": "Musician"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1562842,
+        "known_for_department": "Camera",
+        "name": "William McConnell",
+        "original_name": "William McConnell",
+        "popularity": 0.1512,
+        "profile_path": "/y6axn3L0E29he1B4W5g0AVJdjqI.jpg",
+        "credit_id": "5b1c33f2c3a368490e0254dd",
+        "department": "Camera",
+        "job": "First Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1327146,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Wendy M. Craig",
+        "original_name": "Wendy M. Craig",
+        "popularity": 0.1846,
+        "profile_path": null,
+        "credit_id": "5b1c34c8c3a368490b01d174",
+        "department": "Costume & Make-Up",
+        "job": "Set Costumer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1403418,
+        "known_for_department": "Crew",
+        "name": "Tommy Tancharoen",
+        "original_name": "Tommy Tancharoen",
+        "popularity": 0.1232,
+        "profile_path": null,
+        "credit_id": "5b1c36079251414b9201f3a6",
+        "department": "Crew",
+        "job": "Transportation Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1460669,
+        "known_for_department": "Sound",
+        "name": "Robert Elhai",
+        "original_name": "Robert Elhai",
+        "popularity": 0.0991,
+        "profile_path": null,
+        "credit_id": "5b1c380d0e0a261f9f021b0c",
+        "department": "Sound",
+        "job": "Orchestrator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1387195,
+        "known_for_department": "Sound",
+        "name": "Adam Jenkins",
+        "original_name": "Adam Jenkins",
+        "popularity": 0.3339,
+        "profile_path": null,
+        "credit_id": "5b1c3ad49251414bbb025da0",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1832422,
+        "known_for_department": "Crew",
+        "name": "Nancy Mott",
+        "original_name": "Nancy Mott",
+        "popularity": 0.0895,
+        "profile_path": null,
+        "credit_id": "5b1c34f89251414bbb025a5c",
+        "department": "Crew",
+        "job": "Craft Service"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 35664,
+        "known_for_department": "Directing",
+        "name": "William M. Elvin",
+        "original_name": "William M. Elvin",
+        "popularity": 0.1764,
+        "profile_path": null,
+        "credit_id": "5b1c36570e0a261f90021216",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1630675,
+        "known_for_department": "Editing",
+        "name": "Bob Putynkowski",
+        "original_name": "Bob Putynkowski",
+        "popularity": 0.1206,
+        "profile_path": null,
+        "credit_id": "5b1c3687c3a36848f2027d4b",
+        "department": "Editing",
+        "job": "Color Timer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1435660,
+        "known_for_department": "Editing",
+        "name": "Debra L. Tennant",
+        "original_name": "Debra L. Tennant",
+        "popularity": 0.1607,
+        "profile_path": null,
+        "credit_id": "5b1c36a3c3a368490101e634",
+        "department": "Editing",
+        "job": "First Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1323768,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Pamela Wise",
+        "original_name": "Pamela Wise",
+        "popularity": 0.1802,
+        "profile_path": null,
+        "credit_id": "5b1c3447c3a36848e9020138",
+        "department": "Costume & Make-Up",
+        "job": "Costume Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1461605,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Pamela S. Westmore",
+        "original_name": "Pamela S. Westmore",
+        "popularity": 0.3775,
+        "profile_path": null,
+        "credit_id": "5b1c34a39251414bb4024aaa",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1477266,
+        "known_for_department": "Production",
+        "name": "Scott Elias",
+        "original_name": "Scott Elias",
+        "popularity": 0.2171,
+        "profile_path": null,
+        "credit_id": "5b1c372d0e0a261f9a022068",
+        "department": "Production",
+        "job": "Location Manager"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1556512,
+        "known_for_department": "Sound",
+        "name": "Joe Divitale",
+        "original_name": "Joe Divitale",
+        "popularity": 0.1898,
+        "profile_path": null,
+        "credit_id": "5b1c3aacc3a368490702726d",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1400532,
+        "known_for_department": "Art",
+        "name": "John H. Samson",
+        "original_name": "John H. Samson",
+        "popularity": 0.2112,
+        "profile_path": null,
+        "credit_id": "5b1c32b39251414bc60255ba",
+        "department": "Art",
+        "job": "Construction Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2060892,
+        "known_for_department": "Art",
+        "name": "Jeffrey McMahon",
+        "original_name": "Jeffrey McMahon",
+        "popularity": 0.0641,
+        "profile_path": null,
+        "credit_id": "5b1c32cac3a36848e701e94d",
+        "department": "Art",
+        "job": "Construction Foreman"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1769321,
+        "known_for_department": "Art",
+        "name": "Francis N. 'Lucky' Costello",
+        "original_name": "Francis N. 'Lucky' Costello",
+        "popularity": 0.0969,
+        "profile_path": null,
+        "credit_id": "5b1c33b69251414bd401ee8c",
+        "department": "Art",
+        "job": "Standby Painter"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1400372,
+        "known_for_department": "Crew",
+        "name": "Mickey Gilbert",
+        "original_name": "Mickey Gilbert",
+        "popularity": 0.217,
+        "profile_path": null,
+        "credit_id": "5b1c35c69251412f71008dde",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2184376,
+        "known_for_department": "Camera",
+        "name": "Bill McConnell Jr.",
+        "original_name": "Bill McConnell Jr.",
+        "popularity": 0.1366,
+        "profile_path": null,
+        "credit_id": "5cf84b3e9251416fe8bd4dd6",
+        "department": "Camera",
+        "job": "Second Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1341856,
+        "known_for_department": "Sound",
+        "name": "Hilda Hodges",
+        "original_name": "Hilda Hodges",
+        "popularity": 0.4621,
+        "profile_path": null,
+        "credit_id": "5cf84a250e0a2650bdcac420",
+        "department": "Sound",
+        "job": "Foley Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1614186,
+        "known_for_department": "Directing",
+        "name": "Alan Edmisten",
+        "original_name": "Alan Edmisten",
+        "popularity": 0.1103,
+        "profile_path": null,
+        "credit_id": "5cf849ce0e0a2665bdce3aba",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2330605,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Joel Voorhies",
+        "original_name": "Joel Voorhies",
+        "popularity": 0.075,
+        "profile_path": null,
+        "credit_id": "5cf84b4fc3a36806ee204572",
+        "department": "Costume & Make-Up",
+        "job": "Wardrobe Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1733132,
+        "known_for_department": "Editing",
+        "name": "Mo Henry",
+        "original_name": "Mo Henry",
+        "popularity": 0.5589,
+        "profile_path": null,
+        "credit_id": "5cf84b680e0a2665bdce3e96",
+        "department": "Editing",
+        "job": "Negative Cutter"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 30391,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Ben Nye Jr.",
+        "original_name": "Ben Nye Jr.",
+        "popularity": 0.3243,
+        "profile_path": null,
+        "credit_id": "5cf849a80e0a265933cbf512",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1806132,
+        "known_for_department": "Art",
+        "name": "Anthony Goldschmidt",
+        "original_name": "Anthony Goldschmidt",
+        "popularity": 0.2129,
+        "profile_path": null,
+        "credit_id": "5cf849fe0e0a2671fdcbe43a",
+        "department": "Art",
+        "job": "Title Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2073568,
+        "known_for_department": "Camera",
+        "name": "Suzanne Trucks",
+        "original_name": "Suzanne Trucks",
+        "popularity": 0.144,
+        "profile_path": null,
+        "credit_id": "5cf84b1a92514140e0bc59e8",
+        "department": "Camera",
+        "job": "Camera Loader"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1541688,
+        "known_for_department": "Crew",
+        "name": "Christian J. Fletcher",
+        "original_name": "Christian J. Fletcher",
+        "popularity": 0.3054,
+        "profile_path": "/mzhuznfQ2YZsvFk8W6yqlRlsMc6.jpg",
+        "credit_id": "5cf84adb9251416aebbf40d1",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1532594,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Fran Allgood",
+        "original_name": "Fran Allgood",
+        "popularity": 0.1769,
+        "profile_path": null,
+        "credit_id": "5cf8498f0e0a2665bdce3aa1",
+        "department": "Costume & Make-Up",
+        "job": "Costumer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2330603,
+        "known_for_department": "Crew",
+        "name": "Steve Wolf",
+        "original_name": "Steve Wolf",
+        "popularity": 0.0545,
+        "profile_path": null,
+        "credit_id": "5cf84abcc3a3682c3e1ecea1",
+        "department": "Crew",
+        "job": "Special Effects Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2214779,
+        "known_for_department": "Camera",
+        "name": "Dean M. King",
+        "original_name": "Dean M. King",
+        "popularity": 0.0747,
+        "profile_path": null,
+        "credit_id": "5cf84b07c3a3684eb922600d",
+        "department": "Camera",
+        "job": "Best Boy Grip"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2330606,
+        "known_for_department": "Editing",
+        "name": "Robert W. Steinkamp",
+        "original_name": "Robert W. Steinkamp",
+        "popularity": 0.0386,
+        "profile_path": null,
+        "credit_id": "5cf84b5c0e0a2671fdcbe900",
+        "department": "Editing",
+        "job": "Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1360108,
+        "known_for_department": "Visual Effects",
+        "name": "Don Lee",
+        "original_name": "Don Lee",
+        "popularity": 0.3992,
+        "profile_path": null,
+        "credit_id": "5cf84bddc3a3686d03202ee1",
+        "department": "Visual Effects",
+        "job": "Digital Compositor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1966888,
+        "known_for_department": "Camera",
+        "name": "Chuck Brown",
+        "original_name": "Chuck Brown",
+        "popularity": 0.1322,
+        "profile_path": null,
+        "credit_id": "5cf84b2d92514146dcbc4339",
+        "department": "Camera",
+        "job": "Dolly Grip"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1170979,
+        "known_for_department": "Acting",
+        "name": "Bettina Rose",
+        "original_name": "Bettina Rose",
+        "popularity": 0.0707,
+        "profile_path": null,
+        "credit_id": "5cf84bf50e0a267993cdff2c",
+        "department": "Production",
+        "job": "Executive Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1770919,
+        "known_for_department": "Crew",
+        "name": "Scott Mobley",
+        "original_name": "Scott Mobley",
+        "popularity": 0.092,
+        "profile_path": null,
+        "credit_id": "5cf84acd0e0a265933cbf72c",
+        "department": "Crew",
+        "job": "Special Effects Technician"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2330608,
+        "known_for_department": "Production",
+        "name": "Ash Taylor",
+        "original_name": "Ash Taylor",
+        "popularity": 0.1063,
+        "profile_path": null,
+        "credit_id": "5cf84b91c3a36806ee20463a",
+        "department": "Production",
+        "job": "Location Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1199561,
+        "known_for_department": "Sound",
+        "name": "Fred Stafford",
+        "original_name": "Fred Stafford",
+        "popularity": 0.2804,
+        "profile_path": null,
+        "credit_id": "5cf84a520e0a265933cbf624",
+        "department": "Sound",
+        "job": "Supervising ADR Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2330607,
+        "known_for_department": "Production",
+        "name": "Anna M. Elias",
+        "original_name": "Anna M. Elias",
+        "popularity": 0.1235,
+        "profile_path": null,
+        "credit_id": "5cf84b759251411882c5e522",
+        "department": "Production",
+        "job": "Assistant Location Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1421255,
+        "known_for_department": "Crew",
+        "name": "A. Welch Lambeth",
+        "original_name": "A. Welch Lambeth",
+        "popularity": 0.3061,
+        "profile_path": null,
+        "credit_id": "5cf84c1bc3a3680b4e201f76",
+        "department": "Production",
+        "job": "Key Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2330611,
+        "known_for_department": "Production",
+        "name": "Rene Crowe",
+        "original_name": "Rene Crowe",
+        "popularity": 0.0352,
+        "profile_path": null,
+        "credit_id": "5cf84c43c3a3681a561ef2b1",
+        "department": "Production",
+        "job": "Production Secretary"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2330610,
+        "known_for_department": "Production",
+        "name": "John Alfred",
+        "original_name": "John Alfred",
+        "popularity": 0.1272,
+        "profile_path": null,
+        "credit_id": "5cf84c10c3a3681a561ef23f",
+        "department": "Production",
+        "job": "First Assistant Accountant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2330601,
+        "known_for_department": "Directing",
+        "name": "Darrell Woodard",
+        "original_name": "Darrell Woodard",
+        "popularity": 0.1089,
+        "profile_path": null,
+        "credit_id": "5cf849c1c3a3686bb3202f41",
+        "department": "Directing",
+        "job": "Additional Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1461371,
+        "known_for_department": "Sound",
+        "name": "Mary Jo Lang",
+        "original_name": "Mary Jo Lang",
+        "popularity": 0.2138,
+        "profile_path": null,
+        "credit_id": "5cf84a3a92514146dcbc411c",
+        "department": "Sound",
+        "job": "Foley Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1409894,
+        "known_for_department": "Sound",
+        "name": "Jonathan Sheffer",
+        "original_name": "Jonathan Sheffer",
+        "popularity": 0.2552,
+        "profile_path": null,
+        "credit_id": "5cf84b9fc3a36806ee204651",
+        "department": "Sound",
+        "job": "Conductor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2299417,
+        "known_for_department": "Directing",
+        "name": "Eric Oliver",
+        "original_name": "Eric Oliver",
+        "popularity": 0.1359,
+        "profile_path": null,
+        "credit_id": "5cf849e20e0a267993cdf94a",
+        "department": "Directing",
+        "job": "Second Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2330602,
+        "known_for_department": "Art",
+        "name": "Joel McKee",
+        "original_name": "Joel McKee",
+        "popularity": 0.0672,
+        "profile_path": null,
+        "credit_id": "5cf849f39251416fe8bd49f3",
+        "department": "Art",
+        "job": "Assistant Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1404841,
+        "known_for_department": "Sound",
+        "name": "Zack Davis",
+        "original_name": "Zack Davis",
+        "popularity": 0.1764,
+        "profile_path": null,
+        "credit_id": "5cf84a130e0a267617cab6c2",
+        "department": "Sound",
+        "job": "ADR Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1240979,
+        "known_for_department": "Acting",
+        "name": "Michelle Madison",
+        "original_name": "Michelle Madison",
+        "popularity": 0.1113,
+        "profile_path": null,
+        "credit_id": "5cf84afb9251416737bc71fa",
+        "department": "Camera",
+        "job": "Additional Second Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2330609,
+        "known_for_department": "Crew",
+        "name": "Jerry Lousteau",
+        "original_name": "Jerry Lousteau",
+        "popularity": 0.0463,
+        "profile_path": null,
+        "credit_id": "5cf84bbac3a3681a561ef1b2",
+        "department": "Crew",
+        "job": "Animal Wrangler"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 109273,
+        "known_for_department": "Lighting",
+        "name": "Tom Anderson",
+        "original_name": "Tom Anderson",
+        "popularity": 0.1437,
+        "profile_path": null,
+        "credit_id": "5cf84bccc3a36806ee2046b3",
+        "department": "Lighting",
+        "job": "Assistant Chief Lighting Technician"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1096347,
+        "known_for_department": "Production",
+        "name": "Jo Doster",
+        "original_name": "Jo Doster",
+        "popularity": 0.151,
+        "profile_path": null,
+        "credit_id": "5cf84c30c3a3686bb32035a5",
+        "department": "Production",
+        "job": "Local Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 55789,
+        "known_for_department": "Directing",
+        "name": "Tate Taylor",
+        "original_name": "Tate Taylor",
+        "popularity": 0.8351,
+        "profile_path": "/iupMPA0UwdFAO66fjlsHF1iZlT5.jpg",
+        "credit_id": "6a0bef665e004b8da468d38b",
+        "department": "Production",
+        "job": "Production Assistant"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 1589,
+        "name": "sniper"
+      },
+      {
+        "id": 570,
+        "name": "rape"
+      },
+      {
+        "id": 6148,
+        "name": "court"
+      },
+      {
+        "id": 1417,
+        "name": "jurors"
+      },
+      {
+        "id": 529,
+        "name": "ku klux klan"
+      },
+      {
+        "id": 787,
+        "name": "mississippi river"
+      },
+      {
+        "id": 3446,
+        "name": "forgiveness"
+      },
+      {
+        "id": 1936,
+        "name": "blackmail"
+      },
+      {
+        "id": 2013,
+        "name": "attempted murder"
+      },
+      {
+        "id": 11038,
+        "name": "trial"
+      },
+      {
+        "id": 9826,
+        "name": "murder"
+      },
+      {
+        "id": 10909,
+        "name": "lawyer"
+      },
+      {
+        "id": 11523,
+        "name": "capital punishment"
+      },
+      {
+        "id": 12365,
+        "name": "gang rape"
+      },
+      {
+        "id": 12425,
+        "name": "racism"
+      },
+      {
+        "id": 33519,
+        "name": "courtroom"
+      },
+      {
+        "id": 41385,
+        "name": "racial tension"
+      },
+      {
+        "id": 159103,
+        "name": "mourning"
+      },
+      {
+        "id": 204173,
+        "name": "racial issues"
+      },
+      {
+        "id": 214780,
+        "name": "courtroom drama"
+      },
+      {
+        "id": 222517,
+        "name": "legal drama"
+      },
+      {
+        "id": 254459,
+        "name": "legal thriller"
+      },
+      {
+        "id": 254834,
+        "name": "black community"
+      },
+      {
+        "id": 256664,
+        "name": "avenging father"
+      },
+      {
+        "id": 315360,
+        "name": "attempted hanging"
+      },
+      {
+        "id": 325818,
+        "name": "frightened"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "A young lawyer defends a black man accused of murdering two white men who raped his 10-year-old daughter, sparking a rebirth of the KKK.",
+          "runtime": 149,
+          "tagline": "Experience a time you'll never forget.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "In dem kleinen Mississippi-Städtchen Canton wird ein junger Anwalt mit einem mörderischen Fall betraut, als nach der Vergewaltigung und dem Mord an einem farbigen Mädchen der Vater im Gerichtsgebäude Rache nimmt und die vermeintlichen Täter erschießt. Nun steht der Vater vor Gericht und der Klu-Klux-Klan in der Gegend wird ebenfalls wieder aktiv. Unterstützt von einer jungen Studentin gerät das Leben aller Beteiligten in Gefahr, als Anschläge verübt werden. Doch die größte Gefahr lauert vor Gericht, in Person des gewieften Staatsanwalts Buckley",
+          "runtime": 149,
+          "tagline": "Ein junges Mädchen. Ein grausames Verbrechen. Ein Vater in blinder Wut. Schuldig?",
+          "title": "Die Jury"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Dans une bourgade du Mississippi marquée par les violences racistes, Carl Lee Hailey, après le viol de sa fille de dix ans par deux Blancs, engage un jeune avocat, Jake Brigance. Il lui confie sa crainte de voir l'affaire finir en non-lieu. Quelques heures plus tard, Carl Lee se fait justice en abattant les deux violeurs. Bien décidé à sauver la tête de son client, Jake Brigance va être entrainé dans la terrible spirale de la violence.",
+          "runtime": 149,
+          "tagline": "Quand on a perdu confiance en la justice de son pays, peut-on s'adjuger…",
+          "title": "Le Droit de tuer ?"
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "En 10-årig sort pige bliver voldtaget af to racister. De bliver anholdt kort efter, men da de er på vej ind til retssagen, dukker pigens far, Carl Lee Hailey, op med et gevær og dræber de to mænd. Den unge Jake Brigance påtager sig at blive hans forsvarer, men der skal helt ekstraordinære midler til at vinde sagen, og i kulissen lurer Ku Klux Klan.",
+          "runtime": 143,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "In una cittadina del Sud degli Stati Uniti due uomini bianchi stuprano e pensano di aver ucciso una bambina di colore di dieci anni. Il padre, un veterano della guerra del Vietnam, decide quindi di farsi giustizia da solo. Intorno all'uomo si scatena però un violento scontro razziale e i rischi più gravi li corre il suo avvocato difensore, preso di mira dal Ku Klux Klan.",
+          "runtime": 149,
+          "tagline": "Un legale e la sua assistente difendono un padre accusato di omicidio. È il momento di ripensare ai loro ideali. È il momento di dubitare delle loro convinzioni. Senza commettere errori.",
+          "title": "Il momento di uccidere"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "’Sonun Başlangıcı’ ve ’Çizgi Ötesi’ filmleriyle yeteneğini kanıtlayan Joel Schumacher’ın yönetmenliğini üstlendiği ’Öldürme Zamanı’, Güney Amerika’da hala süren ırk ayrımı üzerine bir film gibi gözükse de, işin haraketli yönüne ağırlık veren ve dolayısıyla bir macera filmi olarak tanımlanması daha uygun bir yapım. Mississippi’li bir fabrika işçisi olan Carl Lee Hailey, on yaşındaki kızı Tonya’nın gözü dönmüş iki beyaz ırkçı tarafından saldırıya uğraması sonucunda haklı olarak çok sinirleniyor ve bu iki adamı gördüğü ilk yerde öldürmeye teşebbbüs ediyor. Böylece bir anda ’suçlu’ durumuna düşen Carl Lee, Jake Brigance isimli bir avukatı savunma için tutuyor. Jake’e dava sırasında Ellen Roark isimli genç bir hukuk öğrencisi destek oluyor. Birlikte Klan’ın kirli yüzünü, ve 1860’larda çözülmüş olduğu iddia edilen siyah-beyaz ayrımının hala varolduğunu gören Jake ve Ellen, dava sırasında önemli kanıtlara rastlıyorlar..",
+          "runtime": 0,
+          "tagline": "Öldürme Zamanı",
+          "title": "Öldürme Zamanı"
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "אונס אכזרי של בתו בת ה-8 של קרל לי היילי גורם לו לרצוח את שני האנסים בדרכם למשפט. בעיירה הדרומית והחמה בה הם חיים הרוחות סוערות, והיילי עומד למשפט. העו\"ד שלו, ג'ייק בריגנס הצעיר, מכיר אותו הרבה זמן ויוצא ברוח קרב לנצח את הקרב האבוד על הצדק השחור. לקרב מצטרפים אלן רוארק, מתמחה צעירה ומוכשרת, עם רוח קרב חזקה פי כמה משל ג'ייק, וווילבנקס הזקן, מורו והדמות אליה מסתכל ג'ייק בהערצה.",
+          "runtime": 0,
+          "tagline": "זו העת להטיל ספק בכל מה שהם מאמינים בו. זו העת לפקפק בכל מה שהם בוטחים. זו העת בה אסור לטעות.",
+          "title": "עת להרוג"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Зверски изнасилована десятилетняя девочка. Отец девочки расстреливает подонков.Ему грозит газовая камера. Сможет ли блестящий адвокат, не проигравший ни одного дела, добиться признания невиновности своего клиента?",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Время убивать"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Envolvido em marchas frenéticas de activistas, no terror do Klan, no clamor dos meios de comunicação e motins brutais, um jovem e idealista advogado elabora para o Tribunal uma defesa apaixonadamente, uma batalha pela justiça.",
+          "runtime": 143,
+          "tagline": "Experimente uma época que você nunca vai esquecer.",
+          "title": "Tempo de Matar"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "En una tranquila localidad sureña de Mississippi dos jóvenes borrachos violan salvajemente a una niña negra de diez años. La mayoría blanca de la ciudad se muestra horrorizada ante tan atroz crimen. Carl Lee, el padre de la niña, armado con un rifle de asalto, decide tomarse la justicia por su mano y mata a los violadores de su hija. Mientras la tensión va creciendo y reaparecen en las calles las cruces ardiendo del Ku Klux Klan, Jake Brigance, un joven abogado blanco, hará todo lo posible por salvar la vida de Carl Lee y proteger la suya.",
+          "runtime": 149,
+          "tagline": "Un abogado y su asistente luchando por salvar a un padre en un juicio por asesinato. Un instante para cuestionar lo que ellos creen. Un instante para dudar de lo que confían. Y no hay tiempo para errores.",
+          "title": "Tiempo de matar"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "När Tanya Hailey, en oskyldig liten afrikansk-amerikansk flicka blir våldtagen och misshandlad av två berusade sydstatare, blir den lilla staden Canton i Mississippi chockad. Hennes pappa, Carl Lee Hailey är rasande och vid tanken på att gärningsmännen kan bli frisläppta tar han lagen i egna händer och dödar dem framför rättshuset, inför massor av vittnen. Nu är det upp till Jake Brigance att försöka få Carl Lee ur knipan. Han har flera assistenter till sin hjälp men han möter en stenhård åklagare i Rufus Buckley.",
+          "runtime": 149,
+          "tagline": "",
+          "title": "Juryn - A Time to Kill"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Mladý právník hájí černoch, obviněný z vraždy dvou bělochů, kteří znásilnili jeho desetiletou dceru, což vyvolalo znovuzrození Ku-klux-klanu.",
+          "runtime": 149,
+          "tagline": "Právník a jeho asistentka bojují za záchranu otce souzeného za vraždu. Je čas ptát se, v co věří. Je čas pochybovat o tom, čemu věří. Není čas na chyby.",
+          "title": "Čas zabíjet"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "　　黑人工人卡尔（塞缪尔•杰克逊 Samuel L. Jackson 饰）十岁的女儿被两个白人蹂躏了，在那种族歧视盛行的岁月，卡尔不相信法律能帮他和女儿讨回公道。于是，他径自找到了那个家伙并将他们射杀。复仇后的卡尔直接来到了警察局投案自首。  　　年轻律师杰克（马修•麦康纳 Matthew McConaughey 饰）被指派为卡尔的辩护律师，由于卡尔根本不相信法律会对黑人公正，所以他和杰克没有达成一致。果然，庭上卡尔收到了不公正的对待。法律系那大学生艾伦（桑德拉•布洛克 Sandra Bullock 饰）这时出现了，她站在杰克这一边，决定为卡尔做无罪辩护。  　　虽然杰克获得了支持，但他的生活却受到了极大的威胁：当地的三K党用尽各种方法要挟杰克，甚至威胁要炸毁他的房子！卡尔看到了杰克和其他人的努力，他决定和众人团结一致，为公义而战。",
+          "runtime": 149,
+          "tagline": "",
+          "title": "杀戮时刻"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Egy amerikai kisvárosban két férfi brutálisan megerőszakolja egy munkás tízéves kislányát. A feldühödött apa lelövi a gyilkosokat, és börtönbe kerül. Az eset felkorbácsolja az indulatokat, és a vádlott fiatal ügyvédje, Jake hamar rádöbben, milyen veszélyes ügybe nyúlt. Következetesen kitart azonban álláspontja mellett még akkor is, ha ezzel családja, munkatársai és saját életét veszélyezteti. Jake és segítőtársa, Ellen Roark szembeszáll a rafinált, minden hájjal megkent ügyésszel, Rufus Buckleyvel is. Kérdés: mit tehet a törvény embere a megosztott és előítéletektől terhes délen olyan körülmények között, amikor a megölt két gazember fehér volt, a vádlott pedig fekete.",
+          "runtime": 144,
+          "tagline": "Ha nincs bocsánat. Ha nincs feloldás. Ha nincs menekvés.",
+          "title": "Ha ölni kell"
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "homepage": "",
+          "overview": "Филмска драма која је заснована на истоименом роману Џона Гришама. Филм је режирао Џоел Шумахер, док главне улоге играју: Метју Маконахеј, Сандра Булок, Самјуел Л. Џексон, Кевин Спејси и Кифер Сатерланд. Радња је смештена у градић државе Миссисипи где црнац убије двојицу белих расиста који су силовали његову 10-годишњу ћерку. Главну улогу игра његов бели адвокат који га покушава да га спаси од смртне казне у прегрејаној атмосфери расног сукоба. Филм је доживео комерцијални успех и углавном позитивне критике, иако су му неки замерали позитиван став према вигилантизму и узимању правде у приватне руке. Због позитивног става према смртној казни је био посебно критикован у Француској.",
+          "runtime": 149,
+          "tagline": "Време за убијање",
+          "title": "Време за убијање"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Na południu Stanów Zjednoczonych bez zmian - czarni są przez białych tak traktowani, jak w czasach \"Przeminęło z wiatrem\". Murzyn (brawurowa rola pamiętnego z \"Pulp Fiction\" Samuela L. Jacksona) dokonuje samosądu na białych gwałcicielach swej dziesięcioletniej córki. Jego obrony przed sądem podejmuje się młody, pełen żarliwych ideałów adwokat wspierany przez błyskotliwą studentkę prawa oraz doświadczonego, niepraktykującego już nestora palestry. Rozpoczyna się pojedynek pomiędzy obroną a cynicznym, stającym na straży \"Południowego\" porządku, prokuratorem (rewelacyjny Kevin Spacey). Pojedynek przenosi się daleko poza mury sali sądowej. Na szalach Temidy ważą się: ludzkie życie, godność, przesądy, rasizm, sprawiedliwość. Obie strony są zdeterminowane, by udowodnić swoje racje.",
+          "runtime": 149,
+          "tagline": "Godziny napięcia. Godziny ryzyka. Godziny grozy.",
+          "title": "Czas zabijania"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "Ο Καρλ Λη Χέιλι, ένας μαύρος εργάτης σε μια μικρή κωμόπολη του Μισισιπή, σκοτώνει τους δυο απάνθρωπους ρατσιστές που κακοποιούν και βιάζουν τη δεκάχρονη κορούλα του. Την υπεράσπιση του Καρλ στο δικαστήριο αναλαμβάνει ο νεαρός δικηγόρος Τζέικ Μπρίγκανς, υπό την καθοδήγηση του βετεράνου Λουσιέν Γουίλμπανκς και με τη βοήθεια της Ελεν Ρόαρκ, μιας όμορφης φοιτήτριας της Νομικής. Ωστόσο, ούτε ο Τζέικ ούτε η Έλεν έχουν ακόμα συνειδητοποιήσει με πόσους κινδύνους έρχονται ξαφνικά αντιμέτωποι, μόνο και μόνο επειδή αποφάσισαν να εκπροσωπήσουν στο δικαστήριο τον Καρλ. Ανάμεσα στους εχθρούς που αποκτούν, είναι μέλη της οργάνωσης Κου Κλουξ Κλαν που βρίσκουν τώρα την ευκαιρία να αναβιώσουν τις παλιές τους \"δόξες\", αλλά και ο αδίστακτος εισαγγελέας Ρούφους Μπάκλεϊ, που θα κάνει τα πάντα για να πετύχει την καταδίκη σε θάνατο του Καρλ Χέιλι.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Η Ετυμηγορία"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Jake Brigance is een getalenteerde advocaat. Op een dag ontfermt hij zich over het dossier van Carl Lee Hailey, wiens tienjarige dochter Tonya op brutale wijze verkracht werd door twee blanke mannen. Carl Lee wil gerechtigheid en in de rechtbank neemt hij het heft in eigen handen.",
+          "runtime": 149,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Uma história de suspeita e preconceito no sul do país, quando um jovem advogado defende um trabalhador negro de uma fábrica acusado de assassinar dois homens brancos que estupraram sua filha de 10 anos. A ênfase do caso recai sobre os direitos civis, pois ambos os lados geram mais violência e a guarda nacional é chamada antes que o júri chegue a um veredicto.",
+          "runtime": 149,
+          "tagline": "Tempo para questionar as suas crenças. Tempo para duvidar no que confiara. Mas sem tempo para errar.",
+          "title": "Tempo de Matar"
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Dans une bourgade du Mississippi marquée par les violences racistes, Carl Lee Hailey, après le viol de sa fille de dix ans par deux Blancs, engage un jeune avocat, Jake Brigance. Il lui confie sa crainte de voir l'affaire finir en non-lieu. Quelques heures plus tard, Carl Lee se fait justice en abattant les deux violeurs. Bien décidé à sauver la tête de son client, Jake Brigance va être entrainé dans la terrible spirale de la violence.",
+          "runtime": 150,
+          "tagline": "",
+          "title": "Non coupable"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "인종차별이 깊게 뿌리내린 미시시피의 작은 마을에서 흑인 소녀가 백인 남자 두 명에게 끔찍한 폭행을 당하고 가까스로 살아남는다. 범인들이 제대로 처벌받지 않을 수 있다는 말을 들은 아버지 칼 리는 법원에서 두 사람을 총으로 쏘아 죽인다. 살인 혐의로 체포된 칼 리가 자신의 변호를 맡기는 사람은 젊은 백인 변호사 제이크 브리건스다. 제이크는 법학도 엘렌과 동료들의 도움을 받아 변론을 준비하지만, 검찰은 사형을 요구하고 배심원 선정에도 인종의 장벽이 가로놓인다. 사건이 전국의 관심을 끌자 백인우월주의 단체의 협박은 변호인과 가족들의 일상까지 침범한다. 한 아버지의 절망을 이해시키려는 제이크는 법정 안의 편견과 법정 밖의 폭력에 동시에 맞서야 한다.",
+          "runtime": 149,
+          "tagline": "",
+          "title": "타임 투 킬"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Когато 12-годишната афроамериканка Тоня Хейли е пребита и насилена от двама хулигани, целият щат Мисисипи е потресен, но по-шокираща е възможността двамата престъпници да се разминат с реалното наказание, тъй като те са бели, а жертвата е чернокожа. Разгневеният й баща Карл Хейли решава да вземе справедливостта в свои ръце и застрелва двамата извършители в съда, пред очите на стотици свидетели.",
+          "runtime": 149,
+          "tagline": "Време, което няма да забравите.",
+          "title": "Време да убиваш"
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "homepage": "",
+          "overview": "Černoch Carl Lee Hailey zastrelí v súdnej budove dvoch mužov, uväznených za znásilnenie a ťažké poranenie svojej desaťročnej dcéry. Sám nakoniec stojí pred belošskou porotou, ktorá má rozhodnúť o jeho vine. Ako obhajcu si vyberie začínajúceho bieleho advokáta Jakea Brigancea, ktorý po istom váhaní prijme pomoc emancipovanej študentky práv Ellen. Rasová neznášanlivosť v mestečku narastá.",
+          "runtime": 149,
+          "tagline": "Zažite chvíle, na ktoré nikdy nezabudnete.",
+          "title": "Čas zabiť"
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "homepage": "",
+          "overview": "Misisipės valstijoje, Kentono miestelyje gauja baltaodžių jaunuolių išprievartavo ir paliko merdėti dešimtmetę juodaodę mergaitę Tonę Heili. Teismas juos paleido į laisvę už užstatą.  Nesitikėdamas teisingumo, krauju srūvančia širdimi, mergaitės tėvas Karlas Heilis teismo salėje pats įvykdo keršto aktą - iššaudo prievartautojus ir sunkiai sužeidžia policininką.. Už tai jam gresia mirties nuosprendis. Nepaisydamas visuomenės priešiškumo jaunas talentingas advokatas Džeimsas Brigansas imasi iš pirmo žvilgsnio beviltiškos bylos – jis ketina teisme ginti Heilį.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Metas žudyti"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Згвалтовано десятирiчну дiвчинку. Підозрюваних звiльняють пiд велику заставу. Безутiшний батько, не сподіваючись на правосуддя, влаштовує самосуд і розстрілює негідників перед першим засіданням суду. Тепер йому загрожує газова камера. Цей випадок, що сколихнув спокійне і неквапливе життя провінційного американського містечка, привертає увагу молодого адвоката. Чи вдасться йому разом з талановитою студенткою-юристом виграти процес, не дивлячись на загрозу смерті з боку Ку Клукс Клана?.. Стрiчку знято за романом Джона Грiшема.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Час убивати"
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "Mississipin osavaltion pikkukaupungissa kaksi punaniskaa raiskaa ja melkein surmaa 10-vuotiaan mustan pikkutytön. He jäävät kiinni ja joutuvat oikeuteen. Tytön isällä Carl Lee Haileyllä on omat käsityksensä Etelävaltioiden tavasta jakaa oikeutta valkoisille. Hän tappaa kylmäverisesti pikkutyttönsä raiskaajat ja joutuu itse oikeuden eteen. Roturistiriidat nousevat pintaan ja tilanne kärjistyy mellakoiksi, jotka houkuttelevat median paikalle.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "On aika tappaa"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "黑人工人卡爾十歲的女兒被兩個白人蹂躪了，在那種族歧視盛行的歲月，卡爾不相信法律能幫他和女兒討回公道。於是，他逕自找到了那個傢伙並將他們射殺。復仇後的卡爾直接來到了警察局投案自首。年輕律師傑克被指派為卡爾的辯護律師，由於卡爾根本不相信法律會對黑人公正，所以他和傑克看法並不一致。果然，庭上卡爾收到了不公正的對待。法律系大學生羅亞克這時出現了，她站在傑克這一邊，決定協助傑克為卡爾做無罪辯護。雖然傑克獲得了支持，但他的生活卻受到了極大的威脅：當地的三K黨用盡各種方法要挾傑克，甚至威脅要炸毀他的房子！卡爾看到了傑克和其他人的努力，他決定和眾人團結一致，為公義而戰。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "殺戮時刻"
+        }
+      },
+      {
+        "iso_3166_1": "SI",
+        "iso_639_1": "sl",
+        "name": "slovenščina",
+        "english_name": "Slovenian",
+        "data": {
+          "homepage": "",
+          "overview": "Potem ko zakon in red ni kaznoval zločinca, se Carl Lee Hailey odloči vzeti pravico v svoje roke in kaznuje posiljevalca svoje 10-letne hčerke. V takem primeru je pričakovati, da bo oče deležen sožalja in razumevanja, a težava je, ker sta Carl in njegova hči temnopolta, posiljevalec pa je belec. Vse skupaj se dogaja v Mississippiju, ki je znan po rasističnem opredeljevanju in segregaciji. Situacija je še hujša, ker lokali KKK, ki ga vodi Freddie Lee Cobb, postaja vse bolj popularen. Ko Hailey za svojega branilca izbere Jakea, novinca v odvetniškem poslu, izgleda da mu ni rešitve. A Jake poišče nasvet pri svojem profesorju prava Lucienu Willbanksu.  Kaj storiti, kadar je pravica slepa, zločinec pa uživa na svobodi? To je ključno vprašanje odlične kriminalistične drame, ki jo je ustvaril izkušeni Joel Schumacher.",
+          "runtime": 0,
+          "tagline": "Napeta drama, nastala po romanu Johna Grishama, v osrčje zgodbe postavlja sojenje človeku, ki se je odločil vzeti pravico v svoje roke.",
+          "title": "Čas za ubijanje"
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "homepage": "",
+          "overview": "Når den 10 år gamle fargede jenta Tonya blir voldtatt av to hvite rasister, er det mye som skal til for at de blir straffet. Slik fungerer det i Mississippi - hvor rasehatet slett ikke er dødt, men bare er begravet så vidt under overflaten. Derimot vekker det sterke reaksjoner når faren til den vesle jenta, Carl Lee Hailey, tar loven i egne hender og skyter de to gjerningsmennene! Den hvite advokaten Jack Brigance tar på seg oppgaven å forsvare Carl. Ganske snart har Jack også rekruttert den unge assistenten Ellen Roark. Mens rettsaken går av stabelen stiger temperaturen mot bristepunktet i byen. Gamle skikker børstes støv av, og selveste Ku Klux Klan marsjerer ganske snart i gatene!",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "アメリカ、ミシシッピー州カントン。ある日、１０歳の黒人少女が２人の白人青年に暴行を受けるという事件が起こった。無惨な娘の姿に心を傷めた父カール・リーは、激しい怒りを胸にマシンガンを持って裁判に出向き、容疑者２人を射殺してしまう。やがて、新米弁護士のジェイクが圧倒的に不利な状況の中でカール・リーの弁護を務めることに。有能な法学生エレンらの助けを借りて検事側と渡り合っていくジェイクだったが…。",
+          "runtime": 0,
+          "tagline": "裁かれるのは、肌の色か、正義か、愛か。",
+          "title": "評決のとき"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "Un avocat dintr-un oraș de provincie apără un tată de culoare judecat în Mississippi fiindcă s-a răzbunat pe niște albi care i-au agresat fiica.",
+          "runtime": 149,
+          "tagline": "Experimentează o perioadă pe care nu o vei uita niciodată.",
+          "title": "Vremea răzbunării"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "En un tranquilo pueblo de Mississippi, dos jóvenes borrachos violan salvajemente a una niña negra de diez años. La mayoría blanca de la ciudad se muestra horrorizada ante un crimen tan atroz. Carl Lee, el padre de la niña, decide tomarse la justicia por su mano y mata a los violadores de su hija. Mientras la tensión va creciendo y reaparecen en las calles las cruces ardiendo del Ku Klux Klan, Jake Brigance, un joven abogado blanco, hará todo lo posible por salvar tanto la vida de Carl Lee como la suya.",
+          "runtime": 0,
+          "tagline": "Vive un momento que nunca olvidarás.",
+          "title": "Tiempo de Matar"
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "เรื่องราวความดราม่าอาชญากรรมของภาพยนตร์“ยุติธรรม อำมหิต (A Time To Kill)” เริ่มขึ้นเมื่อ ทอนย่า เด็กน้อยผู้บริสุทธิ์ชาวแอฟริกัน-อเมริกัน ถูกข่มขืนและทำร้ายร่างกายโดยเด็กหนุ่มที่ดื่มเบียร์จนเมามาย2 คน ที่เมืองแคลตัน รัฐมิสซิสซิปปี้ คาร์ล พ่อของเธอโกรธแค้นเป็นอย่างมากและไม่คิดที่จะปล่อยคนเลวเช่นนั้นให้เป็นอิสระ เขาตัดสินใจที่จะลงโทษเหล่าเด็กหนุ่มพวกนั้นด้วยมือของตัวเอง ซึ่งในที่สุด คาร์ล ก็ฆ่าคนที่ทำร้ายลูกสาวของเขาภายในบ้านของตัวเอง โดยมีพยานรู้เห็นมากมาย แจ็ก บริแกนซ์เป็นหนึ่งในผู้คนที่พร้อมจะอยู่ข้างการกระทำของคาร์ลครั้งนี้รวมไปถึงแฮรี่, แอลเลน และ ลูเซียน ทั้งหมดต่างยื่นมือเข้าช่วยผ่านทางทนายรูฟัส บักลี่ย์ การพิจารณาคดีของชายผิวดำครั้งประวัติศาสตร์ในมิสซิสซิปปี้ครั้งนี้ จะมีบทสรุปอย่างไร",
+          "runtime": 0,
+          "tagline": "",
+          "title": "ยุติธรรมอํามหิต"
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "homepage": "",
+          "overview": "Một luật sư trẻ bào chữa cho một người đàn ông da đen bị buộc tội giết hai người đàn ông da trắng cưỡng hiếp cô con gái 10 tuổi của anh ta, châm ngòi cho sự tái sinh của KKK.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Một Thời Giết Chóc"
+        }
+      },
+      {
+        "iso_3166_1": "GE",
+        "iso_639_1": "ka",
+        "name": "ქართული",
+        "english_name": "Georgian",
+        "data": {
+          "homepage": "",
+          "overview": "ახალგაზრდა იურისტი შავკანიან მამაკაცს იცავს, რომელსაც ბრალად ორი ადამიანის მკვლელობა ედება. მათ მისი 10 წლის ქალიშვილი გააუპატიურეს. ამ ყველაფერმა კუკლუქსკლანის გამოღვიძება გამოიწვია.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "მკვლელობის დროა"
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "تدور الأحداث في ولاية ميسيسيبي الجنوبية حيث يقرر الأب الأسود كارل لي هايلي أن ينتصر للعدالة بطريقته الخاصة، وذلك بعد أن فشل النظام القضائي في إدانة الرجلين اللذين قاما باغتصاب ابنته وتركاها على حافة الموت. يقتل كارل الرجلين البيض انتقامًا لابنته، و يوكِل المحامي المغمور جاك بريجانس ليدافع عنه في المحكمة .وهنا تنفجر قنبلة العنصرية في وجه الجميع .",
+          "runtime": 0,
+          "tagline": "",
+          "title": "وقت للقتل"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "homepage": "",
+          "overview": "En una tranquil·la localitat del sud de Mississippi dos joves borratxos violen salvatgement una nena negra de deu anys. La majoria blanca de la ciutat es mostra horroritzada davant un crim tan atroç. Carl Lee, el pare de la nena, armat amb un rifle d'assalt, decideix prendre's la justícia per la mà i mata els violadors de la seva filla. Mentre la tensió va creixent i reapareixen als carrers les creus cremant del Ku Klux Klan, Jake Brigance, un jove advocat blanc, farà tot el possible per salvar la vida de Carl Lee i protegir la seva.",
+          "runtime": 0,
+          "tagline": "Un advocat i el seu assistent lluitant per salvar un pare en un judici per assassinat. Un instant per qüestionar el que ells creuen. Un instant per dubtar del que confien. I no hi ha temps per a errors.",
+          "title": "Temps de matar"
+        }
+      },
+      {
+        "iso_3166_1": "AT",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "In dem kleinen Mississippi-Städtchen Canton wird ein junger Anwalt mit einem mörderischen Fall betraut, als nach der Vergewaltigung und dem Mord an einem farbigen Mädchen der Vater im Gerichtsgebäude Rache nimmt und die vermeintlichen Täter erschießt.Nun steht der Vater vor Gericht und der Klu-Klux-Klan in der Gegend wird ebenfalls wieder aktiv. Unterstützt von einer jungen Studentin gerät das Leben aller Beteiligten in Gefahr, als Anschläge verübt werden. Doch die größte Gefahr lauert vor Gericht, in Person des gewieften Staatsanwalts Buckley.",
+          "runtime": 149,
+          "tagline": "",
+          "title": "Die Jury"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "Mladi odvjetnik brani crnca optuženog za ubojstvo dvojice bijelaca koji su silovali njegovu 10-godišnju kćer, potaknuvši ponovno rođenje KKK-a.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Vrijeme ubijanja"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "一個講述南部社會的懷疑與偏見的故事，年輕律師為一名黑人工廠工人辯護，他被控謀殺強姦他十歲女兒的兩名白人男人。案件重點在於公民權利，雙方都引起更多暴力行為，在陪審團作出裁決之前要召來國民警衞隊。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "殺戮時刻"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "EE",
+        "title": "Aeg tappa",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "HR",
+        "title": "Vrijeme ubijanja",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "LT",
+        "title": "Metas zudyti",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "NO",
+        "title": "Tid for hevn",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RO",
+        "title": "Vremea razbunarii",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "SI",
+        "title": "Cas za ubijanje",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "SK",
+        "title": "Čas zabiť",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RU",
+        "title": "Время убивать",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "Tiempo de matar",
+        "type": "(испанское название)"
+      },
+      {
+        "iso_3166_1": "BR",
+        "title": "Tempo de Matar",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "AR",
+        "title": "Tiempo de matar",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "ES",
+        "title": "Tiempo de matar",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "PT",
+        "title": "Tempo de Matar",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "IT",
+        "title": "Il momento di uccidere",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "UY",
+        "title": "Tiempo de matar",
+        "type": "(оригинальная версия с субтитрами)"
+      },
+      {
+        "iso_3166_1": "FI",
+        "title": "On aika tappaa",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FI",
+        "title": "Juryn",
+        "type": "(шведское название)"
+      },
+      {
+        "iso_3166_1": "SE",
+        "title": "Juryn - A Time to Kill",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "KP",
+        "title": "타임 투 킬",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DE",
+        "title": "Die Jury",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "PL",
+        "title": "Czas zabijania",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "Le Droit de tuer ?",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "HU",
+        "title": "Ha ölni kell",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "CZ",
+        "title": "Čas zabíjet",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "BG",
+        "title": "Време да убиваш",
+        "type": "(болгарское название)"
+      },
+      {
+        "iso_3166_1": "TR",
+        "title": "Öldürme Zamanı",
+        "type": "(турецкое название)"
+      },
+      {
+        "iso_3166_1": "JP",
+        "title": "評決のとき",
+        "type": "(японское название)"
+      },
+      {
+        "iso_3166_1": "GR",
+        "title": "Η ετυμηγορία",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "CA",
+        "title": "Non coupable",
+        "type": "(французское название)"
+      },
+      {
+        "iso_3166_1": "CA",
+        "title": "Un temps pour tuer",
+        "type": "(французское название)"
+      },
+      {
+        "iso_3166_1": "MX",
+        "title": "Tiempo de matar",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "TW",
+        "title": "殺戮時刻",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "AT",
+        "title": "Die Jury",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "VE",
+        "title": "Tiempo para matar",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "VN",
+        "title": "Một Thời Để Giết",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "LT",
+        "title": "Metas žudyti",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "PE",
+        "title": "Tiempo de matar",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RS",
+        "title": "Време за убијање",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "SK",
+        "title": "Cas za ubijanje",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "AZ",
+        "title": "Öldürmək Vaxtı",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0117913",
+    "wikidata_id": "Q498867",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xM0TDwmnUJlcDyuQxHYrtgwmPVf.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bwLQCW6LqmrJ6aJsevypcg93JCU.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zwYBnXgeJRowOTvYaxzsr4CMiaV.jpg",
+        "vote_average": 1.75,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8fAykUsgmwtbCDsDrPGdbBXjQ8A.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tSUqLCAxaQbxkIZl4kJ3tOQOpla.jpg",
+        "vote_average": 1.714,
+        "vote_count": 7,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1024,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7As88HqxdHKEFtykgvd4X3gh7Am.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1820
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9pnVs88C2b1K0ij1VAO2kFAONOI.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 774,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3oHIBfsAPpVn4KLqZTkcZJ3BYDG.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1376
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dkWbVsBKcbOT3yraM6hIcTdMFa6.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sgEjoUzbWCRuKvRCV3iGRyjmXTk.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nrPoHWMcSgEZp5fxIyyvLBolg0L.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fOh9U50cdhE2HDa062ddTYhTNbB.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kSQweqTvD7yiVA1XXzkE3kYdOjc.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/n9uCVq7odkBv0QImKfK6Rz1FSkz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/grCMZPnfdMuBiP6MXq2hlzvWRt7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/trNudVJuig5YL14cRegKR8PDzfw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hpRlVsXYfYlrOtl5x6BZ107kLfa.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/60SDERkQaqQwiPLvDYEHJs5kJj7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fCqQTuQooDOjAfkZ5Tqdt4QGx32.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wzHWNJoUI71EImH00DcCkUjgJhe.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1C1GJDh3xRUwTw55WED3PCuAhZN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1FDqJUvabkoAmJ7JnE0wj69p3mX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1422
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4vbsf5anXfS8oXtfqK0dPxko3gn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1422
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wEQkV18sMofdoogevtEkj0uMhaI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 3.529,
+        "height": 1223,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1kvj731IVSrV1a5GrO0oNx1pVUq.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 4316
+      },
+      {
+        "aspect_ratio": 0.929,
+        "height": 297,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/13yZSvQHjTkdM2AjATQhhh7luYS.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 276
+      },
+      {
+        "aspect_ratio": 0.915,
+        "height": 540,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vJoIoRILdVmRoF47uXq0DecmHKm.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 494
+      },
+      {
+        "aspect_ratio": 3.529,
+        "height": 1223,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/u2e418VGXuf2uktKpMx5FRaIagf.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 4316
+      },
+      {
+        "aspect_ratio": 2.573,
+        "height": 171,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/zOrJmb0iXh9L50gyaYObfSZkkLy.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 440
+      },
+      {
+        "aspect_ratio": 0.703,
+        "height": 539,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/o29TguwTTzUnbRVUVn7sMggWdoV.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 379
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/w8UCke112E9jrhjKcwG32kyhTx5.jpg",
+        "vote_average": 3.334,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/1jj7mmPfcI3eSC4XAPAhqBPiPC1.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.706,
+        "height": 1224,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6LLbPSgeftwHR0xijPC6q5z3U2F.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 864
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/apUSR9WE7lMATBGYhzZ8RnPDYsK.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7wRzn9unKcHVyNxrfv68BulMHjB.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.673,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/c1crUUUVQlX1XmXjBl27jOC0D8x.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1009
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/wWU3JEXXfUxrwvVANysGPovGF7.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.677,
+        "height": 2216,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pKvwoEWObMMRCGKQcYOpdgqgoG7.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/eofQ0GMxL9vSHvlmvLASKiLt7Oy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/p4SptMS9j5JHdRrS4pRGm9lGaCH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/eM1rWkhTYVGCyb3IfgHE7hfEhZf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4tCH4J6ZPTHHB9ATlq2Hu8hSnKD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/yHjQSuTlOXFWSN2O8tuzvfjbtRp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.706,
+        "height": 1492,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ibfsvH0TMKk3OiF7PCx4QG8UBPh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1054
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1350,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xpkNwRRMIBJW82NQJErzpsoKrii.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 900
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sHPypHMbp6B4pIvLW4zW3XRioRE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2012-12-13T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-09-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "M",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-08-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BE",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-06T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BG",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-29T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "14",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-08-09T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "16",
+            "descriptors": [
+              "Sexual Content",
+              "Violence"
+            ],
+            "iso_639_1": "",
+            "note": " mj.gov.br - Swen do Brasil",
+            "release_date": "2003-04-30T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu-ray",
+            "release_date": "2011-08-01T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CH",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "de",
+            "note": "",
+            "release_date": "1996-11-01T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "",
+            "release_date": "1996-11-02T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "it",
+            "note": "",
+            "release_date": "1996-11-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CZ",
+        "release_dates": [
+          {
+            "certification": "15+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-21T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DK",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-10-25T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "EE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1997-03-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-09-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FI",
+        "release_dates": [
+          {
+            "certification": "K-16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-09-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "1998-04-30T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HK",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-09-26T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HU",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-21T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ID",
+        "release_dates": [
+          {
+            "certification": "13+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "KlikFilm",
+            "release_date": "2026-08-01T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2021-10-08T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IE",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-09-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IL",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu-ray",
+            "release_date": "2014-02-28T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-10-31T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-12-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-02T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MX",
+        "release_dates": [
+          {
+            "certification": "C",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu-ray",
+            "release_date": "2014-11-21T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-09-12T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu ray",
+            "release_date": "2009-03-18T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "1998-04-22T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Net 5",
+            "release_date": "2003-12-06T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NO",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PH",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2018-03-31T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu-ray",
+            "release_date": "2009-02-09T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PL",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PT",
+        "release_dates": [
+          {
+            "certification": "M/12",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "1996-09-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "RO",
+        "release_dates": [
+          {
+            "certification": "18+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-07-24T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SE",
+        "release_dates": [
+          {
+            "certification": "15 År",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-11-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SG",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu-ray",
+            "release_date": "2009-02-09T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-12-06T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-07-24T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2009-02-10T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ZA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1996-10-11T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Carl Lee Hailey Gets His Revenge",
+        "key": "gHXNxUAesAI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "682879924321d6b1069e2cf7",
+        "published_at": "2025-05-16T14:15:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "701GQjY6PaI",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cc475f30e0a2619d6f491e9",
+        "published_at": "2014-07-08T22:38:47.000Z"
+      }
+    ]
+  }
+}

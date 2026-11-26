@@ -1,0 +1,863 @@
+{
+  "adult": false,
+  "backdrop_path": "/iC26D0oUXehK26kUj4naBbiHGiT.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
+  "homepage": "",
+  "id": 155497,
+  "imdb_id": "tt0072338",
+  "origin_country": [
+    "FR"
+  ],
+  "original_language": "fr",
+  "original_title": "Un nuage entre les dents",
+  "overview": "Malisard is a reporter at \"Soir de Paris\", his colleague Prévot is a photographer. Together, they roam the streets of Paris.",
+  "popularity": 1.5012,
+  "poster_path": "/ybrNviH2fpiJnHVyPH8Rar17LTK.jpg",
+  "production_companies": [
+    {
+      "id": 17873,
+      "logo_path": null,
+      "name": "Les Productions de la Guéville",
+      "origin_country": "FR"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    }
+  ],
+  "release_date": "1974-05-01",
+  "revenue": 0,
+  "runtime": 94,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "français"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "A Cloud in the Teeth",
+  "video": false,
+  "vote_average": 5.806,
+  "vote_count": 18,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 24501,
+        "known_for_department": "Acting",
+        "name": "Pierre Richard",
+        "original_name": "Pierre Richard",
+        "popularity": 1.892,
+        "profile_path": "/2hTxDJOdBrvqJy8yFHnLzqG4yBe.jpg",
+        "cast_id": 1,
+        "character": "Prévot",
+        "credit_id": "52fe4b7f9251416c910dc531",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 24366,
+        "known_for_department": "Acting",
+        "name": "Philippe Noiret",
+        "original_name": "Philippe Noiret",
+        "popularity": 1.343,
+        "profile_path": "/mWPa6A0JK3tfVRQDIzCQGEao19B.jpg",
+        "cast_id": 2,
+        "character": "Malisard",
+        "credit_id": "52fe4b7f9251416c910dc535",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 24388,
+        "known_for_department": "Acting",
+        "name": "Claude Piéplu",
+        "original_name": "Claude Piéplu",
+        "popularity": 0.9,
+        "profile_path": "/8796nDcGfUC7lJGqzjQsrhoAd0e.jpg",
+        "cast_id": 4,
+        "character": "Newspaper director",
+        "credit_id": "598b987cc3a368730e000229",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 35135,
+        "known_for_department": "Acting",
+        "name": "Jacques Denis",
+        "original_name": "Jacques Denis",
+        "popularity": 0.4094,
+        "profile_path": "/5SkMqd4bHBzvLEDqFk22iXSchzk.jpg",
+        "cast_id": 5,
+        "character": "Jolivet",
+        "credit_id": "598b989bc3a3687399000202",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 34605,
+        "known_for_department": "Acting",
+        "name": "Michel Peyrelon",
+        "original_name": "Michel Peyrelon",
+        "popularity": 0.5396,
+        "profile_path": "/enJvaGk5Zl5xkMtPJbegzRSiPzF.jpg",
+        "cast_id": 6,
+        "character": "Bobby Pilon",
+        "credit_id": "598b996e9251410801000337",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 35253,
+        "known_for_department": "Acting",
+        "name": "Marc Dudicourt",
+        "original_name": "Marc Dudicourt",
+        "popularity": 0.3641,
+        "profile_path": "/jPYbBRW748dlM9sjQUkIVVl7KKB.jpg",
+        "cast_id": 7,
+        "character": "Garnier",
+        "credit_id": "598b99839251410815000338",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 35214,
+        "known_for_department": "Acting",
+        "name": "Gabriel Jabbour",
+        "original_name": "Gabriel Jabbour",
+        "popularity": 0.2471,
+        "profile_path": "/Abn4UrvKzwvxX5m58GcsCx8vTNq.jpg",
+        "cast_id": 8,
+        "character": "Casenave",
+        "credit_id": "598b9994c3a3687343000383",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1092242,
+        "known_for_department": "Acting",
+        "name": "Pierre Olaf",
+        "original_name": "Pierre Olaf",
+        "popularity": 0.2949,
+        "profile_path": "/wGtkgCFpGuGa13WE6FoEqRRopAR.jpg",
+        "cast_id": 9,
+        "character": "Pernet",
+        "credit_id": "598b99a692514107b8000351",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 145075,
+        "known_for_department": "Acting",
+        "name": "Aline Bertrand",
+        "original_name": "Aline Bertrand",
+        "popularity": 0.2932,
+        "profile_path": "/mlzggGk1QuuoDWzdNU7quAFbzkr.jpg",
+        "cast_id": 10,
+        "character": "Concierge-explosion",
+        "credit_id": "598b99bdc3a36873cc00031d",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1286764,
+        "known_for_department": "Acting",
+        "name": "Juliette Brac",
+        "original_name": "Juliette Brac",
+        "popularity": 0.1652,
+        "profile_path": null,
+        "cast_id": 11,
+        "character": "Bald man's wife",
+        "credit_id": "598b9a6b9251410801000429",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1423350,
+        "known_for_department": "Acting",
+        "name": "Marie-Pierre Casey",
+        "original_name": "Marie-Pierre Casey",
+        "popularity": 0.4192,
+        "profile_path": "/pMHAbfiULs6P05z1L1jBgBaGFfd.jpg",
+        "cast_id": 12,
+        "character": "Baker",
+        "credit_id": "598b9a8bc3a36873bd0003c1",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 28183,
+        "known_for_department": "Acting",
+        "name": "Michel Fortin",
+        "original_name": "Michel Fortin",
+        "popularity": 0.3999,
+        "profile_path": "/i2yC8FM9aBuXv5aGUTibZeYbQdu.jpg",
+        "cast_id": 15,
+        "character": "Editor",
+        "credit_id": "660b5be3a88587017ce662d9",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 26889,
+        "known_for_department": "Acting",
+        "name": "Francis Lemaire",
+        "original_name": "Francis Lemaire",
+        "popularity": 0.3312,
+        "profile_path": "/j6qOGLufxPLyRNS0P7VaoL4yO5F.jpg",
+        "cast_id": 16,
+        "character": "Editor",
+        "credit_id": "660b5be9a0be28017d7292b2",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 544476,
+        "known_for_department": "Acting",
+        "name": "Roger Riffard",
+        "original_name": "Roger Riffard",
+        "popularity": 0.171,
+        "profile_path": "/kcaBE1SXjBFDbAxI7bmpd7ofBsc.jpg",
+        "cast_id": 17,
+        "character": "Editor",
+        "credit_id": "660b5bf4a885870130e4d421",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1413280,
+        "known_for_department": "Acting",
+        "name": "Jacques Rosny",
+        "original_name": "Jacques Rosny",
+        "popularity": 0.2982,
+        "profile_path": "/2ZTSZBuiQWaF5b9BfawfZPuJFRS.jpg",
+        "cast_id": 18,
+        "character": "Editor",
+        "credit_id": "660b5bfc15dea0017c33f913",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1288877,
+        "known_for_department": "Acting",
+        "name": "Emilie Benoît",
+        "original_name": "Emilie Benoît",
+        "popularity": 0.2188,
+        "profile_path": "/j1bwFpNUFUkSJtaIteH1AQIXyNl.jpg",
+        "cast_id": 19,
+        "character": "Mrs. Prévot",
+        "credit_id": "660b5c0a0b5fd60162366c29",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1141,
+        "known_for_department": "Acting",
+        "name": "Hélène Vincent",
+        "original_name": "Hélène Vincent",
+        "popularity": 0.6755,
+        "profile_path": "/lJJ9WjZJI6cVCpFTsXoHqSDW23v.jpg",
+        "cast_id": 20,
+        "character": "Mother of the family",
+        "credit_id": "660b5c151fd36f01639a0d0e",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1076679,
+        "known_for_department": "Acting",
+        "name": "Jacques Alric",
+        "original_name": "Jacques Alric",
+        "popularity": 0.2517,
+        "profile_path": "/6OaHLV2dTIAz0X2cxfxs6jZrfYQ.jpg",
+        "cast_id": 21,
+        "character": "Architect",
+        "credit_id": "660b5c1c149565017dbaa01d",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 26370,
+        "known_for_department": "Acting",
+        "name": "Romain Bouteille",
+        "original_name": "Romain Bouteille",
+        "popularity": 0.3538,
+        "profile_path": "/pMcroHHgkdsZrnvdoKdsshsjUdS.jpg",
+        "cast_id": 22,
+        "character": "Bartender",
+        "credit_id": "660b5c27d6dbba017d702a4e",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4628511,
+        "known_for_department": "Acting",
+        "name": "Ahmed Hasnaoui",
+        "original_name": "Ahmed Hasnaoui",
+        "popularity": 0.0246,
+        "profile_path": null,
+        "cast_id": 23,
+        "character": "Arab laughing",
+        "credit_id": "660b5c30c8a5ac017c78db63",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 73448,
+        "known_for_department": "Acting",
+        "name": "Francis Lax",
+        "original_name": "Francis Lax",
+        "popularity": 0.3563,
+        "profile_path": "/w12K8ZVH2wgWI2B3a32dUeUdkBA.jpg",
+        "cast_id": 24,
+        "character": "Brigadier",
+        "credit_id": "660b5c3a35818f017c3a16c2",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 39443,
+        "known_for_department": "Acting",
+        "name": "Jacques Rispal",
+        "original_name": "Jacques Rispal",
+        "popularity": 0.355,
+        "profile_path": "/r6JQYuwOQRKssHrEudHl4FxJrIa.jpg",
+        "cast_id": 25,
+        "character": "Bald man",
+        "credit_id": "660b5c42e039f10149e4410e",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 44408,
+        "known_for_department": "Acting",
+        "name": "André Thorent",
+        "original_name": "André Thorent",
+        "popularity": 0.2601,
+        "profile_path": "/vC6GyqEA5AXaYsf4E0mhWAV7Hze.jpg",
+        "cast_id": 26,
+        "character": "Commissioner-jewelry",
+        "credit_id": "660b5c4dc8a5ac017c78db97",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 372273,
+        "known_for_department": "Acting",
+        "name": "Jean Obé",
+        "original_name": "Jean Obé",
+        "popularity": 0.2956,
+        "profile_path": "/pi97zj4bWTSGo22IloZIRsDg4Qc.jpg",
+        "cast_id": 27,
+        "character": "Commissioner",
+        "credit_id": "660b5c53e039f1017ce58d5c",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 38116,
+        "known_for_department": "Acting",
+        "name": "Olivier Hussenot",
+        "original_name": "Olivier Hussenot",
+        "popularity": 0.4553,
+        "profile_path": "/pc21diPCU7nIYLShquQByKgvud2.jpg",
+        "cast_id": 28,
+        "character": "Little old man",
+        "credit_id": "660b5c5dae3843017d1e2ca9",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 35003,
+        "known_for_department": "Acting",
+        "name": "Paul Crauchet",
+        "original_name": "Paul Crauchet",
+        "popularity": 0.5563,
+        "profile_path": "/sEf90lQocXbTDjFrqwWwTibn2ab.jpg",
+        "cast_id": 29,
+        "character": "Chavignac",
+        "credit_id": "660b5c63a88587017ce6642a",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1178578,
+        "known_for_department": "Art",
+        "name": "Françoise Arnaud",
+        "original_name": "Françoise Arnaud",
+        "popularity": 0.0925,
+        "profile_path": null,
+        "cast_id": 30,
+        "character": "",
+        "credit_id": "660b5c8fc8a5ac0163780591",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 44407,
+        "known_for_department": "Acting",
+        "name": "Bernard Charlan",
+        "original_name": "Bernard Charlan",
+        "popularity": 0.2851,
+        "profile_path": "/gqTGhh2HjU8egnJU2ihrPrC4HOF.jpg",
+        "cast_id": 31,
+        "character": "",
+        "credit_id": "660b5c9fae384301311cfee7",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2935971,
+        "known_for_department": "Acting",
+        "name": "Robert Delarue",
+        "original_name": "Robert Delarue",
+        "popularity": 0.0735,
+        "profile_path": null,
+        "cast_id": 32,
+        "character": "",
+        "credit_id": "660b5ca5d6dbba014a6f17e0",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2358590,
+        "known_for_department": "Acting",
+        "name": "Jean-Pierre Elga",
+        "original_name": "Jean-Pierre Elga",
+        "popularity": 0.1212,
+        "profile_path": null,
+        "cast_id": 33,
+        "character": "",
+        "credit_id": "660b5cafa885870130e4d49f",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1375632,
+        "known_for_department": "Acting",
+        "name": "Jacques Giraud",
+        "original_name": "Jacques Giraud",
+        "popularity": 0.0852,
+        "profile_path": "/1c4PJLtRBlNNGgUDWvUbU9V3ZY4.jpg",
+        "cast_id": 34,
+        "character": "",
+        "credit_id": "660b5cb65aadc4017c63ffd2",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 584986,
+        "known_for_department": "Acting",
+        "name": "Daniel Langlet",
+        "original_name": "Daniel Langlet",
+        "popularity": 0.2372,
+        "profile_path": "/h5HhLC9RAKnaiC7qFG9qQCWSiUu.jpg",
+        "cast_id": 35,
+        "character": "",
+        "credit_id": "660b5cc2ae3843017d1e2d66",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2605093,
+        "known_for_department": "Acting",
+        "name": "Alain Ricar",
+        "original_name": "Alain Ricar",
+        "popularity": 0.1313,
+        "profile_path": null,
+        "cast_id": 36,
+        "character": "",
+        "credit_id": "660b5cc89c97bd017ca4540f",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4628524,
+        "known_for_department": "Acting",
+        "name": "Paul Roby",
+        "original_name": "Paul Roby",
+        "popularity": 0.0253,
+        "profile_path": null,
+        "cast_id": 37,
+        "character": "",
+        "credit_id": "660b5ccecabfe401652f3c80",
+        "order": 33
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 54392,
+        "known_for_department": "Acting",
+        "name": "Claude Salez",
+        "original_name": "Claude Salez",
+        "popularity": 0.1743,
+        "profile_path": "/iCMAgjY9idaJiGQs2HWLEoJMWAt.jpg",
+        "cast_id": 38,
+        "character": "Injured",
+        "credit_id": "660b5cdcc8a5ac017c78dce9",
+        "order": 34
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1326529,
+        "known_for_department": "Acting",
+        "name": "Sylvain Salnave",
+        "original_name": "Sylvain Salnave",
+        "popularity": 0.0874,
+        "profile_path": null,
+        "cast_id": 39,
+        "character": "",
+        "credit_id": "660b5ce2cabfe401312ea10e",
+        "order": 35
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1390931,
+        "known_for_department": "Acting",
+        "name": "Sarah Sterling",
+        "original_name": "Sarah Sterling",
+        "popularity": 0.1748,
+        "profile_path": null,
+        "cast_id": 40,
+        "character": "Nurse",
+        "credit_id": "660b5ceb15dea001623325f6",
+        "order": 36
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2407,
+        "known_for_department": "Acting",
+        "name": "Rufus",
+        "original_name": "Rufus",
+        "popularity": 0.7851,
+        "profile_path": "/aC6rEJrBgCNjeG6vetJPBdgj5h3.jpg",
+        "cast_id": 41,
+        "character": "Man with the dog (uncredited)",
+        "credit_id": "660b5cf49c97bd017ca454ac",
+        "order": 37
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1138530,
+        "known_for_department": "Directing",
+        "name": "Marco Pico",
+        "original_name": "Marco Pico",
+        "popularity": 0.1516,
+        "profile_path": null,
+        "credit_id": "52fe4b7f9251416c910dc53b",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2430337,
+        "known_for_department": "Writing",
+        "name": "Edgar De Bresson",
+        "original_name": "Edgar De Bresson",
+        "popularity": 0.0807,
+        "profile_path": null,
+        "credit_id": "5da0d27c46aed400142f96c0",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1138530,
+        "known_for_department": "Directing",
+        "name": "Marco Pico",
+        "original_name": "Marco Pico",
+        "popularity": 0.1516,
+        "profile_path": null,
+        "credit_id": "5da0d286c5c1ef0014f1d16c",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5184300,
+        "known_for_department": "Sound",
+        "name": "Olivier Lartigue",
+        "original_name": "Olivier Lartigue",
+        "popularity": 0.0276,
+        "profile_path": null,
+        "credit_id": "67899b0c5e0fbbe3e9ad35bd",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 71662,
+        "known_for_department": "Camera",
+        "name": "Jean-Paul Schwartz",
+        "original_name": "Jean-Paul Schwartz",
+        "popularity": 0.3421,
+        "profile_path": "/pS9d7SY2Pl4ZhhpDONC3Y6T1BPz.jpg",
+        "credit_id": "67899bc594d95839f3ad4449",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 39695,
+        "known_for_department": "Editing",
+        "name": "Anita Fernández",
+        "original_name": "Anita Fernández",
+        "popularity": 0.1188,
+        "profile_path": null,
+        "credit_id": "67899bd129071c36ac975ae5",
+        "department": "Editing",
+        "job": "Editor"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 338361,
+        "name": "missing children"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Fotograf Prévot und Reporter Malisard jagen einer heißen Story hinterher. Als Prévot seine zwei Jungs von der Schule abholen will, sind die auf einmal fort. Malisard tippt sofort auf Entführung! Ihr Chefredakteur bringt den Fall auf die Titelseite, zumal Augenzeugen vor der Schule \"Sittenstrolche\" gesehen haben: Ohne es zu ahnen, jagen Prévot und Malisard sich selbst…!",
+          "runtime": 94,
+          "tagline": "",
+          "title": "Eine Wolke zwischen den Zähnen"
+        }
+      },
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Malisard is a reporter at \"Soir de Paris\", his colleague Prévot is a photographer. Together, they roam the streets of Paris.",
+          "runtime": 94,
+          "tagline": "",
+          "title": "A Cloud in the Teeth"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "https://www.gaumont.com/fr/film/un-nuage-entre-les-dents",
+          "overview": "Malissart et Prevost, reporters d'un journal à fort tirage, sont spécialisés dans la rubrique \"Chiens écrasés\". Explosion, vol, accidents sont leurs lots habituels. Au cours d'une enquête, Prévost est obligé de prendre, à l'école, ses deux petits garçons. Comme leur père photographe est débordé de travail, les enfants en profitent pour s'esquiver. Peu après Prévost et Malissart constatent leur disparition. Ils croient aussitôt à un enlèvement. Les deux \"cow-boys\" se rendent chez un vieux satyre récemment libéré de prison...",
+          "runtime": 94,
+          "tagline": "",
+          "title": "Un nuage entre les dents"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Příběh dvou novinářů, Malisarda a Prévota. Oba muži projíždějí Paříž ve snaze najít nějaké vhodné téma pro šťavnaté články do novin. Na cestě mají vyzvednout děti jednoho z nich. Po vyzvednutí však oba muži děti nešťastnou náhodou odloží na jiném místě a na chvíli na ně zapomenou. Pak se zoufale vydávají přes celou Paříž, aby děti našli. Jejich cesta je přitom plná taškařic a zmatků. Redakce novin, kde oba pracují, zatím připravuje velký článek o zmizení dětí v hlavním městě. Oba se podle článku navíc stávají podezřelými z únosu.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Mrak v zubech"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Два журналиста носятся по Парижу в поиске горячих новостей и случайно становятся втянутыми в историю с похищением детей.",
+          "runtime": 94,
+          "tagline": "",
+          "title": "Облако в зубах"
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Deux petits journalistes confondent la vie quotidienne et celles qu'ils racontent dans leurs faits divers.",
+          "runtime": 94,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Malissart (Philippe Noiret) i Prevost (Pierre Richard), reporterzy szeroko rozpowszechnionej gazety, specjalizują się w dziale „Pospieszne psy”. Eksplozje, kradzieże, wypadki to ich codzienność. Podczas śledztwa Prévost jest zmuszony zabrać swoich dwóch synów do szkoły. Podobnie jak ojciec, fotograf, który jest przytłoczony pracą. Dzieci wykorzystują to, aby się wymknąć. Niedługo potem Prévost i Malissart zauważyli ich zniknięcie. Od razu uważają, że było to porwanie. Dwaj „kowboje” udają się do domu starego satyra, niedawno zwolnionego z więzienia…",
+          "runtime": 94,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "external_ids": {
+    "imdb_id": "tt0072338",
+    "wikidata_id": "Q3548880",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2052,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iC26D0oUXehK26kUj4naBbiHGiT.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3648
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fa2zTTD4RqTQC9Xa9LcuJ9ujs20.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      }
+    ],
+    "logos": [],
+    "posters": []
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "West Germany",
+            "release_date": "1977-11-14T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "TP",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1974-05-01T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "TP",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "TV5 Monde",
+            "release_date": "2026-11-23T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1997-02-21T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": []
+  }
+}

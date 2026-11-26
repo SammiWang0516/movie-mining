@@ -1,0 +1,4953 @@
+{
+  "adult": false,
+  "backdrop_path": "/kYlBNDkB5qFdpTDpnlQdH0CdK3T.jpg",
+  "belongs_to_collection": null,
+  "budget": 50000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "http://www.moneyball-movie.com",
+  "id": 60308,
+  "imdb_id": "tt1210166",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Moneyball",
+  "overview": "The story of Oakland Athletics general manager Billy Beane's successful attempt to put together a baseball team on a budget, by employing computer-generated analysis to draft his players.",
+  "popularity": 8.4379,
+  "poster_path": "/4yIQq1e6iOcaZ5rLDG3lZBP3j7a.jpg",
+  "production_companies": [
+    {
+      "id": 258,
+      "logo_path": "/tMI4xPwgxfNaNId3h9dOcHGU1NI.png",
+      "name": "Scott Rudin Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 11370,
+      "logo_path": null,
+      "name": "Michael De Luca Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 41660,
+      "logo_path": null,
+      "name": "Rachael Horovitz Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 5,
+      "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+      "name": "Columbia Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2011-09-23",
+  "revenue": 110206216,
+  "runtime": 134,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "What are you really worth?",
+  "title": "Moneyball",
+  "video": false,
+  "vote_average": 7.301,
+  "vote_count": 6159,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 287,
+        "known_for_department": "Acting",
+        "name": "Brad Pitt",
+        "original_name": "Brad Pitt",
+        "popularity": 11.1248,
+        "profile_path": "/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg",
+        "cast_id": 2,
+        "character": "Billy Beane",
+        "credit_id": "52fe461fc3a368484e0800bd",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21007,
+        "known_for_department": "Acting",
+        "name": "Jonah Hill",
+        "original_name": "Jonah Hill",
+        "popularity": 2.8983,
+        "profile_path": "/cymlWttB83MsAGR2EkTgANtjeRH.jpg",
+        "cast_id": 3,
+        "character": "Peter Brand",
+        "credit_id": "52fe461fc3a368484e0800c1",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1233,
+        "known_for_department": "Acting",
+        "name": "Philip Seymour Hoffman",
+        "original_name": "Philip Seymour Hoffman",
+        "popularity": 3.8694,
+        "profile_path": "/50rqDkmvXwjwVhFH7q6ph2Rkw7S.jpg",
+        "cast_id": 5,
+        "character": "Art Howe",
+        "credit_id": "52fe461fc3a368484e0800c9",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 32,
+        "known_for_department": "Acting",
+        "name": "Robin Wright",
+        "original_name": "Robin Wright",
+        "popularity": 3.851,
+        "profile_path": "/d3rIv0y2p0jMsQ7ViR7O1606NZa.jpg",
+        "cast_id": 4,
+        "character": "Sharon",
+        "credit_id": "52fe461fc3a368484e0800c5",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 73457,
+        "known_for_department": "Acting",
+        "name": "Chris Pratt",
+        "original_name": "Chris Pratt",
+        "popularity": 6.7362,
+        "profile_path": "/cRH6HPAQ98PlOwwEvhYO4CM9lwu.jpg",
+        "cast_id": 6,
+        "character": "Scott Hatteberg",
+        "credit_id": "52fe461fc3a368484e0800cd",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 55205,
+        "known_for_department": "Acting",
+        "name": "Stephen Bishop",
+        "original_name": "Stephen Bishop",
+        "popularity": 0.9643,
+        "profile_path": "/duiEwqhUI8gnMWHQ3K2DKO4Xo3w.jpg",
+        "cast_id": 11,
+        "character": "David Justice",
+        "credit_id": "52fe461fc3a368484e0800d1",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 31508,
+        "known_for_department": "Acting",
+        "name": "Reed Diamond",
+        "original_name": "Reed Diamond",
+        "popularity": 1.4728,
+        "profile_path": "/z3ESNaXSeHiGmmhm49Og9FeXwG8.jpg",
+        "cast_id": 24,
+        "character": "Mark Shapiro",
+        "credit_id": "52fe461fc3a368484e080109",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 84685,
+        "known_for_department": "Acting",
+        "name": "Brent Jennings",
+        "original_name": "Brent Jennings",
+        "popularity": 0.8081,
+        "profile_path": "/1koVGx5tgu4FRSbscOTT3sWp0i9.jpg",
+        "cast_id": 12,
+        "character": "Ron Washington",
+        "credit_id": "52fe461fc3a368484e0800d5",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 181067,
+        "known_for_department": "Acting",
+        "name": "Ken Medlock",
+        "original_name": "Ken Medlock",
+        "popularity": 0.3419,
+        "profile_path": "/dgbhapNyMaXNUrKau2uqMdapPLn.jpg",
+        "cast_id": 13,
+        "character": "Grady Fuson",
+        "credit_id": "52fe461fc3a368484e0800d9",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 16859,
+        "known_for_department": "Acting",
+        "name": "Tammy Blanchard",
+        "original_name": "Tammy Blanchard",
+        "popularity": 1.285,
+        "profile_path": "/ztbtRXEBJaOiQevIn0xNKAzu9MU.jpg",
+        "cast_id": 14,
+        "character": "Elizabeth Hatteberg",
+        "credit_id": "52fe461fc3a368484e0800dd",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10489,
+        "known_for_department": "Acting",
+        "name": "Jack McGee",
+        "original_name": "Jack McGee",
+        "popularity": 1.1984,
+        "profile_path": "/4fmjQ4z0Y7UraH8Pk2qxABvwmGS.jpg",
+        "cast_id": 15,
+        "character": "John Poloni",
+        "credit_id": "52fe461fc3a368484e0800e1",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 61216,
+        "known_for_department": "Acting",
+        "name": "Vyto Ruginis",
+        "original_name": "Vyto Ruginis",
+        "popularity": 0.7607,
+        "profile_path": "/les4ZXAb2TL1Crqa8DzGwLvwns5.jpg",
+        "cast_id": 16,
+        "character": "Pittaro",
+        "credit_id": "52fe461fc3a368484e0800e5",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12538,
+        "known_for_department": "Acting",
+        "name": "Nick Searcy",
+        "original_name": "Nick Searcy",
+        "popularity": 2.0686,
+        "profile_path": "/AnqbYGdLLaUaMfCtE0zYiRiI7E6.jpg",
+        "cast_id": 17,
+        "character": "Matt Keough",
+        "credit_id": "52fe461fc3a368484e0800e9",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12797,
+        "known_for_department": "Acting",
+        "name": "Glenn Morshower",
+        "original_name": "Glenn Morshower",
+        "popularity": 1.2773,
+        "profile_path": "/SjgNUSLoBAVossDI4QkNtDxYDZ.jpg",
+        "cast_id": 18,
+        "character": "Ron Hopkins",
+        "credit_id": "52fe461fc3a368484e0800ed",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 178466,
+        "known_for_department": "Acting",
+        "name": "Casey Bond",
+        "original_name": "Casey Bond",
+        "popularity": 0.3197,
+        "profile_path": "/3KyE5lCtGy87wDL76awMuSpEG94.jpg",
+        "cast_id": 19,
+        "character": "Chad Bradford",
+        "credit_id": "52fe461fc3a368484e0800f1",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 938701,
+        "known_for_department": "Acting",
+        "name": "Nick Porrazzo",
+        "original_name": "Nick Porrazzo",
+        "popularity": 0.097,
+        "profile_path": null,
+        "cast_id": 20,
+        "character": "Jeremy Giambi",
+        "credit_id": "52fe461fc3a368484e0800f5",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 220064,
+        "known_for_department": "Acting",
+        "name": "Kerris Dorsey",
+        "original_name": "Kerris Dorsey",
+        "popularity": 0.8921,
+        "profile_path": "/fLmneHXuhQx1LF05HCAbsmnD7Mm.jpg",
+        "cast_id": 25,
+        "character": "Casey Beane",
+        "credit_id": "52fe461fc3a368484e08010d",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3229,
+        "known_for_department": "Acting",
+        "name": "Arliss Howard",
+        "original_name": "Arliss Howard",
+        "popularity": 1.3942,
+        "profile_path": "/28bQJ5fqLem4Ml7x9LZ7QEnwaTa.jpg",
+        "cast_id": 26,
+        "character": "John Henry",
+        "credit_id": "52fe461fc3a368484e080111",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1146390,
+        "known_for_department": "Acting",
+        "name": "Reed Thompson",
+        "original_name": "Reed Thompson",
+        "popularity": 0.3955,
+        "profile_path": "/UuS5yQSUVAf330Jt6dsEeKrRXj.jpg",
+        "cast_id": 27,
+        "character": "Young Billy",
+        "credit_id": "52fe461fc3a368484e080115",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 170376,
+        "known_for_department": "Acting",
+        "name": "James Shanklin",
+        "original_name": "James Shanklin",
+        "popularity": 0.7338,
+        "profile_path": "/teMNAV8dp4KmR8AriT5IJPztPEu.jpg",
+        "cast_id": 28,
+        "character": "Billy's Dad",
+        "credit_id": "52fe461fc3a368484e080119",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 167519,
+        "known_for_department": "Acting",
+        "name": "Diane Behrens",
+        "original_name": "Diane Behrens",
+        "popularity": 0.4327,
+        "profile_path": "/emipsINtN7DsP7swf8flSZ25kSW.jpg",
+        "cast_id": 29,
+        "character": "Billy's Mom",
+        "credit_id": "52fe461fc3a368484e08011d",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 33500,
+        "known_for_department": "Acting",
+        "name": "Takayo Fischer",
+        "original_name": "Takayo Fischer",
+        "popularity": 0.8923,
+        "profile_path": "/xP8pWrxEOzRTzQzJTTAG4We0KxE.jpg",
+        "cast_id": 30,
+        "character": "Suzanne - Billy's Secretary",
+        "credit_id": "52fe461fc3a368484e080121",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1146391,
+        "known_for_department": "Acting",
+        "name": "Derrin Ebert",
+        "original_name": "Derrin Ebert",
+        "popularity": 0.0271,
+        "profile_path": "/nJomNsnruMG1WHR99Un4BLBPZB4.jpg",
+        "cast_id": 31,
+        "character": "Mike Magnante",
+        "credit_id": "52fe461fc3a368484e080125",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 119710,
+        "known_for_department": "Acting",
+        "name": "Miguel Mendoza",
+        "original_name": "Miguel Mendoza",
+        "popularity": 0.0306,
+        "profile_path": null,
+        "cast_id": 32,
+        "character": "Ricardo Rincon",
+        "credit_id": "52fe461fc3a368484e080129",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1146392,
+        "known_for_department": "Acting",
+        "name": "Gerardo Celasco",
+        "original_name": "Gerardo Celasco",
+        "popularity": 0.8273,
+        "profile_path": "/xNw7Gte8BnUm8AJco6EDoRJzkFU.jpg",
+        "cast_id": 33,
+        "character": "Carlos Peña",
+        "credit_id": "52fe461fc3a368484e08012d",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844912,
+        "known_for_department": "Acting",
+        "name": "Tom Gamboa",
+        "original_name": "Tom Gamboa",
+        "popularity": 0.0292,
+        "profile_path": null,
+        "cast_id": 232,
+        "character": "Scout Martinez",
+        "credit_id": "5fa470ab34e1520040744837",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2136624,
+        "known_for_department": "Acting",
+        "name": "Barry Moss",
+        "original_name": "Barry Moss",
+        "popularity": 0.0822,
+        "profile_path": null,
+        "cast_id": 233,
+        "character": "Scout Barry",
+        "credit_id": "5fa470b6323eba004121c4e3",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 93086,
+        "known_for_department": "Acting",
+        "name": "Artie Harris",
+        "original_name": "Artie Harris",
+        "popularity": 0.0209,
+        "profile_path": null,
+        "cast_id": 234,
+        "character": "Scout Artie",
+        "credit_id": "5fa470c0519bbb003c4e9ced",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844914,
+        "known_for_department": "Acting",
+        "name": "Bob Bishop",
+        "original_name": "Bob Bishop",
+        "popularity": 0.0257,
+        "profile_path": null,
+        "cast_id": 235,
+        "character": "Scout Bob",
+        "credit_id": "5fa470c98c7b0f003e746553",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844916,
+        "known_for_department": "Acting",
+        "name": "George Vranau",
+        "original_name": "George Vranau",
+        "popularity": 0.1674,
+        "profile_path": null,
+        "cast_id": 236,
+        "character": "Scout George",
+        "credit_id": "5fa470d434e152003f7417c5",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844918,
+        "known_for_department": "Acting",
+        "name": "Phil Pote",
+        "original_name": "Phil Pote",
+        "popularity": 0.0486,
+        "profile_path": null,
+        "cast_id": 237,
+        "character": "Scout Pote",
+        "credit_id": "5fa470dec68b69003d9ec1ba",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844919,
+        "known_for_department": "Acting",
+        "name": "Art Ortiz",
+        "original_name": "Art Ortiz",
+        "popularity": 0.0725,
+        "profile_path": null,
+        "cast_id": 238,
+        "character": "Eric Chavez",
+        "credit_id": "5fa470e7880c92003fe42a03",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2844921,
+        "known_for_department": "Acting",
+        "name": "Royce Clayton",
+        "original_name": "Royce Clayton",
+        "popularity": 0.0969,
+        "profile_path": "/9eGHjp5vdviV8GPCYvc1XCjbOHj.jpg",
+        "cast_id": 239,
+        "character": "Miguel Tejada",
+        "credit_id": "5fa470f29ac5350042b14eb1",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844922,
+        "known_for_department": "Acting",
+        "name": "Marvin Horn",
+        "original_name": "Marvin Horn",
+        "popularity": 0.0258,
+        "profile_path": null,
+        "cast_id": 240,
+        "character": "Terrence Long",
+        "credit_id": "5fa470fc211ce5003c7e6b9a",
+        "order": 33
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844923,
+        "known_for_department": "Acting",
+        "name": "Brent Dohling",
+        "original_name": "Brent Dohling",
+        "popularity": 0.0311,
+        "profile_path": null,
+        "cast_id": 241,
+        "character": "Mark Ellis",
+        "credit_id": "5fa47105323eba004021474f",
+        "order": 34
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 61085,
+        "known_for_department": "Acting",
+        "name": "Ken Rudulph",
+        "original_name": "Ken Rudulph",
+        "popularity": 0.2345,
+        "profile_path": "/470Gglub33cieWLoIKXN4Y9Jj4D.jpg",
+        "cast_id": 242,
+        "character": "Reporter",
+        "credit_id": "5fa4711a9ac535003fb19d5a",
+        "order": 35
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 191883,
+        "known_for_department": "Acting",
+        "name": "Lisa Guerrero",
+        "original_name": "Lisa Guerrero",
+        "popularity": 0.6471,
+        "profile_path": "/lboItIjckueMCL6SfQK5qbmSwIJ.jpg",
+        "cast_id": 243,
+        "character": "Reporter",
+        "credit_id": "5fa47124519bbb003c4e9d75",
+        "order": 36
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844924,
+        "known_for_department": "Acting",
+        "name": "Christopher Dehau Lee",
+        "original_name": "Christopher Dehau Lee",
+        "popularity": 0.0,
+        "profile_path": null,
+        "cast_id": 244,
+        "character": "Eric Kubota",
+        "credit_id": "5fa4712fc68b6900409e9057",
+        "order": 37
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 123476,
+        "known_for_department": "Acting",
+        "name": "Joe Satriani",
+        "original_name": "Joe Satriani",
+        "popularity": 0.356,
+        "profile_path": "/kdwpo3Cx5VHdAQWrfFiNjg8gz56.jpg",
+        "cast_id": 245,
+        "character": "Self",
+        "credit_id": "5fa4714090fca3004086e1b1",
+        "order": 38
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 152306,
+        "known_for_department": "Acting",
+        "name": "Simon James",
+        "original_name": "Simon James",
+        "popularity": 0.3157,
+        "profile_path": "/79MjjphxSCFdQthld0v7RBBePeD.jpg",
+        "cast_id": 246,
+        "character": "Voos",
+        "credit_id": "5fa4714c9ac535003fb19dbd",
+        "order": 39
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844925,
+        "known_for_department": "Acting",
+        "name": "Greg Papa",
+        "original_name": "Greg Papa",
+        "popularity": 0.1022,
+        "profile_path": null,
+        "cast_id": 247,
+        "character": "Game Announcer (voice)",
+        "credit_id": "5fa47158323eba003f2208c1",
+        "order": 40
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 160042,
+        "known_for_department": "Acting",
+        "name": "Bob Costas",
+        "original_name": "Bob Costas",
+        "popularity": 0.8064,
+        "profile_path": "/icnJnhC0voFGH9QaIiWQf5MhL5N.jpg",
+        "cast_id": 248,
+        "character": "Sports Announcer (voice)",
+        "credit_id": "5fa47162d11e0e004190f377",
+        "order": 41
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 217291,
+        "known_for_department": "Acting",
+        "name": "Tim McCarver",
+        "original_name": "Tim McCarver",
+        "popularity": 0.2404,
+        "profile_path": "/nsNL7jWTCtVg9M2L3BnmMggnS2L.jpg",
+        "cast_id": 249,
+        "character": "Sports Announcer (voice)",
+        "credit_id": "5fa4717934e15200407448ff",
+        "order": 42
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 146186,
+        "known_for_department": "Acting",
+        "name": "Eddie Frierson",
+        "original_name": "Eddie Frierson",
+        "popularity": 0.3695,
+        "profile_path": null,
+        "cast_id": 250,
+        "character": "Call-In Radio Host (voice)",
+        "credit_id": "5fa471853a340b0041bd3547",
+        "order": 43
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844927,
+        "known_for_department": "Acting",
+        "name": "Glen Kuiper",
+        "original_name": "Glen Kuiper",
+        "popularity": 0.0431,
+        "profile_path": null,
+        "cast_id": 251,
+        "character": "Oakland A's Announcer (voice)",
+        "credit_id": "5fa4719491f0ea003e69a07f",
+        "order": 44
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844928,
+        "known_for_department": "Acting",
+        "name": "Joe Provost",
+        "original_name": "Joe Provost",
+        "popularity": 0.0432,
+        "profile_path": "/kZMEvIG1P1UH9MCZYsUYZaO3Y0m.jpg",
+        "cast_id": 252,
+        "character": "Oakland A's Security Guard",
+        "credit_id": "5fa471a2c68b69003d9ec2b7",
+        "order": 45
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1323240,
+        "known_for_department": "Acting",
+        "name": "John Brantley Cole",
+        "original_name": "John Brantley Cole",
+        "popularity": 0.3028,
+        "profile_path": "/gWguuWVmKMNUTNMlORYrrAdfjea.jpg",
+        "cast_id": 253,
+        "character": "Young Jongewaard",
+        "credit_id": "5fa471b13a340b0040bdb745",
+        "order": 46
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1323565,
+        "known_for_department": "Writing",
+        "name": "Jake Wilson",
+        "original_name": "Jake Wilson",
+        "popularity": 0.274,
+        "profile_path": "/qMTdir1yjqfOMpER27YLaIYMMYk.jpg",
+        "cast_id": 254,
+        "character": "Sabatini",
+        "credit_id": "5fa471d0e93e95003c35a05a",
+        "order": 47
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844929,
+        "known_for_department": "Acting",
+        "name": "Robert P. Macaluso",
+        "original_name": "Robert P. Macaluso",
+        "popularity": 0.0177,
+        "profile_path": null,
+        "cast_id": 255,
+        "character": "Coach Bob",
+        "credit_id": "5fa471db91f0ea0040698217",
+        "order": 48
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 118755,
+        "known_for_department": "Acting",
+        "name": "Keith Middlebrook",
+        "original_name": "Keith Middlebrook",
+        "popularity": 0.2577,
+        "profile_path": "/oJxdjmFtLDyoMINgVYPRU2jPfDJ.jpg",
+        "cast_id": 256,
+        "character": "Coach Parker",
+        "credit_id": "5fa471e66e3deb004043ad4b",
+        "order": 49
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844930,
+        "known_for_department": "Acting",
+        "name": "Damon Farmar",
+        "original_name": "Damon Farmar",
+        "popularity": 0.0544,
+        "profile_path": null,
+        "cast_id": 257,
+        "character": "Shapiro's Advisor",
+        "credit_id": "5fa471f091f0ea004069822b",
+        "order": 50
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844931,
+        "known_for_department": "Acting",
+        "name": "Michael Gillespie",
+        "original_name": "Michael Gillespie",
+        "popularity": 0.0416,
+        "profile_path": null,
+        "cast_id": 258,
+        "character": "Ken Macha",
+        "credit_id": "5fa472076e3deb003f43937a",
+        "order": 51
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844932,
+        "known_for_department": "Acting",
+        "name": "Chad Kreuter",
+        "original_name": "Chad Kreuter",
+        "popularity": 0.041,
+        "profile_path": null,
+        "cast_id": 259,
+        "character": "Rick Peterson",
+        "credit_id": "5fa4721390fca3004186d79e",
+        "order": 52
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1532612,
+        "known_for_department": "Lighting",
+        "name": "Blake Pike",
+        "original_name": "Blake Pike",
+        "popularity": 0.1989,
+        "profile_path": null,
+        "cast_id": 260,
+        "character": "John",
+        "credit_id": "5fa4722190fca3004086e333",
+        "order": 53
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844933,
+        "known_for_department": "Acting",
+        "name": "Robert Ninfo",
+        "original_name": "Robert Ninfo",
+        "popularity": 0.0135,
+        "profile_path": null,
+        "cast_id": 261,
+        "character": "Eric Byrnes",
+        "credit_id": "5fa4722d8c7b0f003f7506d5",
+        "order": 54
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1114053,
+        "known_for_department": "Acting",
+        "name": "Gary 'G. Thang' Johnson",
+        "original_name": "Gary 'G. Thang' Johnson",
+        "popularity": 0.3407,
+        "profile_path": "/vaNEqc59HG7utufuOcVsEmnCLah.jpg",
+        "cast_id": 262,
+        "character": "Jermaine Dye",
+        "credit_id": "5fa4723943494f003f188cef",
+        "order": 55
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844934,
+        "known_for_department": "Acting",
+        "name": "Corey Vanderhook",
+        "original_name": "Corey Vanderhook",
+        "popularity": 0.0236,
+        "profile_path": null,
+        "cast_id": 263,
+        "character": "Ramon Hernandez",
+        "credit_id": "5fa4724443494f003f188d22",
+        "order": 56
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844935,
+        "known_for_department": "Acting",
+        "name": "Melvin Perdue",
+        "original_name": "Melvin Perdue",
+        "popularity": 0.0614,
+        "profile_path": null,
+        "cast_id": 264,
+        "character": "Ray Durham",
+        "credit_id": "5fa4725190fca3003e86e174",
+        "order": 57
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 963274,
+        "known_for_department": "Acting",
+        "name": "Ari Zagaris",
+        "original_name": "Ari Zagaris",
+        "popularity": 0.2894,
+        "profile_path": "/yo90zcUBPtXlgQiu8NcRXk3GqbO.jpg",
+        "cast_id": 265,
+        "character": "Jim Mercir",
+        "credit_id": "5fa4726421621d003ef23b65",
+        "order": 58
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2733879,
+        "known_for_department": "Art",
+        "name": "Jon Stein",
+        "original_name": "Jon Stein",
+        "popularity": 0.0697,
+        "profile_path": null,
+        "cast_id": 266,
+        "character": "Seymour",
+        "credit_id": "5fa4728f6e3deb004543ed11",
+        "order": 59
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844936,
+        "known_for_department": "Acting",
+        "name": "Madeleine G. Hall",
+        "original_name": "Madeleine G. Hall",
+        "popularity": 0.0115,
+        "profile_path": null,
+        "cast_id": 267,
+        "character": "Hattebergs' Daughter",
+        "credit_id": "5fa4729c6e3deb003e437bde",
+        "order": 60
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1503017,
+        "known_for_department": "Acting",
+        "name": "Holly Pitrago",
+        "original_name": "Holly Pitrago",
+        "popularity": 0.1847,
+        "profile_path": null,
+        "cast_id": 268,
+        "character": "Shapiro's Assistant",
+        "credit_id": "5fa472a721621d003ef23b9e",
+        "order": 61
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844937,
+        "known_for_department": "Acting",
+        "name": "Ken Korach",
+        "original_name": "Ken Korach",
+        "popularity": 0.0195,
+        "profile_path": null,
+        "cast_id": 269,
+        "character": "Radio Color Commentator (voice)",
+        "credit_id": "5fa472b2519bbb003c4ea0ca",
+        "order": 62
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2755726,
+        "known_for_department": "Acting",
+        "name": "Julie Wagner",
+        "original_name": "Julie Wagner",
+        "popularity": 0.2941,
+        "profile_path": "/2LRRhUnWAyGeixKUIofXvskgY6u.jpg",
+        "cast_id": 270,
+        "character": "Clubhouse Reporter",
+        "credit_id": "5fa472cb90fca3003f86e130",
+        "order": 63
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1094471,
+        "known_for_department": "Acting",
+        "name": "Ken Colquitt",
+        "original_name": "Ken Colquitt",
+        "popularity": 0.2389,
+        "profile_path": "/b57nOViXBMMLDHsH28hRx6P4zyx.jpg",
+        "cast_id": 271,
+        "character": "Clubhouse Reporter",
+        "credit_id": "5fa472d65aadc4003f7f8186",
+        "order": 64
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1025909,
+        "known_for_department": "Acting",
+        "name": "Eric Winzenried",
+        "original_name": "Eric Winzenried",
+        "popularity": 0.421,
+        "profile_path": "/3qbJ4TsCsin8Wloq8Ts0KAIiAhR.jpg",
+        "cast_id": 287,
+        "character": "PR Guy",
+        "credit_id": "6722b54382658aeeac924772",
+        "order": 65
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844938,
+        "known_for_department": "Acting",
+        "name": "Richard Padilla",
+        "original_name": "Richard Padilla",
+        "popularity": 0.1801,
+        "profile_path": "/kZmnExv79mRlUc2v7wnqOIpTw2m.jpg",
+        "cast_id": 273,
+        "character": "Umpire - Game 20",
+        "credit_id": "5fa472ef519bbb003d4e1c64",
+        "order": 66
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1249564,
+        "known_for_department": "Acting",
+        "name": "Ed Montague",
+        "original_name": "Ed Montague",
+        "popularity": 0.032,
+        "profile_path": null,
+        "cast_id": 274,
+        "character": "Umpire - Indians",
+        "credit_id": "5fa472fa8c7b0f004074ecd7",
+        "order": 67
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 19444,
+        "known_for_department": "Acting",
+        "name": "Jack Knight",
+        "original_name": "Jack Knight",
+        "popularity": 0.5584,
+        "profile_path": "/8FPcLAlqmBDyfwUDcJvF1Fw7Jxy.jpg",
+        "cast_id": 275,
+        "character": "Umpire - 1984",
+        "credit_id": "5fa47305323eba004121c82a",
+        "order": 68
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844939,
+        "known_for_department": "Acting",
+        "name": "Patrick Riley",
+        "original_name": "Patrick Riley",
+        "popularity": 0.026,
+        "profile_path": null,
+        "cast_id": 276,
+        "character": "Umpire - 1989",
+        "credit_id": "5fa47311519bbb003c4ea16e",
+        "order": 69
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844941,
+        "known_for_department": "Acting",
+        "name": "Phil Benson",
+        "original_name": "Phil Benson",
+        "popularity": 0.0254,
+        "profile_path": null,
+        "cast_id": 277,
+        "character": "1st Base Umpire",
+        "credit_id": "5fa473225aadc400417fa10d",
+        "order": 70
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1213599,
+        "known_for_department": "Acting",
+        "name": "Joyce Guy",
+        "original_name": "Joyce Guy",
+        "popularity": 0.8097,
+        "profile_path": "/ArOb98OvWTZo89ieOzPfNH5aWPH.jpg",
+        "cast_id": 278,
+        "character": "Flight Attendant",
+        "credit_id": "5fa4732f323eba004021498d",
+        "order": 71
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2844944,
+        "known_for_department": "Acting",
+        "name": "George Thomas",
+        "original_name": "George Thomas",
+        "popularity": 0.018,
+        "profile_path": null,
+        "cast_id": 279,
+        "character": "Security Guard #2",
+        "credit_id": "5fa47347211ce5003b7e740c",
+        "order": 72
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5953,
+        "known_for_department": "Directing",
+        "name": "Spike Jonze",
+        "original_name": "Spike Jonze",
+        "popularity": 1.2412,
+        "profile_path": "/x2QeqEXvi3QjgTybvZ4mmqUf4qO.jpg",
+        "cast_id": 280,
+        "character": "Alán (uncredited)",
+        "credit_id": "5fa8ad1d94d8a80040e0a1d6",
+        "order": 73
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 147445,
+        "known_for_department": "Acting",
+        "name": "Derek Jeter",
+        "original_name": "Derek Jeter",
+        "popularity": 0.7402,
+        "profile_path": "/zPuiq4sz76ZfTcCUq2pJ7tcagJ3.jpg",
+        "cast_id": 282,
+        "character": "Himself (archive footage)",
+        "credit_id": "64e6ad19594c9400ffe5295c",
+        "order": 74
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4470999,
+        "known_for_department": "Acting",
+        "name": "Deanna Marks",
+        "original_name": "Deanna Marks",
+        "popularity": 0.082,
+        "profile_path": "/qYEp06TktZ2QgJIitRUofhRXFio.jpg",
+        "cast_id": 284,
+        "character": "Player's Wife (uncredited)",
+        "credit_id": "659c43702dc44e2c467f9529",
+        "order": 75
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4482034,
+        "known_for_department": "Acting",
+        "name": "Bobby Kotick",
+        "original_name": "Bobby Kotick",
+        "popularity": 0.0194,
+        "profile_path": null,
+        "cast_id": 285,
+        "character": "Stephen Schott",
+        "credit_id": "65a4cfe32d1e40012ecdabfe",
+        "order": 76
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5345,
+        "known_for_department": "Directing",
+        "name": "Bennett Miller",
+        "original_name": "Bennett Miller",
+        "popularity": 0.7144,
+        "profile_path": "/r1XGBl8TYNuCm7APjWN8npP4DEw.jpg",
+        "credit_id": "52fe461fc3a368484e0800b9",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 13520,
+        "known_for_department": "Directing",
+        "name": "Aaron Sorkin",
+        "original_name": "Aaron Sorkin",
+        "popularity": 2.4399,
+        "profile_path": "/rcRPzHLGQIKZ6BWu5EVeDFDy75Y.jpg",
+        "credit_id": "52fe461fc3a368484e0800ff",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2260,
+        "known_for_department": "Writing",
+        "name": "Steven Zaillian",
+        "original_name": "Steven Zaillian",
+        "popularity": 1.2753,
+        "profile_path": "/a8OqAfO2m7TAuewIS0dOv4ip1Vr.jpg",
+        "credit_id": "52fe461fc3a368484e080105",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 559,
+        "known_for_department": "Camera",
+        "name": "Wally Pfister",
+        "original_name": "Wally Pfister",
+        "popularity": 0.7744,
+        "profile_path": "/uyWeYsERTTLjpjkE79QeSETLIoA.jpg",
+        "credit_id": "52fe461fc3a368484e080133",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10575,
+        "known_for_department": "Art",
+        "name": "Jess Gonchor",
+        "original_name": "Jess Gonchor",
+        "popularity": 0.5957,
+        "profile_path": "/y1hqQSKyAX9o96NRaw68ZlCPDwr.jpg",
+        "credit_id": "5383b4240e0a2624bd00d369",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 35180,
+        "known_for_department": "Production",
+        "name": "Sidney Kimmel",
+        "original_name": "Sidney Kimmel",
+        "popularity": 0.4048,
+        "profile_path": "/trujs6nLit4Qd2GtTXtALUzPCsn.jpg",
+        "credit_id": "5383b3640e0a2624b700d714",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2997,
+        "known_for_department": "Production",
+        "name": "Scott Rudin",
+        "original_name": "Scott Rudin",
+        "popularity": 0.7809,
+        "profile_path": "/sSaFhz7Fiq6T969nqQfvgeu7fyl.jpg",
+        "credit_id": "5383b37c0e0a26588c008b53",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1324649,
+        "known_for_department": "Production",
+        "name": "Mark Bakshi",
+        "original_name": "Mark Bakshi",
+        "popularity": 0.1545,
+        "profile_path": null,
+        "credit_id": "5383b30d0e0a2657cd005ed6",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 64841,
+        "known_for_department": "Production",
+        "name": "Andrew S. Karsch",
+        "original_name": "Andrew S. Karsch",
+        "popularity": 0.0911,
+        "profile_path": null,
+        "credit_id": "5383b3530e0a26588c008b4f",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5361,
+        "known_for_department": "Editing",
+        "name": "Christopher Tellefsen",
+        "original_name": "Christopher Tellefsen",
+        "popularity": 0.3615,
+        "profile_path": "/xtr8awopA3NQyjKJxwtQav5Rw0v.jpg",
+        "credit_id": "5383b4000e0a2624cb00cede",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4767,
+        "known_for_department": "Production",
+        "name": "Michael De Luca",
+        "original_name": "Michael De Luca",
+        "popularity": 0.9523,
+        "profile_path": "/i87R2uZafgOmFdbT7PgCBXjsL5s.jpg",
+        "credit_id": "5383b26d0e0a2657cd005ec9",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 31270,
+        "known_for_department": "Production",
+        "name": "Rachael Horovitz",
+        "original_name": "Rachael Horovitz",
+        "popularity": 0.3476,
+        "profile_path": null,
+        "credit_id": "5383b2f90e0a2624b400d632",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6410,
+        "known_for_department": "Production",
+        "name": "Francine Maisler",
+        "original_name": "Francine Maisler",
+        "popularity": 0.9309,
+        "profile_path": "/j97ggx3P5YRTbXEtPorQq9ge9JH.jpg",
+        "credit_id": "5383b4120e0a2624b400d656",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1324651,
+        "known_for_department": "Writing",
+        "name": "Stan Chervin",
+        "original_name": "Stan Chervin",
+        "popularity": 0.5071,
+        "profile_path": null,
+        "credit_id": "5383b4f10e0a2624cb00cef1",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 555,
+        "known_for_department": "Art",
+        "name": "Nancy Haigh",
+        "original_name": "Nancy Haigh",
+        "popularity": 0.4391,
+        "profile_path": "/c1VwLHpq7naadxXOO0PnSeqA4Rb.jpg",
+        "credit_id": "5383b4340e0a2624b700d72f",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 8705,
+        "known_for_department": "Art",
+        "name": "Brad Ricker",
+        "original_name": "Brad Ricker",
+        "popularity": 0.3011,
+        "profile_path": null,
+        "credit_id": "5383b4600e0a2624b400d665",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1023713,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Kasia Walicka Maimone",
+        "original_name": "Kasia Walicka Maimone",
+        "popularity": 0.3822,
+        "profile_path": "/pWM5IMwzFcOuACMIoQVs5JAspXG.jpg",
+        "credit_id": "5383b4720e0a2624c000d716",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1324652,
+        "known_for_department": "Camera",
+        "name": "Melinda Sue Gordon",
+        "original_name": "Melinda Sue Gordon",
+        "popularity": 0.3715,
+        "profile_path": null,
+        "credit_id": "5383b5170e0a2624cb00cef7",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5359,
+        "known_for_department": "Sound",
+        "name": "Mychael Danna",
+        "original_name": "Mychael Danna",
+        "popularity": 0.4805,
+        "profile_path": "/uGkvVeKZspg3BwgRmdCIENT7Sqm.jpg",
+        "credit_id": "5383b3ea0e0a2657cd005ef4",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 287,
+        "known_for_department": "Acting",
+        "name": "Brad Pitt",
+        "original_name": "Brad Pitt",
+        "popularity": 11.1248,
+        "profile_path": "/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg",
+        "credit_id": "5383b2540e0a2624bd00d335",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1357063,
+        "known_for_department": "Crew",
+        "name": "Darrin Prescott",
+        "original_name": "Darrin Prescott",
+        "popularity": 0.4973,
+        "profile_path": "/yTN1eNBSos16vWSgajcdxKuOGKw.jpg",
+        "credit_id": "65557f0f67b61345cd348d9f",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 8760,
+        "known_for_department": "Sound",
+        "name": "Kevin Crehan",
+        "original_name": "Kevin Crehan",
+        "popularity": 0.1971,
+        "profile_path": null,
+        "credit_id": "56906236c3a3686b550006ef",
+        "department": "Sound",
+        "job": "Music Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 92371,
+        "known_for_department": "Sound",
+        "name": "Ron Bochar",
+        "original_name": "Ron Bochar",
+        "popularity": 0.5009,
+        "profile_path": null,
+        "credit_id": "569063e3c3a3686b440007bf",
+        "department": "Sound",
+        "job": "Supervising Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91854,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Francisco X. Pérez",
+        "original_name": "Francisco X. Pérez",
+        "popularity": 0.2616,
+        "profile_path": null,
+        "credit_id": "569064a09251414576000745",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Department Head"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1545387,
+        "known_for_department": "Production",
+        "name": "Jason Tamez",
+        "original_name": "Jason Tamez",
+        "popularity": 0.3672,
+        "profile_path": null,
+        "credit_id": "569064e2c3a3686b490007b9",
+        "department": "Production",
+        "job": "Production Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1411856,
+        "known_for_department": "Sound",
+        "name": "Thomas Milano",
+        "original_name": "Thomas Milano",
+        "popularity": 0.3909,
+        "profile_path": null,
+        "credit_id": "5690621fc3a3686b470006d4",
+        "department": "Sound",
+        "job": "Music Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 554533,
+        "known_for_department": "Sound",
+        "name": "Knox White",
+        "original_name": "Knox White",
+        "popularity": 0.1722,
+        "profile_path": null,
+        "credit_id": "56906476925141456d00079c",
+        "department": "Sound",
+        "job": "Boom Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 9493,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Mark Peterson",
+        "original_name": "Mark Peterson",
+        "popularity": 0.1966,
+        "profile_path": null,
+        "credit_id": "5690633892514145760006ed",
+        "department": "Costume & Make-Up",
+        "job": "Costume Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 113046,
+        "known_for_department": "Sound",
+        "name": "David Giammarco",
+        "original_name": "David Giammarco",
+        "popularity": 0.4072,
+        "profile_path": null,
+        "credit_id": "569063cbc3a3686b5b000786",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1435660,
+        "known_for_department": "Editing",
+        "name": "Debra L. Tennant",
+        "original_name": "Debra L. Tennant",
+        "popularity": 0.1607,
+        "profile_path": null,
+        "credit_id": "5690625bc3a3686b44000727",
+        "department": "Editing",
+        "job": "First Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1395290,
+        "known_for_department": "Directing",
+        "name": "Sharron Reynolds-Enriquez",
+        "original_name": "Sharron Reynolds-Enriquez",
+        "popularity": 0.2699,
+        "profile_path": null,
+        "credit_id": "569062e59251414565000776",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1378752,
+        "known_for_department": "Art",
+        "name": "Cheree Welsh",
+        "original_name": "Cheree Welsh",
+        "popularity": 0.1195,
+        "profile_path": null,
+        "credit_id": "569060fd925141457600064d",
+        "department": "Art",
+        "job": "Art Department Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 92371,
+        "known_for_department": "Sound",
+        "name": "Ron Bochar",
+        "original_name": "Ron Bochar",
+        "popularity": 0.5009,
+        "profile_path": null,
+        "credit_id": "569063dbc3a3686b5b00078d",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1357066,
+        "known_for_department": "Camera",
+        "name": "P. Scott Sakamoto",
+        "original_name": "P. Scott Sakamoto",
+        "popularity": 0.2971,
+        "profile_path": "/sXFggMsCCF1ICOZgNiilkKFGnYQ.jpg",
+        "credit_id": "5690644bc3a3686b47000774",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 66692,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Kathrine Gordon",
+        "original_name": "Kathrine Gordon",
+        "popularity": 0.3152,
+        "profile_path": null,
+        "credit_id": "569064ae9251414573000760",
+        "department": "Costume & Make-Up",
+        "job": "Hair Department Head"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1395446,
+        "known_for_department": "Sound",
+        "name": "Deb Adair",
+        "original_name": "Deb Adair",
+        "popularity": 0.4314,
+        "profile_path": "/8RKQGs8v2xbHGvZNSzLgn7EsdAF.jpg",
+        "credit_id": "569063a4c3a3686b5500076c",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1195362,
+        "known_for_department": "Art",
+        "name": "David E. Scott",
+        "original_name": "David E. Scott",
+        "popularity": 0.2022,
+        "profile_path": null,
+        "credit_id": "57be3f8f92514172bc003c8e",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 587813,
+        "known_for_department": "Production",
+        "name": "Alissa Phillips ",
+        "original_name": "Alissa Phillips",
+        "popularity": 0.1397,
+        "profile_path": null,
+        "credit_id": "57be3e9ec3a36852dc000f34",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1387252,
+        "known_for_department": "Crew",
+        "name": "Chris O'Hara",
+        "original_name": "Chris O'Hara",
+        "popularity": 0.7479,
+        "profile_path": "/fld3KCrYr9IOTrAiKYPXgybgk1d.jpg",
+        "credit_id": "57bf1e0e9251413dae006d37",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1401604,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Stacey Butterworth",
+        "original_name": "Stacey Butterworth",
+        "popularity": 0.2013,
+        "profile_path": null,
+        "credit_id": "57bf1b989251413d80006a1c",
+        "department": "Costume & Make-Up",
+        "job": "Wigmaker"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1599285,
+        "known_for_department": "Production",
+        "name": "Adam Moos",
+        "original_name": "Adam Moos",
+        "popularity": 0.083,
+        "profile_path": null,
+        "credit_id": "57bf1c42c3a3685bd3003836",
+        "department": "Production",
+        "job": "Executive In Charge Of Production"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 74567,
+        "known_for_department": "Production",
+        "name": "David Witz",
+        "original_name": "David Witz",
+        "popularity": 0.2389,
+        "profile_path": null,
+        "credit_id": "57bf1be9c3a36838d9006574",
+        "department": "Production",
+        "job": "Unit Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 13102,
+        "known_for_department": "Crew",
+        "name": "Doug E. Williams",
+        "original_name": "Doug E. Williams",
+        "popularity": 0.0745,
+        "profile_path": null,
+        "credit_id": "57bf1d599251414e3600339f",
+        "department": "Crew",
+        "job": "Special Effects"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1409283,
+        "known_for_department": "Crew",
+        "name": "Alex L. Worman",
+        "original_name": "Alex L. Worman",
+        "popularity": 0.2102,
+        "profile_path": null,
+        "credit_id": "57bf1ec2c3a3682155007858",
+        "department": "Crew",
+        "job": "Unit Publicist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1155667,
+        "known_for_department": "Directing",
+        "name": "Scott Robertson",
+        "original_name": "Scott Robertson",
+        "popularity": 0.6267,
+        "profile_path": "/y1XxRpnphVRdRxmyRSOsla1l3Rc.jpg",
+        "credit_id": "57bf1d10c3a368215500775b",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1535087,
+        "known_for_department": "Crew",
+        "name": "Robert Cole",
+        "original_name": "Robert Cole",
+        "popularity": 0.0891,
+        "profile_path": null,
+        "credit_id": "57bf1d959251414dde003388",
+        "department": "Crew",
+        "job": "Special Effects"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1325234,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Jean Ann Black",
+        "original_name": "Jean Ann Black",
+        "popularity": 0.287,
+        "profile_path": null,
+        "credit_id": "5a9345179251414171025ad0",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1800608,
+        "known_for_department": "Production",
+        "name": "Heidi Erl",
+        "original_name": "Heidi Erl",
+        "popularity": 0.2056,
+        "profile_path": null,
+        "credit_id": "5a9346429251410b03012d1e",
+        "department": "Production",
+        "job": "Production Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 92356,
+        "known_for_department": "Art",
+        "name": "Carmine Goglia",
+        "original_name": "Carmine Goglia",
+        "popularity": 0.2234,
+        "profile_path": null,
+        "credit_id": "5a934887c3a36825290294d5",
+        "department": "Art",
+        "job": "Standby Painter"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1408509,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Yvette Stone",
+        "original_name": "Yvette Stone",
+        "popularity": 0.0736,
+        "profile_path": null,
+        "credit_id": "5a9345b4c3a3682502026d5b",
+        "department": "Costume & Make-Up",
+        "job": "Key Hair Stylist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1775570,
+        "known_for_department": "Directing",
+        "name": "Casey Mako",
+        "original_name": "Casey Mako",
+        "popularity": 0.1437,
+        "profile_path": null,
+        "credit_id": "5a93467bc3a36825290293b4",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1377214,
+        "known_for_department": "Art",
+        "name": "Gary Deaton",
+        "original_name": "Gary Deaton",
+        "popularity": 0.1284,
+        "profile_path": null,
+        "credit_id": "5a9348020e0a2616cc029f7b",
+        "department": "Art",
+        "job": "Construction Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 83116,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Bridget Bergman",
+        "original_name": "Bridget Bergman",
+        "popularity": 0.1696,
+        "profile_path": null,
+        "credit_id": "5a9344dac3a3682529029291",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1411322,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Siân Richards",
+        "original_name": "Siân Richards",
+        "popularity": 0.3639,
+        "profile_path": "/imuBITMTSP4A8nvVzG5PPzpjcRi.jpg",
+        "credit_id": "5a9345fc9251410b03012cea",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1583700,
+        "known_for_department": "Directing",
+        "name": "Courtenay Miles",
+        "original_name": "Courtenay Miles",
+        "popularity": 0.3089,
+        "profile_path": null,
+        "credit_id": "5a9346fdc3a3682517024ba2",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1837072,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Jon Nicholson",
+        "original_name": "Jon Nicholson",
+        "popularity": 0.2153,
+        "profile_path": null,
+        "credit_id": "5a9349b3c3a36824f9026e7c",
+        "department": "Art",
+        "job": "Set Dresser"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1395442,
+        "known_for_department": "Sound",
+        "name": "Anita Cannella",
+        "original_name": "Anita Cannella",
+        "popularity": 0.3527,
+        "profile_path": null,
+        "credit_id": "5a934bc30e0a265c4e013730",
+        "department": "Sound",
+        "job": "Foley"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1228334,
+        "known_for_department": "Sound",
+        "name": "Amy Kane",
+        "original_name": "Amy Kane",
+        "popularity": 0.2981,
+        "profile_path": null,
+        "credit_id": "5a934c11c3a36824fd0298f9",
+        "department": "Sound",
+        "job": "Foley"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1387213,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Amy Lederman",
+        "original_name": "Amy Lederman",
+        "popularity": 0.2472,
+        "profile_path": null,
+        "credit_id": "5a9345d2925141417d025339",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1550074,
+        "known_for_department": "Art",
+        "name": "Maureen Farley",
+        "original_name": "Maureen Farley",
+        "popularity": 0.1506,
+        "profile_path": null,
+        "credit_id": "5a9348390e0a2616c6028573",
+        "department": "Art",
+        "job": "Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1608776,
+        "known_for_department": "Visual Effects",
+        "name": "David Robinson",
+        "original_name": "David Robinson",
+        "popularity": 0.1972,
+        "profile_path": null,
+        "credit_id": "5a9352520e0a2616cc02a708",
+        "department": "Visual Effects",
+        "job": "Visual Effects Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1049320,
+        "known_for_department": "Directing",
+        "name": "Jonas Spaccarotelli",
+        "original_name": "Jonas Spaccarotelli",
+        "popularity": 0.1596,
+        "profile_path": null,
+        "credit_id": "5a9346aa0e0a265c4e013416",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1877952,
+        "known_for_department": "Directing",
+        "name": "Brendon Breese",
+        "original_name": "Brendon Breese",
+        "popularity": 0.0728,
+        "profile_path": null,
+        "credit_id": "5a9346c8c3a3682502026e0b",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1316599,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Dennis Liddiard",
+        "original_name": "Dennis Liddiard",
+        "popularity": 0.5059,
+        "profile_path": "/yiRIb6xFjyhsSs9oIooYBDAAGAA.jpg",
+        "credit_id": "5a93457c9251414171025b14",
+        "department": "Costume & Make-Up",
+        "job": "Key Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1553636,
+        "known_for_department": "Sound",
+        "name": "Melissa Lytle",
+        "original_name": "Melissa Lytle",
+        "popularity": 0.1806,
+        "profile_path": null,
+        "credit_id": "5a934c73c3a3682502027165",
+        "department": "Sound",
+        "job": "Assistant Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1418351,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Debra Dietrich",
+        "original_name": "Debra Dietrich",
+        "popularity": 0.0895,
+        "profile_path": null,
+        "credit_id": "5a93455a92514141770262a1",
+        "department": "Costume & Make-Up",
+        "job": "Hairstylist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1865067,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Andrea Pino",
+        "original_name": "Andrea Pino",
+        "popularity": 0.1279,
+        "profile_path": null,
+        "credit_id": "5a93458d9251414171025b1e",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1447582,
+        "known_for_department": "Art",
+        "name": "Mark Weissenfluh",
+        "original_name": "Mark Weissenfluh",
+        "popularity": 0.1506,
+        "profile_path": null,
+        "credit_id": "5a934a0b92514107a9012fc1",
+        "department": "Art",
+        "job": "Leadman"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1408189,
+        "known_for_department": "Art",
+        "name": "Christopher Grun",
+        "original_name": "Christopher Grun",
+        "popularity": 0.0992,
+        "profile_path": null,
+        "credit_id": "5a934fd10e0a2616c3028060",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1440737,
+        "known_for_department": "Production",
+        "name": "Lauren Grey",
+        "original_name": "Lauren Grey",
+        "popularity": 0.2253,
+        "profile_path": null,
+        "credit_id": "5a93575a92514107a90139c0",
+        "department": "Production",
+        "job": "Casting Associate"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1428841,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Myron Baker",
+        "original_name": "Myron Baker",
+        "popularity": 0.0898,
+        "profile_path": null,
+        "credit_id": "5a9359aec3a36824f60275f7",
+        "department": "Costume & Make-Up",
+        "job": "Set Costumer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1752275,
+        "known_for_department": "Editing",
+        "name": "Bart Rachmil",
+        "original_name": "Bart Rachmil",
+        "popularity": 0.162,
+        "profile_path": null,
+        "credit_id": "5a935af40e0a265f7a015aef",
+        "department": "Editing",
+        "job": "Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 58267,
+        "known_for_department": "Editing",
+        "name": "Matthew Cassel",
+        "original_name": "Matthew Cassel",
+        "popularity": 0.2654,
+        "profile_path": null,
+        "credit_id": "5a935baec3a368675b013064",
+        "department": "Art",
+        "job": "Location Scout"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1761377,
+        "known_for_department": "Sound",
+        "name": "Ryan Robinson",
+        "original_name": "Ryan Robinson",
+        "popularity": 0.2732,
+        "profile_path": null,
+        "credit_id": "5a935c4b0e0a265c4e0143f7",
+        "department": "Crew",
+        "job": "Score Engineer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1413095,
+        "known_for_department": "Sound",
+        "name": "Michael J. Benavente",
+        "original_name": "Michael J. Benavente",
+        "popularity": 0.233,
+        "profile_path": null,
+        "credit_id": "5a934b939251414177026697",
+        "department": "Sound",
+        "job": "Supervising ADR Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1979354,
+        "known_for_department": "Camera",
+        "name": "Ray Garcia",
+        "original_name": "Ray Garcia",
+        "popularity": 0.0928,
+        "profile_path": null,
+        "credit_id": "5a9353b60e0a2616d202880b",
+        "department": "Camera",
+        "job": "Key Grip"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1532613,
+        "known_for_department": "Camera",
+        "name": "Philip Shanahan",
+        "original_name": "Philip Shanahan",
+        "popularity": 0.1702,
+        "profile_path": null,
+        "credit_id": "5a9355c2925141417a026136",
+        "department": "Camera",
+        "job": "First Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1488219,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Jessica Albertson",
+        "original_name": "Jessica Albertson",
+        "popularity": 0.1627,
+        "profile_path": null,
+        "credit_id": "5a93597792514141770270f3",
+        "department": "Costume & Make-Up",
+        "job": "Set Costumer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1494370,
+        "known_for_department": "Art",
+        "name": "Dave Preston",
+        "original_name": "Dave Preston",
+        "popularity": 0.1604,
+        "profile_path": null,
+        "credit_id": "5a9349d1c3a36824f9026e8a",
+        "department": "Art",
+        "job": "Prop Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1836989,
+        "known_for_department": "Editing",
+        "name": "Logan Hefflefinger",
+        "original_name": "Logan Hefflefinger",
+        "popularity": 0.0513,
+        "profile_path": null,
+        "credit_id": "5a935ab90e0a2616bd027e76",
+        "department": "Editing",
+        "job": "Additional Editorial Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1400553,
+        "known_for_department": "Art",
+        "name": "Steven M. Saylor",
+        "original_name": "Steven M. Saylor",
+        "popularity": 0.0983,
+        "profile_path": null,
+        "credit_id": "5a9349e4925141417d0255a1",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3190,
+        "known_for_department": "Editing",
+        "name": "Hank Corwin",
+        "original_name": "Hank Corwin",
+        "popularity": 0.5599,
+        "profile_path": "/ezgOLpVW4KLijeVaGHvRf9tWvWM.jpg",
+        "credit_id": "5a935a9a92514141830239ce",
+        "department": "Editing",
+        "job": "Additional Editorial Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 58257,
+        "known_for_department": "Sound",
+        "name": "Nicholas Dodd",
+        "original_name": "Nicholas Dodd",
+        "popularity": 0.2314,
+        "profile_path": null,
+        "credit_id": "5a935bd00e0a2616c60294ba",
+        "department": "Sound",
+        "job": "Orchestrator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1411509,
+        "known_for_department": "Art",
+        "name": "Jane Wuu",
+        "original_name": "Jane Wuu",
+        "popularity": 0.2031,
+        "profile_path": null,
+        "credit_id": "5a934a41c3a3682517024d78",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1415966,
+        "known_for_department": "Sound",
+        "name": "Solange S. Schwalbe",
+        "original_name": "Solange S. Schwalbe",
+        "popularity": 0.2212,
+        "profile_path": null,
+        "credit_id": "5a934cb49251410b030130b6",
+        "department": "Sound",
+        "job": "Foley Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1589719,
+        "known_for_department": "Crew",
+        "name": "James Gutierrez",
+        "original_name": "James Gutierrez",
+        "popularity": 0.2193,
+        "profile_path": null,
+        "credit_id": "5a935450c3a368250b025889",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1046685,
+        "known_for_department": "Editing",
+        "name": "Conor O'Neill",
+        "original_name": "Conor O'Neill",
+        "popularity": 0.2283,
+        "profile_path": null,
+        "credit_id": "5a935adfc3a36824fd02a5af",
+        "department": "Editing",
+        "job": "Additional Editorial Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1699057,
+        "known_for_department": "Acting",
+        "name": "Benjamin Hardy",
+        "original_name": "Benjamin Hardy",
+        "popularity": 0.2799,
+        "profile_path": "/8YqP4KmOi3DSKuNe0eTiSmHHCH4.jpg",
+        "credit_id": "5a9350080e0a2616bd0275ec",
+        "department": "Crew",
+        "job": "Software Engineer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1903929,
+        "known_for_department": "Visual Effects",
+        "name": "Praveen Kilaru",
+        "original_name": "Praveen Kilaru",
+        "popularity": 0.1902,
+        "profile_path": null,
+        "credit_id": "5a935083c3a36824fd029c31",
+        "department": "Production",
+        "job": "Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1463656,
+        "known_for_department": "Crew",
+        "name": "Dean Bailey",
+        "original_name": "Dean Bailey",
+        "popularity": 0.4529,
+        "profile_path": "/xocAhU173kVnHnnC3cM8DaQKncT.jpg",
+        "credit_id": "5a93532e925141418302344f",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1535096,
+        "known_for_department": "Camera",
+        "name": "Adam Camacho",
+        "original_name": "Adam Camacho",
+        "popularity": 0.1038,
+        "profile_path": null,
+        "credit_id": "5a9356209251414183023654",
+        "department": "Camera",
+        "job": "Grip"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1172441,
+        "known_for_department": "Art",
+        "name": "Gregory S. Hooper",
+        "original_name": "Gregory S. Hooper",
+        "popularity": 0.2847,
+        "profile_path": null,
+        "credit_id": "5a934908c3a36824f9026e24",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1463334,
+        "known_for_department": "Art",
+        "name": "Vincent Luizzi",
+        "original_name": "Vincent Luizzi",
+        "popularity": 0.0285,
+        "profile_path": null,
+        "credit_id": "5a934977c3a3682502026fb0",
+        "department": "Art",
+        "job": "Set Dresser"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1403460,
+        "known_for_department": "Crew",
+        "name": "Joseph Derrico III",
+        "original_name": "Joseph Derrico III",
+        "popularity": 0.0376,
+        "profile_path": null,
+        "credit_id": "5a934ed60e0a2616c602899c",
+        "department": "Crew",
+        "job": "Visual Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1419105,
+        "known_for_department": "Camera",
+        "name": "Scott Garfield",
+        "original_name": "Scott Garfield",
+        "popularity": 0.1742,
+        "profile_path": null,
+        "credit_id": "5a9353ca0e0a2616d2028824",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1552191,
+        "known_for_department": "Lighting",
+        "name": "Larry Sushinski",
+        "original_name": "Larry Sushinski",
+        "popularity": 0.3534,
+        "profile_path": null,
+        "credit_id": "5a9355d9c3a36825170255a1",
+        "department": "Lighting",
+        "job": "Chief Lighting Technician"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1460670,
+        "known_for_department": "Sound",
+        "name": "Brad Haehnel",
+        "original_name": "Brad Haehnel",
+        "popularity": 0.2217,
+        "profile_path": null,
+        "credit_id": "5a935c050e0a2616cc02af87",
+        "department": "Sound",
+        "job": "Scoring Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1451654,
+        "known_for_department": "Sound",
+        "name": "Howard London",
+        "original_name": "Howard London",
+        "popularity": 0.4439,
+        "profile_path": null,
+        "credit_id": "5a934c5e9251414174027366",
+        "department": "Sound",
+        "job": "Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1406763,
+        "known_for_department": "Visual Effects",
+        "name": "Gary Nolin",
+        "original_name": "Gary Nolin",
+        "popularity": 0.1543,
+        "profile_path": null,
+        "credit_id": "5a9351f7c3a3682529029c21",
+        "department": "Visual Effects",
+        "job": "Visual Effects Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1455496,
+        "known_for_department": "Crew",
+        "name": "Eddie Braun",
+        "original_name": "Eddie Braun",
+        "popularity": 0.3294,
+        "profile_path": "/lMt3TnLEak9N9NjWKb9hsKMfhpa.jpg",
+        "credit_id": "5a9353010e0a2616cc02a79c",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1432024,
+        "known_for_department": "Lighting",
+        "name": "Charlie McIntyre",
+        "original_name": "Charlie McIntyre",
+        "popularity": 0.1837,
+        "profile_path": null,
+        "credit_id": "5a9355690e0a2616c0029765",
+        "department": "Lighting",
+        "job": "Rigging Gaffer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1533017,
+        "known_for_department": "Visual Effects",
+        "name": "Celine Chew",
+        "original_name": "Celine Chew",
+        "popularity": 0.038,
+        "profile_path": null,
+        "credit_id": "5a934e5a0e0a2616d20283af",
+        "department": "Visual Effects",
+        "job": "Visual Effects Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1777672,
+        "known_for_department": "Production",
+        "name": "Elizabeth Chodar",
+        "original_name": "Elizabeth Chodar",
+        "popularity": 0.1399,
+        "profile_path": null,
+        "credit_id": "5a935749c3a368250b025b45",
+        "department": "Production",
+        "job": "Casting Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1586105,
+        "known_for_department": "Production",
+        "name": "Matt Bouldry",
+        "original_name": "Matt Bouldry",
+        "popularity": 0.3689,
+        "profile_path": null,
+        "credit_id": "5a9358049251410b03013961",
+        "department": "Production",
+        "job": "Casting Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1042699,
+        "known_for_department": "Sound",
+        "name": "Rob Simonsen",
+        "original_name": "Rob Simonsen",
+        "popularity": 0.5185,
+        "profile_path": "/oLz4I5M32k3ynlgMeph9LFsBRsP.jpg",
+        "credit_id": "5a935cb2c3a3682517025b60",
+        "department": "Sound",
+        "job": "Additional Soundtrack"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 969743,
+        "known_for_department": "Art",
+        "name": "Dean Wolcott",
+        "original_name": "Dean Wolcott",
+        "popularity": 0.1594,
+        "profile_path": null,
+        "credit_id": "5a934a29c3a36824f60269cf",
+        "department": "Art",
+        "job": "Assistant Art Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1399071,
+        "known_for_department": "Camera",
+        "name": "Hans Bjerno",
+        "original_name": "Hans Bjerno",
+        "popularity": 0.418,
+        "profile_path": null,
+        "credit_id": "5a935612c3a368675b012bd0",
+        "department": "Camera",
+        "job": "Aerial Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 13189,
+        "known_for_department": "Editing",
+        "name": "Steve Bowen",
+        "original_name": "Steve Bowen",
+        "popularity": 0.2822,
+        "profile_path": null,
+        "credit_id": "5a935a2bc3a368252902a3d0",
+        "department": "Editing",
+        "job": "Digital Intermediate"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1416434,
+        "known_for_department": "Crew",
+        "name": "Michael J. Hogan",
+        "original_name": "Michael J. Hogan",
+        "popularity": 0.1212,
+        "profile_path": null,
+        "credit_id": "5a9354790e0a2616d20288aa",
+        "department": "Crew",
+        "job": "Video Assist Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 554888,
+        "known_for_department": "Sound",
+        "name": "Charles Maynes",
+        "original_name": "Charles Maynes",
+        "popularity": 0.1867,
+        "profile_path": null,
+        "credit_id": "5a934c860e0a265c4e01379f",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1262942,
+        "known_for_department": "Sound",
+        "name": "Paul Stula",
+        "original_name": "Paul Stula",
+        "popularity": 0.1521,
+        "profile_path": null,
+        "credit_id": "5a934cfa9251414171025f58",
+        "department": "Sound",
+        "job": "Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1903999,
+        "known_for_department": "Camera",
+        "name": "David Pearlberg",
+        "original_name": "David Pearlberg",
+        "popularity": 0.2302,
+        "profile_path": null,
+        "credit_id": "5a93557cc3a36824f9027769",
+        "department": "Camera",
+        "job": "Dolly Grip"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1532612,
+        "known_for_department": "Lighting",
+        "name": "Blake Pike",
+        "original_name": "Blake Pike",
+        "popularity": 0.1989,
+        "profile_path": null,
+        "credit_id": "5a9355920e0a2616bd027a28",
+        "department": "Lighting",
+        "job": "Rigging Grip"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1546840,
+        "known_for_department": "Camera",
+        "name": "Zoran Veselić",
+        "original_name": "Zoran Veselić",
+        "popularity": 0.1474,
+        "profile_path": null,
+        "credit_id": "5a9355f7c3a368250b025a18",
+        "department": "Camera",
+        "job": "First Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 114478,
+        "known_for_department": "Production",
+        "name": "Carolyn Pickman",
+        "original_name": "Carolyn Pickman",
+        "popularity": 0.3438,
+        "profile_path": "/cyRMAwQKuaVmXoW3y7QoaRgb9d9.jpg",
+        "credit_id": "5a9357cf925141417d025ff7",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1319747,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Garet Reilly",
+        "original_name": "Garet Reilly",
+        "popularity": 0.1217,
+        "profile_path": null,
+        "credit_id": "5a9358e6c3a36824f9027aa6",
+        "department": "Costume & Make-Up",
+        "job": "Key Costumer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1733132,
+        "known_for_department": "Editing",
+        "name": "Mo Henry",
+        "original_name": "Mo Henry",
+        "popularity": 0.5589,
+        "profile_path": null,
+        "credit_id": "5a935acf0e0a2616c0029c8a",
+        "department": "Editing",
+        "job": "Negative Cutter"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 223242,
+        "known_for_department": "Production",
+        "name": "S. Todd Christensen",
+        "original_name": "S. Todd Christensen",
+        "popularity": 0.1138,
+        "profile_path": null,
+        "credit_id": "5a935b290e0a2616c3028a32",
+        "department": "Production",
+        "job": "Location Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1578904,
+        "known_for_department": "Lighting",
+        "name": "John Lacy",
+        "original_name": "John Lacy",
+        "popularity": 0.126,
+        "profile_path": null,
+        "credit_id": "5a9354bc0e0a2616c302844f",
+        "department": "Lighting",
+        "job": "Rigging Gaffer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1745650,
+        "known_for_department": "Production",
+        "name": "Chris Bustard",
+        "original_name": "Chris Bustard",
+        "popularity": 0.119,
+        "profile_path": null,
+        "credit_id": "5a9357310e0a2616bd027b9e",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1463326,
+        "known_for_department": "Crew",
+        "name": "Tyler Lafferty",
+        "original_name": "Tyler Lafferty",
+        "popularity": 0.1821,
+        "profile_path": null,
+        "credit_id": "5a93495192514107a9012f36",
+        "department": "Crew",
+        "job": "Propmaker"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1671603,
+        "known_for_department": "Crew",
+        "name": "Michael Backauskas",
+        "original_name": "Michael Backauskas",
+        "popularity": 0.1206,
+        "profile_path": null,
+        "credit_id": "5a934de30e0a2616bd027434",
+        "department": "Crew",
+        "job": "Visual Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 13042,
+        "known_for_department": "Production",
+        "name": "Matthew Riutta",
+        "original_name": "Matthew Riutta",
+        "popularity": 0.1447,
+        "profile_path": null,
+        "credit_id": "5a935b999251414183023a81",
+        "department": "Production",
+        "job": "Location Manager"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1681352,
+        "known_for_department": "Crew",
+        "name": "H. Leah Amir",
+        "original_name": "H. Leah Amir",
+        "popularity": 0.1486,
+        "profile_path": null,
+        "credit_id": "5a93ce34925141417d02bda5",
+        "department": "Crew",
+        "job": "Craft Service"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1844512,
+        "known_for_department": "Directing",
+        "name": "Jeff Hubbard",
+        "original_name": "Jeff Hubbard",
+        "popularity": 0.1507,
+        "profile_path": null,
+        "credit_id": "5a93d302c3a36824f902e09e",
+        "department": "Crew",
+        "job": "Other"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1818612,
+        "known_for_department": "Production",
+        "name": "Jessica Held",
+        "original_name": "Jessica Held",
+        "popularity": 0.1072,
+        "profile_path": null,
+        "credit_id": "5a93d1fa0e0a2616c302ee7e",
+        "department": "Crew",
+        "job": "Other"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 13130,
+        "known_for_department": "Crew",
+        "name": "John Bromstead",
+        "original_name": "John Bromstead",
+        "popularity": 0.065,
+        "profile_path": null,
+        "credit_id": "5a93cd6f0e0a2616c302eaf2",
+        "department": "Crew",
+        "job": "Driver"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 994550,
+        "known_for_department": "Art",
+        "name": "Kyle Cooper",
+        "original_name": "Kyle Cooper",
+        "popularity": 0.4816,
+        "profile_path": "/9T9nRzgkaesN6q1Wsp4O6kkTQtB.jpg",
+        "credit_id": "5a93d0b7925141417102c9a7",
+        "department": "Art",
+        "job": "Title Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1786963,
+        "known_for_department": "Production",
+        "name": "Nazia Khan",
+        "original_name": "Nazia Khan",
+        "popularity": 0.0553,
+        "profile_path": null,
+        "credit_id": "5a93d3cb0e0a265f7a01c575",
+        "department": "Crew",
+        "job": "Other"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1230337,
+        "known_for_department": "Writing",
+        "name": "Brian A. Alexander",
+        "original_name": "Brian A. Alexander",
+        "popularity": 0.1864,
+        "profile_path": null,
+        "credit_id": "5a93d553925141417a02c768",
+        "department": "Writing",
+        "job": "Script Consultant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1273239,
+        "known_for_department": "Directing",
+        "name": "Mustafa Harris",
+        "original_name": "Mustafa Harris",
+        "popularity": 0.4235,
+        "profile_path": "/z5PmtN160ncuCukjmRjwDDclYGt.jpg",
+        "credit_id": "5a93d1e6925141417402e3b0",
+        "department": "Crew",
+        "job": "Other"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1653688,
+        "known_for_department": "Crew",
+        "name": "Janine Schiro",
+        "original_name": "Janine Schiro",
+        "popularity": 0.0632,
+        "profile_path": null,
+        "credit_id": "5a93d4b70e0a2616d202f2da",
+        "department": "Crew",
+        "job": "Other"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1444033,
+        "known_for_department": "Production",
+        "name": "Ranjani Brow",
+        "original_name": "Ranjani Brow",
+        "popularity": 0.4551,
+        "profile_path": "/zvhcwnrvDpa4iZGgdKgQ8GWdYJI.jpg",
+        "credit_id": "5a93cf6ac3a368675b0189dc",
+        "department": "Sound",
+        "job": "Other"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1444259,
+        "known_for_department": "Acting",
+        "name": "Wendy Hoffmann",
+        "original_name": "Wendy Hoffmann",
+        "popularity": 0.5112,
+        "profile_path": "/b6iEpJUO6qJfsmfMcGzSKxQZA7U.jpg",
+        "credit_id": "5a93d22cc3a36824f602db05",
+        "department": "Sound",
+        "job": "Other"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1422420,
+        "known_for_department": "Crew",
+        "name": "Robert E. Dingle",
+        "original_name": "Robert E. Dingle",
+        "popularity": 0.1854,
+        "profile_path": null,
+        "credit_id": "5a93cda8c3a368251702b3de",
+        "department": "Crew",
+        "job": "Transportation Captain"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1077308,
+        "known_for_department": "Acting",
+        "name": "Michael J. Fisher",
+        "original_name": "Michael J. Fisher",
+        "popularity": 0.2467,
+        "profile_path": null,
+        "credit_id": "5a93d1790e0a2616c0030411",
+        "department": "Crew",
+        "job": "Other"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1691960,
+        "known_for_department": "Production",
+        "name": "Tish Johnson",
+        "original_name": "Tish Johnson",
+        "popularity": 0.0664,
+        "profile_path": null,
+        "credit_id": "5a93d391c3a36824f602dc0d",
+        "department": "Production",
+        "job": "Production Accountant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1404644,
+        "known_for_department": "Writing",
+        "name": "Jacob Motz",
+        "original_name": "Jacob Motz",
+        "popularity": 0.2454,
+        "profile_path": null,
+        "credit_id": "5a93d4340e0a2616bd02e469",
+        "department": "Crew",
+        "job": "Other"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1497973,
+        "known_for_department": "Production",
+        "name": "Sharon Lopez",
+        "original_name": "Sharon Lopez",
+        "popularity": 0.0866,
+        "profile_path": null,
+        "credit_id": "5a93d40dc3a3682529031188",
+        "department": "Production",
+        "job": "Production Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1561797,
+        "known_for_department": "Production",
+        "name": "Ashley Lambert",
+        "original_name": "Ashley Lambert",
+        "popularity": 0.3684,
+        "profile_path": "/ucsdNz1pdVWwRFwf4dtjfaXE8nR.jpg",
+        "credit_id": "5ac2bf530e0a264a4e06c057",
+        "department": "Production",
+        "job": "ADR Voice Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 136186,
+        "known_for_department": "Writing",
+        "name": "Michael Lewis",
+        "original_name": "Michael Lewis",
+        "popularity": 0.3078,
+        "profile_path": "/bUR9PMFKB2U0AqCoDQGtwwxvt8b.jpg",
+        "credit_id": "5bb31ee30e0a263df700667f",
+        "department": "Writing",
+        "job": "Book"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1796099,
+        "known_for_department": "Art",
+        "name": "Mike Drury",
+        "original_name": "Mike Drury",
+        "popularity": 0.153,
+        "profile_path": null,
+        "credit_id": "5c0e8e6792514147920ba875",
+        "department": "Production",
+        "job": "Producer's Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1415965,
+        "known_for_department": "Sound",
+        "name": "Teri E. Dorman",
+        "original_name": "Teri E. Dorman",
+        "popularity": 0.2911,
+        "profile_path": null,
+        "credit_id": "5e1a34406e938a0014e9714a",
+        "department": "Sound",
+        "job": "Dialogue Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1408311,
+        "known_for_department": "Sound",
+        "name": "David A. Arnold",
+        "original_name": "David A. Arnold",
+        "popularity": 0.2161,
+        "profile_path": null,
+        "credit_id": "5e1a34275f622b00178ca930",
+        "department": "Sound",
+        "job": "Dialogue Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1743712,
+        "known_for_department": "Art",
+        "name": "Megan Blake",
+        "original_name": "Megan Blake",
+        "popularity": 0.2727,
+        "profile_path": "/eYI1QVUxG2ETyCwoPkAYRHyEVOy.jpg",
+        "credit_id": "670f1d037a22bf3607f27326",
+        "department": "Art",
+        "job": "Graphic Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2285844,
+        "known_for_department": "Visual Effects",
+        "name": "Eric Andrusyszyn",
+        "original_name": "Eric Andrusyszyn",
+        "popularity": 0.2486,
+        "profile_path": null,
+        "credit_id": "694b10870387d39733b1d645",
+        "department": "Visual Effects",
+        "job": "Digital Compositor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1550832,
+        "known_for_department": "Sound",
+        "name": "Ed Novick",
+        "original_name": "Ed Novick",
+        "popularity": 0.511,
+        "profile_path": "/gKcL0kGtTbvnnbd9XH0pZu7Zeey.jpg",
+        "credit_id": "69781019e15052be43a379d3",
+        "department": "Sound",
+        "job": "Production Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6421401,
+        "known_for_department": "Production",
+        "name": "Robin Jaffe",
+        "original_name": "Robin Jaffe",
+        "popularity": 0.0792,
+        "profile_path": null,
+        "credit_id": "6a84e3062dd3af36a4da4284",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1155667,
+        "known_for_department": "Directing",
+        "name": "Scott Robertson",
+        "original_name": "Scott Robertson",
+        "popularity": 0.6267,
+        "profile_path": "/y1XxRpnphVRdRxmyRSOsla1l3Rc.jpg",
+        "credit_id": "6a84e31eaff5830e239e5087",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3098990,
+        "known_for_department": "Production",
+        "name": "Elizabeth W. Scott",
+        "original_name": "Elizabeth W. Scott",
+        "popularity": 0.0184,
+        "profile_path": null,
+        "credit_id": "6a84e32f0daf4bfa7dda42b6",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3142441,
+        "known_for_department": "Production",
+        "name": "Nicholas Trotta",
+        "original_name": "Nicholas Trotta",
+        "popularity": 0.0764,
+        "profile_path": null,
+        "credit_id": "6a84e33aeaeca52ca1673c3c",
+        "department": "Production",
+        "job": "Associate Producer"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 240,
+        "name": "underdog"
+      },
+      {
+        "id": 387,
+        "name": "california"
+      },
+      {
+        "id": 6075,
+        "name": "sports"
+      },
+      {
+        "id": 1480,
+        "name": "baseball"
+      },
+      {
+        "id": 9672,
+        "name": "based on true story"
+      },
+      {
+        "id": 6219,
+        "name": "oakland, california"
+      },
+      {
+        "id": 13117,
+        "name": "job transfer"
+      },
+      {
+        "id": 170837,
+        "name": "oakland athletics"
+      },
+      {
+        "id": 194018,
+        "name": "talent manager"
+      },
+      {
+        "id": 204841,
+        "name": "statistics"
+      },
+      {
+        "id": 252104,
+        "name": "2000s"
+      },
+      {
+        "id": 267788,
+        "name": "major league baseball (mlb)"
+      },
+      {
+        "id": 281585,
+        "name": "inspirational"
+      },
+      {
+        "id": 365563,
+        "name": "sports industry"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "http://www.moneyball-movie.com",
+          "overview": "The story of Oakland Athletics general manager Billy Beane's successful attempt to put together a baseball team on a budget, by employing computer-generated analysis to draft his players.",
+          "runtime": 134,
+          "tagline": "What are you really worth?",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Billy Beane, General Manager des Baseball-Teams Oakland Athletics, fordert das System und seine konventionellen Methoden heraus, als er sein bereits abgeschriebenes Team mit knappem Budget neu formieren muss. Trotz Widerstands seitens der Traditionalisten, der Presse, der Fans und des eigenen Field Managers stellt Beane mit Hilfe des jungen Wirtschaftswissenschaftlers und Yale-Absolventen Peter Brand eine Mannschaft voller Außenseiter auf … und revolutioniert damit für immer die Welt des Baseballs.",
+          "runtime": 133,
+          "tagline": "Basierend auf einer wahren Geschichte.",
+          "title": "Die Kunst zu gewinnen - Moneyball"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Assunto come general manager della squadra di baseball degli Oakland's Athletics, Billy Beane cerca di trovare in un complesso sistema computerizzato d'analisi statistica il modo per scovare i migliori giocatori da mettere sotto contratto e schierare in campo, così da tornare finalmente a vincere.",
+          "runtime": 126,
+          "tagline": "Quanto vali davvero?",
+          "title": "L'arte di vincere"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Film podle skutečného příběhu Billyho Beaneho – bývalého nadějného hráče baseballu s vyhlídkami na oslnivou kariéru, který se poté, co nedokázal splnit nadějná očekávání, se svou soutěživou povahou raději zaměřil na administrativní stránku tohoto sportu. Na počátku sezóny v roce 2002 se Billy ocitá v zapeklité situaci: jeho špatně financovaný tým Oakland Athletics, zvaný též lidově A's, přišel o své nejlepší hráče, kteří se nechali zlákat velkými týmy, a on je nucen dát svůj tým znovu do pořádku a zahájit sezónu s třetinou původního rozpočtu. V touze po vítězství se Billy rozhodne jít proti klasickým zvyklostem, které v baseballu platí.",
+          "runtime": 133,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "De 'Oakland Athletics' is een Baseballteam uit Californië. Wanneer Billy Beane (Brad Pitt) manager wordt van die club met geldproblemen, gebruikt hij een wel heel onorthodoxe manier om resultaten te halen. Hij gebruikt, samen met zijn assistent Peter Brand (Jonah Hill), namelijk een compleet door computer gegenereerde analyse om zijn spelers te vinden en zo een team vast te stellen voor de World Series.",
+          "runtime": 133,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "2001 год. Менеджер бейсбольной команды Oakland Athletics Билли Бин после проигрыша в ключевом матче команде New York Yankees, которая обладает значительно большим бюджетом, решает в корне изменить систему подбора игроков. Во время деловой поездки в Кливленд он знакомится с молодым выпускником Йеля, экономистом Питером Брэндом, который при помощи математических расчётов предлагает внедрить новаторскую схему оценки полезности игроков, основываясь на показателях их личной статистики.",
+          "runtime": 133,
+          "tagline": "«А что в жизни сделал ты?»",
+          "title": "Человек, который изменил всё"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Voici l’histoire vraie de Billy Beane, un ancien joueur de baseball prometteur qui, à défaut d’avoir réussi sur le terrain, décida de tenter sa chance en dirigeant une équipe comme personne ne l’avait fait auparavant… Alors que la saison 2002 se profile, Billy Beane, le manager général des Oakland Athletics, est confronté à une situation difficile : sa petite équipe a encore perdu ses meilleurs joueurs, attirés par les grands clubs et leurs gros salaires. Bien décidé à gagner malgré tout, il cherche des solutions qui ne coûtent rien et auxquelles personne n’aurait pensé avant… Il va s’appuyer sur des théories statistiques et engager Peter Brand, un économiste amateur de chiffres issu de Yale. Ensemble, contre tous les principes, ils reconsidèrent la valeur de chaque joueur sur la base des statistiques et réunissent une brochette de laissés-pour-compte oubliés par l’establishment du baseball.",
+          "runtime": 133,
+          "tagline": "Quelle est votre valeur ?",
+          "title": "Le Stratège"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Bir zamanlar beyzbol yıldızı olma yolunda ilerleyen Billy Beane, sahadaki beklentileri karşılamakta başarısız olunca, azılı rekabete dayalı kişiliğiyle yöneticiliğe yönelmeye karar verir. Ancak Billy'nin yöneticiliğini yaptığı ve sezona hazırlanan Oakland takımı, yıldız oyuncularını büyük takımlara kaptırmıştır. Billy'nin tek seçeneği, takımını yeniden kurmaktır.",
+          "runtime": 133,
+          "tagline": "Gerçekte ne kadar ediyorsun?",
+          "title": "Kazanma Sanatı"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "改编自迈克尔·刘易斯的纪实畅销书《点球成金：不公平比赛中的获胜艺术》，影片聚焦奥克兰运动家队总经理比利·比恩如何运用精密复杂的计算机数据分析选拔球员，以有限预算组建出一支棒球强队。[索尼影业]",
+          "runtime": 133,
+          "tagline": "你真正的价值是什么",
+          "title": "点球成金"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Billy Beane (Brad Pitt) es el gerente general del equipo de béisbol Atléticos de Oakland, que acaba de perder otra temporada más. Decidido a relanzar el equipo, y con la ayuda del joven economista Peter Brand (Jonah Hill), utilizará las estadísticas de éste para fichar a los jugadores que cree más oportunos. Un método que no es compartido por sus compañeros, ni por el entrenador del equipo Art Howe (Philip Seymour Hoffman).",
+          "runtime": 134,
+          "tagline": "¿Qué vales realmente?.",
+          "title": "Moneyball: Rompiendo las reglas"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "A história de Billy Beane, Director-Geral da equipa norte-americana de basebol Oakland Athletics, e da sua bem sucedida tentativa de reunir uma equipa de basebol com um orçamento diminuto, através da utilização da análise computorizada para contratar os jogadores.",
+          "runtime": 133,
+          "tagline": "Qual é o seu verdadeiro valor?",
+          "title": "Moneyball - Jogada de Risco"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Manager Oakland Athletics Billy Beane (Brad Pitt) rzuca wyzwanie systemowi i konwencjonalnej wiedzy. Chcąc postawić na nogi swoją mało licząca się drużynę baseballową, mimo kłopotów finansowych i sprzeciwu starej gwardii, mediów, fanów, a nawet managera boiska (Philip Seymour Hoffman), Beane – z pomocą młodego ekonomisty, absolwenta Yale (Jonah Hill) – dzięki analizom komputerowym opracowuje program i zaczyna odnosić sukcesy… a przy okazji na zawsze zmienia sposób rozgrywania meczu.",
+          "runtime": 133,
+          "tagline": "Na podstawie faktów.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Van, aki képtelen lemondani a győzelemről. Billy Beane (Brad Pitt) fiatal korában azt hitte, a baseball szupersztárja lesz, ám a pályán nem tudott felnőni az elvárásokhoz. Nem fordult el a sporttól, most az oaklandi csapatot vezeti - ám kevés pénzből gazdálkodik, és a tehetséges játékosait mind elszipkázzák a többet ajánló, nagyobb egyesületek. Még szerencse, hogy nem a pályán dől el minden. Billy összeismerkedik egy fiatal matematikussal (Jonah Hill), akinek van egy vad elmélete: hatalmas adatbázisa és néhány statisztikai program segítségével meg tudja jósolni, kik azok a játékosok, akik nem kellenek senkinek, olcsók, mégis sikert hozhatnak. A furcsa páros belevág a kockázatos kalandba. Olyanokat szerződtetnek, akikről mindenki lemondott, akik már maguk sem hisznek a győzelemben. A közönség nevet, a csapat vezetői lázadnak, a játékosok nem hiszik el, hogy mi történik velük. Valami azonban megváltozik a pályán, és az már baseball történelem.",
+          "runtime": 133,
+          "tagline": "",
+          "title": "Pénzcsináló"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "Filmen är baserad på historien om Oakland Athletics ledare, Billy Beane, och hans framgångsrika försök att sätta samman ett baseballteam med låg budget. Han försöker att hitta potentiella spelare genom att analysera dem med ett specialgjort dataprogram.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "homepage": "",
+          "overview": "Columbia Pictures' Moneyball er basert på den sanne historien om Billy Beane (Brad Pitt). Han var en potensiell superstjerne innen baseball som, såret av å ha mislyktes i å leve opp til forventningene ute på banen, vier sin ekstreme konkurransedrift til å lede en klubb.",
+          "runtime": 133,
+          "tagline": "Hva er du virkelig verdt?",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "Moneyball perustuu tositarinaan Billy Beanesta – lupaavasta baseball-tähdestä, joka huomattuaan ettei pystykään täyttämään häneen kohdistuvia odotuksia kentällä, kohdistaa kaiken tarmonsa valmennuspuolelle. Valmistauduttaessa vuoden 2002 kauteen Billy on kuitenkin epätoivoisessa tilanteessa: hänen pikkuseuransa Oakland A’s on menettänyt tähtipelaajansa suurseurojen houkutuksille. Niinpä Billyn pitäisi koota kilpailukykyinen joukkue kolmasosalla isojen seurojen pelaajabudjeteista. Kilpailuhenkisenä miehenä Billy päättää ottaa haasteen vastaan. Hän ryhtyy etsimään ratkaisua vanhojen kaavojen ulkopuolelta, Bill Jamesin vieroksutuista teorioista, ja palkkaa riveihinsä fiksun Yale-kasvatin Peter Brandin, joka on tilastointiin perehtynyt taloustieteilijä. Yhdessä he kyseenalaistavat perinteiset toimintatavat ja käyvät taisteluun aseenaan tietokoneohjelmiin perustuva tilastoanalyysi, jota baseball-väki on aiemmin katsellut pitkin nenänvartta.",
+          "runtime": 135,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "Hvad gør man som et mindre hold i en sportsverden fyldt med velhavende klubber, der sidder på både titlerne og de bedste spillere? For Billy Beane (Brad Pitt), den altdominerende direktør for baseballholdet Oakland As, som sætter hele holdet og skaffer spillere, er svaret enkelt - man ændrer selve grundlaget for tilgangen til spillet. Beane hyrer derfor matematiknørden Peter Brand (Jonah Hill), og snart begynder det udsædvanlige makkerskab at rekruttere oversete spillere med de helt rette evner.",
+          "runtime": 128,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "homepage": "",
+          "overview": "Dráma Moneyball spoločnosti Columbia Pictures je natočená podľa skutočného príbehu Billyho Beana (Brad Pitt) - bývalého nádejného baseballového hráča, ktorý sa potom, čo nedokázal splniť sľubné očakávania, so svojou súťaživou povahou radšej zameral na manažérsku stránku tohto športu.",
+          "runtime": 133,
+          "tagline": "Čo naozaj stojíš?",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "元プロ野球選手で短気な性格のビリー・ビーンは、アスレチックスのゼネラルマネージャーに就任する。チームはワールド・チャンピオンになるには程遠い状態で、優秀な選手は雇えない貧乏球団だった。あるとき、ピーター・ブランドというデータ分析にたけた人物との出会いをきっかけに、「マネーボール理論」を作り上げる。しかし、「マネーボール理論」に対し選手や監督からは反発を受けてしまい……。",
+          "runtime": 133,
+          "tagline": "常識を打ち破る理論で 野球を変えた ひとりの異端児の闘い",
+          "title": "マネーボール"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "Στις αρχές της δεκαετίας του 2000, ο Μπίλι Μπιν, πρώην παίχτης του baseball και μάνατζερ της ομάδας Oakland Athletics, βρίσκεται αντιμέτωπος με την απόφαση των ιδιοκτητών της να προβούν σε σοβαρές περικοπές στον προυπολογησμο. Ο Μπιν θα προσλάβει τον Πίτερ Μπραντ, έναν ιδιοφυή οικονομικό αναλυτή, με τη βοήθεια του οποίου θα επιχειρήσει να ανατρέψει τα δεδομένα. Οι δυο τους θα θέσουν σε εφαρμογή ένα πρωτοποριακό πρόγραμμα στατιστικής, που θα τους βοηθήσει να στελεχώσουν την ομάδα με τους καταλληλότερους παίχτες, παραμένοντας παράλληλα εντός μπάτζετ. Το αποτέλεσμα θα εκπλήξει τους πάντες...",
+          "runtime": 133,
+          "tagline": "Τι πραγματικά αξίζεις;",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "עלילת הסרט מתבססת בחופשיות על סיפורו האמיתי של בילי בין, צעיר שחלם להפוך לשחקן בייסבול ולבסוף השתמש במעט כספו כדי להרכיב את הקבוצה \"אוקלאנד איי\" שעשתה חיל בליגה. לצידו עמד פול דה'פודסה, בוגר הארוורד שדחה הצעות עבודה נחשקות מבורסת \"וול סטריט\" כדי לעבוד עם הקבוצה ועם בין, תוך שימוש ביכולותיו יוצאות הדופן בסטטיסטיקה.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "מאניבול"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "Billy Beane, managerul echipei de baseball Oakland Athletics, trebuie să reconstruiască echipa după plecarea jucătorilor săi de top. Constrâns de un buget limitat, se folosește de o metodă inedită, bazată pe statistică, prin care contestă modul tradițional în care sunt evaluați jucătorii.",
+          "runtime": 133,
+          "tagline": "",
+          "title": "Moneyball: Arta de a învinge"
+        }
+      },
+      {
+        "iso_3166_1": "IR",
+        "iso_639_1": "fa",
+        "name": "فارسی",
+        "english_name": "Persian",
+        "data": {
+          "homepage": "",
+          "overview": "این فیلم داستان واقعی مدیر یک تیم ورزشی به نام بیلی بین (برد پیت) را روایت می کند. بیلی بین کسی بود که موفق شد با بودجه ایی اندک و تنها با استفاده از قوانین غیرعرفی بازی بیسبال، رقیبان بزرگ و ثروتمند خود را شکست دهد. این فیلم براساس کتابی با عنوان ”مانیبال: هنر پیروزی در یک بازی ناعادلانه” نوشته مایکل لوئیس ساخته شده است …",
+          "runtime": 0,
+          "tagline": "",
+          "title": "بازی پولی"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "오클랜드 애슬레틱스의 단장 빌리 빈은 플레이오프 탈락 뒤 핵심 선수들까지 부자 구단에 빼앗기며 다음 시즌을 준비할 길이 막막해진다. 빠듯한 예산으로 경쟁할 방법을 찾던 그는 선수의 명성보다 출루율과 경기 데이터를 중시하는 경제학 전공자 피터 브랜드를 만난다. 빌리는 피터를 영입해 나이와 부상, 낯선 투구 자세 때문에 외면받던 선수들을 다시 평가하고 저렴한 비용으로 팀을 꾸린다. 그러나 오랜 경험을 믿는 스카우트들은 반발하고, 감독 역시 새 전략에 맞춘 선수 기용을 받아들이지 않는다. 성적마저 기대에 미치지 못하자 빌리가 선택한 방식 자체가 거센 의심을 받는다. 선수 시절의 좌절을 안고 있는 단장은 야구를 보는 기준을 바꾸기 위해 자신의 자리까지 걸어야 한다.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "머니볼"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "O gerente geral da Oakland A, Billy Beane, desafia o sistema e a sabedoria convencional quando é forçado a recompor sua pequena equipe com um orçamento baixo. Apesar da oposição da velha guarda, a mídia, fãs e o próprio gerente de campo, Beane – com a ajuda de um economista jovem, formado em Yale – cria uma lista de desajustados... e acaba mudando para sempre o modo como o baseball é jogado.",
+          "runtime": 134,
+          "tagline": "",
+          "title": "O Homem Que Mudou o Jogo"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "美國職棒大聯盟MLB的小市場球隊奧克蘭運動家如何以最低的預算來對抗銀彈充沛的球隊。布萊德彼特飾演球隊經理比恩，透過團隊合作與數據分析來取代球隊的評斷。他利用統計學的方式分析數字，來評估對球員的投資，聰明分配資源，組合出最能發揮戰力的團隊，成功以小搏大，更帶領球隊連贏20場球賽，刷新大聯盟紀錄。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "魔球"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Давно вже не секрет, що усім талантам потрібна фінансова допомога для того, щоб реалізуватися. І звичайно, ще важче, якщо мова йде про цілу команду талановитих бейсбольних гравців, адже відповідальність за здійснення їхніх мрій несе одна людина, лідер — на плечах якого доля перспективних молодих хлопців.",
+          "runtime": 126,
+          "tagline": "А чого ти насправді вартий?",
+          "title": "Людина, яка змінила все"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "В началото на бейзболния сезон 2002 Оуклънд Атлетикс губи (отново) на пазара най-добрите си играчи, които са привличени с огромни заплати от големите клубове. Генералният мениджър на отбора Били Бийн е принуден наново да изгради отбора си с едва една трета от бюджета на тима. Воден от постоянния си стремеж към победа, той залага на нова система, която предизвиква възмущение и недоверие в бейзболните среди. Мениджърът наема младия икономически анализатор Питър Бранд, според когото всяко нещо може да бъде изчислено.",
+          "runtime": 133,
+          "tagline": "",
+          "title": "Кешбол"
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "homepage": "",
+          "overview": "Vieną rytą beisbolo subtilybes išmanantis Billy Beane'as (aktorius Bradas Pittas) prabunda šiurpioje ir negailestingoje realybėje. Ypač kruopščiai ir atsakingai fomuota jo komanda \"Oakland Athletics\" staiga atsidūrė ant išnykimo ribos. Talentingiausi ir profesionaliausi žaidėjai drauge su gerbėjų simpatijas užsitikrinusiu lyderiu išsibėgiojo pas daugiau pinigų pasiūliusias komandas. Praeitą sezoną naudingiausiai žaidusį ir fanų publikos numylėtą puolėją geresnėmis sąlygomis lengvai nusiviliojo konkurentai iš \"Yankees\". Nedžiuginančios naujienos prieš pat sezono startą nuliūdina Billy Beane'ą, bet jis nepraranda užsispyrimo, ambicijų ir ūpo ekstremaliomis sąlygomis suburti visiškai naują komandą, kuri sugebėtų sėkmingai įsitvirtinti lygoje ir priešintis turtingiems lyderiams. Svarbiausia ir aktualiausia problema lieka ta pati - pinigai. Pirmiausiai jis pervilioja į savo komandą ekonomisto diplomą turintį statistikos asą Peterį Brandą....",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Žmogus, pakeitęs viską"
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "หลังจากผิดหวังที่ไม่สามารถคว้าตัวนักกีฬาเบสบอลค่าตัวแพงมาร่วมทีม บิลลี่ บีน ผู้จัดการทีมโอ้คแลนด์ เอส์จึงเดิมพันพลิกวิกฤตด้วยกลยุทธ์สุดทะเยอทะยาน",
+          "runtime": 0,
+          "tagline": "",
+          "title": "เกมล้มยักษ์"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "改編自近年美國職業棒球界的真實神話。奧克蘭運動家隊總經理比利曾是棒球界新星，可惜鬱鬱不得志，黯然退役後轉任球會管理層。02 年，球隊主力一如以往被勁旅挖角，班主又大削重整旗鼓的資金。運籌帷握的比利打破常規，運用數據分析挑選球員，與傳統智慧背水一戰，過程被球迷、傳媒甚至球員教練等人抨擊，直到球隊表演谷底反彈，上演奇蹟一幕……",
+          "runtime": 0,
+          "tagline": "懶理老闆孤寒、輿論刻薄、球隊積弱 魔鬼領隊 逆境智慧 破格思維 由11連敗拼到20連勝奇蹟 史上夢幻球隊 驚世煉成！",
+          "title": "魔球"
+        }
+      },
+      {
+        "iso_3166_1": "GE",
+        "iso_639_1": "ka",
+        "name": "ქართული",
+        "english_name": "Georgian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "ადამიანი, რომელმაც ყველაფერი შეცვალა"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Billy Beane (Brad Pitt) es el gerente general del equipo de béisbol Atléticos de Oakland, que acaba de perder otra temporada más. Decidido a relanzar el equipo, y con la ayuda del joven economista Peter Brand (Jonah Hill), utilizará las estadísticas de éste para fichar a los jugadores que cree más oportunos. Un método que no es compartido por sus compañeros, ni por el entrenador del equipo Art Howe (Philip Seymour Hoffman).",
+          "runtime": 134,
+          "tagline": "¿Cuál es tu valor real?.",
+          "title": "El juego de la fortuna"
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "homepage": "",
+          "overview": "Nản lòng vì đội bóng chày của mình không đủ tiền mua cầu thủ đắt giá, giám đốc Billy Beane của Oakland A đặt cược vào chiến lược mới đầy táo bạo để thay đổi cuộc chơi.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Chiến Thuật Bóng - Tiền"
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "قصة المحاولة الناجحة التي قام بها المدير العام لأوكلاند لألعاب القوى بيلي بين لتكوين فريق بيسبول بميزانية محدودة ، من خلال استخدام التحليل الناتج عن الكمبيوتر لصياغة لاعبيه.",
+          "runtime": 0,
+          "tagline": "ماذا تستحق حقا؟",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "homepage": "",
+          "overview": "Прича о успешном покушају главног директора Оакланд Атлетика Билија Бејна да окупи бејзбол тим за буџет, тако што ће искористити компјутерски генерисану анализу да изради своје играче.",
+          "runtime": 0,
+          "tagline": "Колико стварно вредиш?",
+          "title": "Формула успеха"
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Voici l’histoire vraie de Billy Beane, un ancien joueur de baseball prometteur qui, à défaut d’avoir réussi sur le terrain, décida de tenter sa chance en dirigeant une équipe comme personne ne l’avait fait auparavant…",
+          "runtime": 0,
+          "tagline": "Quelle est votre valeur ?",
+          "title": "Moneyball : L'art de gagner"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "Prema istinitoj priči, film prati uspješni pokušaj glavnog menadžera „Oakland A'sa“, Billyja Beanea, da formira bejzbolski klub unutar budžeta tako da igrače nalazi s pomoću računalne analize.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Igra pobjednika"
+        }
+      },
+      {
+        "iso_3166_1": "EE",
+        "iso_639_1": "et",
+        "name": "Eesti",
+        "english_name": "Estonian",
+        "data": {
+          "homepage": "",
+          "overview": "\"Edu valem\" põhineb tõsielulisel lool Billy Beane’ist (Brad Pitt), kunagisest lootustandvast pesapallitähest, kes ei suuda aga talle seatud lootusi täita ning rakendab oma võidujanu hoopis juhiametis.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Edu valem"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "homepage": "",
+          "overview": "En Billy Beane és el director d'un equip de beisbol i es fa famós quan aconsegueix grans èxits amb un mètode nou. Es tracta de Moneyball, un programa que empra tècniques estadístiques per coordinar els jugadors.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "SI",
+        "iso_639_1": "sl",
+        "name": "slovenščina",
+        "english_name": "Slovenian",
+        "data": {
+          "homepage": "",
+          "overview": "Resnična zgodba o športnem direktorju baseballskega kluba prikazuje nezavidljive razmere, v katerih mora menedžer Billy sestaviti moštvo za novo sezono. Ker se zaradi nizkega proračuna ne more meriti z večjimi klubi, nima možnosti izbire najboljših igralcev, zato se odloči za nov pristop. S pomočjo statističnega genija Petra sestavita moštvo iz popolnih neznancev, kar ni všeč ne gledalcem ne vodilnim v klubu. Kljub poraznemu začetku in vedno glasnejši opoziciji, se Billy odloči vztrajati in spremeniti sistem igre.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Zmagovalec"
+        }
+      },
+      {
+        "iso_3166_1": "LV",
+        "iso_639_1": "lv",
+        "name": "Latviešu",
+        "english_name": "Latvian",
+        "data": {
+          "homepage": "",
+          "overview": "Filma \"Naudas spēle\" (Moneyball) ir balstīta uz patiesiem notikumiem un stāsta par Billiju Bīnu, (Breds Pits), kurš metis pie malas beisbola spēlēšanu, lai kļūtu par Oklendas Athletics komandas menedžeri. 2002.gada sezona sākas bezcerīgi – ir zaudēti labākie spēlētāji, kam komandas budžets neļauj samaksāt honorārus. Tad Billijs pieņem darbā ekonomistu Pīteru, kas komandas formēšanai izmanto matemātiskas formulas un ar statistikas palīdzību meklē un atrod tirgū visnenovērtētākos sportistus - nevienam nevajadzīgus spēlētājus par ļoti zemu cenu. Šī taktika liek smīnēt konkurentiem, tā neapmierina ne treneri, ne komandas vadību, tomēr gan Billijs, gan viņa asistents tai kvēli tic.\r Filmas scenārists ir Ārons Sorkins, kurš rakstījis arī scenāriju filmai „Sociālais tīkls”.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Naudas spēle"
+        }
+      },
+      {
+        "iso_3166_1": "AT",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "BR",
+        "title": "O Homem Que Mudou o Jogo",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "ES",
+        "title": "Moneyball Rompiendo las reglas",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "VN",
+        "title": "Tiền Bi",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "TW",
+        "title": "魔球",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt1210166",
+    "wikidata_id": "Q221820",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/apiHTLJfmo2SW9ZTMuDYXxDtsxO.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kYlBNDkB5qFdpTDpnlQdH0CdK3T.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yDyB157xeZvX3aejVowW8RpPugf.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/u8ZEk9zBobrxrpqiHLe41DdKWmE.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iN7L98XRZe2H2EtiSRAXCkujQ1d.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uiHHEFQJLP5dnPe84BU4ZB7j5PL.jpg",
+        "vote_average": 2.542,
+        "vote_count": 4,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1688,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7Q2WBWN3gtdJUOQMXopKigOj02S.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/y5PH2cM3mHt2Q74lMzhuqQi93sh.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mcQgtuAsI7xRAtCRqhEf4v5fluV.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7BX4um8SguRb2AbnbzVWLHg3a7o.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7gyIH73PvuNmKuYrEG9eH8gFani.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qbWrn6xaWK4nkzMRfP6oBBUW2cy.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pnjDnkh6QjYAt0mGAp0b8DX04ra.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/molRDQpn4BgEViBDwq3poCndVvg.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yq0aSDzs9LRkpUoKskoc9Z9sswv.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3839
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gMBTzGpErTM0nj5LTWoKaE87FTV.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fvO9lmIgXMqkJIgisuyP6TUkV0W.jpg",
+        "vote_average": 0.166,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uD1iRVGn1O5XCqBObYsdCZ6pBwk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/f5yPkdVTsAg6Ud4bwsu2WG0hVmh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.775,
+        "height": 721,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hBG3shtLRT2tbostaqa6FtawoC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rhjzlEmgpfoCLJj7Kc6lt4MrKmU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dpU9tgCIPxF42E6JkmnMZsYLGJF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4gaCw0l9A7GsFETsN5Uzf9nU55I.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 832,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vDLHn3m6ILxkpfLdaU0CvssPJr3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1479
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kExorbF5eFcMv9tqRQ00XDuq8f1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yrSyuv3wVVJTXW61NcOyiMKSXHR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qTgDJMYzuGrzn02paX0RTaiip1X.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 8.511,
+        "height": 282,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/uxVOOqW3uRBdBDq7QC6job8iyG7.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2400
+      },
+      {
+        "aspect_ratio": 9.021,
+        "height": 141,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4NvhhZawyvvn8f5HYEx3IBSIWAh.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1272
+      },
+      {
+        "aspect_ratio": 1.836,
+        "height": 330,
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "file_path": "/jqQIEM235QcW29QHQlEo4Sflssm.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 606
+      },
+      {
+        "aspect_ratio": 9.771,
+        "height": 393,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oXfvfPZGsqg42bX6mwK2QhPzy1m.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 3.306,
+        "height": 320,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/cezxhNF8b8sTmNhfl8Bag84cy0j.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1058
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "file_path": "/5CC4CG1W23B0RG1UNELodhbVEw5.jpg",
+        "vote_average": 5.786,
+        "vote_count": 7,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4yIQq1e6iOcaZ5rLDG3lZBP3j7a.jpg",
+        "vote_average": 5.778,
+        "vote_count": 9,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.699,
+        "height": 1024,
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "file_path": "/aCVHs9aDaccCIsII8sX2dwqEsDJ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 3,
+        "width": 716
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/myRHYxfLpgwwRd13kcrRqxG6jAj.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2700,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/79xMfvleZfiyUnMZpILC9xlWh6I.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2T5FzI58ga6O6J256lDvRz70dmy.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vdJdcfcOOJLifhddcHg87SlDyp9.jpg",
+        "vote_average": 2.542,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1392,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1mMtawtlHoUau2IxoHUqHtoPAkw.jpg",
+        "vote_average": 1.066,
+        "vote_count": 5,
+        "width": 940
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/o5gf0uXSqdmJ4Kb7ASsVoqNhqbb.jpg",
+        "vote_average": 0.904,
+        "vote_count": 7,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qszIkRanUUUTLFucJHrjiimh18F.jpg",
+        "vote_average": 0.5,
+        "vote_count": 4,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7psvVhF5Tyvk4yzvk2QS6GOWcGc.jpg",
+        "vote_average": 0.166,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.75,
+        "height": 2666,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tK6B7MoUp3GRQTleWNdEagQMhqz.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/phsF43vF4P3mBR5OI5zeig6Cg7e.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/sWKvYIDJDkZ5B3NcnitmYvmjrSY.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/m9Wo5BvYtf7fmnbjaorcUXBPx6C.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.742,
+        "height": 1865,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kBkKBJe9sdTIjfMikX0W5zEvSW2.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1383
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8dtyZFce8Jd082UdUvYVwOtLZWx.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dgTfKotd8AZhzARLPOesViwRHqV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 960,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j9MNMOi6m6RTD1urEohKg5rjTRZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 640
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2508,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/tS455u9EL6OnhsaOvIGBmzNvZd9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1672
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/n6xdGDK39glRPhpezwqCWyRGGMq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AR",
+        "release_dates": [
+          {
+            "certification": "ATP",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-12-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "M",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-09-23T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "10",
+            "descriptors": [
+              "Inappropriate Language"
+            ],
+            "iso_639_1": "",
+            "note": "Lançamento",
+            "release_date": "2012-02-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-09-23T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CH",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-09-26T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": " Shanghai International Film Festival(4K)",
+            "release_date": "2024-06-14T00:00:00.000Z",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CZ",
+        "release_dates": [
+          {
+            "certification": "15+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-12-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "0",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2012-02-02T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "0",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2012-06-21T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DK",
+        "release_dates": [
+          {
+            "certification": "A",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2012-05-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "APTA",
+            "descriptors": [],
+            "iso_639_1": "es",
+            "note": "",
+            "release_date": "2012-02-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FI",
+        "release_dates": [
+          {
+            "certification": "S",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-12-02T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-11-16T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Netflix",
+            "release_date": "2021-04-01T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "VOD",
+            "release_date": "2016-05-17T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD & Blu-ray",
+            "release_date": "2012-03-21T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "TP",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "La chaîne L'Équipe",
+            "release_date": "2026-05-19T00:00:00.000Z",
+            "type": 6
+          },
+          {
+            "certification": "TP",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Ciné+ Émotion",
+            "release_date": "2026-09-27T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "12A",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-11-25T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GR",
+        "release_dates": [
+          {
+            "certification": "Κ",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-12-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HU",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-12-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IE",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-11-25T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "T",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2012-01-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "G",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-10-30T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-11-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "LT",
+        "release_dates": [
+          {
+            "certification": "N-13",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-12-02T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "AL",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-11-17T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "AL",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD, Blu-ray",
+            "release_date": "2018-03-21T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "AL",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "RTL 7",
+            "release_date": "2013-03-26T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NO",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2012-01-06T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NZ",
+        "release_dates": [
+          {
+            "certification": "M",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2012-02-16T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PL",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-12-09T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PT",
+        "release_dates": [
+          {
+            "certification": "M/12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2012-01-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "RO",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-12-09T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SK",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2012-02-02T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "PG-13",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2011-09-23T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hatteberg's Walk-Off Home Run",
+        "key": "qWMwo_qEQW8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67fd53c7de5e4dec62ae4639",
+        "published_at": "2025-04-14T18:00:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "How Can You Not Be Romantic About Baseball (Scene)",
+        "key": "GGhW-LAXQME",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67e770938f303d2f95dd94d0",
+        "published_at": "2025-03-27T15:34:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MONEYBALL (2011) Clip – Carry the One",
+        "key": "4gpbgwdmRVQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66e118fbe31ab7b3d5081073",
+        "published_at": "2021-09-29T19:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MONEYBALL - Brad Pitt and Jonah Hill in exclusive Rincon clip",
+        "key": "vjD-lAwBz3o",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": true,
+        "id": "66e1198230b2e5c7af8fcf79",
+        "published_at": "2012-03-21T13:03:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MONEYBALL - Island Of Misfit Toys (Brad Pitt & Jonah Hill)",
+        "key": "qQmFuw6UaNI",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": true,
+        "id": "66e1198d4af235ba4135c187",
+        "published_at": "2012-03-20T15:26:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MONEYBALL Flim Clip - 'Biggest Fear'",
+        "key": "UA8xhWu0bDg",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "66e11911c3ff8f97070813e5",
+        "published_at": "2012-02-24T11:26:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MONEYBALL Film Clip - 'You're Killing This Team'",
+        "key": "kVIGs6RSdT4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "66e1195313c9ec51e7afe461",
+        "published_at": "2012-02-24T11:25:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MONEYBALL Film Clip - 'Player's Evaluation'",
+        "key": "dZBm8SwpSDY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "66e1193ef040e8368935c145",
+        "published_at": "2012-02-24T11:16:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Moneyball Clip - Be A Leader - in cinemas 25.11.11",
+        "key": "njAGr-kD91I",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": true,
+        "id": "66e119c3b6a995954454e444",
+        "published_at": "2011-11-18T15:38:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Moneyball Clip - Two Options - in cinemas 25.11.11",
+        "key": "SiYXr9dQc-I",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": true,
+        "id": "66e1192ec41bbdf46b080f0f",
+        "published_at": "2011-11-18T15:35:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Moneyball Clip - Don't Go On The Internet - in cinemas 25.11.11",
+        "key": "Idx8ovCXVxs",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": true,
+        "id": "66e1190430b2e5c7af8fcf64",
+        "published_at": "2011-11-18T15:29:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Moneyball Clip - Do You Believe In This Thing? - in cinemas 25.11.11",
+        "key": "nAnh_ZLGrcE",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": true,
+        "id": "66e118f0d9b9b0fad10811ca",
+        "published_at": "2011-11-18T15:17:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Moneyball 30\" TV Spot",
+        "key": "rdXU4OP02rQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": true,
+        "id": "66e119751b27c6f3511c3dc8",
+        "published_at": "2011-11-10T18:06:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Moneyball 20\" TV Spot",
+        "key": "RtK-TumMMew",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": true,
+        "id": "66e118e8000000000042bb69",
+        "published_at": "2011-11-10T15:12:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TIFF Press Conference",
+        "key": "XJ9RcA8Fq80",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "66e11746f370a2eda254e15b",
+        "published_at": "2011-09-21T21:58:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Australian Trailer",
+        "key": "RAG74hfW4pM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "66e118bd4d6a14993435c37e",
+        "published_at": "2011-09-01T04:01:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "D1R-LwHbld4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "66e11846f7cd1f428135c43b",
+        "published_at": "2011-06-16T16:33:27.000Z"
+      }
+    ]
+  }
+}

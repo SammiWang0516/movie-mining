@@ -1,0 +1,994 @@
+{
+  "adult": false,
+  "backdrop_path": "/79IDgRdjQ2KenGlOmIwZYuwJAR5.jpg",
+  "belongs_to_collection": {
+    "id": 11875,
+    "name": "Pippi Longstocking Collection",
+    "poster_path": "/iqT3d6Z5ykDnhFV1S78Yut3ihgF.jpg",
+    "backdrop_path": "/dTUIuHA1KgIj7peh3ZSOkueH99N.jpg"
+  },
+  "budget": 0,
+  "genres": [
+    {
+      "id": 12,
+      "name": "Adventure"
+    },
+    {
+      "id": 10751,
+      "name": "Family"
+    }
+  ],
+  "homepage": "",
+  "id": 12127,
+  "imdb_id": "tt0066227",
+  "origin_country": [
+    "SE"
+  ],
+  "original_language": "sv",
+  "original_title": "Pippi Långstrump på de sju haven",
+  "overview": "Pippi Longstocking, accompanied by friends Tommy and Annika, adventures on the South Seas to search for her father, who has been kidnapped by pirates.",
+  "popularity": 2.2565,
+  "poster_path": "/oyi9bkhQ5q4FwL6f3mdNcgJAyyN.jpg",
+  "production_companies": [
+    {
+      "id": 6181,
+      "logo_path": "/gYyww91VI1jdH89xpZgFFc8zN3F.png",
+      "name": "SF Studios",
+      "origin_country": "SE"
+    },
+    {
+      "id": 1080,
+      "logo_path": "/6bZ0BiLDzCZSqVCjiSqweWwp9Ew.png",
+      "name": "Beta Film",
+      "origin_country": "DE"
+    },
+    {
+      "id": 41269,
+      "logo_path": null,
+      "name": "Nord Art AB",
+      "origin_country": ""
+    },
+    {
+      "id": 20555,
+      "logo_path": "/hD8yEGUBlHOcfHYbujp71vD8gZp.png",
+      "name": "Taurus Film",
+      "origin_country": "DE"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "DE",
+      "name": "Germany"
+    },
+    {
+      "iso_3166_1": "SE",
+      "name": "Sweden"
+    }
+  ],
+  "release_date": "1970-01-24",
+  "revenue": 0,
+  "runtime": 95,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Swedish",
+      "iso_639_1": "sv",
+      "name": "Svenska"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Pippi in the South Seas",
+  "video": false,
+  "vote_average": 6.929,
+  "vote_count": 148,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 70066,
+        "known_for_department": "Acting",
+        "name": "Inger Nilsson",
+        "original_name": "Inger Nilsson",
+        "popularity": 0.9014,
+        "profile_path": "/3Q4ShaIj1aLhcGxO2xnpbzOiqPK.jpg",
+        "cast_id": 8,
+        "character": "Pippi Långstrump",
+        "credit_id": "52fe44ba9251416c7503ef1d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 70068,
+        "known_for_department": "Acting",
+        "name": "Pär Sundberg",
+        "original_name": "Pär Sundberg",
+        "popularity": 0.5948,
+        "profile_path": "/sjKvmUmMFAOZ36zxkLdAdscftCc.jpg",
+        "cast_id": 9,
+        "character": "Tommy Settergren",
+        "credit_id": "52fe44ba9251416c7503ef21",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 70067,
+        "known_for_department": "Acting",
+        "name": "Maria Persson",
+        "original_name": "Maria Persson",
+        "popularity": 0.7573,
+        "profile_path": "/w4uEqpvWp9PhWeJChuqeQZdy81K.jpg",
+        "cast_id": 10,
+        "character": "Annika Settergren",
+        "credit_id": "52fe44ba9251416c7503ef25",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 75597,
+        "known_for_department": "Acting",
+        "name": "Beppe Wolgers",
+        "original_name": "Beppe Wolgers",
+        "popularity": 0.4035,
+        "profile_path": "/7bO3HmvZcPiJj52XvnOp2bX7V5K.jpg",
+        "cast_id": 13,
+        "character": "Kapten Långstrump",
+        "credit_id": "52fe44bb9251416c7503ef33",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 226206,
+        "known_for_department": "Acting",
+        "name": "Martin Ljung",
+        "original_name": "Martin Ljung",
+        "popularity": 0.4431,
+        "profile_path": "/uw8lDWNNDzxpQe8tBjTOKpDMhKG.jpg",
+        "cast_id": 16,
+        "character": "Jocke med kniven",
+        "credit_id": "5c06f4c192514113290e22d7",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1027813,
+        "known_for_department": "Acting",
+        "name": "Jarl Borssén",
+        "original_name": "Jarl Borssén",
+        "popularity": 0.372,
+        "profile_path": "/sfM3hzGN8AGcsEZfx4RPpj8mOO7.jpg",
+        "cast_id": 17,
+        "character": "Blod-Svente",
+        "credit_id": "5c06f4de0e0a2648660a1aa9",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 46570,
+        "known_for_department": "Acting",
+        "name": "Alfred Schieske",
+        "original_name": "Alfred Schieske",
+        "popularity": 0.2213,
+        "profile_path": null,
+        "cast_id": 20,
+        "character": "Innkeeper",
+        "credit_id": "5c06f5c0c3a3685c370e3fc0",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 17266,
+        "known_for_department": "Acting",
+        "name": "Wolfgang Völz",
+        "original_name": "Wolfgang Völz",
+        "popularity": 0.8547,
+        "profile_path": "/fPqX1DCihe3IT5fjPDI6A8dky9m.jpg",
+        "cast_id": 19,
+        "character": "Oscar",
+        "credit_id": "5c06f5870e0a262cfb0e1a3f",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1348768,
+        "known_for_department": "Acting",
+        "name": "Nikolaus Schilling",
+        "original_name": "Nikolaus Schilling",
+        "popularity": 0.2989,
+        "profile_path": null,
+        "cast_id": 24,
+        "character": "Kalle",
+        "credit_id": "612292253f7e1d0045b7169a",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1024190,
+        "known_for_department": "Acting",
+        "name": "Staffan Hallerstam",
+        "original_name": "Staffan Hallerstam",
+        "popularity": 0.202,
+        "profile_path": null,
+        "cast_id": 18,
+        "character": "Marko",
+        "credit_id": "5c06f4ef92514110800e6875",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 71356,
+        "known_for_department": "Acting",
+        "name": "Fredrik Ohlsson",
+        "original_name": "Fredrik Ohlsson",
+        "popularity": 0.4689,
+        "profile_path": "/tFdwuoyXKGkHcAWzUtHnmwB2baR.jpg",
+        "cast_id": 11,
+        "character": "Mr. Settergren",
+        "credit_id": "52fe44ba9251416c7503ef29",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 573570,
+        "known_for_department": "Acting",
+        "name": "Öllegård Wellton",
+        "original_name": "Öllegård Wellton",
+        "popularity": 0.2979,
+        "profile_path": "/3fwplYGpjM7mlDhZWePc1s9idjG.jpg",
+        "cast_id": 15,
+        "character": "Mrs. Settergren",
+        "credit_id": "5c06f481c3a36865dc0d0bfc",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 244278,
+        "known_for_department": "Acting",
+        "name": "Tor Isedal",
+        "original_name": "Tor Isedal",
+        "popularity": 0.362,
+        "profile_path": "/3nvZpF9lWfnZPFMA3rvCYaswZaY.jpg",
+        "cast_id": 22,
+        "character": "Pedro",
+        "credit_id": "5c06f63cc3a36865bc0f4908",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 146154,
+        "known_for_department": "Acting",
+        "name": "Håkan Serner",
+        "original_name": "Håkan Serner",
+        "popularity": 0.5384,
+        "profile_path": "/cQd4vofojGfr7y5Vg6BhcFMf2y9.jpg",
+        "cast_id": 23,
+        "character": "Franko",
+        "credit_id": "5c06f649c3a36863700f51ce",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1134936,
+        "known_for_department": "Acting",
+        "name": "Thor Heyerdahl",
+        "original_name": "Thor Heyerdahl",
+        "popularity": 0.2578,
+        "profile_path": "/1xVsB3tL0eprhTi5fjW9t1Nq3hO.jpg",
+        "cast_id": 25,
+        "character": "Pirate (uncredited)",
+        "credit_id": "6122925d8741c40072813b8d",
+        "order": 14
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 55006,
+        "known_for_department": "Directing",
+        "name": "Olle Hellbom",
+        "original_name": "Olle Hellbom",
+        "popularity": 0.4733,
+        "profile_path": "/9FUybKg3vh5no9B8IpXfHpyiNBV.jpg",
+        "credit_id": "52fe44ba9251416c7503eef5",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 55006,
+        "known_for_department": "Directing",
+        "name": "Olle Hellbom",
+        "original_name": "Olle Hellbom",
+        "popularity": 0.4733,
+        "profile_path": "/9FUybKg3vh5no9B8IpXfHpyiNBV.jpg",
+        "credit_id": "52fe44ba9251416c7503eefb",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 55007,
+        "known_for_department": "Production",
+        "name": "Olle Nordemar",
+        "original_name": "Olle Nordemar",
+        "popularity": 0.1059,
+        "profile_path": "/1oeNFrhK5CpJE6HqDbzpjTOXTjz.jpg",
+        "credit_id": "52fe44ba9251416c7503ef01",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 71355,
+        "known_for_department": "Sound",
+        "name": "Jan Johansson",
+        "original_name": "Jan Johansson",
+        "popularity": 0.1187,
+        "profile_path": "/2DVkNG7LFnNUtIcHOuD0KJsCAlz.jpg",
+        "credit_id": "52fe44ba9251416c7503ef07",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 70062,
+        "known_for_department": "Sound",
+        "name": "Georg Riedel",
+        "original_name": "Georg Riedel",
+        "popularity": 0.2224,
+        "profile_path": "/fRWcoRzphR3Oljrg3P5R6SpVYm7.jpg",
+        "credit_id": "52fe44ba9251416c7503ef0d",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 70064,
+        "known_for_department": "Camera",
+        "name": "Kalle Bergholm",
+        "original_name": "Kalle Bergholm",
+        "popularity": 0.1368,
+        "profile_path": null,
+        "credit_id": "52fe44ba9251416c7503ef13",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3866,
+        "known_for_department": "Editing",
+        "name": "Jan Persson",
+        "original_name": "Jan Persson",
+        "popularity": 0.1395,
+        "profile_path": null,
+        "credit_id": "52fe44ba9251416c7503ef19",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3850,
+        "known_for_department": "Writing",
+        "name": "Astrid Lindgren",
+        "original_name": "Astrid Lindgren",
+        "popularity": 0.625,
+        "profile_path": "/4hfhciGbcV7WnukejAPWsn49O1w.jpg",
+        "credit_id": "52fe44bb9251416c7503ef2f",
+        "department": "Writing",
+        "job": "Novel"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 6054,
+        "name": "friendship"
+      },
+      {
+        "id": 1930,
+        "name": "kidnapping"
+      },
+      {
+        "id": 436,
+        "name": "south seas"
+      },
+      {
+        "id": 1192,
+        "name": "sweden"
+      },
+      {
+        "id": 2673,
+        "name": "horse"
+      },
+      {
+        "id": 3200,
+        "name": "platonic love"
+      },
+      {
+        "id": 11107,
+        "name": "rescue mission"
+      },
+      {
+        "id": 4418,
+        "name": "pirate gang"
+      },
+      {
+        "id": 12392,
+        "name": "best friend"
+      },
+      {
+        "id": 12988,
+        "name": "pirate"
+      },
+      {
+        "id": 15101,
+        "name": "based on children's book"
+      },
+      {
+        "id": 15149,
+        "name": "monkey"
+      },
+      {
+        "id": 195847,
+        "name": "kids in peril"
+      },
+      {
+        "id": 208649,
+        "name": "sea adventure"
+      },
+      {
+        "id": 210246,
+        "name": "children's adventure"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Pippi Longstocking, accompanied by friends Tommy and Annika, adventures on the South Seas to search for her father, who has been kidnapped by pirates.",
+          "runtime": 95,
+          "tagline": "",
+          "title": "Pippi in the South Seas"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Tommy und Annikas Eltern sind in Urlaub, lassen sie bei Pippi Langstrumpf. Beim Spielen finden sie eine Flaschenpost von Pippis Vater Kapitän Langstrumpf, der von Seeräubern gekapert und in die Seeräuberfestung gebracht wurde. Pippi beschließt eine Rettungsaktion, findet heraus, wo die Insel Taka-Tuka liegt und bricht auf. Das Trio überwältigt die Piraten, befreit Kapitän Langstrumpf und seine auf einer anderen Insel ausgesetzten Männer und findet einen Schatz, der gegen die Seeräuber verteidigt wird. Mit dem Piratenschiff geht's nach Hause.",
+          "runtime": 86,
+          "tagline": "",
+          "title": "Pippi in Taka-Tuka-Land"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "Pippi får flaskpost från sin pappa, där det står att han är fängslad av grymma pirater i sjörövarstaden Porto Piluse, och de ger honom bara vatten och bröd. Pippi, Tommy och Annika reser dit med bland annat en säng med en luftballong fäst ovanför, ett egenkonstruerat flygplan samt ett kapat piratskepp för att befria honom, medan Tommy och Annikas bortresta föräldrar tror att barnen är hemma hos Pippi.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Tommy en Annika blijven alleen thuis wanneer hun ouders op reis gaan. Pippi belooft plechtig goed op ze te passen. Wanneer Pippi bij het opruimen van de zolder een glazen bol vindt, vraagt ze waar haar pappa is. De glazen bol laat zien dat haar vader gevangen is genomen door gemene piraten en dat hij op water en brood moet leven in een land dat Taka-Tuka-Land heet. Pippi besluit natuurlijk dat ze haar vader moet redden en, omdat ze belooft heeft op Tommy en Annika te passen gaan zij ook mee. Zal het Pippi lukken om de piraten te verslaan en haar pappa mee te nemen naar Villa Kakelbont…?",
+          "runtime": 86,
+          "tagline": "",
+          "title": "Pippi in Taka-Tuka-Land"
+        }
+      },
+      {
+        "iso_3166_1": "IS",
+        "iso_639_1": "is",
+        "name": "Íslenska",
+        "english_name": "Icelandic",
+        "data": {
+          "homepage": "",
+          "overview": "Dag einn kemur flöskuskeyti frá Suðurhafinu til Línu.  Í flöskunni er bréf frá pabba hennar, Langsokk skipstjóra.  Hann hefur verið tekinn til fanga af sjóræningjum og biður nú sterku dóttur sína um hjálp.  Lína hikar ekki í eina sekúndu.  Ásamt Tomma og Önnu leggur hún af stað til Suðurhafsins til að bjarga pabba sínum.En það eru margar hættur á leiðinni og það verður ennþá hættulegra þegar þau koma til staðarins þar sem sjóræningjar ráða ríkjum.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Lína Langsokkur á sjóræningjaslóðum"
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "Helt fra Sydhavet kommer en dag en flaskepost til Pippi. I flasken ligger en besked fra Pippis far, Kaptajn Langstrømpe, som er blevet taget til fange af sørøverne, og nu beder sin stærke datter om hjælp. Pippi tøver ikke et sekund. Sammen med Tommy og Annika begiver hun sig på vej mod Sydhavet for at redde sin far. Men der lurer mange farer på vejen.",
+          "runtime": 93,
+          "tagline": "",
+          "title": "Pippi på de syv have"
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "homepage": "",
+          "overview": "En dag får Pippi flaskepost. Det inneholder et brev fra Kapten Långstrump, Pippi's pappa. Han har blitt tatt til fange av sjørøverne på en sydhavsøy og ber Pippi om hjelp. Pippi nøler ikke et sekund, og sammen med Tommy og Annika gir hun seg i vei for å redde pappa’n sin. Men det er mange farer som lurer på veien, og enda farligere blir det når de kommer fram til Porte Pilus, stedet hvor sjørøverne hersker.",
+          "runtime": 96,
+          "tagline": "",
+          "title": "Pippi Langstrømpe drar til sjøs"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Gdzieś na dalekich morzach południowych straszny krwawy pirat Swen napadł na statek kapitana Efraima Langstrumpfa, a jego samego uwięził w wysokiej baszcie na bezludnej wyspie. Kapitan pisał listy do swojej córki i starym zwyczajem wrzucał je w butelce do wody. Jeden z listów dotarł do adresata. Pippi wraz z przyjaciółmi postanowiła uwolnić swojego tatę.",
+          "runtime": 100,
+          "tagline": "",
+          "title": "Pippi wśród piratów"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Pippi e i suoi amici vanno nell'isola di Porto Piluse per liberare il padre di Pippi da uno spietato pirata.",
+          "runtime": 94,
+          "tagline": "",
+          "title": "Pippi Calzelunghe e i pirati di Taka-Tuka"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Fifi doit s'occuper de Tom et Annika pendant l'absence de leurs parents. Mais la petite fille aux couettes rousses est intenable ! Son père Philibert, le plus redoutable pirate des sept mers, est retenu prisonnier sur une île lointaine par des corsaires qui veulent découvrir la cachette de son trésor. Il faut aller le délivrer ! Les trois enfants partent alors en ballon pour la plus folle des expéditions : ils leur faudra construire un avion, survoler un volcan en flammes, ou encore braver les requins des mers chaudes avant de trouver Philibert. Maintenant, le plus dur reste à faire...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Fifi Brindacier chez les pirates"
+        }
+      },
+      {
+        "iso_3166_1": "SI",
+        "iso_639_1": "sl",
+        "name": "slovenščina",
+        "english_name": "Slovenian",
+        "data": {
+          "homepage": "",
+          "overview": "Počitnice so. Starša Anice in Tomaža odhajata na dopust, onadva pa bosta ta čas preživela s Piko v njeni vila Čira Čara. Nekega dne v bližnjem jezeru Pika najde steklenico s sporočilom očeta kapitana, ki so ga ugrabili gusarji, njegovo posadko pa so pustili na pustem otoku. Od njega skušajo izvedeti kam je skril svoj zaklad. Pika se odloči oditi na pot skupaj s Tomažem in Anico s svojo nenavadno posteljo – balonom, da bi rešila očeta.",
+          "runtime": 0,
+          "tagline": "Nove čudovite dogodivščine Pike Nogavičke na južnih morjih!",
+          "title": "Pika na sedmih morjih"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Třetí díl serie podle románů Astrid Lindgrensové. Další dobrodružství švédské holčičky a jejích kamarádů.“Když rodiče Tommyho a Anniky odjedou na dovolenou, začíná pořádná zábava.... Při jednom z mnoha dobrodružství nacházejí v moři láhev se zprávou od jejího otce kapitána Efraima Dlouhé Punčochy, který je varuje, že byl zajat bandou zlých pirátů vedených Blood-Svetem a Jockem the Knife, kteří ho vězní na jejich hradě na ostrově Porto Piluse. Kde je ukryt i poklad, kterého se chtějí piráti zmocnit. Pippi, Tommy a Annika se společně vydávají na ostrov Porto Piluse, aby zachránili jejího otce dříve, než ho piráti přinutí vyzradit skrýš jeho pokladu.",
+          "runtime": 86,
+          "tagline": "",
+          "title": "Pippi v zemi Taka-Tuka"
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "homepage": "",
+          "overview": "Zatiaľ čo sú rodičia na dovolenke, súrodenci Tommy a Annika trávia čas u svojej skvelej kamarádky Pippi dlhej pančuchy v jej dome zvanom Vila Vilôčka. Pippi však objaví flašku s odkazom od svojho otca, ktorý jej takto odkazuje, že bol zajatý bandou zlých pirátov. Preto sa Pippi spolu s Tommym a Anikou vydajú na cestu s plánom zachrániť Pippinho otca skôr, ako prezradí miesto, kde je ukrytý poklad...",
+          "runtime": 86,
+          "tagline": "",
+          "title": "Pippi na ostrove pirátov"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Película que continuaba la historia de la popular serie Pippi Calzaslargas. En esta ocasión, la joven pelirroja se adentraba con sus amigos mar adentro en la búsqueda del padre de Pippi, capitán de un barco de piratas.  \"-En Ciertos países de Europa, esta película se emitió como parte de la serie original, dividida en 4 capítulos, concretamente los capítulos; 14, 15, 16 y 17.\"  \"-Esta película se puede conocer como:  Pippi en los mares del sur, Pippi en los siete mares o Pippi en la isla de Taka-Tuka\"",
+          "runtime": 86,
+          "tagline": "",
+          "title": "Pippi en la Isla de Taka-Tuka"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Рядом с домом Анники и Томми на вилле «Курица» поселяется девочка. Ее мать умерла, а папа бороздит океаны. Городская общественность обеспокоена: маленькая девочка не может жить одна! Но Пеппи Длинныйчулок не одна. Вместе с ней живут лошадь и обезьянка Нильсон.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Пеппи в стране Така-Тука"
+        }
+      },
+      {
+        "iso_3166_1": "LV",
+        "iso_639_1": "lv",
+        "name": "Latviešu",
+        "english_name": "Latvian",
+        "data": {
+          "homepage": "",
+          "overview": "Pepijas draugu un kaimiņu – Tomija un Annikas – vecāki aizceļo vasaras brīvdienās un atstāj bērnus Pepijas uzraudzībā uz veselām trim nedēļām. Tā jau nebūtu Pepija, ja šīs trīs nedēļas paietu rāmā mierā. Teju tūdaļ pa pudeļpastu pienāk ziņa no Pepijas tētuka, kuru tālu Klusajā okeānā sagūstījuši ļauni pirāti, kas pret viņu nejauki izturas un nedod tam ēst. Pepija to tā neatstās!  Tā nu bērni dodas uz tālo salu gaisa balonā, kas ceļā kļūst par lidmašīnu. Viņi pārvar haizivju uzbrukumu, nokļūst uz vientuļas salas, sagrābj kuģi un kļūst par pirātiem. Tikmēr Pepijas tētis joprojām gaida, ka meita viņu izglābs. Vai viņai tas izdosies?",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Pepija Garzeķe Dienvidjūrā"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "　长袜子皮皮是一个机智勇敢的小姑娘，她的祖父波菲曾是七大洋中最危险的危险的海盗，他专门抢劫那种装满珠宝的大船，并把珠宝藏到一个岛屿的洞穴里，直到现在还在。皮皮的爸爸继承了爷爷的事业，也成了一个非常出名的海盗，但他不愿意皮皮像他一样整日漂泊，就把女儿留在了岸上独自生活。\r 　　但皮皮平静的生活被一只装着爸爸求救纸条的漂流瓶打破了，爸爸被手下两个叛变的海盗塞文和杰克俘虏，处境危险。刻不容缓，皮皮带着两个前来度假的小兄妹汤米和埃尼卡一起坐上飞艇，踏上了拯救父亲的旅程。几个孩子一路艰险万分，更要命的是，飞艇出了故障，他们被困在了满是野兽的小岛上。没有食物可以吃野果，但没有工具却是无论如何也造不了船离开的。就当这三个孩子愁眉不展的时候，塞文和杰克的海盗船恰巧经过了小岛。皮皮的机会来了，她和小伙伴巧妙地骗过海盗，偷偷地溜到了船上，并误打误撞随船一起来到了关押爸爸的海盗岛。\r 　　岛上看守森严，但这难不到聪明的皮皮，她和两个小伙伴与海盗们斗智斗勇，玩起了猫捉老鼠的游戏，险象环生。在岛上，皮皮路见不平，拔刀相助，救了深受酒吧老板压迫的小男孩麦克。但也因为此事，海盗头子塞文和杰克发现了她的行踪。皮皮和小伙伴处境极其危险。\r 　　在麦克的帮助下，皮皮找到了关着爸爸的阁楼，就当几人要实行救助计划的时候，却发现诡计多端的赛文和麦克早已把爸爸转移到了地牢里，爸爸遭受百般折磨，无奈之中把宝藏的秘密泄露给了海盗头子。\r 　　终于，皮皮凭借自己的聪明勇敢成功从地牢里救出了爸爸，父女二人重新团聚分外开心。为了防止塞文和杰克先下手为强，夺走珠宝，几人决定立刻奔赴藏着珠宝的岛屿，而塞文和杰克则在后面穷追不舍。历经千辛万苦，皮皮等人终于拿到了两箱珠宝。但不幸的是，小兄妹汤米和埃尼卡却被追来的海盗抓住了，海盗们要求皮皮用珠宝来换小伙伴。这一次皮皮能救出小伙伴吗？塞文和杰克会得逞吗？让我们拭目以待，看看鬼机灵的皮皮又想出了什么主意？",
+          "runtime": 0,
+          "tagline": "",
+          "title": "皮皮在海上"
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "homepage": "",
+          "overview": "Pepė Ilgakojinė, kartu su draugais Tomiu ir Annika, leidžiasi į nuotykius Pietų jūrojose ieškodama savo tėvo, kurį pagrobė piratai.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Pepė Pietų jūrose"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Folytatódnak Harisnyás Pippi kalandjai! A világ legerősebb gyereke kalandos utazásra indul, számtalan új játszótársat szerez. Megküzd a tenger hullámaival, és még egy félelmetes cápának is ellátja a baját.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Pippi a Déltengeren"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Когато Пипи разбира, че баща й е отвлечен от пирати докато търси семейното съкровище, тя е принудена да се отправи на опасно морско пътешествие, за да го спаси.",
+          "runtime": 95,
+          "tagline": "",
+          "title": "Пипи в Южните морета"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "BE",
+        "title": "Pippi in Taka Tuka Land",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "IS",
+        "title": "Lína á sjóræningjaslóðum",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "NL",
+        "title": "Pippi in Taka-Tuka-Land",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FI",
+        "title": "Peppi Pitkätossu seitsemällä merellä",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DK",
+        "title": "Pippi på de syv have",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "NL",
+        "title": "Pippi in Taka Tuka Land",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "NO",
+        "title": "Pippi drar til sjøs",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "PL",
+        "title": "Pippi wśród piratów",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DE",
+        "title": "Pippi in Taka-Tuka-Land",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "SK",
+        "title": "Pippi dlhá pančucha: Pippi na ostrove pirátov",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "ES",
+        "title": "Pippi en los mares del sur",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "ES",
+        "title": "Pippi en los siete mares",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DK",
+        "title": "Pippi Langstrompe Pa De Syv Have",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "PL",
+        "title": "Pippi w kraju Taka-Tuka",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "Fifi Brindacier et les Pirates",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "BG",
+        "title": "Пипи в Южните морета",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "EE",
+        "title": "Pipi Lõunamerel",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0066227",
+    "wikidata_id": "Q339204",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/79IDgRdjQ2KenGlOmIwZYuwJAR5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wFpVQmxpS8UgOEpbHoyDTLE6Qpb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [],
+    "posters": [
+      {
+        "aspect_ratio": 0.666,
+        "height": 1064,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oyi9bkhQ5q4FwL6f3mdNcgJAyyN.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 709
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1440,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5NSPWQea3lygj00AOhf9WvmEgoc.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 960
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2915,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nVwk0P1u6BhW11pWsk0vK4jFqV7.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1945
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2PXsOhr7a7N6u0Nplw2WKFoEbld.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "6",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1970-07-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DK",
+        "release_dates": [
+          {
+            "certification": "A",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1970-02-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FI",
+        "release_dates": [
+          {
+            "certification": "K-7",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1970-01-24T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IS",
+        "release_dates": [
+          {
+            "certification": "L",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2002-07-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SE",
+        "release_dates": [
+          {
+            "certification": "Btl",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1970-01-24T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "G",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1975-09-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Pippi In The South Seas (1970) TV Spot Trailer 2",
+        "key": "feBcyA4Ru2Y",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "631a011bd9554b007f462796",
+        "published_at": "2021-10-15T11:50:46.000Z"
+      }
+    ]
+  }
+}

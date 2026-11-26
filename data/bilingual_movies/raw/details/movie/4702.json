@@ -1,0 +1,959 @@
+{
+  "adult": false,
+  "backdrop_path": "/mDqnRc7YGvureHZMnJZI3n4FK4D.jpg",
+  "belongs_to_collection": null,
+  "budget": 2500000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 36,
+      "name": "History"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "",
+  "id": 4702,
+  "imdb_id": "tt0068226",
+  "origin_country": [
+    "IT",
+    "FR"
+  ],
+  "original_language": "fr",
+  "original_title": "L'Assassinat de Trotsky",
+  "overview": "A Stalinist assassin tracks exiled revolutionary Leon Trotsky to Mexico in 1940.",
+  "popularity": 1.6941,
+  "poster_path": "/fBYtcu7BVZAVa8LtvXIUmYO6tuS.jpg",
+  "production_companies": [
+    {
+      "id": 1216,
+      "logo_path": null,
+      "name": "DDL Cinematografica",
+      "origin_country": "IT"
+    },
+    {
+      "id": 64250,
+      "logo_path": null,
+      "name": "Compagnia Internazionale Alessandra Cinematografica (CIAC)",
+      "origin_country": ""
+    },
+    {
+      "id": 1129,
+      "logo_path": null,
+      "name": "Cinétel",
+      "origin_country": "FR"
+    },
+    {
+      "id": 15921,
+      "logo_path": null,
+      "name": "Josef Shaftel Productions",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    },
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "iso_3166_1": "IT",
+      "name": "Italy"
+    }
+  ],
+  "release_date": "1972-03-30",
+  "revenue": 0,
+  "runtime": 103,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    },
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "français"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "For one moment, they hold history in their hands. With one terrible blow, they make it.",
+  "title": "The Assassination of Trotsky",
+  "video": false,
+  "vote_average": 5.3,
+  "vote_count": 58,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5341,
+        "known_for_department": "Acting",
+        "name": "Richard Burton",
+        "original_name": "Richard Burton",
+        "popularity": 1.8125,
+        "profile_path": "/j8yRSo6S2bnYubKZTBUvD7fuOyX.jpg",
+        "cast_id": 1,
+        "character": "Leon Trotsky",
+        "credit_id": "52fe43d4c3a36847f8072bb1",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15135,
+        "known_for_department": "Acting",
+        "name": "Alain Delon",
+        "original_name": "Alain Delon",
+        "popularity": 3.1754,
+        "profile_path": "/u4nu4YAQfwuy5Dnxlk28Z5eNA1S.jpg",
+        "cast_id": 2,
+        "character": "Frank Jackson",
+        "credit_id": "52fe43d4c3a36847f8072bb5",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6250,
+        "known_for_department": "Acting",
+        "name": "Romy Schneider",
+        "original_name": "Romy Schneider",
+        "popularity": 1.7637,
+        "profile_path": "/7ZM51RfI5oMx8Q5hpyYZ7MyD6Do.jpg",
+        "cast_id": 3,
+        "character": "Gita Samuels",
+        "credit_id": "52fe43d4c3a36847f8072bb9",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 24499,
+        "known_for_department": "Acting",
+        "name": "Valentina Cortese",
+        "original_name": "Valentina Cortese",
+        "popularity": 0.7346,
+        "profile_path": "/zk2upnCba1NBo3ueIKykcYQ1Gzk.jpg",
+        "cast_id": 4,
+        "character": "Natalia Trotsky",
+        "credit_id": "52fe43d4c3a36847f8072bbd",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 24599,
+        "known_for_department": "Acting",
+        "name": "Duilio Del Prete",
+        "original_name": "Duilio Del Prete",
+        "popularity": 0.3592,
+        "profile_path": "/ekFjO2ZPGK3LzRPwBmQvbUNvMMq.jpg",
+        "cast_id": 5,
+        "character": "Felipe",
+        "credit_id": "52fe43d4c3a36847f8072bc1",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 32377,
+        "known_for_department": "Acting",
+        "name": "Enrico Maria Salerno",
+        "original_name": "Enrico Maria Salerno",
+        "popularity": 0.4604,
+        "profile_path": "/u8bnYe5seB8kw7YsPFjimUoOZom.jpg",
+        "cast_id": 6,
+        "character": "Salazar",
+        "credit_id": "52fe43d4c3a36847f8072bc5",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 39004,
+        "known_for_department": "Acting",
+        "name": "Luigi Vannucchi",
+        "original_name": "Luigi Vannucchi",
+        "popularity": 0.3642,
+        "profile_path": "/t2i6JIa6vfgy1s3cnB9R8NlYB5G.jpg",
+        "cast_id": 7,
+        "character": "Ruiz",
+        "credit_id": "52fe43d4c3a36847f8072bc9",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 18559,
+        "known_for_department": "Acting",
+        "name": "Jean Desailly",
+        "original_name": "Jean Desailly",
+        "popularity": 0.6366,
+        "profile_path": "/fMR14DvAHQE0Ruv34alWv49VNKV.jpg",
+        "cast_id": 8,
+        "character": "Alfred Rosmer",
+        "credit_id": "52fe43d4c3a36847f8072bcd",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 39005,
+        "known_for_department": "Acting",
+        "name": "Simone Valère",
+        "original_name": "Simone Valère",
+        "popularity": 0.4146,
+        "profile_path": "/f05BPPLxtQMBmNmNrqXb5BeEwda.jpg",
+        "cast_id": 9,
+        "character": "Marguerite Rosmer",
+        "credit_id": "52fe43d4c3a36847f8072bd1",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 39006,
+        "known_for_department": "Acting",
+        "name": "Peter Chatel",
+        "original_name": "Peter Chatel",
+        "popularity": 0.2696,
+        "profile_path": "/xWlshh3F6fLXqHvgLo863bei8x1.jpg",
+        "cast_id": 10,
+        "character": "Otto",
+        "credit_id": "52fe43d4c3a36847f8072bd5",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 34593,
+        "known_for_department": "Acting",
+        "name": "Giorgio Albertazzi",
+        "original_name": "Giorgio Albertazzi",
+        "popularity": 0.3325,
+        "profile_path": "/yfhMwbRjOnJUUL19Li86VsL8tta.jpg",
+        "cast_id": 11,
+        "character": "",
+        "credit_id": "52fe43d4c3a36847f8072bd9",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1931217,
+        "known_for_department": "Acting",
+        "name": "Carlos Miranda",
+        "original_name": "Carlos Miranda",
+        "popularity": 0.0194,
+        "profile_path": "/6tA0tIwUnPq9zqe5hji0E0Ljup4.jpg",
+        "cast_id": 20,
+        "character": "Sheldon Harte",
+        "credit_id": "5a1d1ffa925141032c06311c",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 39008,
+        "known_for_department": "Acting",
+        "name": "Claudio Brook",
+        "original_name": "Claudio Brook",
+        "popularity": 0.6734,
+        "profile_path": "/k0WhSM75jPNlflgvAd928npRfAi.jpg",
+        "cast_id": 13,
+        "character": "Roberto (uncredited)",
+        "credit_id": "52fe43d4c3a36847f8072be1",
+        "order": 12
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 39009,
+        "known_for_department": "Directing",
+        "name": "Joseph Losey",
+        "original_name": "Joseph Losey",
+        "popularity": 0.6919,
+        "profile_path": "/sPcG1jKsfCIViiDRJkB0FzH0PJt.jpg",
+        "credit_id": "52fe43d4c3a36847f8072be7",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 39010,
+        "known_for_department": "Writing",
+        "name": "Nicholas Mosley",
+        "original_name": "Nicholas Mosley",
+        "popularity": 0.1488,
+        "profile_path": null,
+        "credit_id": "52fe43d4c3a36847f8072bed",
+        "department": "Writing",
+        "job": "Author"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 36016,
+        "known_for_department": "Camera",
+        "name": "Pasqualino De Santis",
+        "original_name": "Pasqualino De Santis",
+        "popularity": 0.2101,
+        "profile_path": "/edpUP1MUFgbAjL2oKGPX35DQGHo.jpg",
+        "credit_id": "52fe43d4c3a36847f8072bf3",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 39011,
+        "known_for_department": "Sound",
+        "name": "Egisto Macchi",
+        "original_name": "Egisto Macchi",
+        "popularity": 0.1691,
+        "profile_path": "/7LuX3UvtTVqeaeb9JrwB8pAbCKo.jpg",
+        "credit_id": "52fe43d4c3a36847f8072bf9",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 223995,
+        "known_for_department": "Sound",
+        "name": "Peter T. Davies",
+        "original_name": "Peter T. Davies",
+        "popularity": 0.1452,
+        "profile_path": null,
+        "credit_id": "60d7939b0b731600455a8d83",
+        "department": "Sound",
+        "job": "Sound Recordist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1178491,
+        "known_for_department": "Writing",
+        "name": "Masolino D'Amico",
+        "original_name": "Masolino D'Amico",
+        "popularity": 0.2106,
+        "profile_path": null,
+        "credit_id": "5bc0c3d1c3a3682d4401cdb2",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 71416,
+        "known_for_department": "Writing",
+        "name": "Franco Solinas",
+        "original_name": "Franco Solinas",
+        "popularity": 0.4538,
+        "profile_path": "/guvjgiq2BPp8H8AlpvmUSLwTuGs.jpg",
+        "credit_id": "5bc0c3dc92514179c701a3f3",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 232013,
+        "known_for_department": "Production",
+        "name": "Norman Priggen",
+        "original_name": "Norman Priggen",
+        "popularity": 0.2993,
+        "profile_path": null,
+        "credit_id": "5bc0c3f30e0a266e5701b6cd",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 39009,
+        "known_for_department": "Directing",
+        "name": "Joseph Losey",
+        "original_name": "Joseph Losey",
+        "popularity": 0.6919,
+        "profile_path": "/sPcG1jKsfCIViiDRJkB0FzH0PJt.jpg",
+        "credit_id": "5bc0c3fe0e0a266e5b01a6d5",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 583100,
+        "known_for_department": "Production",
+        "name": "Josef Shaftel",
+        "original_name": "Josef Shaftel",
+        "popularity": 0.1612,
+        "profile_path": null,
+        "credit_id": "5bc0c40c0e0a266e5401aef2",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 133869,
+        "known_for_department": "Editing",
+        "name": "Reginald Beck",
+        "original_name": "Reginald Beck",
+        "popularity": 0.1199,
+        "profile_path": null,
+        "credit_id": "5bc0c42392514179c10194f5",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 22473,
+        "known_for_department": "Art",
+        "name": "Arrigo Equini",
+        "original_name": "Arrigo Equini",
+        "popularity": 0.1866,
+        "profile_path": null,
+        "credit_id": "5bc0c42e0e0a266e6b01b1f3",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11061,
+        "known_for_department": "Art",
+        "name": "Richard Macdonald",
+        "original_name": "Richard Macdonald",
+        "popularity": 0.3235,
+        "profile_path": null,
+        "credit_id": "5bc0c438c3a3682d4701e54a",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1153580,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Annalisa Nasalli-Rocca",
+        "original_name": "Annalisa Nasalli-Rocca",
+        "popularity": 0.1674,
+        "profile_path": null,
+        "credit_id": "5bc0c4560e0a266e5401af20",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 441,
+        "name": "assassination"
+      },
+      {
+        "id": 4849,
+        "name": "exile"
+      },
+      {
+        "id": 5565,
+        "name": "biography"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "A Stalinist assassin tracks exiled revolutionary Leon Trotsky to Mexico in 1940.",
+          "runtime": 103,
+          "tagline": "For one moment, they hold history in their hands. With one terrible blow, they make it.",
+          "title": "The Assassination of Trotsky"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Trotzkis letzte Tage im mexikanischen Exil sowie die Vorbereitung und Durchführung seiner Ermordung durch einen Beauftragten des sowjetischen Geheimdienstes.",
+          "runtime": 103,
+          "tagline": "",
+          "title": "Das Mädchen und der Mörder"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Один из немногих художественных фильмов, посвящённых трибуну русской революции — Льву Троцкому. Он создан на грани жанров документального детектива, политического триллера и даже мелодрамы об охотящихся и преследуемых. Действие фильма разворачивается в мексиканском Койоакане, последнем убежище основателя Красной Армии. Режиссёр практически полностью реконструировал события семидесятилетней давности: за неудавшимся налётом художника-сталиниста Сикейроса, следует покушение Рамона Меркадера, агента НКВД, поставившего точку в жизни наркомвоенмора...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Убийство Троцкого"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "1940. Lev Trockijt, Lenin egykori küzdőtársát Sztálin száműzi az országból, mivel politikai riválist lát benne. Az orosz forradalmár a mexikói kormánytól kap letelepedési engedélyt, a Mexico Cityben található villát, amelyben lakik éjjel-nappal fegyveres testőrök őrzik. Szükség is van az elővigyázatosságra, hiszen Trockij ellen addig már több sikertelen merényletet is elkövettek. Frank Jackson, a kanadai Sztálin-szimpatizáns mindent elkövet, hogy a gyanakvó politikussal találkozhasson: udvarolni kezd egykori tolmácsnőjének, majd eljuttat vele egy ideológiai cikket azzal a céllal, hogy elnyerje bizalmát.Joseph Losey filmje hiteles kordokumentumok, írások alapján próbálja feltárni az ismert forradalmár utolsó napjainak történetét, és választ keres a politikai fanatizmus, elkötelezettség és paranoia kérdéseire.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Trockij meggyilkolása"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Leone Trotsky, è stato esiliato ad Alma Ati in Kazahistan, da dove è poi riparato in Messico. Qui, assistito dalla moglie, pensa e scrive. Un giorno, è stato ucciso con una picozza con la quale Mercader gli ha sfondato il cranio. Non si sa perché e non si saprà mai. Chiaro che in mano a Losey un film del genere non può non funzionare.",
+          "runtime": 103,
+          "tagline": "",
+          "title": "L'assassinio di Trotsky"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Reconstitution fidèle de l'assassinat du rival de Staline par Jackson qui par l'intermédiaire de Gita, une amie de Trotsky, réussit à gagner sa confiance.",
+          "runtime": 99,
+          "tagline": "L’espace d’un instant, ils tiennent l’histoire entre leurs mains. D’un coup terrible, ils y parviennent.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Tras haber tenido que abandonar la Unión Soviética en 1929, Leon Trotsky acaba exiliado en México. Un agente de Stalin, Frank Jacson, es enviado al país centroamericano con la misión de acabar con él.",
+          "runtime": 103,
+          "tagline": "Por un momento, sostienen la historia en sus manos. Con un golpe terrible, lo hacen.",
+          "title": "El asesinato de Trotsky"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Após abandonar a União Soviética, em 1929, Trotsky consegue asilo no México. Em 1940, na capital, onde cuida de plantas e aparenta levar uma vida simples, um agente de Stalin, o espanhol de codinome Frank Jackson, começa a persegui-lo para assassiná-lo.",
+          "runtime": 103,
+          "tagline": "",
+          "title": "O Assassinato de Trotsky"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Na předměstí Mexiko City prožívá spolu se svou družkou Natálií (Valentina Cortese) podzim života Stalinem vyhnaný Lev Davidovič Trocký (Richard Burton) v přísně střežené usedlosti. 23. května 1940 podnikne komunistické komando útok na Trockého vilu; ten nevyjde a Lev přežije. Trockého překladatelka a fanatická stoupenkyně Gita (Romy Schneider) však již nějakou dobu žije s mužem, který si říká Jackson (Alain Delon) a ve skutečnosti je tajným sovětským agentem... Britský producent Joseph Shaftel plánoval už od roku 1969 film o zavraždění Lva Trockého, jedno…",
+          "runtime": 103,
+          "tagline": "",
+          "title": "Zavraždění Trockého"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "Αφού αναγκάστηκε να φύγει από τη Σοβιετική Ένωση το 1929, ο Τρότσκι έφτασε στο Μεξικό το 1940. Είναι ακόμα ενεργός με την πολιτική. Ο Στάλιν έχει στείλει έναν δολοφόνο, τον Φρανκ Τζάκσον, ο οποίος γίνεται φίλος με ένα νεαρό κομμουνιστή, και προσκαλείται στο σπίτι του Τρότσκι.",
+          "runtime": 103,
+          "tagline": "",
+          "title": "Η Δολοφονία του Τρότσκι"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Após abandonar a União Soviética, em 1929, Trotsky consegue asilo no México. Em 1940, na capital, onde cuida de plantas e aparenta levar uma vida simples, um agente de Stalin, o espanhol de codinome Frank Jackson, começa a persegui-lo para assassiná-lo.",
+          "runtime": 103,
+          "tagline": "",
+          "title": "O Assassinato de Trotsky"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "在被迫离开苏联之后1929年托洛茨基已经在墨西哥成立了1940年。他仍然在忙于政治。斯大林派出了一个刺客，弗兰克·雅克森。雅克森是一个年轻的共产主义者，并邀请托洛茨基的家。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "刺杀托洛茨基"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Mexico Stad, 1940. Na door Stalin te zijn verbannen woont Leon Trotsky (Richard Burton) met zijn vrouw in een zwaar beveiligde villa in Mexico. Hij houdt zich nog steeds bezig met de politiek en dat zint zijn oude vijanden helemaal niet. Huurmoordenaar Jackson (Alain Delon) wordt op Trotsky afgestuurd. Jackson verleidt één van Trotsy's sympathisanten, de lieftallige idealiste Gita Samuels (Romy Schneider), en weet zo door te dringen tot Trotsky's cirkel van vertrouwelingen. Jackson staat op het punt zijn opdracht te voltooien, maar dan nemen de zaken een onverwachte wending...",
+          "runtime": 103,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Филмът e cвoeoбpaзeн шeдьoвъp нa peжиcьopa Джoyзeф Лoyзи и вниĸвa дълбoĸo в пcиxoлoгичecĸия xapaĸтep нa Фpaнĸ Джaĸcън (Aлeн Дeлoн), yбиeцът нa изпpaтeния в изгнaниe pycĸи ĸoмyниcтичecĸи лидep Лeoн Tpoцĸи (Pичъpд Бъpтън).\r Paзĸaзът пpeдcтaвя xpoнoлoгичнo пocлeднитe няĸoлĸo мeceцa oт живoтa нa Tpoцĸи, oт внeзaпнoтo нaпaдeниe пpeз мaй 1940 в двopa, oĸoлo мeĸcиĸaнcĸия зaтвop, ĸъдeтo e Tpoцĸии, дo aвгycт cъщaтa гoдинa, ĸoгaтo ycпявa oпитът зa yбийcтвo нa Джaĸcън. Πo-гoлямa чacт oт филмa пpeдcтaвя пoдpoбнo ĸaĸ нa пpъв пoглeд cвeнливият и миcтepиoзeн Джaĸcън ycпявa дa ce дoбepe дo двopa oĸoлo зaтвopa, пpeдpaзпoлaгaйĸи ceмeйнaтa пpиятeлĸa Гитa Caмюeлc (Poми Шнaйдep), бившa пpeвoдaчĸa. Caмoтният Tpoцĸи, виждaйĸи чacт oт ceбe cи в Джaĸcън, зaпoчвa пocтeпeннo дa ce пpивъpзвa ĸъм нeгo, бeз дa ocъзнaвa, чe caмият Джaĸcън щe e чoвeĸът, ĸoйтo нaĸpaя щe гo yбиe.",
+          "runtime": 98,
+          "tagline": "",
+          "title": "Убийството на Tроцки"
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Trotskin salamurha"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "En stalinistisk lönnmördare spårar den landsflyktige revolutionären Leo Trotskij till Mexiko 1940.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Mordet på Trotskij"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "在被迫離開蘇聯之後 1929 年託洛茨基已經在墨西哥成立了 1940 年。他仍然在忙於政治。斯大林派出了一個刺客，弗蘭克·雅克森。雅克森是一個年輕的共產主義者，並邀請託洛茨基的家。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "刺殺託洛茨基"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "1940年、スターリン主義の暗殺者がメキシコに亡命した革命家レオン・トロツキーを追跡した。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "暗殺者のメロディ"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "HU",
+        "title": "Trockij meggyilkolása",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "L'assassinat de Trotsky",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "CN",
+        "title": "刺杀托洛茨基",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "CN",
+        "title": "刺杀特洛斯基",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "IT",
+        "title": "L'assassinio di Trotsky",
+        "type": "Italian Official Title"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0068226",
+    "wikidata_id": "Q1961792",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mDqnRc7YGvureHZMnJZI3n4FK4D.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ruBlcti4B2ARuBnj5mYjdSkPM3D.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1919
+      },
+      {
+        "aspect_ratio": 1.776,
+        "height": 1081,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4cjbUscCSQ12Ie8FAS0jUt6GdTE.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tpEJIYBvsoEzcMa6RcNZRndFKoo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 19.983,
+        "height": 59,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/a5FewCnpKqYoI4172LRpXTkkL2h.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1179
+      },
+      {
+        "aspect_ratio": 2.815,
+        "height": 233,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fR9O5IlU3jLTrRJipkBeeGZHLNu.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 656
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fBYtcu7BVZAVa8LtvXIUmYO6tuS.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1260,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1p5HLcVo7IMOCOn1ZGP9NPtpeSr.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 840
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/o2XjfpEUFtx4jRqy4jKxZbWj1RU.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rfu3fkkbfDGZOC3wf4sTm8vrXpu.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ob6BvzFTKe3xAmorf95RfhPkAh4.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ltfhel40J7VfjF4AIvFGBP8GCDp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 1200
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "e 14",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1973-01-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1972-03-30T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GR",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1972-04-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PT",
+        "release_dates": [
+          {
+            "certification": "M/12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1973-01-02T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1972-04-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": []
+  }
+}

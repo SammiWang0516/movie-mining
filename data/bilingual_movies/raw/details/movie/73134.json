@@ -1,0 +1,701 @@
+{
+  "adult": false,
+  "backdrop_path": "/fz5rODyDPyIPInB6oaUAaosnJNP.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "",
+  "id": 73134,
+  "imdb_id": "tt0081614",
+  "origin_country": [
+    "FR"
+  ],
+  "original_language": "fr",
+  "original_title": "Tendres Cousines",
+  "overview": "Teenage Julien loves his teenage cousin Julia among flowers in summer of '39 France.",
+  "popularity": 2.9182,
+  "poster_path": "/jITSqc5btIXBRsiZbC3RkZaoY4U.jpg",
+  "production_companies": [
+    {
+      "id": 2359,
+      "logo_path": null,
+      "name": "Stéphan Films",
+      "origin_country": "FR"
+    },
+    {
+      "id": 17085,
+      "logo_path": null,
+      "name": "Filmédis",
+      "origin_country": "FR"
+    },
+    {
+      "id": 47033,
+      "logo_path": null,
+      "name": "Planet-Film",
+      "origin_country": "DE"
+    },
+    {
+      "id": 1009,
+      "logo_path": null,
+      "name": "Crown International Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "DE",
+      "name": "Germany"
+    },
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    }
+  ],
+  "release_date": "1980-11-19",
+  "revenue": 0,
+  "runtime": 92,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "French",
+      "iso_639_1": "fr",
+      "name": "français"
+    },
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Tender Cousins",
+  "video": false,
+  "vote_average": 5.732,
+  "vote_count": 99,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 583985,
+        "known_for_department": "Acting",
+        "name": "Anja Schüte",
+        "original_name": "Anja Schüte",
+        "popularity": 0.844,
+        "profile_path": null,
+        "cast_id": 2,
+        "character": "Julia",
+        "credit_id": "52fe488ec3a368484e0fed1b",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 22209,
+        "known_for_department": "Acting",
+        "name": "Valérie Dumas",
+        "original_name": "Valérie Dumas",
+        "popularity": 0.4076,
+        "profile_path": "/2IwuaaH1sX5Q5yzXss3cole7eHA.jpg",
+        "cast_id": 3,
+        "character": "Poune",
+        "credit_id": "52fe488ec3a368484e0fed1f",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 591975,
+        "known_for_department": "Acting",
+        "name": "Thierry Tevini",
+        "original_name": "Thierry Tevini",
+        "popularity": 0.1086,
+        "profile_path": "/2WrywgS0Z4H4wfAYL5RKaascWXj.jpg",
+        "cast_id": 4,
+        "character": "Julien",
+        "credit_id": "52fe488ec3a368484e0fed23",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 278504,
+        "known_for_department": "Acting",
+        "name": "Évelyne Dandry",
+        "original_name": "Évelyne Dandry",
+        "popularity": 0.3171,
+        "profile_path": "/jNzwbnUd6Rdz6Gu4I2NgsLqR2xB.jpg",
+        "cast_id": 5,
+        "character": "Tante Adèle",
+        "credit_id": "52fe488ec3a368484e0fed27",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 236625,
+        "known_for_department": "Acting",
+        "name": "Elisa Servier",
+        "original_name": "Elisa Servier",
+        "popularity": 0.3629,
+        "profile_path": "/oluStLMFiw4cE9hR19mZlJRyY6f.jpg",
+        "cast_id": 8,
+        "character": "Claire",
+        "credit_id": "52fe488ec3a368484e0fed37",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 9766,
+        "known_for_department": "Acting",
+        "name": "Macha Méril",
+        "original_name": "Macha Méril",
+        "popularity": 1.3146,
+        "profile_path": "/6OR2ZNsGuwX8Nn1OAXe99wthNfN.jpg",
+        "cast_id": 9,
+        "character": "Mère de Julien",
+        "credit_id": "52fe488ec3a368484e0fed3b",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 18566,
+        "known_for_department": "Acting",
+        "name": "Pierre Vernier",
+        "original_name": "Pierre Vernier",
+        "popularity": 0.6334,
+        "profile_path": "/dWs5v3iTFV0tzKQU67jk9DHhZuf.jpg",
+        "cast_id": 10,
+        "character": "Père de Julien",
+        "credit_id": "60111a3b0816c7003f7ee51c",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 589127,
+        "known_for_department": "Acting",
+        "name": "Gaëlle Legrand",
+        "original_name": "Gaëlle Legrand",
+        "popularity": 0.4983,
+        "profile_path": "/14qd5IbTyxrYOtn9iau2cxRXiep.jpg",
+        "cast_id": 11,
+        "character": "Mathilde",
+        "credit_id": "61d3c18b001bbd00432d0ba4",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 24930,
+        "known_for_department": "Acting",
+        "name": "Fanny Bastien",
+        "original_name": "Fanny Bastien",
+        "popularity": 0.4755,
+        "profile_path": "/pDqtAaRKXVVyabPOhqjzU11Abtw.jpg",
+        "cast_id": 12,
+        "character": "Angèle",
+        "credit_id": "61d3c1b422f5d70069f303ba",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 48583,
+        "known_for_department": "Directing",
+        "name": "Anne Fontaine",
+        "original_name": "Anne Fontaine",
+        "popularity": 0.5434,
+        "profile_path": "/ritRajmdwAu9mhAccRVgINEF6Rv.jpg",
+        "cast_id": 13,
+        "character": "Justine",
+        "credit_id": "61d3c20d944a575573c17b69",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3369128,
+        "known_for_department": "Acting",
+        "name": "Carmen Weber",
+        "original_name": "Carmen Weber",
+        "popularity": 0.0542,
+        "profile_path": null,
+        "cast_id": 14,
+        "character": "Madeleine",
+        "credit_id": "61d3c3c466a7c30069d78229",
+        "order": 10
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 188517,
+        "known_for_department": "Directing",
+        "name": "David Hamilton",
+        "original_name": "David Hamilton",
+        "popularity": 0.6219,
+        "profile_path": "/1YZ2YR4Gz25kKNmZ8jRJt5RXdH0.jpg",
+        "credit_id": "52fe488ec3a368484e0fed17",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 585666,
+        "known_for_department": "Acting",
+        "name": "Josiane Lévêque",
+        "original_name": "Josiane Lévêque",
+        "popularity": 0.3719,
+        "profile_path": "/m3jfRiO9ZLNE62YGfJvkagYUZSq.jpg",
+        "credit_id": "52fe488ec3a368484e0fed2d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1196798,
+        "known_for_department": "Writing",
+        "name": "Pascal Lainé",
+        "original_name": "Pascal Lainé",
+        "popularity": 0.3527,
+        "profile_path": null,
+        "credit_id": "52fe488ec3a368484e0fed33",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 35844,
+        "known_for_department": "Editing",
+        "name": "Jean-Bernard Bonis",
+        "original_name": "Jean-Bernard Bonis",
+        "popularity": 0.0525,
+        "profile_path": null,
+        "credit_id": "62a0a5eb65e0a21610e2e80d",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 20939,
+        "known_for_department": "Camera",
+        "name": "Bernard Daillencourt",
+        "original_name": "Bernard Daillencourt",
+        "popularity": 0.2606,
+        "profile_path": null,
+        "credit_id": "62a0a5f17d5db5086a54ff12",
+        "department": "Camera",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 612,
+        "name": "hotel"
+      },
+      {
+        "id": 4438,
+        "name": "cousin"
+      },
+      {
+        "id": 9840,
+        "name": "romance"
+      },
+      {
+        "id": 14714,
+        "name": "summer vacation"
+      },
+      {
+        "id": 257649,
+        "name": "cousins in love"
+      },
+      {
+        "id": 325784,
+        "name": "comforting"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Teenage Julien loves his teenage cousin Julia among flowers in summer of '39 France.",
+          "runtime": 92,
+          "tagline": "",
+          "title": "Tender Cousins"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Sommer 1939 in der Provence. Der vierzehnjährige Julien besucht seine Familie in einem kleinen Hotel auf dem Land, mit ihnen unter anderem ein deutscher Wissenschaftler und seine Tochter. Julien ist in seine etwas ältere Cousine Julia verliebt, die ihn jedoch ignoriert. Dann zieht auch noch Charles ein, ein Mittzwanziger, der Julia den Hof macht. Julien versucht alles Mögliche, um seine Angebetete zu erreichen. Dabei macht ihm die Tochter Liselotte des Wissenschaftlers Professor Schönberg Avancen. Dann bricht der Zweite Weltkrieg aus, und die Männer müssen zum Militär. Nun werden Männer knapp, und selbst Julien wird für Frauen interessant. Unter anderem versucht ihn das Dienstmädchen zu verführen, was Juliens Mutter unterbindet. Sein erstes Mal hat Julien dann in der Scheune mit einem anderen Dienstmädchen.",
+          "runtime": 85,
+          "tagline": "Ein Sommer voller Leidenschaft...",
+          "title": "Zärtliche Cousinen"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Действие этой картины происходит во Франции в деревне в 1939 году. 14-летний мальчик влюблен в своих кузин. Каждая из них по очереди пытается его совратить.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Нежные кузины"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Juin 1939. Julien, quinze ans, vient passer ses grandes vacances dans le domaine campagnard de ses parents. Avec eux se trouvent un savant allemand, le professeur Unrath, et sa fille; Lieselotte. Julien est amoureux de sa cousine Julia, un peu plus âgée que lui, mais celle-ci l'ignore. Charles, un jeune homme d'une vingtaine d'année, fait la cour à Julia. Julien fait tout ce qu'il peut pour séduire sa dulcinée, mais c'est Lieselotte qui lui fait des avances. C'est alors que la guerre éclate ; les hommes doivent partir pour l'armée. Maintenant il y a un peu moins d'hommes, le jeune Julien devient intéressant pour les femmes. Entre autres, il essaie de séduire la femme de chambre, mais sa mère l'en empêche. Au bout du compte, Julien et Julia peuvent se retrouver discrètement et vivre une première fois très romantique.",
+          "runtime": 92,
+          "tagline": "",
+          "title": "Tendres cousines"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Verano de 1939, en la Provenza francesa. Un adolescente de 14 años, Julien, se enamora de su prima Julia, que se aloja con su familia en un pequeño hotel cercano. Pero Julia está enamorada de Charles, otro huésped del hotel, un veinteañero que también desea a la joven.",
+          "runtime": 90,
+          "tagline": "",
+          "title": "Tiernas primas"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "1939年夏天，法国的普罗旺斯，朱丽娅和他的家人一起住在小酒店里，她14岁的表弟朱利安迷恋她，朱丽娅却毫不理睬。此时酒店的客人查尔斯，不顾自己已经订婚，盯上了这个女孩……",
+          "runtime": 0,
+          "tagline": "",
+          "title": "十八岁未嫁时"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Verão 1939, em Provence, Julien, uma adolescente de 14 anos, apaixona-se pela sua prima Júlia, que fica com a sua família num pequeno hotel das proximidades. Mas Júlia está apaixonada por Charles, um outro hóspede do hotel,  que também a quer.",
+          "runtime": 86,
+          "tagline": "",
+          "title": "Primas"
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "ג'וליאן, נער בן 14 מאוהב בדודה שלו ג'וליה...",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "In una villa di campagna del 1939, l’ancora adolescente Giuliano è innamorato della cugina Giulia che lo trascura, è appassionata di cavalli e si sente attirata da Carlo, giovane ufficiale fidanzato di Chiara, sorella maggiore di Giuliano. Intanto Betty, sorella maggiore di Giulia lo corteggia ma Giuliano non le bada, tutto immerso nei suoi sogni e nelle sue delusioni…",
+          "runtime": 92,
+          "tagline": "",
+          "title": "Tenere cugine"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Fransa'nın Provence kentinde 1939 yazında geçen filmde 14 yaşındaki Julien, ailesi ile birlikte küçük otellerinde yaşayan kuzeni Julia'yı iplemez, onu görmezden gelir. Sebebi ise kızın kendinden küçük olmasıdır.. Sonra Julia otele konuk olarak gelen Charles ' a abayı yakar.Üstelik Charles nişanlıdır.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Fesat Kuzenler"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "1939年夏天，法國的普羅旺斯，14歲的少年朱利安迷戀自己的表姐朱麗婭，朱麗婭和他的家一一起住在小酒店裡，不幸的是，她不理睬他，因為她比這個表弟在好幾歲。此時酒店的客人查爾斯，一個可恥的20多歲的年輕人，不顧自己已經訂了婚，盯上了這個女孩，加入了這場競爭遊戲……",
+          "runtime": 0,
+          "tagline": "",
+          "title": "十八歲未嫁時"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "1939년 여름, 프랑스 프로방에 살고 있는 14세의 줄리앙은 작은 호텔에서 가족과 함께 사는 그의 사촌 줄리아에게 반하게 된다. 하지만 줄리아는 그를 무시한다. 그러던 중 독일이 전쟁을 선포하며 둘은 알 수 없는 운명의 갈림길에 서게 되는데…",
+          "runtime": 0,
+          "tagline": "",
+          "title": "말타는 소녀"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "テンダーカズン"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "O 15χρονος Ζυλιέν καταφθάνει στο εξοχικό της οικογένειας κάπου στην επαρχία της Γαλλίας. Είναι ερωτευμένος με την κατά ένα χρόνο μεγαλύτερη εξαδέλφη του τη Τζούλια, ενώ δέχεται καθημερινά την πολιορκία της μικρότερης ξαδέρφης του Πουν. Η Τζούλια αδιαφορεί και τον πικάρει φλερτάροντας με τον Σαρλ, αρραβωνιαστικό της αδερφής του Ζυλιέν. Στο εξοχικό φιλοξενούνται και πολλά άλλα πρόσωπα αφού οι οικονομικές δυσκολίες οδήγησαν την οικογένεια του Ζυλιέν να το μετατρέψει σε μια άτυπη πανσιόν.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Τρυφερές Εξαδέλφες"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Tiernas primas"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Com o início da Segunda Guerra Mundial, o súbito chamado às armas enviará os homens da fazenda de uma família para a frente, deixando um adolescente sozinho com as demais mulheres, necessitado de um abraço e possivelmente um beijo ousado.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Primeiras Carícias"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "IT",
+        "title": "Tenere cugine",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "TW",
+        "title": "妖情兩姐妹",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "KR",
+        "title": "말 타는 소녀",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DE",
+        "title": "Zärtliche Cousinen - Ein Sommer voller Leidenschaft",
+        "type": "DVD"
+      },
+      {
+        "iso_3166_1": "GB",
+        "title": "Cousins in Love",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0081614",
+    "wikidata_id": "Q247365",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 992,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fz5rODyDPyIPInB6oaUAaosnJNP.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1764
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 864,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qHYJbusjGE1ahdpdstQRGg7EMU8.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1536
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 795,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/o4IjYTVjfg89bG3oJqUnURp7MgW.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1414
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 992,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fk4XeYkPqFLbXuuzmqNCQZ8fr9r.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1764
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bdpGQ98BYMSNsOSJu7AxKpK4E5N.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [],
+    "posters": []
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1981-03-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1980-11-19T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1980-12-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tendres Cousines Tender Cousins 1980 Trailer HD",
+        "key": "5h0TDJ5viHw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6029f5cb54f6eb003e4c115a",
+        "published_at": "2019-01-28T17:01:18.000Z"
+      }
+    ]
+  }
+}

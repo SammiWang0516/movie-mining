@@ -1,0 +1,4574 @@
+{
+  "adult": false,
+  "backdrop_path": "/5RQ5SIcrtKeUYeYeJLRTljR8LcN.jpg",
+  "belongs_to_collection": null,
+  "budget": 15000000,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "",
+  "id": 2039,
+  "imdb_id": "tt0093565",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Moonstruck",
+  "overview": "37-year-old Italian-American widow Loretta Castorini believes she is unlucky in love, and so accepts a marriage proposal from her boyfriend Johnny, even though she doesn't love him. When she meets his estranged younger brother Ronny, an emotional and passionate man, she finds herself drawn to him. She tries to resist, but Ronny, who blames his brother for the loss of his hand, has no scruples about aggressively pursuing her while Johnny is out of the country. As Loretta falls for Ronny, she learns that she's not the only one in her family with a secret romance.",
+  "popularity": 5.4008,
+  "poster_path": "/2mnVWpvsHEHHnfvLn1NXYVvBGl5.jpg",
+  "production_companies": [
+    {
+      "id": 67823,
+      "logo_path": null,
+      "name": "Star Partners",
+      "origin_country": ""
+    },
+    {
+      "id": 21,
+      "logo_path": "/usUnaYV6hQnlVAXP6r4HwrlLFPG.png",
+      "name": "Metro-Goldwyn-Mayer",
+      "origin_country": "US"
+    },
+    {
+      "id": 216321,
+      "logo_path": null,
+      "name": "Patrick Palmer & Norman Jewison Productions",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1987-12-16",
+  "revenue": 122100000,
+  "runtime": 102,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Life. Family. Love.",
+  "title": "Moonstruck",
+  "video": false,
+  "vote_average": 6.8,
+  "vote_count": 1172,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 38225,
+        "known_for_department": "Acting",
+        "name": "Cher",
+        "original_name": "Cher",
+        "popularity": 1.6851,
+        "profile_path": "/yDglV70XMu2cBWZigp5Jxd4etfv.jpg",
+        "cast_id": 11,
+        "character": "Loretta Castorini",
+        "credit_id": "52fe432fc3a36847f8040c2d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2963,
+        "known_for_department": "Acting",
+        "name": "Nicolas Cage",
+        "original_name": "Nicolas Cage",
+        "popularity": 8.1234,
+        "profile_path": "/y1RtezurZYveYkVNRht7CwEgSYY.jpg",
+        "cast_id": 12,
+        "character": "Ronny Cammareri",
+        "credit_id": "52fe432fc3a36847f8040c31",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 14830,
+        "known_for_department": "Acting",
+        "name": "Vincent Gardenia",
+        "original_name": "Vincent Gardenia",
+        "popularity": 0.8706,
+        "profile_path": "/xoJsXDJTNV4MUCqciN3ThcQrPdP.jpg",
+        "cast_id": 13,
+        "character": "Cosmo Castorini",
+        "credit_id": "52fe432fc3a36847f8040c35",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3019,
+        "known_for_department": "Acting",
+        "name": "Olympia Dukakis",
+        "original_name": "Olympia Dukakis",
+        "popularity": 1.017,
+        "profile_path": "/pwoIzB9QSjKkWORQ7SpetnxFizf.jpg",
+        "cast_id": 14,
+        "character": "Rose Castorini",
+        "credit_id": "52fe432fc3a36847f8040c39",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1004,
+        "known_for_department": "Acting",
+        "name": "Danny Aiello",
+        "original_name": "Danny Aiello",
+        "popularity": 1.4425,
+        "profile_path": "/2WiZ8SkiFU355GUT2QuSPlenrfM.jpg",
+        "cast_id": 15,
+        "character": "Mr. Johnny Cammareri",
+        "credit_id": "52fe432fc3a36847f8040c3d",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 20972,
+        "known_for_department": "Acting",
+        "name": "Julie Bovasso",
+        "original_name": "Julie Bovasso",
+        "popularity": 0.5673,
+        "profile_path": "/q0VH5NSnsHnhgZxe6SufKQ63Y6Q.jpg",
+        "cast_id": 16,
+        "character": "Rita Cappomaggi",
+        "credit_id": "52fe432fc3a36847f8040c41",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4251,
+        "known_for_department": "Acting",
+        "name": "John Mahoney",
+        "original_name": "John Mahoney",
+        "popularity": 1.9452,
+        "profile_path": "/paVSw7Brdp6MKa2j4UPukA0KHs3.jpg",
+        "cast_id": 17,
+        "character": "Perry",
+        "credit_id": "52fe432fc3a36847f8040c45",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 20973,
+        "known_for_department": "Acting",
+        "name": "Louis Guss",
+        "original_name": "Louis Guss",
+        "popularity": 0.6309,
+        "profile_path": "/hz5Akuh4QcqitlifYwDiZ9ut6Tr.jpg",
+        "cast_id": 18,
+        "character": "Raymond Capomaggi",
+        "credit_id": "52fe432fc3a36847f8040c49",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2371,
+        "known_for_department": "Acting",
+        "name": "Feodor Chaliapin Jr.",
+        "original_name": "Feodor Chaliapin Jr.",
+        "popularity": 0.5426,
+        "profile_path": "/5UGVHeLTHgKyO9SiJ4rrtpRWQHI.jpg",
+        "cast_id": 19,
+        "character": "Old Man",
+        "credit_id": "52fe432fc3a36847f8040c4d",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 20974,
+        "known_for_department": "Acting",
+        "name": "Anita Gillette",
+        "original_name": "Anita Gillette",
+        "popularity": 0.7844,
+        "profile_path": "/l3L12TDB1napZ9NeUgJbKIG4V4E.jpg",
+        "cast_id": 20,
+        "character": "Mona",
+        "credit_id": "52fe432fc3a36847f8040c51",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12514,
+        "known_for_department": "Acting",
+        "name": "Leonardo Cimino",
+        "original_name": "Leonardo Cimino",
+        "popularity": 0.5022,
+        "profile_path": "/5SOh1zLMevY2O1AW3HiV1Mf4t2h.jpg",
+        "cast_id": 25,
+        "character": "Felix",
+        "credit_id": "599da4299251411f5102121e",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 734,
+        "known_for_department": "Acting",
+        "name": "Paula Trueman",
+        "original_name": "Paula Trueman",
+        "popularity": 0.6868,
+        "profile_path": "/38tYhKFOAenjMqQdQYHa12cvGvE.jpg",
+        "cast_id": 26,
+        "character": "Lucy",
+        "credit_id": "599da4889251411f4a020d78",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 20975,
+        "known_for_department": "Acting",
+        "name": "Nada Despotovich",
+        "original_name": "Nada Despotovich",
+        "popularity": 1.0591,
+        "profile_path": "/40Bqh3VoQlzdVmATLzfgSsdk6bX.jpg",
+        "cast_id": 21,
+        "character": "Chrissy",
+        "credit_id": "52fe432fc3a36847f8040c55",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4887,
+        "known_for_department": "Acting",
+        "name": "Joe Grifasi",
+        "original_name": "Joe Grifasi",
+        "popularity": 0.9848,
+        "profile_path": "/30c0szBZvqsk3nuOgg2A9PeSQFt.jpg",
+        "cast_id": 49,
+        "character": "Shy Waiter",
+        "credit_id": "599dabff9251411f4a0215c5",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1161047,
+        "known_for_department": "Acting",
+        "name": "Gina DeAngeles",
+        "original_name": "Gina DeAngeles",
+        "popularity": 0.1173,
+        "profile_path": null,
+        "cast_id": 97,
+        "character": "Old Crone",
+        "credit_id": "63832efcb3316b007bdebba2",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 11902,
+        "known_for_department": "Acting",
+        "name": "Robin Bartlett",
+        "original_name": "Robin Bartlett",
+        "popularity": 0.8867,
+        "profile_path": "/94OpCjYBbxIoCtJpFWAlFQornKO.jpg",
+        "cast_id": 98,
+        "character": "Barbara",
+        "credit_id": "63832f03b3316b007bdebba7",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1276096,
+        "known_for_department": "Acting",
+        "name": "Helen Hanft",
+        "original_name": "Helen Hanft",
+        "popularity": 0.4823,
+        "profile_path": "/xSflEx8U8j8X8USuKKjptX3pL0q.jpg",
+        "cast_id": 99,
+        "character": "Lotte",
+        "credit_id": "63832f0b229ae21597d358b6",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4192,
+        "known_for_department": "Acting",
+        "name": "David S. Howard",
+        "original_name": "David S. Howard",
+        "popularity": 0.3762,
+        "profile_path": null,
+        "cast_id": 100,
+        "character": "Irv",
+        "credit_id": "63832f141b157d00b7862723",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1191737,
+        "known_for_department": "Acting",
+        "name": "Robert Weil",
+        "original_name": "Robert Weil",
+        "popularity": 0.4725,
+        "profile_path": "/icVsPaCdcX09Z2XU2jUrsfTfzxm.jpg",
+        "cast_id": 101,
+        "character": "Bobo",
+        "credit_id": "63832f2d1b157d00c9f86461",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 33457,
+        "known_for_department": "Acting",
+        "name": "Amy Aquino",
+        "original_name": "Amy Aquino",
+        "popularity": 6.843,
+        "profile_path": "/59E061EJyEl2CLcBd12p9Vi7q0B.jpg",
+        "cast_id": 102,
+        "character": "Bonnie",
+        "credit_id": "63832f341b157d0085eb753e",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 119867,
+        "known_for_department": "Acting",
+        "name": "Tony Azito",
+        "original_name": "Tony Azito",
+        "popularity": 0.5757,
+        "profile_path": "/piuGsKKfRHoGCakZCPLbJ0kmi7u.jpg",
+        "cast_id": 103,
+        "character": "Conti",
+        "credit_id": "63832f3c229ae215811648d7",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1373773,
+        "known_for_department": "Acting",
+        "name": "Frank Gio",
+        "original_name": "Frank Gio",
+        "popularity": 0.3396,
+        "profile_path": "/tTGlVznd2p35AlKWGPmcTQRVJr2.jpg",
+        "cast_id": 104,
+        "character": "Florist",
+        "credit_id": "63832f45a410c800a432fbc7",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 27686,
+        "known_for_department": "Acting",
+        "name": "Ann McDonough",
+        "original_name": "Ann McDonough",
+        "popularity": 0.8268,
+        "profile_path": null,
+        "cast_id": 105,
+        "character": "Nancy",
+        "credit_id": "63832f542e069702a803c9f9",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 51532,
+        "known_for_department": "Acting",
+        "name": "John Christopher Jones",
+        "original_name": "John Christopher Jones",
+        "popularity": 0.6315,
+        "profile_path": "/sfibl2Fsjjiqys78qXRGjXXxZIC.jpg",
+        "cast_id": 106,
+        "character": "Lowell",
+        "credit_id": "63832f5eb3316b0096b3c031",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1790303,
+        "known_for_department": "Acting",
+        "name": "Lisa Howard",
+        "original_name": "Lisa Howard",
+        "popularity": 0.6592,
+        "profile_path": "/fXdxDl3jeS02aFmOGiMs5uRZoiR.jpg",
+        "cast_id": 107,
+        "character": "Patricia",
+        "credit_id": "63832f692e06970292e3a11e",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 184481,
+        "known_for_department": "Acting",
+        "name": "Cynthia Dale",
+        "original_name": "Cynthia Dale",
+        "popularity": 0.6882,
+        "profile_path": "/6nz1cPZvxJqtC6X7rj37h4A4m2m.jpg",
+        "cast_id": 108,
+        "character": "Sheila",
+        "credit_id": "63832f71229ae215811648e7",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3804533,
+        "known_for_department": "Acting",
+        "name": "Anthony Messuri",
+        "original_name": "Anthony Messuri",
+        "popularity": 0.021,
+        "profile_path": null,
+        "cast_id": 109,
+        "character": "Priest",
+        "credit_id": "63832f852e06970245e681b6",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1875259,
+        "known_for_department": "Acting",
+        "name": "Martha Collins",
+        "original_name": "Martha Collins",
+        "popularity": 0.0388,
+        "profile_path": null,
+        "cast_id": 110,
+        "character": "Mimi",
+        "credit_id": "63832f8db3316b00aff4cd35",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1875260,
+        "known_for_department": "Acting",
+        "name": "John Fanning",
+        "original_name": "John Fanning",
+        "popularity": 0.0351,
+        "profile_path": null,
+        "cast_id": 111,
+        "character": "Rodolfo",
+        "credit_id": "63832fa0fb834600cb20601b",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1875261,
+        "known_for_department": "Acting",
+        "name": "Antonia Minella",
+        "original_name": "Antonia Minella",
+        "popularity": 0.0,
+        "profile_path": null,
+        "cast_id": 112,
+        "character": "Vesta",
+        "credit_id": "63832fa8fb834600b2946ba5",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 52711,
+        "known_for_department": "Acting",
+        "name": "Nicholas Pasco",
+        "original_name": "Nicholas Pasco",
+        "popularity": 0.3487,
+        "profile_path": "/bp4cg7ln6bnB2DP6ogx3C45jxPq.jpg",
+        "cast_id": 113,
+        "character": "Eddie",
+        "credit_id": "63832faf1b157d0097164a10",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2941615,
+        "known_for_department": "Acting",
+        "name": "Al Therrien",
+        "original_name": "Al Therrien",
+        "popularity": 0.148,
+        "profile_path": null,
+        "cast_id": 114,
+        "character": "Bob",
+        "credit_id": "63832fbfa410c800c8855b59",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1875268,
+        "known_for_department": "Acting",
+        "name": "Lou Pitoscia",
+        "original_name": "Lou Pitoscia",
+        "popularity": 0.1268,
+        "profile_path": null,
+        "cast_id": 115,
+        "character": "Mook",
+        "credit_id": "63833044a410c800d00be4be",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3804538,
+        "known_for_department": "Acting",
+        "name": "Gilberto Godoy",
+        "original_name": "Gilberto Godoy",
+        "popularity": 0.0052,
+        "profile_path": null,
+        "cast_id": 116,
+        "character": "Rocco",
+        "credit_id": "63833053229ae21597d3590d",
+        "order": 33
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1225378,
+        "known_for_department": "Acting",
+        "name": "Louis Di Bianco",
+        "original_name": "Louis Di Bianco",
+        "popularity": 0.2951,
+        "profile_path": "/3trabVKLgCrMWu5L6f0k2v0lzJG.jpg",
+        "cast_id": 117,
+        "character": "Jimmy",
+        "credit_id": "6383305aa410c800a432fc17",
+        "order": 34
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3804539,
+        "known_for_department": "Acting",
+        "name": "Betti Orsatti",
+        "original_name": "Betti Orsatti",
+        "popularity": 0.0929,
+        "profile_path": null,
+        "cast_id": 118,
+        "character": "Woman in Hair Salon",
+        "credit_id": "6383306ab3316b0096b3c078",
+        "order": 35
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3804540,
+        "known_for_department": "Acting",
+        "name": "Michael Barbaro",
+        "original_name": "Michael Barbaro",
+        "popularity": 0.0616,
+        "profile_path": null,
+        "cast_id": 119,
+        "character": "Pietro",
+        "credit_id": "63833099b3316b00aff4cd74",
+        "order": 36
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1875280,
+        "known_for_department": "Acting",
+        "name": "Antonio Pariselli",
+        "original_name": "Antonio Pariselli",
+        "popularity": 0.0208,
+        "profile_path": null,
+        "cast_id": 120,
+        "character": "Franco",
+        "credit_id": "638330a3229ae21572a8c4e5",
+        "order": 37
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3804541,
+        "known_for_department": "Acting",
+        "name": "Corrado Gianna",
+        "original_name": "Corrado Gianna",
+        "popularity": 0.0204,
+        "profile_path": null,
+        "cast_id": 121,
+        "character": "Old Man",
+        "credit_id": "638330abfb8346009960146c",
+        "order": 38
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 159887,
+        "known_for_department": "Acting",
+        "name": "Tommy Hollis",
+        "original_name": "Tommy Hollis",
+        "popularity": 0.5598,
+        "profile_path": "/wfujtsSzR7NY4R0V2t0lFMl0UE1.jpg",
+        "cast_id": 122,
+        "character": "Parking Attendant",
+        "credit_id": "638330b4b3316b0084a7b5e1",
+        "order": 39
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1720336,
+        "known_for_department": "Acting",
+        "name": "Matt Myers",
+        "original_name": "Matt Myers",
+        "popularity": 0.1289,
+        "profile_path": null,
+        "cast_id": 123,
+        "character": "Cab Driver",
+        "credit_id": "638330c5b3316b007bdebc09",
+        "order": 40
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3804542,
+        "known_for_department": "Acting",
+        "name": "Michael Dunster",
+        "original_name": "Michael Dunster",
+        "popularity": 0.0129,
+        "profile_path": null,
+        "cast_id": 124,
+        "character": "P.A. Announcer",
+        "credit_id": "638330d0fb834600cb20605e",
+        "order": 41
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3804543,
+        "known_for_department": "Acting",
+        "name": "Stella Bruno",
+        "original_name": "Stella Bruno",
+        "popularity": 0.0426,
+        "profile_path": null,
+        "cast_id": 125,
+        "character": "Old Woman",
+        "credit_id": "638330da2e06970292e3a164",
+        "order": 42
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 997436,
+        "known_for_department": "Acting",
+        "name": "Mimi Cecchini",
+        "original_name": "Mimi Cecchini",
+        "popularity": 0.1037,
+        "profile_path": null,
+        "cast_id": 126,
+        "character": "Old Woman",
+        "credit_id": "638330e1a410c8008482e4ff",
+        "order": 43
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1875284,
+        "known_for_department": "Acting",
+        "name": "Mimi Lizio",
+        "original_name": "Mimi Lizio",
+        "popularity": 0.047,
+        "profile_path": null,
+        "cast_id": 127,
+        "character": "Ruby",
+        "credit_id": "638330ec1b157d00c9f864d1",
+        "order": 44
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1503395,
+        "known_for_department": "Acting",
+        "name": "Tim Koetting",
+        "original_name": "Tim Koetting",
+        "popularity": 0.1896,
+        "profile_path": null,
+        "cast_id": 128,
+        "character": "Al",
+        "credit_id": "638330f5229ae21572a8c500",
+        "order": 45
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1875287,
+        "known_for_department": "Acting",
+        "name": "Gerard Flannery",
+        "original_name": "Gerard Flannery",
+        "popularity": 0.0438,
+        "profile_path": null,
+        "cast_id": 129,
+        "character": "Harvey",
+        "credit_id": "63833104b3316b0084a7b600",
+        "order": 46
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3804545,
+        "known_for_department": "Acting",
+        "name": "Robert Payson",
+        "original_name": "Robert Payson",
+        "popularity": 0.0,
+        "profile_path": null,
+        "cast_id": 130,
+        "character": "Man at Bar",
+        "credit_id": "6383310bb3316b00b9cb988a",
+        "order": 47
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 11483,
+        "known_for_department": "Acting",
+        "name": "Catherine Scorsese",
+        "original_name": "Catherine Scorsese",
+        "popularity": 0.3692,
+        "profile_path": "/gQvsfbecS75QeJ0JNex7r5Yf6Z1.jpg",
+        "cast_id": 131,
+        "character": "Customer at Bakery",
+        "credit_id": "63833115fb834600b2946bfd",
+        "order": 48
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3804546,
+        "known_for_department": "Acting",
+        "name": "Jack K. Tsirakis",
+        "original_name": "Jack K. Tsirakis",
+        "popularity": 0.037,
+        "profile_path": null,
+        "cast_id": 132,
+        "character": "Bar Patron",
+        "credit_id": "63833127229ae21581164964",
+        "order": 49
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2975713,
+        "known_for_department": "Acting",
+        "name": "Stephany Hitchcock",
+        "original_name": "Stephany Hitchcock",
+        "popularity": 0.0639,
+        "profile_path": null,
+        "cast_id": 136,
+        "character": "Flight Attendant (uncredited)",
+        "credit_id": "638331e7fb834600996014cc",
+        "order": 50
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1720922,
+        "known_for_department": "Acting",
+        "name": "David Hummel",
+        "original_name": "David Hummel",
+        "popularity": 0.1751,
+        "profile_path": "/3IlLXIpLC7JO7V4mCjE4E3kcE5r.jpg",
+        "cast_id": 137,
+        "character": "Opera Patron (uncredited)",
+        "credit_id": "638331faa410c800c8855c0d",
+        "order": 51
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 161903,
+        "known_for_department": "Acting",
+        "name": "Cathy Ladman",
+        "original_name": "Cathy Ladman",
+        "popularity": 0.409,
+        "profile_path": "/pdSjWQTVdI77wiZjrhs7vI3nT5e.jpg",
+        "cast_id": 138,
+        "character": "Beautician in Hair Salon (uncredited)",
+        "credit_id": "6383320e2e06970292e3a1c6",
+        "order": 52
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1016303,
+        "known_for_department": "Acting",
+        "name": "Peter Austin Noto",
+        "original_name": "Peter Austin Noto",
+        "popularity": 0.1904,
+        "profile_path": null,
+        "cast_id": 139,
+        "character": "Opera Patron (uncredited)",
+        "credit_id": "63833227229ae2155c533fdc",
+        "order": 53
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1720926,
+        "known_for_department": "Acting",
+        "name": "Helen Proimos",
+        "original_name": "Helen Proimos",
+        "popularity": 0.0577,
+        "profile_path": "/zkWLvR5k8xmkJfBps9h2la1nC62.jpg",
+        "cast_id": 140,
+        "character": "Opera Patron (uncredited)",
+        "credit_id": "63833232b3316b007f3beec1",
+        "order": 54
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1006721,
+        "known_for_department": "Acting",
+        "name": "Charles Scorsese",
+        "original_name": "Charles Scorsese",
+        "popularity": 0.4787,
+        "profile_path": "/x0dyaw0UQDH3Pw4TyITux2hphqV.jpg",
+        "cast_id": 141,
+        "character": "Customer at Bakery (uncredited)",
+        "credit_id": "63833247fb834600996014f0",
+        "order": 55
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 98120,
+        "known_for_department": "Acting",
+        "name": "Bret McCormick",
+        "original_name": "Bret McCormick",
+        "popularity": 0.3248,
+        "profile_path": "/wfzE0TG4YpDIQ750TelcmML19MZ.jpg",
+        "cast_id": 227,
+        "character": "Angry Passenger (uncredited)",
+        "credit_id": "680bb7af15a1d5a614ab8702",
+        "order": 56
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 13563,
+        "known_for_department": "Directing",
+        "name": "Norman Jewison",
+        "original_name": "Norman Jewison",
+        "popularity": 0.6729,
+        "profile_path": "/1lAQLc0csazVyRYpYgvePpOoKG7.jpg",
+        "credit_id": "52fe432fc3a36847f8040c23",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 13563,
+        "known_for_department": "Directing",
+        "name": "Norman Jewison",
+        "original_name": "Norman Jewison",
+        "popularity": 0.6729,
+        "profile_path": "/1lAQLc0csazVyRYpYgvePpOoKG7.jpg",
+        "credit_id": "52fe432fc3a36847f8040c29",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 20968,
+        "known_for_department": "Art",
+        "name": "Philip Rosenberg",
+        "original_name": "Philip Rosenberg",
+        "popularity": 0.2369,
+        "profile_path": null,
+        "credit_id": "52fe432fc3a36847f8040bff",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10829,
+        "known_for_department": "Production",
+        "name": "Patrick J. Palmer",
+        "original_name": "Patrick J. Palmer",
+        "popularity": 0.1973,
+        "profile_path": null,
+        "credit_id": "52fe432fc3a36847f8040c1d",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 20967,
+        "known_for_department": "Sound",
+        "name": "Dick Hyman",
+        "original_name": "Dick Hyman",
+        "popularity": 0.1964,
+        "profile_path": "/zC4w5WRVskj2Uu4Cu9osdgC82kT.jpg",
+        "credit_id": "52fe432fc3a36847f8040bf9",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 20969,
+        "known_for_department": "Production",
+        "name": "Bonnie Palef",
+        "original_name": "Bonnie Palef",
+        "popularity": 0.1011,
+        "profile_path": null,
+        "credit_id": "52fe432fc3a36847f8040c17",
+        "department": "Production",
+        "job": "Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10639,
+        "known_for_department": "Camera",
+        "name": "David Watkin",
+        "original_name": "David Watkin",
+        "popularity": 0.7263,
+        "profile_path": "/gQgs7HEjs2pYI7tm4oL4C6hf5EP.jpg",
+        "credit_id": "52fe432fc3a36847f8040c0b",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 7770,
+        "known_for_department": "Editing",
+        "name": "Lou Lombardo",
+        "original_name": "Lou Lombardo",
+        "popularity": 0.2431,
+        "profile_path": null,
+        "credit_id": "52fe432fc3a36847f8040c11",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1322112,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Ann Brodie",
+        "original_name": "Ann Brodie",
+        "popularity": 0.1941,
+        "profile_path": null,
+        "credit_id": "62f7a78177d23b008b0d9422",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3482841,
+        "known_for_department": "Directing",
+        "name": "Joanne Tickle",
+        "original_name": "Joanne Tickle",
+        "popularity": 0.0908,
+        "profile_path": null,
+        "credit_id": "6582810be8131d40f1a49f36",
+        "department": "Crew",
+        "job": "Actor's Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3950821,
+        "known_for_department": "Crew",
+        "name": "Craig S. Kohne",
+        "original_name": "Craig S. Kohne",
+        "popularity": 0.0279,
+        "profile_path": null,
+        "credit_id": "658281b3e295b43c63683bbb",
+        "department": "Crew",
+        "job": "Transportation Captain"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4439863,
+        "known_for_department": "Crew",
+        "name": "Darryl Wright",
+        "original_name": "Darryl Wright",
+        "popularity": 0.0194,
+        "profile_path": null,
+        "credit_id": "658280ee180dea543e8bd6bc",
+        "department": "Crew",
+        "job": "Unit Publicist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4439866,
+        "known_for_department": "Crew",
+        "name": "Alexia Beach",
+        "original_name": "Alexia Beach",
+        "popularity": 0.026,
+        "profile_path": null,
+        "credit_id": "6582814f880551409d275ff4",
+        "department": "Crew",
+        "job": "Craft Service"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4439861,
+        "known_for_department": "Production",
+        "name": "Blanca Jansuzian",
+        "original_name": "Blanca Jansuzian",
+        "popularity": 0.0198,
+        "profile_path": null,
+        "credit_id": "658280b1f1759c3fd910a79e",
+        "department": "Production",
+        "job": "Extras Casting"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3804538,
+        "known_for_department": "Acting",
+        "name": "Gilberto Godoy",
+        "original_name": "Gilberto Godoy",
+        "popularity": 0.0052,
+        "profile_path": null,
+        "credit_id": "65828b8eb1131f5232ae7a06",
+        "department": "Crew",
+        "job": "Thanks"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4439862,
+        "known_for_department": "Crew",
+        "name": "Gino Empry",
+        "original_name": "Gino Empry",
+        "popularity": 0.0063,
+        "profile_path": null,
+        "credit_id": "658280cffbe36f4b2d7ee927",
+        "department": "Crew",
+        "job": "Unit Publicist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1534517,
+        "known_for_department": "Sound",
+        "name": "Michael DiCosimo",
+        "original_name": "Michael DiCosimo",
+        "popularity": 0.1416,
+        "profile_path": null,
+        "credit_id": "658282a3fbe36f4aad7eea60",
+        "department": "Sound",
+        "job": "Dolby Consultant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4439884,
+        "known_for_department": "Editing",
+        "name": "Bob Hausler",
+        "original_name": "Bob Hausler",
+        "popularity": 0.0244,
+        "profile_path": null,
+        "credit_id": "65828307992fe63f4e722a96",
+        "department": "Editing",
+        "job": "Color Timer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4439864,
+        "known_for_department": "Crew",
+        "name": "Katherine Broadfoot",
+        "original_name": "Katherine Broadfoot",
+        "popularity": 0.0298,
+        "profile_path": null,
+        "credit_id": "6582812cfbe36f4c577ee7ed",
+        "department": "Crew",
+        "job": "Catering"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3189741,
+        "known_for_department": "Crew",
+        "name": "Nick Sweetman",
+        "original_name": "Nick Sweetman",
+        "popularity": 0.0445,
+        "profile_path": null,
+        "credit_id": "6582816b180dea530a8bd754",
+        "department": "Crew",
+        "job": "Transportation Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 20969,
+        "known_for_department": "Production",
+        "name": "Bonnie Palef",
+        "original_name": "Bonnie Palef",
+        "popularity": 0.1011,
+        "profile_path": null,
+        "credit_id": "65802399875d1a07bbae7c06",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 8868,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Theoni V. Aldredge",
+        "original_name": "Theoni V. Aldredge",
+        "popularity": 0.2178,
+        "profile_path": "/fKqY7VMwgZCzrzbFg7qdH8I1O49.jpg",
+        "credit_id": "658023ec8dbc330918994218",
+        "department": "Costume & Make-Up",
+        "job": "Costume Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4437894,
+        "known_for_department": "Production",
+        "name": "Paul Pettigrew",
+        "original_name": "Paul Pettigrew",
+        "popularity": 0.0239,
+        "profile_path": null,
+        "credit_id": "65810cb602576407c14934bc",
+        "department": "Production",
+        "job": "Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3073232,
+        "known_for_department": "Acting",
+        "name": "Deborah Paull",
+        "original_name": "Deborah Paull",
+        "popularity": 0.1698,
+        "profile_path": null,
+        "credit_id": "65810cca7e403d0925f53094",
+        "department": "Crew",
+        "job": "Actor's Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2946539,
+        "known_for_department": "Art",
+        "name": "Michael Bird",
+        "original_name": "Michael Bird",
+        "popularity": 0.051,
+        "profile_path": null,
+        "credit_id": "65810f7434e1520860082b6b",
+        "department": "Art",
+        "job": "Set Dresser"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 20972,
+        "known_for_department": "Acting",
+        "name": "Julie Bovasso",
+        "original_name": "Julie Bovasso",
+        "popularity": 0.5673,
+        "profile_path": "/q0VH5NSnsHnhgZxe6SufKQ63Y6Q.jpg",
+        "credit_id": "65810ce7226c5607fe9ed8b8",
+        "department": "Crew",
+        "job": "Dialogue Coach"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4295446,
+        "known_for_department": "Production",
+        "name": "Lynn Elston",
+        "original_name": "Lynn Elston",
+        "popularity": 0.041,
+        "profile_path": null,
+        "credit_id": "658109e502576407fd48b928",
+        "department": "Production",
+        "job": "Assistant Accountant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3446055,
+        "known_for_department": "Production",
+        "name": "Suzanne Rothbaum",
+        "original_name": "Suzanne Rothbaum",
+        "popularity": 0.0305,
+        "profile_path": null,
+        "credit_id": "65810a6cbf0f6308936274e3",
+        "department": "Production",
+        "job": "Producer's Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3340116,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Rose Trimarco",
+        "original_name": "Rose Trimarco",
+        "popularity": 0.0586,
+        "profile_path": null,
+        "credit_id": "65811034bf0f6308936277c1",
+        "department": "Costume & Make-Up",
+        "job": "Costumer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1430232,
+        "known_for_department": "Sound",
+        "name": "Kim Maitland",
+        "original_name": "Kim Maitland",
+        "popularity": 0.2079,
+        "profile_path": null,
+        "credit_id": "658110a902576407de490db6",
+        "department": "Sound",
+        "job": "Sound Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 555143,
+        "known_for_department": "Production",
+        "name": "Jeff Flach",
+        "original_name": "Jeff Flach",
+        "popularity": 0.0672,
+        "profile_path": null,
+        "credit_id": "65810e89ac617c0872159979",
+        "department": "Production",
+        "job": "Assistant Location Manager"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4437906,
+        "known_for_department": "Production",
+        "name": "Michael Fruhling",
+        "original_name": "Michael Fruhling",
+        "popularity": 0.026,
+        "profile_path": null,
+        "credit_id": "65810eb48dbc3308899a0d1e",
+        "department": "Production",
+        "job": "Location Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4437923,
+        "known_for_department": "Lighting",
+        "name": "Frank Schulz",
+        "original_name": "Frank Schulz",
+        "popularity": 0.0799,
+        "profile_path": null,
+        "credit_id": "658110ed00508a098616200e",
+        "department": "Lighting",
+        "job": "Chief Lighting Technician"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4437929,
+        "known_for_department": "Crew",
+        "name": "Jon Linder",
+        "original_name": "Jon Linder",
+        "popularity": 0.075,
+        "profile_path": null,
+        "credit_id": "658112d900508a094d162a97",
+        "department": "Crew",
+        "job": "Scenic Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4030735,
+        "known_for_department": "Production",
+        "name": "Steve Schottenfeld",
+        "original_name": "Steve Schottenfeld",
+        "popularity": 0.0447,
+        "profile_path": null,
+        "credit_id": "65810e743a48c55926af7521",
+        "department": "Production",
+        "job": "Location Manager"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3755156,
+        "known_for_department": "Art",
+        "name": "Billy Bishop",
+        "original_name": "Billy Bishop",
+        "popularity": 0.035,
+        "profile_path": null,
+        "credit_id": "65810ff48dbc3308b099e3d7",
+        "department": "Art",
+        "job": "Assistant Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4437918,
+        "known_for_department": "Art",
+        "name": "Tony Gamiello",
+        "original_name": "Tony Gamiello",
+        "popularity": 0.0616,
+        "profile_path": null,
+        "credit_id": "65810fc500508a0986161f82",
+        "department": "Art",
+        "job": "Set Dresser"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1534950,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Guy Tanno",
+        "original_name": "Guy Tanno",
+        "popularity": 0.014,
+        "profile_path": null,
+        "credit_id": "6581101e7e403d097bf4fa07",
+        "department": "Costume & Make-Up",
+        "job": "Costumer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2057695,
+        "known_for_department": "Camera",
+        "name": "Kenneth Goss",
+        "original_name": "Kenneth Goss",
+        "popularity": 0.0524,
+        "profile_path": null,
+        "credit_id": "658111258dbc3308d79997e9",
+        "department": "Camera",
+        "job": "Key Grip"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4437920,
+        "known_for_department": "Sound",
+        "name": "Steve Balzarini",
+        "original_name": "Steve Balzarini",
+        "popularity": 0.0244,
+        "profile_path": null,
+        "credit_id": "6581108f02576407c149372a",
+        "department": "Sound",
+        "job": "Boom Operator"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1483898,
+        "known_for_department": "Editing",
+        "name": "J. Kathleen Gibson",
+        "original_name": "J. Kathleen Gibson",
+        "popularity": 0.2336,
+        "profile_path": null,
+        "credit_id": "6581132b00508a094d162ab7",
+        "department": "Editing",
+        "job": "Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2656363,
+        "known_for_department": "Production",
+        "name": "Jackie Martin",
+        "original_name": "Jackie Martin",
+        "popularity": 0.0221,
+        "profile_path": null,
+        "credit_id": "65811406ac617c08ce14fe8d",
+        "department": "Production",
+        "job": "Production Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4437925,
+        "known_for_department": "Camera",
+        "name": "Bill Reinhardt",
+        "original_name": "Bill Reinhardt",
+        "popularity": 0.0394,
+        "profile_path": null,
+        "credit_id": "6581118b02576407de490e40",
+        "department": "Camera",
+        "job": "Dolly Grip"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 91165,
+        "known_for_department": "Crew",
+        "name": "Tina Hong",
+        "original_name": "Tina Hong",
+        "popularity": 0.0807,
+        "profile_path": null,
+        "credit_id": "65811424ac617c08ce14fea1",
+        "department": "Production",
+        "job": "Assistant Production Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1399976,
+        "known_for_department": "Lighting",
+        "name": "Tim Guinness",
+        "original_name": "Tim Guinness",
+        "popularity": 0.21,
+        "profile_path": null,
+        "credit_id": "6581110800508a09a5160c28",
+        "department": "Lighting",
+        "job": "Best Boy Electric"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3026541,
+        "known_for_department": "Crew",
+        "name": "Harry J. Leavey",
+        "original_name": "Harry J. Leavey",
+        "popularity": 0.1313,
+        "profile_path": null,
+        "credit_id": "6581345ddf86a808dae89579",
+        "department": "Crew",
+        "job": "Transportation Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1748870,
+        "known_for_department": "Production",
+        "name": "Thomas A. Imperato",
+        "original_name": "Thomas A. Imperato",
+        "popularity": 0.1595,
+        "profile_path": null,
+        "credit_id": "65813423ac617c087215abac",
+        "department": "Production",
+        "job": "Assistant Accountant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4437982,
+        "known_for_department": "Production",
+        "name": "Sam Broomall",
+        "original_name": "Sam Broomall",
+        "popularity": 0.0052,
+        "profile_path": null,
+        "credit_id": "658134ffdf86a80918e83c84",
+        "department": "Production",
+        "job": "Casting Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4437980,
+        "known_for_department": "Crew",
+        "name": "Jim Sweeney",
+        "original_name": "Jim Sweeney",
+        "popularity": 0.0287,
+        "profile_path": null,
+        "credit_id": "658134bd00508a094d1638cf",
+        "department": "Crew",
+        "job": "Transportation Captain"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4437985,
+        "known_for_department": "Production",
+        "name": "Sam Bruskin",
+        "original_name": "Sam Bruskin",
+        "popularity": 0.0594,
+        "profile_path": null,
+        "credit_id": "65813613bf0f6308ae624afd",
+        "department": "Production",
+        "job": "Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2471980,
+        "known_for_department": "Directing",
+        "name": "Michael DeCasper",
+        "original_name": "Michael DeCasper",
+        "popularity": 0.1177,
+        "profile_path": null,
+        "credit_id": "65813641bf0f63087562a3e2",
+        "department": "Production",
+        "job": "Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1797240,
+        "known_for_department": "Directing",
+        "name": "Andrew Shea",
+        "original_name": "Andrew Shea",
+        "popularity": 0.1659,
+        "profile_path": null,
+        "credit_id": "6581387034e1520845084f61",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2857846,
+        "known_for_department": "Camera",
+        "name": "Thom Ryan",
+        "original_name": "Thom Ryan",
+        "popularity": 0.1416,
+        "profile_path": null,
+        "credit_id": "6581391dac617c08ce1509c1",
+        "department": "Camera",
+        "job": "First Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4183595,
+        "known_for_department": "Camera",
+        "name": "David Whittaker",
+        "original_name": "David Whittaker",
+        "popularity": 0.0382,
+        "profile_path": null,
+        "credit_id": "6581397bac617c08ec14bc8b",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2510459,
+        "known_for_department": "Lighting",
+        "name": "Rae Thurston",
+        "original_name": "Rae Thurston",
+        "popularity": 0.0328,
+        "profile_path": null,
+        "credit_id": "65813be8875d1a07bbaf0172",
+        "department": "Lighting",
+        "job": "Chief Lighting Technician"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1412221,
+        "known_for_department": "Art",
+        "name": "Richard Reseigne",
+        "original_name": "Richard Reseigne",
+        "popularity": 0.0491,
+        "profile_path": null,
+        "credit_id": "65813c22d5191f08a4adf6f2",
+        "department": "Art",
+        "job": "Construction Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1832323,
+        "known_for_department": "Directing",
+        "name": "David McAree",
+        "original_name": "David McAree",
+        "popularity": 0.2288,
+        "profile_path": null,
+        "credit_id": "6581382c0e64af0876a86098",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1996012,
+        "known_for_department": "Camera",
+        "name": "Robert DaPrato",
+        "original_name": "Robert DaPrato",
+        "popularity": 0.1634,
+        "profile_path": null,
+        "credit_id": "65813bb200508a094d163bd0",
+        "department": "Camera",
+        "job": "Dolly Grip"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1951426,
+        "known_for_department": "Camera",
+        "name": "Randy Tambling",
+        "original_name": "Randy Tambling",
+        "popularity": 0.103,
+        "profile_path": null,
+        "credit_id": "65813b95cedac408457db1d8",
+        "department": "Camera",
+        "job": "Key Grip"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4437987,
+        "known_for_department": "Production",
+        "name": "Vince Burns",
+        "original_name": "Vince Burns",
+        "popularity": 0.049,
+        "profile_path": null,
+        "credit_id": "6581362ebf0f6308eb61a856",
+        "department": "Production",
+        "job": "Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4251332,
+        "known_for_department": "Sound",
+        "name": "James L. Thompson",
+        "original_name": "James L. Thompson",
+        "popularity": 0.0486,
+        "profile_path": null,
+        "credit_id": "65813b673a48c56112af6778",
+        "department": "Sound",
+        "job": "Boom Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1458461,
+        "known_for_department": "Production",
+        "name": "Valley Via Reseigne",
+        "original_name": "Valley Via Reseigne",
+        "popularity": 0.0491,
+        "profile_path": null,
+        "credit_id": "65813c76ac617c087215af56",
+        "department": "Production",
+        "job": "Production Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1484538,
+        "known_for_department": "Directing",
+        "name": "Susanna David",
+        "original_name": "Susanna David",
+        "popularity": 0.3636,
+        "profile_path": null,
+        "credit_id": "658138b40e64af0876a860ab",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4438001,
+        "known_for_department": "Camera",
+        "name": "Eric Gerard",
+        "original_name": "Eric Gerard",
+        "popularity": 0.0419,
+        "profile_path": null,
+        "credit_id": "658139540e64af0839a8f2bb",
+        "department": "Camera",
+        "job": "Camera Trainee"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1996349,
+        "known_for_department": "Lighting",
+        "name": "Steve Ferrier",
+        "original_name": "Steve Ferrier",
+        "popularity": 0.0956,
+        "profile_path": null,
+        "credit_id": "65813bffbf0f63087562a685",
+        "department": "Lighting",
+        "job": "Best Boy Electric"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1419266,
+        "known_for_department": "Camera",
+        "name": "Dave Sheridan",
+        "original_name": "Dave Sheridan",
+        "popularity": 0.1613,
+        "profile_path": null,
+        "credit_id": "6581393402576407c1494ddf",
+        "department": "Camera",
+        "job": "Second Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4438016,
+        "known_for_department": "Production",
+        "name": "Beth Boigon",
+        "original_name": "Beth Boigon",
+        "popularity": 0.0432,
+        "profile_path": null,
+        "credit_id": "65813c5200508a094d163c18",
+        "department": "Production",
+        "job": "Location Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 543692,
+        "known_for_department": "Production",
+        "name": "Stephen Auerbach",
+        "original_name": "Stephen Auerbach",
+        "popularity": 0.1324,
+        "profile_path": null,
+        "credit_id": "658135e43a48c56064af67ee",
+        "department": "Production",
+        "job": "Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 154632,
+        "known_for_department": "Writing",
+        "name": "Peter Hume",
+        "original_name": "Peter Hume",
+        "popularity": 0.2799,
+        "profile_path": "/hOz9wN4fr0jo9X8qhhblSy9rrbD.jpg",
+        "credit_id": "6581368034e1520860083999",
+        "department": "Production",
+        "job": "Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2863956,
+        "known_for_department": "Directing",
+        "name": "Laura Gross",
+        "original_name": "Laura Gross",
+        "popularity": 0.053,
+        "profile_path": null,
+        "credit_id": "6581366b7e403d0946f52f3f",
+        "department": "Production",
+        "job": "Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4438029,
+        "known_for_department": "Production",
+        "name": "Stefani Brown",
+        "original_name": "Stefani Brown",
+        "popularity": 0.0025,
+        "profile_path": null,
+        "credit_id": "65814048df86a808f9e87a2d",
+        "department": "Production",
+        "job": "Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1673889,
+        "known_for_department": "Directing",
+        "name": "Stacie Rauch",
+        "original_name": "Stacie Rauch",
+        "popularity": 0.0735,
+        "profile_path": null,
+        "credit_id": "65813ddd7e403d090af54bac",
+        "department": "Crew",
+        "job": "Actor's Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956629,
+        "known_for_department": "Production",
+        "name": "Toni Blay",
+        "original_name": "Toni Blay",
+        "popularity": 0.1211,
+        "profile_path": null,
+        "credit_id": "65813f8c875d1a07bbaf02ac",
+        "department": "Production",
+        "job": "Assistant Production Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1286355,
+        "known_for_department": "Costume & Make-Up",
+        "name": "James D. Brown",
+        "original_name": "James D. Brown",
+        "popularity": 0.1811,
+        "profile_path": null,
+        "credit_id": "65813f0c34e1520860083c6d",
+        "department": "Costume & Make-Up",
+        "job": "Hairstylist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6630,
+        "known_for_department": "Art",
+        "name": "Jaro Dick",
+        "original_name": "Jaro Dick",
+        "popularity": 0.311,
+        "profile_path": null,
+        "credit_id": "65813c95df86a808dae89948",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4438026,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Ursula Brooke",
+        "original_name": "Ursula Brooke",
+        "popularity": 0.0506,
+        "profile_path": null,
+        "credit_id": "65813eb98dbc3308749a384f",
+        "department": "Costume & Make-Up",
+        "job": "Wardrobe Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4438028,
+        "known_for_department": "Art",
+        "name": "Anthony Matteo",
+        "original_name": "Anthony Matteo",
+        "popularity": 0.0384,
+        "profile_path": null,
+        "credit_id": "65813fd6226c5608199ece68",
+        "department": "Art",
+        "job": "Art Department Trainee"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1484713,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Arthur Rowsell",
+        "original_name": "Arthur Rowsell",
+        "popularity": 0.1123,
+        "profile_path": null,
+        "credit_id": "65813e94875d1a07aaaf1513",
+        "department": "Costume & Make-Up",
+        "job": "Costumer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1436502,
+        "known_for_department": "Art",
+        "name": "J. Tracy Budd",
+        "original_name": "J. Tracy Budd",
+        "popularity": 0.1694,
+        "profile_path": null,
+        "credit_id": "65813e583a48c561b1af6641",
+        "department": "Art",
+        "job": "Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 88391,
+        "known_for_department": "Directing",
+        "name": "Jeremy Podeswa",
+        "original_name": "Jeremy Podeswa",
+        "popularity": 0.5618,
+        "profile_path": "/sk9cc9sGGI6oByOOZZB0y0GlAWm.jpg",
+        "credit_id": "658140253a48c56112af69de",
+        "department": "Production",
+        "job": "Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4005668,
+        "known_for_department": "Crew",
+        "name": "David Lemmen",
+        "original_name": "David Lemmen",
+        "popularity": 0.0548,
+        "profile_path": null,
+        "credit_id": "65813f2f875d1a07aaaf1558",
+        "department": "Crew",
+        "job": "Special Effects"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3490037,
+        "known_for_department": "Crew",
+        "name": "Guenter Bartlik",
+        "original_name": "Guenter Bartlik",
+        "popularity": 0.0464,
+        "profile_path": null,
+        "credit_id": "65813f6f00508a094d163d5d",
+        "department": "Crew",
+        "job": "Scenic Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2925788,
+        "known_for_department": "Art",
+        "name": "Bruno De La Celle",
+        "original_name": "Bruno De La Celle",
+        "popularity": 0.1052,
+        "profile_path": null,
+        "credit_id": "65813e76df86a80918e83f0c",
+        "department": "Art",
+        "job": "Assistant Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4438027,
+        "known_for_department": "Production",
+        "name": "Roberta Mayer",
+        "original_name": "Roberta Mayer",
+        "popularity": 0.0188,
+        "profile_path": null,
+        "credit_id": "65813fb200508a094d163d7b",
+        "department": "Production",
+        "job": "Assistant Accountant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3585628,
+        "known_for_department": "Art",
+        "name": "Elena Kenney",
+        "original_name": "Elena Kenney",
+        "popularity": 0.0753,
+        "profile_path": null,
+        "credit_id": "65813cb4875d1a07aaaf1449",
+        "department": "Art",
+        "job": "Set Dresser"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 26095,
+        "known_for_department": "Writing",
+        "name": "John Patrick Shanley",
+        "original_name": "John Patrick Shanley",
+        "popularity": 0.542,
+        "profile_path": "/oUEWmrs3OlEOfsGB87ygxaiSWa.jpg",
+        "credit_id": "63b96c5dc0a30800e4af5c2b",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1535319,
+        "known_for_department": "Camera",
+        "name": "Harald Ortenburger",
+        "original_name": "Harald Ortenburger",
+        "popularity": 0.1581,
+        "profile_path": null,
+        "credit_id": "599db035c3a3682892020dbd",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 59812,
+        "known_for_department": "Camera",
+        "name": "Mark Vargo",
+        "original_name": "Mark Vargo",
+        "popularity": 0.1984,
+        "profile_path": null,
+        "credit_id": "599dafbac3a368285e022311",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1530,
+        "known_for_department": "Production",
+        "name": "Howard Feuer",
+        "original_name": "Howard Feuer",
+        "popularity": 0.4483,
+        "profile_path": null,
+        "credit_id": "599dae2e9251411ef30210db",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12701,
+        "known_for_department": "Sound",
+        "name": "Carl Zittrer",
+        "original_name": "Carl Zittrer",
+        "popularity": 0.2757,
+        "profile_path": "/2SInek2MGYGC1eExn5nbQoxGLqU.jpg",
+        "credit_id": "599db094c3a3682881020372",
+        "department": "Sound",
+        "job": "Supervising Music Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 25185,
+        "known_for_department": "Art",
+        "name": "Barbra Matis",
+        "original_name": "Barbra Matis",
+        "popularity": 0.1672,
+        "profile_path": null,
+        "credit_id": "599daedb9251411ef80219b7",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1875299,
+        "known_for_department": "Art",
+        "name": "Siv Sandstrom",
+        "original_name": "Siv Sandstrom",
+        "popularity": 0.0669,
+        "profile_path": null,
+        "credit_id": "599daf71c3a36828a001e4d6",
+        "department": "Art",
+        "job": "Art Department Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 23759,
+        "known_for_department": "Art",
+        "name": "Dan Davis",
+        "original_name": "Dan Davis",
+        "popularity": 0.2564,
+        "profile_path": null,
+        "credit_id": "599daea1c3a368282c01eebf",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2202428,
+        "known_for_department": "Art",
+        "name": "Eoin Sprott",
+        "original_name": "Eoin Sprott",
+        "popularity": 0.0343,
+        "profile_path": null,
+        "credit_id": "6657737a23d6cea1046bf89f",
+        "department": "Costume & Make-Up",
+        "job": "Prosthetic Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1232913,
+        "known_for_department": "Production",
+        "name": "Sue Fellows",
+        "original_name": "Sue Fellows",
+        "popularity": 0.077,
+        "profile_path": null,
+        "credit_id": "6695b0a7072b63e4c9737d44",
+        "department": "Directing",
+        "job": "Assistant Director Trainee"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1418286,
+        "known_for_department": "Sound",
+        "name": "Alison Fisher",
+        "original_name": "Alison Fisher",
+        "popularity": 0.357,
+        "profile_path": null,
+        "credit_id": "60308d43d8f44e003de0562c",
+        "department": "Sound",
+        "job": "Assistant Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1452713,
+        "known_for_department": "Sound",
+        "name": "Joe Grimaldi",
+        "original_name": "Joe Grimaldi",
+        "popularity": 0.2194,
+        "profile_path": null,
+        "credit_id": "60308de0d38b580041ee1de9",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 94243,
+        "known_for_department": "Sound",
+        "name": "Don White",
+        "original_name": "Don White",
+        "popularity": 0.3225,
+        "profile_path": null,
+        "credit_id": "60308ded44ea54003e431fe4",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 91885,
+        "known_for_department": "Editing",
+        "name": "Alison Grace",
+        "original_name": "Alison Grace",
+        "popularity": 0.225,
+        "profile_path": null,
+        "credit_id": "60308915fab3fa003cfd0d64",
+        "department": "Sound",
+        "job": "Dialogue Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1692720,
+        "known_for_department": "Sound",
+        "name": "Anke Bakker",
+        "original_name": "Anke Bakker",
+        "popularity": 0.1217,
+        "profile_path": null,
+        "credit_id": "60308b29ec4552003e0c32c7",
+        "department": "Sound",
+        "job": "Assistant Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2984386,
+        "known_for_department": "Sound",
+        "name": "Ross Carter",
+        "original_name": "Ross Carter",
+        "popularity": 0.0619,
+        "profile_path": null,
+        "credit_id": "60308ba1d8f44e003fe02ec8",
+        "department": "Sound",
+        "job": "Assistant Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2984388,
+        "known_for_department": "Sound",
+        "name": "Paul Durand",
+        "original_name": "Paul Durand",
+        "popularity": 0.1001,
+        "profile_path": null,
+        "credit_id": "60308c7f06f984003fed0e9f",
+        "department": "Sound",
+        "job": "Assistant Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1218284,
+        "known_for_department": "Directing",
+        "name": "Lewis Gould",
+        "original_name": "Lewis Gould",
+        "popularity": 0.3053,
+        "profile_path": null,
+        "credit_id": "602f400b5be00e003e89f6b0",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2958515,
+        "known_for_department": "Directing",
+        "name": "Gregory Palmer",
+        "original_name": "Gregory Palmer",
+        "popularity": 0.072,
+        "profile_path": null,
+        "credit_id": "602f409cbb070d0040b6e6b8",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 68748,
+        "known_for_department": "Sound",
+        "name": "Michael O'Farrell",
+        "original_name": "Michael O'Farrell",
+        "popularity": 0.3063,
+        "profile_path": null,
+        "credit_id": "602f4709d036b6004273330f",
+        "department": "Sound",
+        "job": "Supervising Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 30580,
+        "known_for_department": "Art",
+        "name": "Philip Smith",
+        "original_name": "Philip Smith",
+        "popularity": 0.1849,
+        "profile_path": null,
+        "credit_id": "602f420b7f4f210041950a13",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1548284,
+        "known_for_department": "Camera",
+        "name": "Vincent Galindez",
+        "original_name": "Vincent Galindez",
+        "popularity": 0.0503,
+        "profile_path": null,
+        "credit_id": "602f43877f4f210040951e7e",
+        "department": "Camera",
+        "job": "Second Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2563853,
+        "known_for_department": "Sound",
+        "name": "Sharon Lackie",
+        "original_name": "Sharon Lackie",
+        "popularity": 0.1343,
+        "profile_path": null,
+        "credit_id": "602f4724097c49003ffe5660",
+        "department": "Sound",
+        "job": "Supervising Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 20229,
+        "known_for_department": "Sound",
+        "name": "Andy Malcolm",
+        "original_name": "Andy Malcolm",
+        "popularity": 0.336,
+        "profile_path": null,
+        "credit_id": "602f47eddb4ed6003f377f86",
+        "department": "Sound",
+        "job": "Foley Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2935101,
+        "known_for_department": "Production",
+        "name": "Jan A. Campbell",
+        "original_name": "Jan A. Campbell",
+        "popularity": 0.0519,
+        "profile_path": null,
+        "credit_id": "602f3f0f63536a003febc735",
+        "department": "Production",
+        "job": "Production Accountant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 8870,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Leonard Engelman",
+        "original_name": "Leonard Engelman",
+        "popularity": 0.2005,
+        "profile_path": null,
+        "credit_id": "602f3fd8f90b19003d701a61",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1508092,
+        "known_for_department": "Directing",
+        "name": "Renee Bodner",
+        "original_name": "Renee Bodner",
+        "popularity": 0.1451,
+        "profile_path": null,
+        "credit_id": "602f419a64f716003e5603f4",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1978850,
+        "known_for_department": "Editing",
+        "name": "Rosmary Conte",
+        "original_name": "Rosmary Conte",
+        "popularity": 0.0564,
+        "profile_path": null,
+        "credit_id": "602f46ccbb070d0041b6e400",
+        "department": "Editing",
+        "job": "Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 109246,
+        "known_for_department": "Sound",
+        "name": "Dennis Maitland",
+        "original_name": "Dennis Maitland",
+        "popularity": 0.2103,
+        "profile_path": null,
+        "credit_id": "602f3f7b32cc2b004284394c",
+        "department": "Sound",
+        "job": "Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2983331,
+        "known_for_department": "Directing",
+        "name": "Stephen Wertimer",
+        "original_name": "Stephen Wertimer",
+        "popularity": 0.1927,
+        "profile_path": null,
+        "credit_id": "602f40e6d207f3004094b801",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1398763,
+        "known_for_department": "Directing",
+        "name": "Ann Petrie",
+        "original_name": "Ann Petrie",
+        "popularity": 0.0271,
+        "profile_path": null,
+        "credit_id": "602f432809dda4003c1003a6",
+        "department": "Directing",
+        "job": "Second Unit Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2983348,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Edward Jackson Jr.",
+        "original_name": "Edward Jackson Jr.",
+        "popularity": 0.0448,
+        "profile_path": null,
+        "credit_id": "602f461aed28b9004147efad",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1562602,
+        "known_for_department": "Art",
+        "name": "Jimmy Raitt",
+        "original_name": "Jimmy Raitt",
+        "popularity": 0.2224,
+        "profile_path": null,
+        "credit_id": "602f424eed28b9004147e91b",
+        "department": "Art",
+        "job": "Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 13929,
+        "known_for_department": "Production",
+        "name": "Roger Paradiso",
+        "original_name": "Roger Paradiso",
+        "popularity": 0.2119,
+        "profile_path": null,
+        "credit_id": "602f402a3e6f2b004005cc83",
+        "department": "Production",
+        "job": "Unit Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1511691,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Bob Grimaldi",
+        "original_name": "Bob Grimaldi",
+        "popularity": 0.1696,
+        "profile_path": null,
+        "credit_id": "602f4571f90b19003f7026fb",
+        "department": "Costume & Make-Up",
+        "job": "Hairstylist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 91881,
+        "known_for_department": "Sound",
+        "name": "Alison Clark",
+        "original_name": "Alison Clark",
+        "popularity": 0.1022,
+        "profile_path": null,
+        "credit_id": "602f47645be00e003f89eec7",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2286555,
+        "known_for_department": "Editing",
+        "name": "Lee Michael Searles",
+        "original_name": "Lee Michael Searles",
+        "popularity": 0.0825,
+        "profile_path": null,
+        "credit_id": "602f469309dda4003b0fcdd4",
+        "department": "Editing",
+        "job": "First Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 83121,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Renate Leuschner",
+        "original_name": "Renate Leuschner",
+        "popularity": 0.1325,
+        "profile_path": null,
+        "credit_id": "602f3fb94ccc50003da61365",
+        "department": "Costume & Make-Up",
+        "job": "Hairstylist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1395698,
+        "known_for_department": "Camera",
+        "name": "Gábor Kövér",
+        "original_name": "Gábor Kövér",
+        "popularity": 0.1978,
+        "profile_path": null,
+        "credit_id": "602f4350db4ed6004037935f",
+        "department": "Camera",
+        "job": "First Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1398933,
+        "known_for_department": "Camera",
+        "name": "Jürgen Vollmer",
+        "original_name": "Jürgen Vollmer",
+        "popularity": 0.0978,
+        "profile_path": null,
+        "credit_id": "602f44434ccc50003da61aae",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 66240,
+        "known_for_department": "Directing",
+        "name": "Jeff Woolnough",
+        "original_name": "Jeff Woolnough",
+        "popularity": 0.6408,
+        "profile_path": null,
+        "credit_id": "6734ebc00b0a0e646a608e08",
+        "department": "Production",
+        "job": "Other"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1398763,
+        "known_for_department": "Directing",
+        "name": "Ann Petrie",
+        "original_name": "Ann Petrie",
+        "popularity": 0.0271,
+        "profile_path": null,
+        "credit_id": "6734ebe568083d05408a05f9",
+        "department": "Production",
+        "job": "Other"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 2199,
+        "name": "opera"
+      },
+      {
+        "id": 1459,
+        "name": "marriage proposal"
+      },
+      {
+        "id": 1157,
+        "name": "husband wife relationship"
+      },
+      {
+        "id": 700,
+        "name": "italian american"
+      },
+      {
+        "id": 629,
+        "name": "sicily, italy"
+      },
+      {
+        "id": 4129,
+        "name": "widow"
+      },
+      {
+        "id": 6156,
+        "name": "superstition"
+      },
+      {
+        "id": 4550,
+        "name": "full moon"
+      },
+      {
+        "id": 5756,
+        "name": "man woman relationship"
+      },
+      {
+        "id": 5893,
+        "name": "mama's boy"
+      },
+      {
+        "id": 7397,
+        "name": "bakery"
+      },
+      {
+        "id": 6167,
+        "name": "engagement"
+      },
+      {
+        "id": 10235,
+        "name": "family relationships"
+      },
+      {
+        "id": 14836,
+        "name": "italian restaurant"
+      },
+      {
+        "id": 15162,
+        "name": "dog"
+      },
+      {
+        "id": 34130,
+        "name": "makeover"
+      },
+      {
+        "id": 41523,
+        "name": "brooklyn, new york city"
+      },
+      {
+        "id": 155882,
+        "name": "dying mother"
+      },
+      {
+        "id": 163111,
+        "name": "mothering"
+      },
+      {
+        "id": 189966,
+        "name": "holiday season"
+      },
+      {
+        "id": 196904,
+        "name": "extended family"
+      },
+      {
+        "id": 207863,
+        "name": "engaged couple"
+      },
+      {
+        "id": 211778,
+        "name": "baker"
+      },
+      {
+        "id": 223232,
+        "name": "estranged brother"
+      },
+      {
+        "id": 238091,
+        "name": "bookkeeper"
+      },
+      {
+        "id": 238456,
+        "name": "the metropolitan opera"
+      },
+      {
+        "id": 242947,
+        "name": "la bohème"
+      },
+      {
+        "id": 278504,
+        "name": "bad blood"
+      },
+      {
+        "id": 283006,
+        "name": "disapproving parent"
+      },
+      {
+        "id": 283057,
+        "name": "passion and romance"
+      },
+      {
+        "id": 286925,
+        "name": "affair"
+      },
+      {
+        "id": 320420,
+        "name": "hilarious"
+      },
+      {
+        "id": 324429,
+        "name": "romantic"
+      },
+      {
+        "id": 325835,
+        "name": "melodramatic"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "37-year-old Italian-American widow Loretta Castorini believes she is unlucky in love, and so accepts a marriage proposal from her boyfriend Johnny, even though she doesn't love him. When she meets his estranged younger brother Ronny, an emotional and passionate man, she finds herself drawn to him. She tries to resist, but Ronny, who blames his brother for the loss of his hand, has no scruples about aggressively pursuing her while Johnny is out of the country. As Loretta falls for Ronny, she learns that she's not the only one in her family with a secret romance.",
+          "runtime": 102,
+          "tagline": "Life. Family. Love.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Für Loretta, die verwitwete Tochter einer italienisch-amerikanischen Familie in New York, steht fest: Sie wird eine Vernunftehe mit Johnny eingehen. Als dieser nach Sizilien muß, um noch einmal seine todkranke Mutter zu besuchen, lernt sie seinen Bruder Ronny kennen. Unter dem magischen Schein des Vollmondes beginnen romantische Verwirrungen.",
+          "runtime": 102,
+          "tagline": "Leben … Familie … Liebe",
+          "title": "Mondsüchtig"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Loretta Castorini, utangaç nişanlısını bekleyen, biraz da evde kalmış, duygusal bir kadındır. Loretta beklediğinin gerçekleşmemesi sonucunda kapıldığı umutsuz duygular sonucunda nişanlısının biraz yabani gibi gözüken erkek kardeşi Ronny'e (Nicolas Cage) aşık oluyor. Ronny bir fırın işçisi olup, operaya ve hayata düşkün bir adamdır...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Ay Çarpması"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Commedia di amori ed errori che ruota intorno a una famiglia italoamericana: Loretta, rimasta vedova molto presto, sta pensando di risposarsi con Johnny Cammareri che, costretto a tornare in Sicilia per un pò di tempo, l'affida al fratello Ronny per tenerla d'occhio. Ma tra i due succede qualcosa d'imprevisto. Intanto anche il padre di Loretta ha una love story... Tutta colpa della luna piena!",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Stregata dalla luna"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Loretta, una viuda de origen italiano que vive en Nueva York, decide contraer matrimonio con Johnny, un solterón de carácter débil al que maneja a su antojo. De repente, Johnny tiene que ir a Sicilia para visitar a su madre enferma; entonces le pide a Loretta que se encargue de invitar a la boda a su hermano Ronnie, del que está distanciado desde hace tiempo.",
+          "runtime": 101,
+          "tagline": "Vida. Familia. Amor.",
+          "title": "Hechizo de luna"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Когда над городом восходит полная Луна, странные вещи творятся с почтенным итальянским семейством, в котором дочь накануне своего второго замужества вдруг понимает, что любит другого, отец неверен своей супруге, а за последней ухаживает посторонний мужчина.  При свете дня все эти люди сохраняют благоразумие и владеют своими чувствами, однако с наступлением Луны ни за кого из них нельзя поручиться!",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Во власти Луны"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Váratlan érzelemkitörést okoz a telehold a negyvenhez közeledő, csinos brooklyni özvegyasszony egyhangú életében. Pedig Loretta már lemondott az önfeledt boldogságról. Éppen elhatározta, hogy férjhez megy az egyszerű és szeretetreméltó udvarlójához, Johnny Cammarerihez. Megismerkedik azonban Ronnyval, leendő férjének az öccsével. A sógorral töltött szerelmes éjszaka után érzéki szépasszony lesz belőle. Nem csak őt bolondítja meg az égi tünemény, idős rokonai is bejárják a szerelem, a gyönyör és a féltékenység útját.",
+          "runtime": 0,
+          "tagline": "Élet. Család. Szeretet.",
+          "title": "Holdkórosok"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "满月，纽约城的夜晚，空气中弥漫着爱与音乐……这部有史以来最迷人的浪漫喜剧之一，汇聚了无可挑剔的群星阵容，以温柔而热闹的幽默笔触，描绘了布鲁克林一个意大利裔美国家庭几代人在人生各个阶段与爱情和婚姻的复杂纠葛。其中心是容光焕发的雪儿饰演的洛丽塔，这位情路不顺的会计对自己与沉稳的约翰尼（丹尼·艾洛 饰）的婚约正感疑虑，却在遇见他热血澎湃的弟弟罗尼（尼古拉斯·凯奇 饰）后，一切开始动摇，而歌剧院的一夜则改变了一切。这部现代童话凭借澎湃的普契尼旋律推进，由叙事大师诺曼·杰威森执导，情感充沛与之相称，并荣获奥斯卡最佳女主角（雪儿）、最佳女配角（奥林匹娅·杜卡基斯）和最佳原创剧本（剧作家约翰·帕特里克·尚利）奖项。[标准收藏]",
+          "runtime": 0,
+          "tagline": "生活。家庭。爱。",
+          "title": "月色撩人"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "Loretta är en italiensk änka som har otur i kärlek, men som till slut ändå finner kärleken när månen över Manhattan lägger sig i saken. Ett par veckor innan Loretta ska gifta sig med en god vän, möter hon hans yngre bror (Cage), och blir huvudstupa förälskad!",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Mångalen"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Loretta Castorini, uma contadora do Brooklyn com seus 30 e tantos anos, cujo marido morreu há vários anos em um acidente de ônibus, decide que é hora de se casar novamente. Então, ela aceita a proposta de um agradável, companheiro de meia idade chamado Johnny Cammareri. Loretta está convencida de seu primeiro casamento foi amaldiçoado porque ela e o marido haviam se casado na Câmara Municipal. Então ela está determinada a fazer as coisas direito desta vez, mesmo quando admite para sua mãe, Rose, que não está realmente apaixonada por Johnny. Ao que Rose responde: \"Bom. Quando você o amar, ele vai deixá-la louca, porque eles sabem que podem\". Rose fala por triste experiência, ela suspeita que seu marido, Cosmo, está traindo. Loretta está convencida de que casar com Johnny é a coisa certa a fazer. Até que ela conhece o irmão mais novo Ronny, que trabalha nos fornos em uma padaria do bairro e é mal-humorado e apaixonado. Então surgem as complicações dignas de uma ópera cômica.",
+          "runtime": 102,
+          "tagline": "Vida. Familia. Amor.",
+          "title": "Feitiço da Lua"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Hlavní hrdinkou je mladá vdova Loretta (Cher - Oscar za hlavní roli), která se po smrti manžela chce znovu vdát. Nemůže se ale rozhodnout, kterého z bratrů Cammareriů chce - jestli Johnnyho (Danny Aiello), který je jejím snoubencem a představuje pro ni jistotu a bezpečí nebo Ronnyho (Nicolas Cage), ke kterému ji táhne cit a vášeň. Pro kterého se rozhodne?",
+          "runtime": 0,
+          "tagline": "O lásce s velkým L s humorem a s Cher",
+          "title": "Pod vlivem úplňku"
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "Cher er et komisk talent, sensuel og enestående smuk som Loretta, en italiensk enke, der er \"uheldig i kærlighed\", men finder kærligheden, da månen over Manhattan pludselig blander sig. Få uger før hun skal giftes med en god ven, møder og forelsker Loretta sig håbløst i hans yngre bror (Nicolas Cage)! Hendes dilemma kombineret med en lidenskabelig og afsindigt excentrisk familie gør det her til en uforglemmelig film.  Lad dig forføre af den lunefulde månes fantastiske energi i denne fortryllende romantiske komedie af instruktøren Norman Jewison (Only You og In the Heat of the Night) og den Oscar-vindende John Patrick Shanley. Oscar-vinderen Cher, Nicolas Cage og Olympia Dukakis overgår sig selv i denne hylende skægge historie, hvor du også kan opleve enestående skuespilpræstationer fra Danny Aiello, Vincent Gardenia og Frasier's John Mahoney.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Lunefulde måne"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Alors que son mariage avec un vieil ami approche, elle rencontre son frère et tombe désespérément amoureuse de ce dernier ! Son dilemme et une famille aussi passionnée que drôlement excentrique contribuent à un film absolument inoubliable.",
+          "runtime": 101,
+          "tagline": "La vie. La famille. L'amour.",
+          "title": "Éclair de lune"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "Η Λορέτα Καστορίνι πλησιάζει τα 40 κι αποφασίζει πως είναι καιρός να παντρευτεί ξανά, εφόσον έχει μείνει χήρα. Θα δεχτεί την σοβαρή πρόταση του μεσόκοπου Τζόνι Καμαρέρι, αλλά πρώτα πρέπει να περάσει από τον νεότερο αδελφό του, Ρόνι, για να τους συμβιβάσει. Η συνάντηση θα γίνει ραντεβού και το ραντεβού έρωτας, περιπλέκοντας τα πράγματα.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Κάτω από τη λάμψη του φεγγαριού"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "De Newyorkse Loretta van Italiaanse komaf is al op jonge leeftijd weduwe geworden en denkt nu weer een nieuwe liefde gevonden te hebben in de stijve humorloze Johnny die niet kan kiezen tussen Loretta en zijn moeder. Als Johnny's moeder in Italië op sterven ligt, moet Johnny wel naar haar toe en vraagt Loretta om contact op te nemen met zijn jongere broer Ronny waar hij al jaren niet meer mee spreekt.",
+          "runtime": 102,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "קומדיה רומנטית מצחיקה מאוד, נוגעת ללב ועמוסת אוסקרים, בכיכובם של שר (זכתה באוסקר על תפקידה), אולימפיה דוקאקיס (כנ\"ל) וניקולס קייג' הצעיר והאנרגטי. לורטה קאסטוריני מחליטה להינשא מחדש לאחר כמה שנים של אלמנות. הפעם היא בוחרת מישהו חביב שבו היא לא מאוהבת, אולי כדי שליבה לא יישבר יותר לעולם. הבעיה צצה יחד עם אחיו של החתן המיועד ? אופה חם מזג וסקסי להחריד שעושה לה סמטוכה במערכת העיכול. סרטו של נורמן ג'ויסון (הנער מסינסינטי) זכה באוסקר גם על התסריט.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "מוכת ירח"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "회계원인 로레타는 남편과 사별하고 혼자서 살고 있다. 그런 어느날 죠니를 알게 되고 그로부터 청혼을 받아들이지만 애정따위는 별로 중요하게 생각하지 않는다. 단지 평범하고 행복한 가정을 꾸리고 살아가는게 그녀의 목표.행복한 가정을 꿈꾸는 그녀는 노총각 죠니의 구혼을 받고, 죠니는 사이가 좋지 않은 동생 로니를 결혼식에 초청하라고 로레타에게 부탁한다. 그러나 로니와 만난 로레타는 그만 그에게 반해 사랑에 빠지고 만다.헤어지려 했던 로레타와 로니, 서로에 대한 미련으로 갈망하던 두 사람. 이때 뜻밖에도 이태리에 갔던 죠니가 돌아와 위독한 어미니를 살리기 위해 자신은 로레타와 결혼할 수 없다고 밝히고...",
+          "runtime": 102,
+          "tagline": "",
+          "title": "문스트럭"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Loretta Castorini, uma contadora do Brooklyn com seus 30 e tantos anos, cujo marido morreu há vários anos em um acidente de ônibus, decide que é hora de se casar novamente. Então, ela aceita a proposta de um agradável, companheiro de meia idade chamado Johnny Cammareri. Loretta está convencida de seu primeiro casamento foi amaldiçoado porque ela e o marido haviam se casado na Câmara Municipal. Então ela está determinada a fazer as coisas direito desta vez, mesmo quando admite para sua mãe, Rose, que não está realmente apaixonada por Johnny. Ao que Rose responde: \"Bom. Quando você o amar, ele vai deixá-la louca, porque eles sabem que podem\". Rose fala por triste experiência, ela suspeita que seu marido, Cosmo, está traindo. Loretta está convencida de que casar com Johnny é a coisa certa a fazer. Até que ela conhece o irmão mais novo Ronny, que trabalha nos fornos em uma padaria do bairro e é mal-humorado e apaixonado. Então surgem as complicações dignas de uma ópera cômica.",
+          "runtime": 102,
+          "tagline": "Vida. Familia. Amor.",
+          "title": "Feitiço da Lua"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Коли над містом сходить повний місяць, дивні речі відбуваються з поважною італійською родиною в якому донька напередодні свого другого заміжжя раптом розуміє, що кохає іншого, батько невірний своїй дружині, а до останньою залицяється сторонній чоловік...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Зачаровані Місяцем"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Włoska dzielnica Nowego Jorku. 37-letnia Loretta jest wdową. Pewnego dnia mieszkający w sąsiedztwie drobny przedsiębiorca Johnny Cammareri prosi ją o rękę. Kobieta zgadza się na małżeństwo. Stawia jednak jeden warunek - chce, aby wszystko odbyło się zgodnie z tradycją. Sądzi, że dzięki temu odpędzi prześladującego ją pecha. Do uroczystości został miesiąc...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Wpływ księżyca"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Бурни итало-американски страсти в лятна нощ...",
+          "runtime": 102,
+          "tagline": "",
+          "title": "Лунатици"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "homepage": "",
+          "overview": "Loretta Castorini és una jove vídua italoamericana, encara atractiva, que accepta casar-se amb Johnny Cammareri, un bon jan més gran que ella. Encara que el troba agradable i el respecta, en realitat no l'estima. Quan falta poc per al casament, en Johnny es veu obligat a viatjar a Sicília perquè la seva pobra mare està a punt de traspassar. Abans d'agafar l'avió, li demana a la Loretta que convidi al casament al seu germà petit Ronny perquè, a causa d'una disputa, fa anys que no el veu i vol aprofitar l'ocasió per fer-hi les paus.",
+          "runtime": 0,
+          "tagline": "Vida. Família. Amor.",
+          "title": "Encís de lluna"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Loretta Castorini (Cher) es una italo-americana que está comprometida con Johnny Cammareri (Danny Aiello), quien antes del matrimonio viaja a Palermo, Sicilia, a visitar a su madre moribunda. El padre de Loretta no aprueba el matrimonio porque cree que Loretta tiene mala suerte para el matrimonio, ya que el primer marido murió atropellado por un autobús.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Hechizo de luna"
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Il semblerait que la pleine lune puisse avoir une influence étrange sur certaines personnes. C'est le cas pour la famille Castorini, notamment de Loretta, sage veuve, qui aussitôt après avoir épousé sans amour son éternel soupirant, tombe amoureuse du frère cadet de celui-ci...",
+          "runtime": 102,
+          "tagline": "",
+          "title": "Éclair de lune"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "ニューヨークのダウンタウンに住むロレッタを中心に、人の心を狂わす満月の夜に起こるイタリア人一家のさまざまな出来事をユーモアを交えて描くドラマ。この作品でシェールはオスカーに輝いた。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "月の輝く夜に"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "Văduva italianco-americană, Loretta Castorini, în vârstă de 37 de ani, crede că are ghinion în dragoste și, așadar, acceptă o cerere în căsătorie de la iubitul ei Johnny, deși nu îl iubește. Când îl întâlnește pe fratele său mai mic, Ronny, un bărbat emoțional și pasional, se trezește atrasă de el. Ea încearcă să reziste, dar Ronny, care îl învinovățește pe fratele său pentru pierderea mâinii sale, nu are niciun scrupul în a o urmări agresiv în timp ce Johnny este plecat din țară. Pe măsură ce Loretta se îndrăgostește de Ronny, ea află că nu este singura din familia ei cu o dragoste secretă.",
+          "runtime": 0,
+          "tagline": "Viața. Familia. Iubirea.",
+          "title": "Visătorii"
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "Vuosia sitten leskeksi jäänyt Loretta päättää avioitua uudelleen, kun kohtelias keski-ikäinen Johnny Cammameri kosii häntä. Loretta ei ole rakastunut Johnnyyn, mutta mies vaikuttaa turvalliselta ja järkevältä elämänkumppanilta. Sitten morsio tapaa Johnnyn tulisieluisen veljen Ronnyn, joka menettää kertaheitolla sydämensä Lorettalle.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Kuuhullut"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "紐約布魯克林，有一個義大利家庭，每到月圓之夜，他們仿佛被施了魔法，會做出一些莫名其妙的舉動。雪兒（洛麗塔•卡斯託裏尼 Loretta Castorini 飾）是家裏的獨女，年輕貌美，是公司裏的會計師。因為前夫遭遇車禍，而成了寡婦。某晚，在酒館裏，洛麗塔目睹了鄰桌分手的慘劇，仿佛受了刺激，決定跟 41 歲的單身漢強尼結婚。她讓強尼用尾戒求婚，於是眾目睽睽之下喜結聯理。不過，因為母親病重，強尼離開了紐約，臨走時讓她邀請弟弟羅尼（尼古拉斯•凱奇 Nicolas Cage 飾）參加婚禮。她去麵包房見到羅尼，後者聽到婚事異常激動，並講述了反對的理由。她據理力爭，他根本不聽。後來，她邀請他到家裏做客，希望兄弟倆冰釋前嫌，卻沒想到在一番激烈的爭吵後，他們之間的關係發生了微妙的變化……",
+          "runtime": 0,
+          "tagline": "",
+          "title": "月滿抱佳人"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "發暈"
+        }
+      },
+      {
+        "iso_3166_1": "GE",
+        "iso_639_1": "ka",
+        "name": "ქართული",
+        "english_name": "Georgian",
+        "data": {
+          "homepage": "",
+          "overview": "როდესაც სავსე მთვარე ამოდის ქალაქში, უცნაური რამ ხდება პატივსაცემი იტალიის ოჯახში, რომელშიც ქალიშვილი, მეორე ქორწინების წინა დღეს, მოულოდნელად ხვდება, რომ მას სხვა უყვარს, მამა ღალატობს ცოლს, ხოლო უცხო ადამიანი - ამ უკანასკნელის მიმართ. დღის შუქზე, ყველა ეს ადამიანი რჩება გონივრული და აკონტროლებს თავის გრძნობებს, მაგრამ მთვარის დადგომასთან ერთად, არც ერთი მათგანის გარანტია არ შეიძლება!",
+          "runtime": 0,
+          "tagline": "ცხოვრება. ოჯახი. სიყვარული.",
+          "title": "მთვარის გავლენის ქვეშ"
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "ลอเรตต้า คาสโตรินี่ สาวหม้ายนักบัญชีตัดสินใจเริ่มต้นรักใหม่ในวัย 30 ปลาย ๆ หลังจากสูญเสียสามีจากอุบัติเหตุไปเมื่อหลายปีก่อน และแม้เธอตกลงหมั้นกับหนุ่มนิสัยดี จอห์นนี่ แคมมาเรรี่ แต่แท้จริงแล้วในใจเธอนั้นไม่ได้รู้สึกหลงรักชายคนนี้จริง ๆ เธอแค่รู้สึกว่า จอห์นนี่ จะไม่ทำให้เธอเสียใจ จะไม่นอกใจเธอเหมือนที่ผู้ชายคนอื่นทำ จนกระทั่ง ลอเรตต้า ได้พบกับ รอนนี่ แคมมาเรรี่ น้องชายของ จอห์นนี่ หนุ่มเจ้าอารมณ์ที่มีนิสัยตรงข้ามกับพี่ชายแสนอ่อนโยนของเขาโดยสิ้นเชิง เรื่องราวความรักสุดน้ำเน่าอันแสนวุ่นวายของพวกเขาจึงเริ่มขึ้นนับตั้งแต่นั้น",
+          "runtime": 0,
+          "tagline": "",
+          "title": "พระจันทร์เป็นใจ"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "Dok čeka da se njezin plahi zaručnik odluči između nje i svoje majke, Loretta se zaljubljuje u brata svog zaručnika, pekara koji voli operu i život.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Opčinjena mjesecom"
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "homepage": "",
+          "overview": "Loreta Kastorini, buhalterė iš Bruklino, atsiduria keblioje padėtyje, įsimylėjusi nedrąsaus ir nuo mamos pernelyg priklausomo vyro, už kurio sutiko ištekėti, brolį - kepyklos darbuotoją, mėgstantį operą ir besimėgaujantį gyvenimu.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Mėnulio kerai"
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "homepage": "",
+          "overview": "Лорета Касторини је тридесетседмогодишња удовица италијанског порекла која живи у Бруклину са својом ексцентричном породицом. Након неколико година самоће, она пристаје да се уда за Џонија Камарерија, мирног и помало досадног човека, не из велике љубави, већ из жеље за сигурношћу. Када Џони отпутује у Сицилију како би посетио мајку на самрти, замоли Лорету да контактира његовог отуђеног млађег брата Ронија и позове га на венчање. Лорета проналази Ронија, импулсивног и страственог оператера у пекари који криви брата за свој губитак шаке. Између Лорете и Ронија се већ при првом сусрету, под утицајем необично великог пуног месеца изнад Њујорка, рађа снажна и неконтролисана привлачност која прети да потпуно уруши све породичне планове.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Опчињени месецом"
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "محاسبة أرملة من بروكلين توافق على الزواج من رجل لطيف، لكنها تقع في حب شقيقه الأصغر المتهور، في كوميديا رومانسية عن عائلة إيطالية صاخبة.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "US",
+        "title": "The Bride and the Wolf",
+        "type": "Working / Original Script title"
+      },
+      {
+        "iso_3166_1": "IT",
+        "title": "Stregata dalla Luna",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "HK",
+        "title": "月满抱佳人",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "AR",
+        "title": "Hechizo de luna",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "AT",
+        "title": "Mondsüchtig",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "BR",
+        "title": "Feitiço da Lua",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "BG",
+        "title": "Лунатици",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "CN",
+        "title": "月满抱佳人",
+        "type": "Mandarin, alternative title"
+      },
+      {
+        "iso_3166_1": "CN",
+        "title": "月色撩人",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "HR",
+        "title": "Opčinjena mjesecom",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "CZ",
+        "title": "Pod vlivem úplňku",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DK",
+        "title": "Lunefulde måne",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FI",
+        "title": "Kuuhullut",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "Éclair de lune",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DE",
+        "title": "Mondsüchtig",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "GR",
+        "title": "Kato apo ti lampsi tou feggariou",
+        "type": "transliteration"
+      },
+      {
+        "iso_3166_1": "GR",
+        "title": "Κάτω από τη λάμψη του φεγγαριού",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "HU",
+        "title": "Holdkórosok",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "JP",
+        "title": "Tsuki no Kagayaku Yoru ni",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "JP",
+        "title": "月の輝く夜に",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "LT",
+        "title": "Pamise",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "MX",
+        "title": "Hechizo de luna",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "NO",
+        "title": "Forhekset av månen",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "PE",
+        "title": "Hechizo de luna",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "PL",
+        "title": "Wpływ księżyca",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "PT",
+        "title": "O Feitiço da Lua",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RO",
+        "title": "Visătorii",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RS",
+        "title": "Опчињена месецом",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "SK",
+        "title": "Pod vplyvom splnu",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "SU",
+        "title": "Во власти Луны",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "ES",
+        "title": "Encís de lluna",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "SE",
+        "title": "Mångalen",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "TW",
+        "title": "發暈",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "TR",
+        "title": "Ay Çarpması",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "UA",
+        "title": "Зачаровані Місяцем",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "UY",
+        "title": "Hechizo de luna",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "VN",
+        "title": "Ánh Trăng Độc Ác",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0093565",
+    "wikidata_id": "Q1336107",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5RQ5SIcrtKeUYeYeJLRTljR8LcN.jpg",
+        "vote_average": 3.892,
+        "vote_count": 14,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1Za5YlRMkonlJP9Kxx7BOjDWJhP.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7CEmp1rB62gNYA9BDmYCdGZiU6o.jpg",
+        "vote_average": 3.334,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4KqtiytOHewRpVg9Zp5HWsdEuzm.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1375,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7XIQOXAfUj7bEhrQzluurPS8rnp.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 2444
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mGM1pg3jEfdjegVps3SZp9inBdP.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1350,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4mJP7cd271dEqBqARDwzCm1YhaK.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2400
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1036,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wnqeELVKIsNRLUHDlqvRW03rTyy.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1842
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1036,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/22pUBlJPDvKTGFn4a9ewuHH5L98.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1842
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1036,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3zCWprKLerH4nTlzJqlCMOLzRaE.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1842
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1036,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2URF08vobO2pFckyfRIF50qGnZK.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1842
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zwMZuws4cUfOGaig0GHJEEtNO15.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/o4lwyflVnvcrt8p2bMIUiptcnZQ.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1036,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/phAeTsWKiEpw8vIhQeqNo0RF2qp.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1842
+      },
+      {
+        "aspect_ratio": 1.776,
+        "height": 1520,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2kLkUrbA653dhIKBgtYYDuB5uZl.jpg",
+        "vote_average": 1.714,
+        "vote_count": 7,
+        "width": 2700
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/be1s6ME29NqBbziIC1K52xvN97i.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xhcfqsVQ5HrUbkwV8ucx3Qyrqfg.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zM4wqAfBGY2z3tfGTT59NqjKUGc.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1058,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AX5ub1Afv3ITIzrgKHnHQRI3Sr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1881
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 873,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6yEIvv9jGszYrpnL0hHFmenr8iw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1552
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1036,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hKuDXS6qRtrZNyBv1RGOGMxrQ3v.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1842
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1036,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/apP66l7Hopwr1ZYvqPpTAJuNAbc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1842
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1036,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jrE56b9FlL6TEQ1z9ag1eK4hd8Q.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1842
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1017,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eJJp5Z5iZxSENFou6mUychppxAt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1808
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rI9ZuTTsZNJa09sRbnpWVZquUH7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jpvw750f4vQcQzlNZRAr6G6TlyW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.78,
+        "height": 1685,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1CL2sCvImYsxTVBdj8HjRjFbTgo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.78,
+        "height": 1685,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fLZJez9QJRK5YuWkKuffcJC5QX2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.78,
+        "height": 1685,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/l3c4TegIfEaH9PM1kaLQjxdv6aE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.78,
+        "height": 1685,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3gQaiUpxtWkUvtt3B9uGKJysDQy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.78,
+        "height": 1685,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lOL1wkLCw7z3gq8rZGmZSY9RP0X.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.78,
+        "height": 1685,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hBSpLrgZU6LH9q9ZaUXT4rOmfBX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/s8nkN5Xkq4z7vyYP59Re2GVDL7H.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6PzW2qMukRVtN4xIF6wLyqRkHDV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3200
+      },
+      {
+        "aspect_ratio": 1.775,
+        "height": 726,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4r9coLqnssu1mmAEKMVGK9JFjbm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1289
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1038,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cTaVErwbyoXcFQfkRjx5UujrmYN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1846
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1038,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dOwKjEPNv5QZlfHbhAi064jDKZY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1846
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1038,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3j66vsqeeFh0SfR2Xv8sMJkz3gL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1846
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1038,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lBHlZpWaF0AgB0673RPFOV7CJyI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1846
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1038,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3k9KAsHcw78HtrZU6LjS5Wrsogk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1846
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1038,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kweTY1V95RtMYTZQCQ1qxQ5dR8m.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1846
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1038,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pbzrJFC4lhFNxG1B3b62mFNOmFn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1846
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1038,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7BpZhfh2X6jbWa0hEdxJsP12RNQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1846
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 5.911,
+        "height": 180,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5Hxljp8eCfoJj1hciBYakzoWul.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1064
+      },
+      {
+        "aspect_ratio": 5.794,
+        "height": 136,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kH92OWb0zM8eTbigeAGrBddlajQ.png",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 788
+      },
+      {
+        "aspect_ratio": 3.323,
+        "height": 1300,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/l3pjeFGiXEBmzEyNDxc5hKfjACs.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 4320
+      },
+      {
+        "aspect_ratio": 6.553,
+        "height": 658,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/wf6vcDaCsBTqJ7eF4puIuV0S37l.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 4312
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.675,
+        "height": 2000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2mnVWpvsHEHHnfvLn1NXYVvBGl5.jpg",
+        "vote_average": 4.572,
+        "vote_count": 14,
+        "width": 1350
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1920,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hH5mm3A5r1Bw8uBAJXbAtJxBpPB.jpg",
+        "vote_average": 5.25,
+        "vote_count": 10,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2862,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/3omQoakPDhUHavvl66VSAU3d1kk.jpg",
+        "vote_average": 4.458,
+        "vote_count": 24,
+        "width": 1908
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/w41PN7Umvl8VbrFDfhHUa07E07u.jpg",
+        "vote_average": 4.3,
+        "vote_count": 10,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yJAKu9bMsLSjnvAMIS0kYf2kKk6.jpg",
+        "vote_average": 4.154,
+        "vote_count": 13,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1440,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pztGBMdSbUqt1qMG8qtauTHYmqd.jpg",
+        "vote_average": 4.062,
+        "vote_count": 16,
+        "width": 960
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/i79T0cT0w7CBSR36oRXw6iBJbtF.jpg",
+        "vote_average": 3.954,
+        "vote_count": 11,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 870,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/84IQBM1G0CKAl1ypl9bHaY5y7e.jpg",
+        "vote_average": 3.666,
+        "vote_count": 21,
+        "width": 580
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qSspotvN991zcW9z69SGQeofnUr.jpg",
+        "vote_average": 3.424,
+        "vote_count": 13,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.681,
+        "height": 2936,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jwoVEezRepUai7ealsTZtWrIfgl.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 2000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mwNjg9K5bvBXRUvAYV8k6bqHmyp.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1350
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 2000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kEIyGesbqv0h736HIH4r72mGDYF.jpg",
+        "vote_average": 3.214,
+        "vote_count": 14,
+        "width": 1350
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7JOarHsM2yFR2MWQwavn2VYcocq.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1333
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rd4YPtjB2JIx7fxy4YYSRYqTAO2.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/caJNOVOzuBlfubYX7B68rprgSjB.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8KkKTZxLFCDbr4lC7vxV4vFUZk8.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hAviPdgb6VoDzMTvU5Wa7tK3vxH.jpg",
+        "vote_average": 1.066,
+        "vote_count": 10,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2400,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bG8t8xe2ftrDBn3xgcarrplQQcW.jpg",
+        "vote_average": 1.066,
+        "vote_count": 5,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mhcpFoPujD7DKyNSjn0PqTd9soY.jpg",
+        "vote_average": 0.904,
+        "vote_count": 14,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/cmz6wdkOQTT8bU7peJGpqFx5jsM.jpg",
+        "vote_average": 0.5,
+        "vote_count": 9,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/h5UBSqupI0v1b8S0sSUAVkr6ayP.jpg",
+        "vote_average": 0.5,
+        "vote_count": 7,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bwD6afEvn14sYT6E5nSeNNmjrCy.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tzvj8K5YhhuRC2tXlwjTPL3EHU2.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/aa7GallGhDarYVCkC50ioEcuUGA.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 1258,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6buXWE52FbVMTddF8ULydbw3Gsc.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 840
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kiSqqcFGEXv82nipDzocjVWXV76.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/s07VNMUu9kZaO1mTVB24GdWgdth.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.656,
+        "height": 2061,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kyb0bdGfOXENgXmVgHEjgyzGb2E.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1351
+      },
+      {
+        "aspect_ratio": 0.669,
+        "height": 2043,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1PR9QnrnSbeghDODE5RindgqaRF.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1366
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1326,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mc6rKYmJMmyWrOk5jaU78UFynGz.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 884
+      },
+      {
+        "aspect_ratio": 0.669,
+        "height": 2043,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/iUhDopXQgznQwUheXYvTyRxlCnQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1366
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1599,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/fMbuJimGlhPgujhlSNRAeI8zoXn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1066
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ylaJqrLv5Kx49lkoBPEv9cynO8I.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.68,
+        "height": 1471,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dAY9rxR7BDcvtxu5rlo89oET4Gb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1920,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pYzOJ2wA4WjOYdjkRymO6GyY0Ci.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xQYDu6299WB6zENqr7j8U1RAWI6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2212,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xIpqR2wDyhNAb2tLGBsTDJTCsHG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1474
+      },
+      {
+        "aspect_ratio": 0.707,
+        "height": 2806,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/AeHxn3uGmeycuXoCOlEBw9sKMpY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1984
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "BE",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1987-12-16T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1988-01-01T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "pt",
+            "note": "Fox",
+            "release_date": "2017-12-10T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1988-03-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DK",
+        "release_dates": [
+          {
+            "certification": "7",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1987-12-16T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "APTA",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1988-03-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "TP",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1988-03-15T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "TP",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "Ciné+ Émotion",
+            "release_date": "2026-11-01T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1988-04-15T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1988-08-08T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1999-12-22T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IE",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1988-03-25T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1989-10-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "AL",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1988-03-24T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "AL",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2007-02-07T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "AL",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Nederland 2",
+            "release_date": "2002-12-25T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NZ",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1988-03-09T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PT",
+        "release_dates": [
+          {
+            "certification": "M/12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1988-03-25T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SU",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "U. S. Playwright Film Festival (Moscow)",
+            "release_date": "1990-05-08T00:00:00.000Z",
+            "type": 2
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "New York City, New York",
+            "release_date": "1987-12-01T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1987-12-16T00:00:00.000Z",
+            "type": 2
+          },
+          {
+            "certification": "PG-13",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1988-01-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "XC",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-12-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "We ❤️ MOONSTRUCK | Criterion Closet Picks Edition",
+        "key": "V-FxPIxeM6s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6aceaa28c272fa897eb103b2",
+        "published_at": "2026-10-13T20:15:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Love Don't Make Things Nice",
+        "key": "hv7PsLO-E68",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63c1fdb123be4600892d7528",
+        "published_at": "2023-01-10T21:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Date at the Opera",
+        "key": "BLoJ9A-wpDg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63c1fdbb8efe73007d8f862d",
+        "published_at": "2023-01-09T21:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "You're A Wolf Scene",
+        "key": "98qgvKUCcrk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63baa138ae6f093c5a93c3af",
+        "published_at": "2023-01-06T21:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Marriage Proposal Scene",
+        "key": "K1-1hP0LDAE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63b881e450f7ca0082884444",
+        "published_at": "2023-01-05T21:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Meet Ronny",
+        "key": "3R1vbrMcyh8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63b88254028f1400e7bd3a86",
+        "published_at": "2022-05-04T23:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "MN3sPq9RJKM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63b8821450f7ca00a0ad2935",
+        "published_at": "2022-05-03T23:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Last Emperor and Moonstruck Win Writing Awards: 1988 Oscars",
+        "key": "ztY1AxNz0F8",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "6aceaa9e9b1b1113b3d95809",
+        "published_at": "2013-11-15T20:21:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Olympia Dukakis Wins Supporting Actress: 1988 Oscars",
+        "key": "NgfzvaCXj1I",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "6aceaa74badc44324bf46989",
+        "published_at": "2009-11-24T19:04:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Cher Wins Best Actress | 60th Oscars (1988)",
+        "key": "raybaccaAaU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6aceaa4de0daea5bc16f4b10",
+        "published_at": "2009-07-02T00:19:55.000Z"
+      }
+    ]
+  }
+}

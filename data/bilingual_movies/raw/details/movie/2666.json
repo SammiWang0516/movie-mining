@@ -1,0 +1,5840 @@
+{
+  "adult": false,
+  "backdrop_path": "/sWi4SSeVPii4NU365Df9vzX1yOX.jpg",
+  "belongs_to_collection": null,
+  "budget": 27000000,
+  "genres": [
+    {
+      "id": 9648,
+      "name": "Mystery"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    }
+  ],
+  "homepage": "https://www.warnerbros.com/movies/dark-city",
+  "id": 2666,
+  "imdb_id": "tt0118929",
+  "origin_country": [
+    "AU"
+  ],
+  "original_language": "en",
+  "original_title": "Dark City",
+  "overview": "A man struggles with memories of his past, including a wife he cannot remember, in a nightmarish world with no sun and run by beings with telekinetic powers who seek the souls of humans.",
+  "popularity": 7.8386,
+  "poster_path": "/tNPEGju4DpTdbhBphNmZoEi9Bd3.jpg",
+  "production_companies": [
+    {
+      "id": 12,
+      "logo_path": "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
+      "name": "New Line Cinema",
+      "origin_country": "US"
+    },
+    {
+      "id": 908,
+      "logo_path": null,
+      "name": "Mystery Clock Cinema",
+      "origin_country": "AU"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "AU",
+      "name": "Australia"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1998-02-27",
+  "revenue": 27200000,
+  "runtime": 101,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "They built the city to see what makes us tick. Last night, one of us went off.",
+  "title": "Dark City",
+  "video": false,
+  "vote_average": 7.341,
+  "vote_count": 3460,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 17328,
+        "known_for_department": "Acting",
+        "name": "Rufus Sewell",
+        "original_name": "Rufus Sewell",
+        "popularity": 3.3562,
+        "profile_path": "/yc2EWyg45GO03YqDttaEhjvegiE.jpg",
+        "cast_id": 12,
+        "character": "John Murdoch",
+        "credit_id": "52fe4363c3a36847f8050b6d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 227,
+        "known_for_department": "Acting",
+        "name": "William Hurt",
+        "original_name": "William Hurt",
+        "popularity": 2.5519,
+        "profile_path": "/j3mjmuHLBW4XQSw53C8Sh0Lh3ZQ.jpg",
+        "cast_id": 13,
+        "character": "Inspector Frank Bumstead",
+        "credit_id": "52fe4363c3a36847f8050b71",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2628,
+        "known_for_department": "Acting",
+        "name": "Kiefer Sutherland",
+        "original_name": "Kiefer Sutherland",
+        "popularity": 3.5158,
+        "profile_path": "/tK5zjdvao2NELns3bqT7PPqPeJI.jpg",
+        "cast_id": 14,
+        "character": "Dr. Daniel P. Schreber",
+        "credit_id": "52fe4363c3a36847f8050b75",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6161,
+        "known_for_department": "Acting",
+        "name": "Jennifer Connelly",
+        "original_name": "Jennifer Connelly",
+        "popularity": 6.9201,
+        "profile_path": "/bpILtSl6z5xc6YOAiPnDBlXDYMJ.jpg",
+        "cast_id": 15,
+        "character": "Emma Murdoch",
+        "credit_id": "52fe4363c3a36847f8050b79",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 13474,
+        "known_for_department": "Acting",
+        "name": "Richard O'Brien",
+        "original_name": "Richard O'Brien",
+        "popularity": 0.8095,
+        "profile_path": "/9FMfj8IcXuwKrfBvdNRBKv6WPC1.jpg",
+        "cast_id": 16,
+        "character": "Mr. Hand",
+        "credit_id": "52fe4363c3a36847f8050b7d",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 385,
+        "known_for_department": "Acting",
+        "name": "Ian Richardson",
+        "original_name": "Ian Richardson",
+        "popularity": 1.2271,
+        "profile_path": "/e90jCJwnzjnxXstcdPrVZOtLUpp.jpg",
+        "cast_id": 17,
+        "character": "Mr. Book",
+        "credit_id": "52fe4363c3a36847f8050b81",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 27752,
+        "known_for_department": "Acting",
+        "name": "Bruce Spence",
+        "original_name": "Bruce Spence",
+        "popularity": 1.1356,
+        "profile_path": "/fnbUK4kKMdnCdT553EyvsJk6jZt.jpg",
+        "cast_id": 18,
+        "character": "Mr. Wall",
+        "credit_id": "52fe4363c3a36847f8050b85",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 27753,
+        "known_for_department": "Acting",
+        "name": "Colin Friels",
+        "original_name": "Colin Friels",
+        "popularity": 0.941,
+        "profile_path": "/9ubzrtBT98thY80stfycCGRUEe3.jpg",
+        "cast_id": 19,
+        "character": "Det. Eddie Walenski",
+        "credit_id": "52fe4363c3a36847f8050b89",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 8398,
+        "known_for_department": "Acting",
+        "name": "John Bluthal",
+        "original_name": "John Bluthal",
+        "popularity": 0.7824,
+        "profile_path": "/vdM8UyPL8Plaroa7rlOVX4SWbJ6.jpg",
+        "cast_id": 81,
+        "character": "Karl Harris",
+        "credit_id": "597da89d9251415db10140af",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 27754,
+        "known_for_department": "Acting",
+        "name": "Mitchell Butel",
+        "original_name": "Mitchell Butel",
+        "popularity": 0.4585,
+        "profile_path": "/eGPy25wuJB8DvtkCbQfBz8xlPxm.jpg",
+        "cast_id": 20,
+        "character": "Officer Husselbeck",
+        "credit_id": "52fe4363c3a36847f8050b8d",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 27755,
+        "known_for_department": "Acting",
+        "name": "Melissa George",
+        "original_name": "Melissa George",
+        "popularity": 2.2824,
+        "profile_path": "/pqikObF4yi5PBbMGX806QNGUVW0.jpg",
+        "cast_id": 21,
+        "character": "May",
+        "credit_id": "52fe4363c3a36847f8050b91",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 40046,
+        "known_for_department": "Acting",
+        "name": "Frank Gallacher",
+        "original_name": "Frank Gallacher",
+        "popularity": 0.5411,
+        "profile_path": "/bYS58l5I7vHybxlTSgiaGfnLbFv.jpg",
+        "cast_id": 27,
+        "character": "Chief Inspector Stromboli",
+        "credit_id": "52fe4363c3a36847f8050bb3",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1040112,
+        "known_for_department": "Acting",
+        "name": "Ritchie Singer",
+        "original_name": "Ritchie Singer",
+        "popularity": 0.5069,
+        "profile_path": "/iQ6jRHgNDevMXVPn7vGoojQj4Im.jpg",
+        "cast_id": 28,
+        "character": "Hotel Manager / Vendor",
+        "credit_id": "52fe4363c3a36847f8050bb7",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 152463,
+        "known_for_department": "Writing",
+        "name": "Justin Monjo",
+        "original_name": "Justin Monjo",
+        "popularity": 0.2291,
+        "profile_path": "/1SSGGNkoh3yOoERZeUFqV5pEOyQ.jpg",
+        "cast_id": 29,
+        "character": "Taxi Driver",
+        "credit_id": "52fe4363c3a36847f8050bbb",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15340,
+        "known_for_department": "Acting",
+        "name": "Nicholas Bell",
+        "original_name": "Nicholas Bell",
+        "popularity": 0.706,
+        "profile_path": "/u6wGCSowG03IkZiXEFO8ecYXiZv.jpg",
+        "cast_id": 30,
+        "character": "Mr. Rain",
+        "credit_id": "52fe4363c3a36847f8050bbf",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1121516,
+        "known_for_department": "Acting",
+        "name": "Satya Gumbert",
+        "original_name": "Satya Gumbert",
+        "popularity": 0.0912,
+        "profile_path": null,
+        "cast_id": 31,
+        "character": "Mr. Sleep",
+        "credit_id": "52fe4363c3a36847f8050bc3",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1860582,
+        "known_for_department": "Acting",
+        "name": "Noah Gumbert",
+        "original_name": "Noah Gumbert",
+        "popularity": 0.0466,
+        "profile_path": null,
+        "cast_id": 82,
+        "character": "Mr. Sleep Filming Double",
+        "credit_id": "597da9d2c3a368542e0147b9",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 933024,
+        "known_for_department": "Acting",
+        "name": "Frederick Miragliotta",
+        "original_name": "Frederick Miragliotta",
+        "popularity": 0.3682,
+        "profile_path": null,
+        "cast_id": 83,
+        "character": "Mr. Quick",
+        "credit_id": "597da9f89251415d61014cf2",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 75712,
+        "known_for_department": "Acting",
+        "name": "Jeanette Cronin",
+        "original_name": "Jeanette Cronin",
+        "popularity": 0.4888,
+        "profile_path": "/dnvFEAZjnnn1BRznAULdukXSQLG.jpg",
+        "cast_id": 84,
+        "character": "Stranger",
+        "credit_id": "59d556e79251414b9901f556",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1371,
+        "known_for_department": "Acting",
+        "name": "David Wenham",
+        "original_name": "David Wenham",
+        "popularity": 2.1926,
+        "profile_path": "/F7CWSqUE75HtrcdqIQ7UMZ9aTX.jpg",
+        "cast_id": 86,
+        "character": "Schreber's Assistant",
+        "credit_id": "5ea14d96746457001f6a0cfc",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2804764,
+        "known_for_department": "Acting",
+        "name": "Peter Sommerfeld",
+        "original_name": "Peter Sommerfeld",
+        "popularity": 0.0746,
+        "profile_path": null,
+        "cast_id": 101,
+        "character": "Stranger",
+        "credit_id": "5f7b9e4f9a64350038b2ddaa",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 126327,
+        "known_for_department": "Acting",
+        "name": "Timothy Jones",
+        "original_name": "Timothy Jones",
+        "popularity": 0.1691,
+        "profile_path": null,
+        "cast_id": 251,
+        "character": "Stranger",
+        "credit_id": "664d579f9bfe96b35590c65c",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 61351,
+        "known_for_department": "Acting",
+        "name": "Paul Livingston",
+        "original_name": "Paul Livingston",
+        "popularity": 0.2614,
+        "profile_path": "/2PcPjzp5klJNuIPPjnatJcbR3hh.jpg",
+        "cast_id": 103,
+        "character": "Assistant Stranger",
+        "credit_id": "5f7b9e88944a570035d910b8",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 84758,
+        "known_for_department": "Production",
+        "name": "Michael Lake",
+        "original_name": "Michael Lake",
+        "popularity": 0.218,
+        "profile_path": null,
+        "cast_id": 249,
+        "character": "Assistant Stranger",
+        "credit_id": "65d58ac533a3760163779e28",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 79128,
+        "known_for_department": "Acting",
+        "name": "Alan Cinis",
+        "original_name": "Alan Cinis",
+        "popularity": 0.3088,
+        "profile_path": "/ukisUzzkHW7OS6066CnptBcg4tk.jpg",
+        "cast_id": 105,
+        "character": "Automat Cop",
+        "credit_id": "5f7b9ed7fdfc9f0036ae11b2",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2804771,
+        "known_for_department": "Acting",
+        "name": "Bill Highfield",
+        "original_name": "Bill Highfield",
+        "popularity": 0.023,
+        "profile_path": null,
+        "cast_id": 106,
+        "character": "Automat Cop",
+        "credit_id": "5f7b9eec3e2ec80035cfe861",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2539019,
+        "known_for_department": "Acting",
+        "name": "Terry Bader",
+        "original_name": "Terry Bader",
+        "popularity": 0.0412,
+        "profile_path": null,
+        "cast_id": 107,
+        "character": "Mr. Goodwin",
+        "credit_id": "5f7b9f073429ff0036c2f252",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2804774,
+        "known_for_department": "Acting",
+        "name": "Rosemary Traynor",
+        "original_name": "Rosemary Traynor",
+        "popularity": 0.1217,
+        "profile_path": null,
+        "cast_id": 108,
+        "character": "Mrs. Goodwin",
+        "credit_id": "5f7b9f21c8113d0036a27ebd",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2338529,
+        "known_for_department": "Acting",
+        "name": "Edward Grant",
+        "original_name": "Edward Grant",
+        "popularity": 0.0809,
+        "profile_path": null,
+        "cast_id": 109,
+        "character": "Hotel Manager",
+        "credit_id": "5f7b9f443e2ec80037d7511e",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1672197,
+        "known_for_department": "Acting",
+        "name": "Maureen O'Shaughnessy",
+        "original_name": "Maureen O'Shaughnessy",
+        "popularity": 0.1639,
+        "profile_path": null,
+        "cast_id": 110,
+        "character": "Kate Walenski",
+        "credit_id": "5f7b9f5f021cee00363ccbc7",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 58758,
+        "known_for_department": "Acting",
+        "name": "Deobia Oparei",
+        "original_name": "Deobia Oparei",
+        "popularity": 0.8996,
+        "profile_path": "/kcw8vNMlYgK8peuN80zhX6TqeNk.jpg",
+        "cast_id": 111,
+        "character": "Train Passenger",
+        "credit_id": "5f7b9f91c8113d0036a28098",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1315404,
+        "known_for_department": "Acting",
+        "name": "Marques Johnson",
+        "original_name": "Marques Johnson",
+        "popularity": 0.4433,
+        "profile_path": "/oXOyjOO8ITRHGQa97e6odGNgV9L.jpg",
+        "cast_id": 112,
+        "character": "Station Master",
+        "credit_id": "5f7b9fa9944a575d2ec6b09b",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1361967,
+        "known_for_department": "Acting",
+        "name": "Doug Scroope",
+        "original_name": "Doug Scroope",
+        "popularity": 0.2342,
+        "profile_path": "/nImqGFx0gar0NCSOTon4ntbJUYt.jpg",
+        "cast_id": 113,
+        "character": "Desk Sergeant",
+        "credit_id": "5f7b9fc89a64350039b993e4",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1578012,
+        "known_for_department": "Production",
+        "name": "Cinzia Coassin",
+        "original_name": "Cinzia Coassin",
+        "popularity": 0.2022,
+        "profile_path": null,
+        "cast_id": 114,
+        "character": "Waitress",
+        "credit_id": "5f7b9fde1fd36f0036502c5a",
+        "order": 33
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 75719,
+        "known_for_department": "Acting",
+        "name": "Anthony Kierann",
+        "original_name": "Anthony Kierann",
+        "popularity": 0.1868,
+        "profile_path": null,
+        "cast_id": 115,
+        "character": "Murdoch's Dad",
+        "credit_id": "5f7b9ff8944a570035d91ccc",
+        "order": 34
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 187014,
+        "known_for_department": "Acting",
+        "name": "Laura Keneally",
+        "original_name": "Laura Keneally",
+        "popularity": 0.3406,
+        "profile_path": "/lQBUScaHY09JRo3MYC8B50IpBL2.jpg",
+        "cast_id": 116,
+        "character": "Murdoch's Mum",
+        "credit_id": "5f7ba00f35c30a00356e4ba1",
+        "order": 35
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2804787,
+        "known_for_department": "Acting",
+        "name": "Natalie Bollard",
+        "original_name": "Natalie Bollard",
+        "popularity": 0.0174,
+        "profile_path": null,
+        "cast_id": 117,
+        "character": "Naked Woman",
+        "credit_id": "5f7ba02435c30a00356e4bf0",
+        "order": 36
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2804789,
+        "known_for_department": "Acting",
+        "name": "Eliot Paton",
+        "original_name": "Eliot Paton",
+        "popularity": 0.0194,
+        "profile_path": null,
+        "cast_id": 118,
+        "character": "Matthew Goodwin",
+        "credit_id": "5f7ba03cfdfc9f0038b0a423",
+        "order": 37
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2804791,
+        "known_for_department": "Acting",
+        "name": "Naomi van der Velden",
+        "original_name": "Naomi van der Velden",
+        "popularity": 0.0453,
+        "profile_path": null,
+        "cast_id": 119,
+        "character": "Jane Goodwin",
+        "credit_id": "5f7ba054fdfc9f0035ac109c",
+        "order": 38
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21085,
+        "known_for_department": "Directing",
+        "name": "Alex Proyas",
+        "original_name": "Alex Proyas",
+        "popularity": 1.3336,
+        "profile_path": "/mO9l5kK98stC34jRuvFOWQtpC8l.jpg",
+        "credit_id": "52fe4363c3a36847f8050b97",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21085,
+        "known_for_department": "Directing",
+        "name": "Alex Proyas",
+        "original_name": "Alex Proyas",
+        "popularity": 1.3336,
+        "profile_path": "/mO9l5kK98stC34jRuvFOWQtpC8l.jpg",
+        "credit_id": "52fe4363c3a36847f8050b2d",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3893,
+        "known_for_department": "Writing",
+        "name": "David S. Goyer",
+        "original_name": "David S. Goyer",
+        "popularity": 1.1781,
+        "profile_path": "/gf44Hr3HJuWK7ZMHQKzDNBe0ylI.jpg",
+        "credit_id": "52fe4363c3a36847f8050b3f",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15842,
+        "known_for_department": "Editing",
+        "name": "Dov Hoenig",
+        "original_name": "Dov Hoenig",
+        "popularity": 0.2229,
+        "profile_path": null,
+        "credit_id": "52fe4363c3a36847f8050b57",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 8299,
+        "known_for_department": "Production",
+        "name": "Andrew Mason",
+        "original_name": "Andrew Mason",
+        "popularity": 0.2987,
+        "profile_path": null,
+        "credit_id": "52fe4363c3a36847f8050b9d",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 120,
+        "known_for_department": "Camera",
+        "name": "Dariusz Wolski",
+        "original_name": "Dariusz Wolski",
+        "popularity": 0.6956,
+        "profile_path": "/qnNirhrjkbi6RGdP4FZeljbjzkU.jpg",
+        "credit_id": "52fe4363c3a36847f8050b51",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 57857,
+        "known_for_department": "Production",
+        "name": "Brian Witten",
+        "original_name": "Brian Witten",
+        "popularity": 0.1508,
+        "profile_path": null,
+        "credit_id": "52fe4363c3a36847f8050ba9",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 29419,
+        "known_for_department": "Production",
+        "name": "Vanessa Pereira",
+        "original_name": "Vanessa Pereira",
+        "popularity": 0.0483,
+        "profile_path": null,
+        "credit_id": "52fe4364c3a36847f8050bcf",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 9342,
+        "known_for_department": "Production",
+        "name": "Shauna Wolifson",
+        "original_name": "Shauna Wolifson",
+        "popularity": 0.0806,
+        "profile_path": null,
+        "credit_id": "52fe4364c3a36847f8050bd5",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21085,
+        "known_for_department": "Directing",
+        "name": "Alex Proyas",
+        "original_name": "Alex Proyas",
+        "popularity": 1.3336,
+        "profile_path": "/mO9l5kK98stC34jRuvFOWQtpC8l.jpg",
+        "credit_id": "52fe4363c3a36847f8050b33",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4767,
+        "known_for_department": "Production",
+        "name": "Michael De Luca",
+        "original_name": "Michael De Luca",
+        "popularity": 0.9523,
+        "profile_path": "/i87R2uZafgOmFdbT7PgCBXjsL5s.jpg",
+        "credit_id": "52fe4363c3a36847f8050ba3",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 88115,
+        "known_for_department": "Production",
+        "name": "Barbara Gibbs",
+        "original_name": "Barbara Gibbs",
+        "popularity": 0.1255,
+        "profile_path": null,
+        "credit_id": "52fe4363c3a36847f8050baf",
+        "department": "Production",
+        "job": "Line Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 27749,
+        "known_for_department": "Art",
+        "name": "George Liddle",
+        "original_name": "George Liddle",
+        "popularity": 0.1502,
+        "profile_path": null,
+        "credit_id": "52fe4363c3a36847f8050b5d",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3964,
+        "known_for_department": "Art",
+        "name": "Patrick Tatopoulos",
+        "original_name": "Patrick Tatopoulos",
+        "popularity": 0.5977,
+        "profile_path": "/l4k9UDY2Zpf2UsaxY7wxZKSkvmE.jpg",
+        "credit_id": "52fe4363c3a36847f8050b63",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 27750,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Liz Keogh",
+        "original_name": "Liz Keogh",
+        "popularity": 0.2533,
+        "profile_path": null,
+        "credit_id": "52fe4363c3a36847f8050b69",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21085,
+        "known_for_department": "Directing",
+        "name": "Alex Proyas",
+        "original_name": "Alex Proyas",
+        "popularity": 1.3336,
+        "profile_path": "/mO9l5kK98stC34jRuvFOWQtpC8l.jpg",
+        "credit_id": "52fe4363c3a36847f8050b45",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 23649,
+        "known_for_department": "Writing",
+        "name": "Lem Dobbs",
+        "original_name": "Lem Dobbs",
+        "popularity": 0.5847,
+        "profile_path": "/2pMUZcTsKP04whP6YYPsVU1usg1.jpg",
+        "credit_id": "52fe4363c3a36847f8050b39",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 7020,
+        "known_for_department": "Sound",
+        "name": "Trevor Jones",
+        "original_name": "Trevor Jones",
+        "popularity": 0.6735,
+        "profile_path": "/rHIPpn1GSCZIMCjbiP5HgJUynvk.jpg",
+        "credit_id": "52fe4363c3a36847f8050b4b",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 859,
+        "known_for_department": "Production",
+        "name": "Valerie McCaffrey",
+        "original_name": "Valerie McCaffrey",
+        "popularity": 0.3757,
+        "profile_path": null,
+        "credit_id": "52fe4364c3a36847f8050bc9",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3113391,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Nicole Spiro",
+        "original_name": "Nicole Spiro",
+        "popularity": 0.0557,
+        "profile_path": null,
+        "credit_id": "60b9621a65686e00784062c0",
+        "department": "Costume & Make-Up",
+        "job": "Makeup & Hair"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2320991,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Kerry Lee Jury",
+        "original_name": "Kerry Lee Jury",
+        "popularity": 0.0637,
+        "profile_path": null,
+        "credit_id": "60b9620ac8a5ac0041ad5062",
+        "department": "Costume & Make-Up",
+        "job": "Makeup & Hair"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 961143,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Lesley Vanderwalt",
+        "original_name": "Lesley Vanderwalt",
+        "popularity": 0.3404,
+        "profile_path": null,
+        "credit_id": "60b961e257d378006f7a1e98",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 945998,
+        "known_for_department": "Production",
+        "name": "Topher Dow",
+        "original_name": "Topher Dow",
+        "popularity": 0.2423,
+        "profile_path": null,
+        "credit_id": "60b963bdc2f44b0040b5d47a",
+        "department": "Directing",
+        "job": "Second Unit First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3113407,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Sally Molineaux",
+        "original_name": "Sally Molineaux",
+        "popularity": 0.0504,
+        "profile_path": null,
+        "credit_id": "60b96542abf8e200596fa7e1",
+        "department": "Costume & Make-Up",
+        "job": "Additional Wardrobe Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1751465,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Sheryl Pilkinton",
+        "original_name": "Sheryl Pilkinton",
+        "popularity": 0.0792,
+        "profile_path": null,
+        "credit_id": "60b965b409dda400409048e6",
+        "department": "Costume & Make-Up",
+        "job": "Costumer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2180285,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Azure Chapman",
+        "original_name": "Azure Chapman",
+        "popularity": 0.0526,
+        "profile_path": null,
+        "credit_id": "60b966336dea3a006f74b041",
+        "department": "Costume & Make-Up",
+        "job": "Wardrobe Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1575758,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Tina Gordon",
+        "original_name": "Tina Gordon",
+        "popularity": 0.0738,
+        "profile_path": null,
+        "credit_id": "60b962b58de0ae007a5bf64f",
+        "department": "Costume & Make-Up",
+        "job": "Makeup & Hair"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3113404,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Valérie Evans",
+        "original_name": "Valérie Evans",
+        "popularity": 0.0025,
+        "profile_path": null,
+        "credit_id": "60b96510cb9f4b0058d8e814",
+        "department": "Costume & Make-Up",
+        "job": "Additional Wardrobe Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1857778,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Gloria Bava",
+        "original_name": "Gloria Bava",
+        "popularity": 0.0572,
+        "profile_path": null,
+        "credit_id": "60b966218de0ae004201d2d9",
+        "department": "Costume & Make-Up",
+        "job": "Wardrobe Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3113413,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Nicki Harrington",
+        "original_name": "Nicki Harrington",
+        "popularity": 0.0447,
+        "profile_path": null,
+        "credit_id": "60b9665dc2f44b0040b5d83a",
+        "department": "Costume & Make-Up",
+        "job": "Wardrobe Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 75737,
+        "known_for_department": "Directing",
+        "name": "Emma Schofield",
+        "original_name": "Emma Schofield",
+        "popularity": 0.1511,
+        "profile_path": null,
+        "credit_id": "60b96421dfaae9006ed81374",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3113415,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Simone Hiley",
+        "original_name": "Simone Hiley",
+        "popularity": 0.0531,
+        "profile_path": null,
+        "credit_id": "60b9668d6dea3a002a6a0cd2",
+        "department": "Costume & Make-Up",
+        "job": "Wardrobe Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1827483,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Julie Barton",
+        "original_name": "Julie Barton",
+        "popularity": 0.1405,
+        "profile_path": null,
+        "credit_id": "60b966ef907f26003f831f49",
+        "department": "Costume & Make-Up",
+        "job": "Wardrobe Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113400,
+        "known_for_department": "Directing",
+        "name": "Martin Hallman",
+        "original_name": "Martin Hallman",
+        "popularity": 0.0844,
+        "profile_path": null,
+        "credit_id": "60b9646f907f260029d8f227",
+        "department": "Directing",
+        "job": "Third Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113401,
+        "known_for_department": "Directing",
+        "name": "Julian Ryan",
+        "original_name": "Julian Ryan",
+        "popularity": 0.1312,
+        "profile_path": null,
+        "credit_id": "60b96485cadb6b0041dd0d68",
+        "department": "Directing",
+        "job": "Third Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 75736,
+        "known_for_department": "Directing",
+        "name": "Deborah Antoniou",
+        "original_name": "Deborah Antoniou",
+        "popularity": 0.1589,
+        "profile_path": null,
+        "credit_id": "60b9643c65686e0058fe8e6c",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3113417,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Helen Peacock",
+        "original_name": "Helen Peacock",
+        "popularity": 0.0424,
+        "profile_path": null,
+        "credit_id": "60b966badfaae900295a8872",
+        "department": "Costume & Make-Up",
+        "job": "Wardrobe Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 75767,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Wizzy Molineaux",
+        "original_name": "Wizzy Molineaux",
+        "popularity": 0.2333,
+        "profile_path": null,
+        "credit_id": "60b96253c2f44b006d63d486",
+        "department": "Costume & Make-Up",
+        "job": "Makeup & Hair"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5486,
+        "known_for_department": "Directing",
+        "name": "Steve E. Andrews",
+        "original_name": "Steve E. Andrews",
+        "popularity": 0.2254,
+        "profile_path": null,
+        "credit_id": "60b963426dea3a002a6a05f2",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3113412,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Annette Ribbons",
+        "original_name": "Annette Ribbons",
+        "popularity": 0.0429,
+        "profile_path": null,
+        "credit_id": "60b965c8cb9f4b006f2fb912",
+        "department": "Costume & Make-Up",
+        "job": "Costumer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1988978,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Jane Flanders",
+        "original_name": "Jane Flanders",
+        "popularity": 0.0284,
+        "profile_path": null,
+        "credit_id": "60b9664bede1b0007937a227",
+        "department": "Costume & Make-Up",
+        "job": "Wardrobe Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 75807,
+        "known_for_department": "Production",
+        "name": "Rory Kilalea",
+        "original_name": "Rory Kilalea",
+        "popularity": 0.18,
+        "profile_path": null,
+        "credit_id": "60b963e4c2f44b0040b5d4f1",
+        "department": "Directing",
+        "job": "Second Unit Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 8299,
+        "known_for_department": "Production",
+        "name": "Andrew Mason",
+        "original_name": "Andrew Mason",
+        "popularity": 0.2987,
+        "profile_path": null,
+        "credit_id": "60b964067cffda0029ca2b60",
+        "department": "Directing",
+        "job": "Second Unit Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3113948,
+        "known_for_department": "Art",
+        "name": "Veronica Strelein",
+        "original_name": "Veronica Strelein",
+        "popularity": 0.0107,
+        "profile_path": null,
+        "credit_id": "60ba3c7a7cffda0057f1f1a4",
+        "department": "Art",
+        "job": "Painter"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2232077,
+        "known_for_department": "Camera",
+        "name": "Margie McClymont",
+        "original_name": "Margie McClymont",
+        "popularity": 0.1547,
+        "profile_path": null,
+        "credit_id": "60ba404dcadb6b0041de0947",
+        "department": "Camera",
+        "job": "Clapper Loader"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2752857,
+        "known_for_department": "Sound",
+        "name": "Vic Kaspar",
+        "original_name": "Vic Kaspar",
+        "popularity": 0.272,
+        "profile_path": null,
+        "credit_id": "60ba4438cb9f4b006f30cc5f",
+        "department": "Sound",
+        "job": "Foley Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1158010,
+        "known_for_department": "Visual Effects",
+        "name": "Jon Thum",
+        "original_name": "Jon Thum",
+        "popularity": 0.1726,
+        "profile_path": null,
+        "credit_id": "60ba45eb18b7510058093bc7",
+        "department": "Visual Effects",
+        "job": "2D Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3114011,
+        "known_for_department": "Visual Effects",
+        "name": "Noel Richards",
+        "original_name": "Noel Richards",
+        "popularity": 0.0389,
+        "profile_path": null,
+        "credit_id": "60ba48ecdfaae900295b9217",
+        "department": "Visual Effects",
+        "job": "Lead Animator"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3113941,
+        "known_for_department": "Art",
+        "name": "Philippa Hagon",
+        "original_name": "Philippa Hagon",
+        "popularity": 0.0298,
+        "profile_path": null,
+        "credit_id": "60ba3bb06dea3a00589cbf71",
+        "department": "Art",
+        "job": "Painter"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2529061,
+        "known_for_department": "Acting",
+        "name": "Matt Leary",
+        "original_name": "Matt Leary",
+        "popularity": 0.0378,
+        "profile_path": null,
+        "credit_id": "60ba3be58de0ae002bc17c92",
+        "department": "Art",
+        "job": "Painter"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113945,
+        "known_for_department": "Art",
+        "name": "Angus MacDonald",
+        "original_name": "Angus MacDonald",
+        "popularity": 0.1223,
+        "profile_path": null,
+        "credit_id": "60ba3c3665686e00299cb429",
+        "department": "Art",
+        "job": "Painter"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 59777,
+        "known_for_department": "Art",
+        "name": "Mark Sexton",
+        "original_name": "Mark Sexton",
+        "popularity": 0.1971,
+        "profile_path": null,
+        "credit_id": "60ba3e818863480029a7902c",
+        "department": "Art",
+        "job": "Storyboard Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2033414,
+        "known_for_department": "Lighting",
+        "name": "Alan Willis",
+        "original_name": "Alan Willis",
+        "popularity": 0.0876,
+        "profile_path": null,
+        "credit_id": "60ba41577cffda006dbeecd4",
+        "department": "Lighting",
+        "job": "Electrician"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113982,
+        "known_for_department": "Lighting",
+        "name": "Graham Ashwell",
+        "original_name": "Graham Ashwell",
+        "popularity": 0.0239,
+        "profile_path": null,
+        "credit_id": "60ba4183cadb6b0041de0ab9",
+        "department": "Lighting",
+        "job": "Electrician"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1624169,
+        "known_for_department": "Lighting",
+        "name": "Gary Hill",
+        "original_name": "Gary Hill",
+        "popularity": 0.0875,
+        "profile_path": null,
+        "credit_id": "60ba42b16dea3a00589ccf16",
+        "department": "Lighting",
+        "job": "Rigging Gaffer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392699,
+        "known_for_department": "Editing",
+        "name": "Phil Winters",
+        "original_name": "Phil Winters",
+        "popularity": 0.0632,
+        "profile_path": null,
+        "credit_id": "60ba43ecec8a430029905f5e",
+        "department": "Sound",
+        "job": "Dialogue Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3114006,
+        "known_for_department": "Visual Effects",
+        "name": "Elizabeth Carlon",
+        "original_name": "Elizabeth Carlon",
+        "popularity": 0.0257,
+        "profile_path": null,
+        "credit_id": "60ba47c3d9403500793786d0",
+        "department": "Visual Effects",
+        "job": "Visual Effects Compositor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113972,
+        "known_for_department": "Camera",
+        "name": "Michi Marosszeky",
+        "original_name": "Michi Marosszeky",
+        "popularity": 0.0645,
+        "profile_path": null,
+        "credit_id": "60ba4080899da2002b294cec",
+        "department": "Camera",
+        "job": "Clapper Loader"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2470831,
+        "known_for_department": "Lighting",
+        "name": "Marcus Watson",
+        "original_name": "Marcus Watson",
+        "popularity": 0.0591,
+        "profile_path": null,
+        "credit_id": "60ba4145d9403500588772b1",
+        "department": "Lighting",
+        "job": "Electrician"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113986,
+        "known_for_department": "Camera",
+        "name": "Paul Thompson",
+        "original_name": "Paul Thompson",
+        "popularity": 0.0796,
+        "profile_path": null,
+        "credit_id": "60ba426865686e0078418282",
+        "department": "Camera",
+        "job": "Key Grip"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1746431,
+        "known_for_department": "Camera",
+        "name": "Toby Copping",
+        "original_name": "Toby Copping",
+        "popularity": 0.1822,
+        "profile_path": null,
+        "credit_id": "60ba427d899da2006f0d0a4f",
+        "department": "Camera",
+        "job": "Key Grip"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1292186,
+        "known_for_department": "Sound",
+        "name": "Roger Savage",
+        "original_name": "Roger Savage",
+        "popularity": 0.3339,
+        "profile_path": null,
+        "credit_id": "60ba44f2cadb6b006f01d05b",
+        "department": "Sound",
+        "job": "Sound Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3114034,
+        "known_for_department": "Production",
+        "name": "Alistair Jenkins",
+        "original_name": "Alistair Jenkins",
+        "popularity": 0.0761,
+        "profile_path": null,
+        "credit_id": "60ba4e22d940350040d2f1e2",
+        "department": "Production",
+        "job": "Production Accountant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1555004,
+        "known_for_department": "Crew",
+        "name": "Alex Matcham",
+        "original_name": "Alex Matcham",
+        "popularity": 0.0687,
+        "profile_path": null,
+        "credit_id": "60ba4f1f65686e00299cd120",
+        "department": "Crew",
+        "job": "Production Controller"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3114038,
+        "known_for_department": "Production",
+        "name": "Corrine Long",
+        "original_name": "Corrine Long",
+        "popularity": 0.0125,
+        "profile_path": null,
+        "credit_id": "60ba4f6865686e007841971d",
+        "department": "Production",
+        "job": "Production Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113943,
+        "known_for_department": "Art",
+        "name": "Matrin Lumsten",
+        "original_name": "Matrin Lumsten",
+        "popularity": 0.0558,
+        "profile_path": null,
+        "credit_id": "60ba3bf5ec8a430057f37f54",
+        "department": "Art",
+        "job": "Painter"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1110476,
+        "known_for_department": "Crew",
+        "name": "Peter Collias",
+        "original_name": "Peter Collias",
+        "popularity": 0.0778,
+        "profile_path": null,
+        "credit_id": "60ba3e03cadb6b0041de052f",
+        "department": "Crew",
+        "job": "Scenic Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1932594,
+        "known_for_department": "Camera",
+        "name": "Richard Michalak",
+        "original_name": "Richard Michalak",
+        "popularity": 0.2088,
+        "profile_path": null,
+        "credit_id": "60ba40a0cadb6b0059366116",
+        "department": "Camera",
+        "job": "Second Unit Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1190661,
+        "known_for_department": "Camera",
+        "name": "Damian Wyvill",
+        "original_name": "Damian Wyvill",
+        "popularity": 0.2552,
+        "profile_path": null,
+        "credit_id": "60ba41bd7cffda006dbeedda",
+        "department": "Camera",
+        "job": "Focus Puller"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1445964,
+        "known_for_department": "Sound",
+        "name": "Steve Burgess",
+        "original_name": "Steve Burgess",
+        "popularity": 0.2584,
+        "profile_path": null,
+        "credit_id": "60ba449665686e00404224b0",
+        "department": "Sound",
+        "job": "Foley Recordist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3113940,
+        "known_for_department": "Art",
+        "name": "Jaqueline Davies",
+        "original_name": "Jaqueline Davies",
+        "popularity": 0.0357,
+        "profile_path": null,
+        "credit_id": "60ba3b79cb9f4b0058d9e94d",
+        "department": "Art",
+        "job": "Painter"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113979,
+        "known_for_department": "Lighting",
+        "name": "Ken Talbot",
+        "original_name": "Ken Talbot",
+        "popularity": 0.1467,
+        "profile_path": null,
+        "credit_id": "60ba4134dfaae900406dc0e4",
+        "department": "Lighting",
+        "job": "Electrician"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2088892,
+        "known_for_department": "Lighting",
+        "name": "Colin Wyatt",
+        "original_name": "Colin Wyatt",
+        "popularity": 0.1663,
+        "profile_path": null,
+        "credit_id": "60ba416acb9f4b006f30c857",
+        "department": "Lighting",
+        "job": "Electrician"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1980513,
+        "known_for_department": "Art",
+        "name": "Joanna Pullen",
+        "original_name": "Joanna Pullen",
+        "popularity": 0.1747,
+        "profile_path": null,
+        "credit_id": "60ba3d8acb9f4b0058d9ebe7",
+        "department": "Crew",
+        "job": "Propmaker"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1711547,
+        "known_for_department": "Art",
+        "name": "Marta McElroy",
+        "original_name": "Marta McElroy",
+        "popularity": 0.2065,
+        "profile_path": null,
+        "credit_id": "60ba3ea318b75100296f6ffe",
+        "department": "Art",
+        "job": "Set Dresser"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392699,
+        "known_for_department": "Editing",
+        "name": "Phil Winters",
+        "original_name": "Phil Winters",
+        "popularity": 0.0632,
+        "profile_path": null,
+        "credit_id": "60ba43df886348006e49307c",
+        "department": "Sound",
+        "job": "ADR Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113960,
+        "known_for_department": "Crew",
+        "name": "Dallas Wilson",
+        "original_name": "Dallas Wilson",
+        "popularity": 0.0084,
+        "profile_path": null,
+        "credit_id": "60ba3deedfaae900406db9cd",
+        "department": "Crew",
+        "job": "Propmaker"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113984,
+        "known_for_department": "Camera",
+        "name": "Lyddy Van Gyen",
+        "original_name": "Lyddy Van Gyen",
+        "popularity": 0.0819,
+        "profile_path": null,
+        "credit_id": "60ba41cfec8a43006e0047b4",
+        "department": "Camera",
+        "job": "Focus Puller"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113953,
+        "known_for_department": "Art",
+        "name": "Greg Yates",
+        "original_name": "Greg Yates",
+        "popularity": 0.0271,
+        "profile_path": null,
+        "credit_id": "60ba3d038de0ae0059afa351",
+        "department": "Art",
+        "job": "Painter"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113962,
+        "known_for_department": "Art",
+        "name": "Tony Piliotis",
+        "original_name": "Tony Piliotis",
+        "popularity": 0.067,
+        "profile_path": null,
+        "credit_id": "60ba3e558de0ae007a5d01ff",
+        "department": "Art",
+        "job": "Standby Painter"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1412747,
+        "known_for_department": "Lighting",
+        "name": "Matt Slattery",
+        "original_name": "Matt Slattery",
+        "popularity": 0.1278,
+        "profile_path": null,
+        "credit_id": "60ba41ef7cffda0057f1fad2",
+        "department": "Lighting",
+        "job": "Gaffer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1871651,
+        "known_for_department": "Crew",
+        "name": "David Young",
+        "original_name": "David Young",
+        "popularity": 0.4507,
+        "profile_path": null,
+        "credit_id": "60ba4a8818b751005809421c",
+        "department": "Crew",
+        "job": "Special Effects Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113947,
+        "known_for_department": "Art",
+        "name": "Andy Robinson",
+        "original_name": "Andy Robinson",
+        "popularity": 0.0165,
+        "profile_path": null,
+        "credit_id": "60ba3c69ec8a430057f37fcd",
+        "department": "Art",
+        "job": "Painter"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1955502,
+        "known_for_department": "Lighting",
+        "name": "Ian Barwick",
+        "original_name": "Ian Barwick",
+        "popularity": 0.0976,
+        "profile_path": null,
+        "credit_id": "60ba40c688634800400e26ba",
+        "department": "Lighting",
+        "job": "Electrician"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 9421,
+        "known_for_department": "Art",
+        "name": "Brian Dusting",
+        "original_name": "Brian Dusting",
+        "popularity": 0.1283,
+        "profile_path": null,
+        "credit_id": "60ba3d3418b75100419d49fd",
+        "department": "Art",
+        "job": "Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113961,
+        "known_for_department": "Art",
+        "name": "Jon Stiles",
+        "original_name": "Jon Stiles",
+        "popularity": 0.017,
+        "profile_path": null,
+        "credit_id": "60ba3e43dfaae90057810bb6",
+        "department": "Art",
+        "job": "Standby Carpenter"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1871644,
+        "known_for_department": "Crew",
+        "name": "Paul Gorrie",
+        "original_name": "Paul Gorrie",
+        "popularity": 0.1133,
+        "profile_path": null,
+        "credit_id": "60ba458b7cffda00406d4f7b",
+        "department": "Crew",
+        "job": "Pyrotechnician"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1575728,
+        "known_for_department": "Art",
+        "name": "Peter Pound",
+        "original_name": "Peter Pound",
+        "popularity": 0.083,
+        "profile_path": null,
+        "credit_id": "60ba3e6aec8a430029905639",
+        "department": "Art",
+        "job": "Storyboard Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1900403,
+        "known_for_department": "Camera",
+        "name": "Michael Vivian",
+        "original_name": "Michael Vivian",
+        "popularity": 0.2307,
+        "profile_path": null,
+        "credit_id": "60ba40b4cb9f4b004293aac4",
+        "department": "Camera",
+        "job": "Dolly Grip"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1403724,
+        "known_for_department": "Lighting",
+        "name": "Miles Jones",
+        "original_name": "Miles Jones",
+        "popularity": 0.2061,
+        "profile_path": null,
+        "credit_id": "60ba40db8de0ae0059afaa13",
+        "department": "Lighting",
+        "job": "Electrician"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1419847,
+        "known_for_department": "Visual Effects",
+        "name": "Sally Goldberg",
+        "original_name": "Sally Goldberg",
+        "popularity": 0.0761,
+        "profile_path": null,
+        "credit_id": "60ba4851d940350058877b44",
+        "department": "Visual Effects",
+        "job": "Animation Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1404531,
+        "known_for_department": "Visual Effects",
+        "name": "Justin Martin",
+        "original_name": "Justin Martin",
+        "popularity": 0.0814,
+        "profile_path": null,
+        "credit_id": "60ba4882ec8a43006e005264",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11650,
+        "known_for_department": "Editing",
+        "name": "Marcus D'Arcy",
+        "original_name": "Marcus D'Arcy",
+        "popularity": 0.1849,
+        "profile_path": null,
+        "credit_id": "60ba4b02886348006e49399d",
+        "department": "Visual Effects",
+        "job": "VFX Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113952,
+        "known_for_department": "Art",
+        "name": "Matthew Tyson",
+        "original_name": "Matthew Tyson",
+        "popularity": 0.0339,
+        "profile_path": null,
+        "credit_id": "60ba3cec6dea3a006f75f70d",
+        "department": "Art",
+        "job": "Painter"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113956,
+        "known_for_department": "Crew",
+        "name": "Chris Norris",
+        "original_name": "Chris Norris",
+        "popularity": 0.0629,
+        "profile_path": null,
+        "credit_id": "60ba3d596dea3a002a6b69fa",
+        "department": "Crew",
+        "job": "Propmaker"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113958,
+        "known_for_department": "Crew",
+        "name": "Jo Thompson",
+        "original_name": "Jo Thompson",
+        "popularity": 0.08,
+        "profile_path": null,
+        "credit_id": "60ba3ddcec8a43006e00408a",
+        "department": "Crew",
+        "job": "Propmaker"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1864768,
+        "known_for_department": "Camera",
+        "name": "Benn Hyde",
+        "original_name": "Benn Hyde",
+        "popularity": 0.1197,
+        "profile_path": null,
+        "credit_id": "60ba3fa5cadb6b0041de07be",
+        "department": "Camera",
+        "job": "Best Boy Grip"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3503,
+        "known_for_department": "Sound",
+        "name": "Brent Burge",
+        "original_name": "Brent Burge",
+        "popularity": 0.3049,
+        "profile_path": null,
+        "credit_id": "60ba43b47cffda0029cb3965",
+        "department": "Sound",
+        "job": "ADR Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1416920,
+        "known_for_department": "Sound",
+        "name": "Gareth Vanderhope",
+        "original_name": "Gareth Vanderhope",
+        "popularity": 0.0909,
+        "profile_path": null,
+        "credit_id": "60ba451dec8a430029906077",
+        "department": "Crew",
+        "job": "Special Sound Effects"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3113971,
+        "known_for_department": "Camera",
+        "name": "Viv Scanu",
+        "original_name": "Viv Scanu",
+        "popularity": 0.0077,
+        "profile_path": null,
+        "credit_id": "60ba406adfaae90057810f85",
+        "department": "Camera",
+        "job": "Clapper Loader"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1718230,
+        "known_for_department": "Camera",
+        "name": "Jem Rayner",
+        "original_name": "Jem Rayner",
+        "popularity": 0.1238,
+        "profile_path": null,
+        "credit_id": "60ba41a9ec8a430040c1783f",
+        "department": "Camera",
+        "job": "Focus Puller"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1438644,
+        "known_for_department": "Sound",
+        "name": "David White",
+        "original_name": "David White",
+        "popularity": 0.2059,
+        "profile_path": null,
+        "credit_id": "60ba43cecadb6b005936664b",
+        "department": "Sound",
+        "job": "ADR Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2267460,
+        "known_for_department": "Visual Effects",
+        "name": "J.D. Cowles",
+        "original_name": "J.D. Cowles",
+        "popularity": 0.0471,
+        "profile_path": null,
+        "credit_id": "60ba47f8dbcade002adfcd59",
+        "department": "Visual Effects",
+        "job": "Visual Effects Compositor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1954397,
+        "known_for_department": "Visual Effects",
+        "name": "Dan Kaufman",
+        "original_name": "Dan Kaufman",
+        "popularity": 0.083,
+        "profile_path": null,
+        "credit_id": "60ba48c5ec8a43006e0052c9",
+        "department": "Visual Effects",
+        "job": "Lead Animator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 232062,
+        "known_for_department": "Production",
+        "name": "Joe Adams",
+        "original_name": "Joe Adams",
+        "popularity": 0.1342,
+        "profile_path": null,
+        "credit_id": "60ba5193cadb6b0059367a96",
+        "department": "Production",
+        "job": "Casting Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 56786,
+        "known_for_department": "Camera",
+        "name": "Ross Emery",
+        "original_name": "Ross Emery",
+        "popularity": 0.2429,
+        "profile_path": null,
+        "credit_id": "60ba4b9cec8a4300299068bc",
+        "department": "Visual Effects",
+        "job": "VFX Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1190662,
+        "known_for_department": "Production",
+        "name": "Lorelle Adamson",
+        "original_name": "Lorelle Adamson",
+        "popularity": 0.0717,
+        "profile_path": null,
+        "credit_id": "60ba4f36cadb6b006f01dfb9",
+        "department": "Production",
+        "job": "Production Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1536443,
+        "known_for_department": "Directing",
+        "name": "Jennifer Leacey",
+        "original_name": "Jennifer Leacey",
+        "popularity": 0.2141,
+        "profile_path": "/3kxOyyEp9RSh687Ub6krhVZiNN2.jpg",
+        "credit_id": "60ba5012d940350029d5819c",
+        "department": "Production",
+        "job": "Production Secretary"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2088900,
+        "known_for_department": "Production",
+        "name": "Judith Cruden",
+        "original_name": "Judith Cruden",
+        "popularity": 0.1449,
+        "profile_path": null,
+        "credit_id": "60ba51ebcadb6b006f01e3ae",
+        "department": "Production",
+        "job": "Extras Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 59930,
+        "known_for_department": "Editing",
+        "name": "Jason Ballantine",
+        "original_name": "Jason Ballantine",
+        "popularity": 0.4238,
+        "profile_path": "/9gl7jGZpFeoepsFmb7Vi6vvFOKr.jpg",
+        "credit_id": "60ba4c8c7cffda0057f20c49",
+        "department": "Editing",
+        "job": "First Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3114035,
+        "known_for_department": "Production",
+        "name": "Trish Tring",
+        "original_name": "Trish Tring",
+        "popularity": 0.0682,
+        "profile_path": null,
+        "credit_id": "60ba4e3a18b75100419d63ed",
+        "department": "Production",
+        "job": "Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3114043,
+        "known_for_department": "Art",
+        "name": "Peter Doyle",
+        "original_name": "Peter Doyle",
+        "popularity": 0.1074,
+        "profile_path": null,
+        "credit_id": "60ba509b18b7510058094a6d",
+        "department": "Art",
+        "job": "Main Title Designer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3114047,
+        "known_for_department": "Production",
+        "name": "Carolyn Baldwin",
+        "original_name": "Carolyn Baldwin",
+        "popularity": 0.0688,
+        "profile_path": null,
+        "credit_id": "60ba51accadb6b0059367acb",
+        "department": "Production",
+        "job": "Casting Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 961037,
+        "known_for_department": "Editing",
+        "name": "Richard Learoyd",
+        "original_name": "Richard Learoyd",
+        "popularity": 0.1095,
+        "profile_path": null,
+        "credit_id": "60ba4c12cadb6b0028892d44",
+        "department": "Editing",
+        "job": "Additional Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1619691,
+        "known_for_department": "Visual Effects",
+        "name": "Tad Pride",
+        "original_name": "Tad Pride",
+        "popularity": 0.0581,
+        "profile_path": null,
+        "credit_id": "60ba4add65686e00299cca9d",
+        "department": "Visual Effects",
+        "job": "Special Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3114040,
+        "known_for_department": "Production",
+        "name": "Jason Bath",
+        "original_name": "Jason Bath",
+        "popularity": 0.0211,
+        "profile_path": null,
+        "credit_id": "60ba4ff87cffda006dbf0227",
+        "department": "Production",
+        "job": "Production Secretary"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3114032,
+        "known_for_department": "Production",
+        "name": "Emma Jacobs",
+        "original_name": "Emma Jacobs",
+        "popularity": 0.0,
+        "profile_path": null,
+        "credit_id": "60ba4d95ec8a43006e005987",
+        "department": "Production",
+        "job": "Producer's Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1468572,
+        "known_for_department": "Visual Effects",
+        "name": "Alex Lemke",
+        "original_name": "Alex Lemke",
+        "popularity": 0.1808,
+        "profile_path": null,
+        "credit_id": "60ba4809dfaae9006ed92fc0",
+        "department": "Visual Effects",
+        "job": "Visual Effects Compositor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 966022,
+        "known_for_department": "Editing",
+        "name": "Matt Villa",
+        "original_name": "Matt Villa",
+        "popularity": 0.386,
+        "profile_path": null,
+        "credit_id": "60ba4ca0dbcade0059e1f999",
+        "department": "Editing",
+        "job": "First Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3114030,
+        "known_for_department": "Production",
+        "name": "Dianne Brown",
+        "original_name": "Dianne Brown",
+        "popularity": 0.0791,
+        "profile_path": null,
+        "credit_id": "60ba4d136dea3a00589ce229",
+        "department": "Production",
+        "job": "Accountant"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3114036,
+        "known_for_department": "Production",
+        "name": "Tanya Brockmeier",
+        "original_name": "Tanya Brockmeier",
+        "popularity": 0.0687,
+        "profile_path": null,
+        "credit_id": "60ba4eefdfaae900295b9b32",
+        "department": "Production",
+        "job": "Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1089443,
+        "known_for_department": "Acting",
+        "name": "Lee Biolos",
+        "original_name": "Lee Biolos",
+        "popularity": 0.2967,
+        "profile_path": "/9trqQnU6XNkikURvE2Id1hOsuh.jpg",
+        "credit_id": "60ba4db5dfaae9006ed93894",
+        "department": "Crew",
+        "job": "Dialogue Coach"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2347867,
+        "known_for_department": "Production",
+        "name": "Serena Hunt",
+        "original_name": "Serena Hunt",
+        "popularity": 0.0461,
+        "profile_path": null,
+        "credit_id": "60ba4faedfaae90057812535",
+        "department": "Production",
+        "job": "Production Runner"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1412758,
+        "known_for_department": "Crew",
+        "name": "Fiona Searson",
+        "original_name": "Fiona Searson",
+        "popularity": 0.2002,
+        "profile_path": null,
+        "credit_id": "60ba507865686e0040423511",
+        "department": "Production",
+        "job": "Publicist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1391525,
+        "known_for_department": "Sound",
+        "name": "Mario Vaccaro",
+        "original_name": "Mario Vaccaro",
+        "popularity": 0.2009,
+        "profile_path": null,
+        "credit_id": "60ba4403cb9f4b006f30cc14",
+        "department": "Sound",
+        "job": "Foley Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11650,
+        "known_for_department": "Editing",
+        "name": "Marcus D'Arcy",
+        "original_name": "Marcus D'Arcy",
+        "popularity": 0.1849,
+        "profile_path": null,
+        "credit_id": "60ba4c00dfaae90057812056",
+        "department": "Editing",
+        "job": "Additional Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 152548,
+        "known_for_department": "Acting",
+        "name": "Tyler Coppin",
+        "original_name": "Tyler Coppin",
+        "popularity": 0.3881,
+        "profile_path": "/2SIrr9mHJgPymqpSAVeUWysplCT.jpg",
+        "credit_id": "60ba4de6dfaae9006ed938f5",
+        "department": "Crew",
+        "job": "Dialogue Coach"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1401745,
+        "known_for_department": "Production",
+        "name": "Edweana Wenkart",
+        "original_name": "Edweana Wenkart",
+        "popularity": 0.0307,
+        "profile_path": null,
+        "credit_id": "60ba4ead18b751005809474c",
+        "department": "Production",
+        "job": "Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1536898,
+        "known_for_department": "Crew",
+        "name": "John Bowring",
+        "original_name": "John Bowring",
+        "popularity": 0.1363,
+        "profile_path": null,
+        "credit_id": "60ba50d6dbcade002adfdc72",
+        "department": "Crew",
+        "job": "Armory Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3114009,
+        "known_for_department": "Visual Effects",
+        "name": "Sandip Kalsy",
+        "original_name": "Sandip Kalsy",
+        "popularity": 0.0059,
+        "profile_path": null,
+        "credit_id": "60ba4866dfaae900295b9163",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3114019,
+        "known_for_department": "Visual Effects",
+        "name": "David Pride",
+        "original_name": "David Pride",
+        "popularity": 0.1269,
+        "profile_path": null,
+        "credit_id": "60ba4acaec8a430057f3950e",
+        "department": "Visual Effects",
+        "job": "Special Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1392698,
+        "known_for_department": "Sound",
+        "name": "Gerry Long",
+        "original_name": "Gerry Long",
+        "popularity": 0.1919,
+        "profile_path": null,
+        "credit_id": "60ba441a65686e0058ff896f",
+        "department": "Sound",
+        "job": "Foley Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3114042,
+        "known_for_department": "Production",
+        "name": "Stefanie Kleinhenz",
+        "original_name": "Stefanie Kleinhenz",
+        "popularity": 0.0143,
+        "profile_path": null,
+        "credit_id": "60ba502c6dea3a00589ce85c",
+        "department": "Production",
+        "job": "Production Secretary"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1392700,
+        "known_for_department": "Sound",
+        "name": "Ian McLoughlin",
+        "original_name": "Ian McLoughlin",
+        "popularity": 0.2013,
+        "profile_path": null,
+        "credit_id": "60ba44d7dfaae900406dc672",
+        "department": "Sound",
+        "job": "Sound Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1403718,
+        "known_for_department": "Visual Effects",
+        "name": "Ron Roberts",
+        "original_name": "Ron Roberts",
+        "popularity": 0.0238,
+        "profile_path": null,
+        "credit_id": "60ba481ecadb6b0041de14b6",
+        "department": "Visual Effects",
+        "job": "Visual Effects Compositor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3114010,
+        "known_for_department": "Visual Effects",
+        "name": "Andrew Quinn",
+        "original_name": "Andrew Quinn",
+        "popularity": 0.045,
+        "profile_path": null,
+        "credit_id": "60ba48dbdfaae900295b91e2",
+        "department": "Visual Effects",
+        "job": "Lead Animator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1407216,
+        "known_for_department": "Visual Effects",
+        "name": "Val Wardlaw",
+        "original_name": "Val Wardlaw",
+        "popularity": 0.1013,
+        "profile_path": null,
+        "credit_id": "60ba4901899da2002b295a47",
+        "department": "Visual Effects",
+        "job": "Lead Animator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 41899,
+        "known_for_department": "Production",
+        "name": "Leon Dudevoir",
+        "original_name": "Leon Dudevoir",
+        "popularity": 0.1848,
+        "profile_path": null,
+        "credit_id": "60ba4f977cffda0057f210a9",
+        "department": "Production",
+        "job": "Production Executive"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1822995,
+        "known_for_department": "Art",
+        "name": "Alice Lanagan",
+        "original_name": "Alice Lanagan",
+        "popularity": 0.1686,
+        "profile_path": null,
+        "credit_id": "60ba4fdc6dea3a002a6b92b0",
+        "department": "Production",
+        "job": "Production Runner"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2503673,
+        "known_for_department": "Editing",
+        "name": "Arthur Cambridge",
+        "original_name": "Arthur Cambridge",
+        "popularity": 0.1197,
+        "profile_path": null,
+        "credit_id": "60ba4c74ec8a43006e0057f2",
+        "department": "Editing",
+        "job": "Color Grading"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1188465,
+        "known_for_department": "Directing",
+        "name": "Mojgan Khadem",
+        "original_name": "Mojgan Khadem",
+        "popularity": 0.0577,
+        "profile_path": null,
+        "credit_id": "60ba4cdbdfaae900295b97d4",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2431126,
+        "known_for_department": "Production",
+        "name": "Maggie Lake",
+        "original_name": "Maggie Lake",
+        "popularity": 0.1261,
+        "profile_path": null,
+        "credit_id": "60ba4f4f8de0ae004202f172",
+        "department": "Production",
+        "job": "Production Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 88115,
+        "known_for_department": "Production",
+        "name": "Barbara Gibbs",
+        "original_name": "Barbara Gibbs",
+        "popularity": 0.1255,
+        "profile_path": null,
+        "credit_id": "60ba5127d9403500793796ee",
+        "department": "Production",
+        "job": "Unit Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3114048,
+        "known_for_department": "Production",
+        "name": "Henrie Stride",
+        "original_name": "Henrie Stride",
+        "popularity": 0.0482,
+        "profile_path": null,
+        "credit_id": "60ba51d9899da2002b29672e",
+        "department": "Production",
+        "job": "Casting Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392674,
+        "known_for_department": "Art",
+        "name": "Frazer East",
+        "original_name": "Frazer East",
+        "popularity": 0.0447,
+        "profile_path": null,
+        "credit_id": "547d9451c3a3685b050054f4",
+        "department": "Art",
+        "job": "Sculptor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392704,
+        "known_for_department": "Visual Effects",
+        "name": "Mara Bryan",
+        "original_name": "Mara Bryan",
+        "popularity": 0.1052,
+        "profile_path": null,
+        "credit_id": "547d975ec3a36841e1001df5",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392676,
+        "known_for_department": "Art",
+        "name": "Tony Lees",
+        "original_name": "Tony Lees",
+        "popularity": 0.0999,
+        "profile_path": null,
+        "credit_id": "547d94839251412d70005845",
+        "department": "Art",
+        "job": "Sculptor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392736,
+        "known_for_department": "Sound",
+        "name": "Simon Leadley",
+        "original_name": "Simon Leadley",
+        "popularity": 0.0838,
+        "profile_path": null,
+        "credit_id": "547d99c3c3a3685afd0053b0",
+        "department": "Sound",
+        "job": "Music Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392673,
+        "known_for_department": "Art",
+        "name": "David Chazan",
+        "original_name": "David Chazan",
+        "popularity": 0.0241,
+        "profile_path": null,
+        "credit_id": "547d94369251411f4e003e3d",
+        "department": "Art",
+        "job": "Sculptor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392675,
+        "known_for_department": "Art",
+        "name": "Guido Helmstetter",
+        "original_name": "Guido Helmstetter",
+        "popularity": 0.0541,
+        "profile_path": null,
+        "credit_id": "547d946d9251411f4e003e46",
+        "department": "Art",
+        "job": "Sculptor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1392706,
+        "known_for_department": "Visual Effects",
+        "name": "Arthur Windus",
+        "original_name": "Arthur Windus",
+        "popularity": 0.1566,
+        "profile_path": null,
+        "credit_id": "547d983bc3a3685aed005a44",
+        "department": "Visual Effects",
+        "job": "Visual Effects Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1392717,
+        "known_for_department": "Crew",
+        "name": "Douglas 'Rocky' McDonald",
+        "original_name": "Douglas 'Rocky' McDonald",
+        "popularity": 0.2237,
+        "profile_path": "/d7t41sDrHS3et8cz1BtmPB7QBge.jpg",
+        "credit_id": "547d9880c3a3685b0500559f",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 62484,
+        "known_for_department": "Art",
+        "name": "Richard Hobbs",
+        "original_name": "Richard Hobbs",
+        "popularity": 0.2422,
+        "profile_path": null,
+        "credit_id": "547d92e39251412d700057f7",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 8299,
+        "known_for_department": "Production",
+        "name": "Andrew Mason",
+        "original_name": "Andrew Mason",
+        "popularity": 0.2987,
+        "profile_path": null,
+        "credit_id": "547d97b79251412d7c005445",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1392706,
+        "known_for_department": "Visual Effects",
+        "name": "Arthur Windus",
+        "original_name": "Arthur Windus",
+        "popularity": 0.1566,
+        "profile_path": null,
+        "credit_id": "547d97db9251412d700058e9",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 9357,
+        "known_for_department": "Crew",
+        "name": "Glenn Boswell",
+        "original_name": "Glenn Boswell",
+        "popularity": 0.2185,
+        "profile_path": null,
+        "credit_id": "547d98659251412d6d0050cf",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392719,
+        "known_for_department": "Camera",
+        "name": "Robert Agganis",
+        "original_name": "Robert Agganis",
+        "popularity": 0.1091,
+        "profile_path": null,
+        "credit_id": "547d98af9251412d78004fdf",
+        "department": "Camera",
+        "job": "Steadicam Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1392672,
+        "known_for_department": "Art",
+        "name": "Marc Barold",
+        "original_name": "Marc Barold",
+        "popularity": 0.0902,
+        "profile_path": null,
+        "credit_id": "547d94219251412d70005833",
+        "department": "Art",
+        "job": "Sculptor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 56786,
+        "known_for_department": "Camera",
+        "name": "Ross Emery",
+        "original_name": "Ross Emery",
+        "popularity": 0.2429,
+        "profile_path": null,
+        "credit_id": "547d990d9251412d75004a59",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392669,
+        "known_for_department": "Art",
+        "name": "Fiona Scott",
+        "original_name": "Fiona Scott",
+        "popularity": 0.1857,
+        "profile_path": null,
+        "credit_id": "547d93ccc3a3685af30044b3",
+        "department": "Art",
+        "job": "Assistant Art Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392684,
+        "known_for_department": "Art",
+        "name": "Axel Bartz",
+        "original_name": "Axel Bartz",
+        "popularity": 0.1215,
+        "profile_path": null,
+        "credit_id": "547d950d9251412d6d005034",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1292186,
+        "known_for_department": "Sound",
+        "name": "Roger Savage",
+        "original_name": "Roger Savage",
+        "popularity": 0.3339,
+        "profile_path": null,
+        "credit_id": "547d96ca9251412d7f00513a",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392704,
+        "known_for_department": "Visual Effects",
+        "name": "Mara Bryan",
+        "original_name": "Mara Bryan",
+        "popularity": 0.1052,
+        "profile_path": null,
+        "credit_id": "547d980bc3a3685b00005815",
+        "department": "Visual Effects",
+        "job": "Visual Effects Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392677,
+        "known_for_department": "Art",
+        "name": "Paul Raymond",
+        "original_name": "Paul Raymond",
+        "popularity": 0.1409,
+        "profile_path": null,
+        "credit_id": "547d94a29251412d7000584e",
+        "department": "Art",
+        "job": "Sculptor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392682,
+        "known_for_department": "Art",
+        "name": "Jennifer Carseldine",
+        "original_name": "Jennifer Carseldine",
+        "popularity": 0.0565,
+        "profile_path": null,
+        "credit_id": "547d94f99251412d6d00502b",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 9345,
+        "known_for_department": "Art",
+        "name": "Michelle McGahey",
+        "original_name": "Michelle McGahey",
+        "popularity": 0.2165,
+        "profile_path": null,
+        "credit_id": "547d9300c3a3685aed005964",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392668,
+        "known_for_department": "Art",
+        "name": "Pru Smith",
+        "original_name": "Pru Smith",
+        "popularity": 0.1028,
+        "profile_path": null,
+        "credit_id": "547d93a6c3a3685aed00597d",
+        "department": "Art",
+        "job": "Art Department Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392681,
+        "known_for_department": "Art",
+        "name": "Sarah Light",
+        "original_name": "Sarah Light",
+        "popularity": 0.036,
+        "profile_path": null,
+        "credit_id": "547d94d79251412d78004f2d",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392692,
+        "known_for_department": "Art",
+        "name": "Judith Harvey",
+        "original_name": "Judith Harvey",
+        "popularity": 0.0319,
+        "profile_path": null,
+        "credit_id": "547d95f09251412d7c0053f3",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1392722,
+        "known_for_department": "Lighting",
+        "name": "Reg Garside",
+        "original_name": "Reg Garside",
+        "popularity": 0.2887,
+        "profile_path": null,
+        "credit_id": "547d98f19251412d7c005479",
+        "department": "Lighting",
+        "job": "Gaffer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392670,
+        "known_for_department": "Production",
+        "name": "Paul Messer",
+        "original_name": "Paul Messer",
+        "popularity": 0.1657,
+        "profile_path": null,
+        "credit_id": "547d93f0c3a3685af90048cb",
+        "department": "Art",
+        "job": "Assistant Art Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392702,
+        "known_for_department": "Sound",
+        "name": "Michael Thompson",
+        "original_name": "Michael Thompson",
+        "popularity": 0.0955,
+        "profile_path": null,
+        "credit_id": "547d9724c3a3685b0500556f",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1392718,
+        "known_for_department": "Camera",
+        "name": "Jasin Boland",
+        "original_name": "Jasin Boland",
+        "popularity": 0.401,
+        "profile_path": null,
+        "credit_id": "547d989cc3a3685b050055a7",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392727,
+        "known_for_department": "Production",
+        "name": "Liz Mullinar",
+        "original_name": "Liz Mullinar",
+        "popularity": 0.2692,
+        "profile_path": null,
+        "credit_id": "547d99719251412d6d005106",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1392737,
+        "known_for_department": "Directing",
+        "name": "Sophie Fabbri-Jackson",
+        "original_name": "Sophie Fabbri-Jackson",
+        "popularity": 0.1024,
+        "profile_path": null,
+        "credit_id": "547d99f69251412d70005937",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392667,
+        "known_for_department": "Art",
+        "name": "Mark Stephens",
+        "original_name": "Mark Stephens",
+        "popularity": 0.0977,
+        "profile_path": null,
+        "credit_id": "547d938e9251412d7f00509c",
+        "department": "Art",
+        "job": "Construction Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1392719,
+        "known_for_department": "Camera",
+        "name": "Robert Agganis",
+        "original_name": "Robert Agganis",
+        "popularity": 0.1091,
+        "profile_path": null,
+        "credit_id": "547d9944c3a3685afd00538d",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1321694,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Kerry Thompson",
+        "original_name": "Kerry Thompson",
+        "popularity": 0.1548,
+        "profile_path": null,
+        "credit_id": "547d99a3c3a3685afd0053a9",
+        "department": "Costume & Make-Up",
+        "job": "Costume Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1392700,
+        "known_for_department": "Sound",
+        "name": "Ian McLoughlin",
+        "original_name": "Ian McLoughlin",
+        "popularity": 0.2013,
+        "profile_path": null,
+        "credit_id": "547d96b39251412d700058b3",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1416920,
+        "known_for_department": "Sound",
+        "name": "Gareth Vanderhope",
+        "original_name": "Gareth Vanderhope",
+        "popularity": 0.0909,
+        "profile_path": null,
+        "credit_id": "54c0fa9fc3a368142100ded0",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 75148,
+        "known_for_department": "Sound",
+        "name": "Frank Lipson",
+        "original_name": "Frank Lipson",
+        "popularity": 0.0704,
+        "profile_path": null,
+        "credit_id": "54c0fad9c3a368142100ded7",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11266,
+        "known_for_department": "Directing",
+        "name": "James McTeigue",
+        "original_name": "James McTeigue",
+        "popularity": 0.9952,
+        "profile_path": "/8aUklN9PpswTG8DnhVAY92koRMC.jpg",
+        "credit_id": "5585368cc3a3685030002644",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2112267,
+        "known_for_department": "Camera",
+        "name": "Michael Wood",
+        "original_name": "Michael Wood",
+        "popularity": 0.1504,
+        "profile_path": null,
+        "credit_id": "66190327ea84c7017d56df2d",
+        "department": "Visual Effects",
+        "job": "VFX Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1711549,
+        "known_for_department": "Sound",
+        "name": "David Lee",
+        "original_name": "David Lee",
+        "popularity": 0.5509,
+        "profile_path": null,
+        "credit_id": "5dacdaec43501100134676fa",
+        "department": "Sound",
+        "job": "Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1871674,
+        "known_for_department": "Crew",
+        "name": "Josef Schwaiger",
+        "original_name": "Josef Schwaiger",
+        "popularity": 0.1596,
+        "profile_path": null,
+        "credit_id": "5f7b9cfb7d5db50036e99b0c",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2804759,
+        "known_for_department": "Crew",
+        "name": "Farren Visocchi",
+        "original_name": "Farren Visocchi",
+        "popularity": 0.0125,
+        "profile_path": null,
+        "credit_id": "5f7b9c9f9a64350039b98b9f",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2804761,
+        "known_for_department": "Crew",
+        "name": "Isabelle Sada",
+        "original_name": "Isabelle Sada",
+        "popularity": 0.0295,
+        "profile_path": null,
+        "credit_id": "5f7b9d0e35c30a00356e4291",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1871661,
+        "known_for_department": "Crew",
+        "name": "Mick Corrigan",
+        "original_name": "Mick Corrigan",
+        "popularity": 0.2023,
+        "profile_path": "/a07NKt65mwGC41rDFeXj0RTdYKY.jpg",
+        "credit_id": "5f7b9d8a944a570035d90db8",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2561715,
+        "known_for_department": "Crew",
+        "name": "Lou Horváth",
+        "original_name": "Lou Horváth",
+        "popularity": 0.1042,
+        "profile_path": null,
+        "credit_id": "5f7b9d5bc4ad5900393b9719",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1401734,
+        "known_for_department": "Crew",
+        "name": "Glenn Suter",
+        "original_name": "Glenn Suter",
+        "popularity": 0.1563,
+        "profile_path": null,
+        "credit_id": "5f7b9ce60e597b0035af6086",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1871676,
+        "known_for_department": "Crew",
+        "name": "Mick Van Moorsel",
+        "original_name": "Mick Van Moorsel",
+        "popularity": 0.1884,
+        "profile_path": "/hJ61bVoaI7S50I3nUAhrg0vZUv0.jpg",
+        "credit_id": "5f7b9cb6fdfc9f0038b09a43",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 208282,
+        "known_for_department": "Crew",
+        "name": "Shea Adams",
+        "original_name": "Shea Adams",
+        "popularity": 0.5035,
+        "profile_path": "/ddsu1x41H3QIFEhLx8z7MglezYN.jpg",
+        "credit_id": "5f7b9dcc8741c4003a733a58",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1476975,
+        "known_for_department": "Crew",
+        "name": "Annette Van Moorsel",
+        "original_name": "Annette Van Moorsel",
+        "popularity": 0.2015,
+        "profile_path": null,
+        "credit_id": "5f7b9ccdd861af003678989e",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1265143,
+        "known_for_department": "Crew",
+        "name": "Tony Lynch",
+        "original_name": "Tony Lynch",
+        "popularity": 0.5222,
+        "profile_path": "/v7Bcha9l6gCeoSfj1w51Lko6Tow.jpg",
+        "credit_id": "5f7b9d2d0e597b0036af77a1",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2171129,
+        "known_for_department": "Crew",
+        "name": "Zelie Bullen",
+        "original_name": "Zelie Bullen",
+        "popularity": 0.1421,
+        "profile_path": null,
+        "credit_id": "5f7b9da19a64350039b98e47",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2753496,
+        "known_for_department": "Crew",
+        "name": "Nigel King",
+        "original_name": "Nigel King",
+        "popularity": 0.1343,
+        "profile_path": null,
+        "credit_id": "5f7b9d443e2ec80037d74ac7",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1209256,
+        "known_for_department": "Acting",
+        "name": "Nigel Harbach",
+        "original_name": "Nigel Harbach",
+        "popularity": 0.2207,
+        "profile_path": "/oq3wwa2taFwZ6Op0uIZtZN7nEcS.jpg",
+        "credit_id": "5f7b9d7035c30a00356e43a3",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2753700,
+        "known_for_department": "Crew",
+        "name": "Bob Bowles",
+        "original_name": "Bob Bowles",
+        "popularity": 0.0827,
+        "profile_path": null,
+        "credit_id": "5f7b9db835c30a00356e4502",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 91147,
+        "known_for_department": "Sound",
+        "name": "Dana Sano",
+        "original_name": "Dana Sano",
+        "popularity": 0.4945,
+        "profile_path": null,
+        "credit_id": "697eb93f63c98458dd84cb54",
+        "department": "Sound",
+        "job": "Music Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2320991,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Kerry Lee Jury",
+        "original_name": "Kerry Lee Jury",
+        "popularity": 0.0637,
+        "profile_path": null,
+        "credit_id": "69fe9dbfd777fad761ae89d1",
+        "department": "Costume & Make-Up",
+        "job": "Hairstylist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3113391,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Nicole Spiro",
+        "original_name": "Nicole Spiro",
+        "popularity": 0.0557,
+        "profile_path": null,
+        "credit_id": "69fe9dd490784155ca2212fd",
+        "department": "Costume & Make-Up",
+        "job": "Hairstylist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 961143,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Lesley Vanderwalt",
+        "original_name": "Lesley Vanderwalt",
+        "popularity": 0.3404,
+        "profile_path": null,
+        "credit_id": "69fe9de81c09a0a963ed7373",
+        "department": "Costume & Make-Up",
+        "job": "Hair Department Head"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 22077,
+        "known_for_department": "Production",
+        "name": "Carla Fry",
+        "original_name": "Carla Fry",
+        "popularity": 0.2184,
+        "profile_path": null,
+        "credit_id": "69fe9df68c01f7a180ed71da",
+        "department": "Production",
+        "job": "Executive In Charge Of Production"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1619691,
+        "known_for_department": "Visual Effects",
+        "name": "Tad Pride",
+        "original_name": "Tad Pride",
+        "popularity": 0.0581,
+        "profile_path": null,
+        "credit_id": "69fe9e6208f23b94a71e06c8",
+        "department": "Crew",
+        "job": "Special Effects"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1915147,
+        "known_for_department": "Lighting",
+        "name": "David Hunter",
+        "original_name": "David Hunter",
+        "popularity": 0.0476,
+        "profile_path": null,
+        "credit_id": "69fe9ea72cffc0b00b571f72",
+        "department": "Lighting",
+        "job": "Rigging Gaffer"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 966,
+        "name": "beach"
+      },
+      {
+        "id": 1453,
+        "name": "amnesia"
+      },
+      {
+        "id": 1706,
+        "name": "experiment"
+      },
+      {
+        "id": 2340,
+        "name": "paranoia"
+      },
+      {
+        "id": 4565,
+        "name": "dystopia"
+      },
+      {
+        "id": 2116,
+        "name": "sleep"
+      },
+      {
+        "id": 2887,
+        "name": "manipulation"
+      },
+      {
+        "id": 10125,
+        "name": "mad scientist"
+      },
+      {
+        "id": 10718,
+        "name": "fugitive"
+      },
+      {
+        "id": 10714,
+        "name": "serial killer"
+      },
+      {
+        "id": 10937,
+        "name": "memory"
+      },
+      {
+        "id": 12190,
+        "name": "cyberpunk"
+      },
+      {
+        "id": 12965,
+        "name": "duel"
+      },
+      {
+        "id": 33465,
+        "name": "parallel world"
+      },
+      {
+        "id": 161982,
+        "name": "murder investigation"
+      },
+      {
+        "id": 163252,
+        "name": "alien race"
+      },
+      {
+        "id": 175629,
+        "name": "alternative reality"
+      },
+      {
+        "id": 178657,
+        "name": "tech noir"
+      },
+      {
+        "id": 187008,
+        "name": "false memory"
+      },
+      {
+        "id": 187046,
+        "name": "implanted memory"
+      },
+      {
+        "id": 202647,
+        "name": "humanity"
+      },
+      {
+        "id": 207268,
+        "name": "neo-noir"
+      },
+      {
+        "id": 207898,
+        "name": "accused of murder"
+      },
+      {
+        "id": 214730,
+        "name": "retrofuturism"
+      },
+      {
+        "id": 222802,
+        "name": "amnesiac"
+      },
+      {
+        "id": 224389,
+        "name": "imaginary world"
+      },
+      {
+        "id": 232469,
+        "name": "urban gothic"
+      },
+      {
+        "id": 232580,
+        "name": "new species of human"
+      },
+      {
+        "id": 238790,
+        "name": "sleeping spell"
+      },
+      {
+        "id": 239390,
+        "name": "human experiment"
+      },
+      {
+        "id": 239797,
+        "name": "complex"
+      },
+      {
+        "id": 257258,
+        "name": "quest for identity"
+      },
+      {
+        "id": 276384,
+        "name": "eternal night"
+      },
+      {
+        "id": 287274,
+        "name": "lovecraftian"
+      },
+      {
+        "id": 287448,
+        "name": "memory transfer"
+      },
+      {
+        "id": 287875,
+        "name": "soul seekers"
+      },
+      {
+        "id": 299769,
+        "name": "world of darkness"
+      },
+      {
+        "id": 314730,
+        "name": "suspenseful"
+      },
+      {
+        "id": 334115,
+        "name": "prostitute killer"
+      },
+      {
+        "id": 355984,
+        "name": "reality-bending"
+      },
+      {
+        "id": 360774,
+        "name": "dying race"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "https://www.warnerbros.com/movies/dark-city",
+          "overview": "A man struggles with memories of his past, including a wife he cannot remember, in a nightmarish world with no sun and run by beings with telekinetic powers who seek the souls of humans.",
+          "runtime": 101,
+          "tagline": "They built the city to see what makes us tick. Last night, one of us went off.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Una razza aliena dagli straordinari poteri telepatici vaga nell'universo alla ricerca di qualcosa che eviti l'estinzione della specie. Una volta giunte sulla terra, le misteriose entità penseranno di aver trovato ciò che cercavano: daranno così il via ad esperimenti volti a studiare la natura umana, al fine di carpire i segreti dell'anima.",
+          "runtime": 106,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Se réveillant sans aucun souvenir dans une chambre d'hôtel impersonnelle, John Murdoch découvre bientôt qu'il est recherché pour une série de meurtres sadiques. Traqué par l'inspecteur Bumstead, il cherche à retrouver la mémoire et ainsi comprendre qui il est. Il s'enfonce dans un labyrinthe mystérieux où il croise des créatures douées de pouvoirs effrayants. Grâce au docteur Schreber, Murdoch réussit à se remémorer certains détails de son passé trouble.",
+          "runtime": 95,
+          "tagline": "Un monde où la nuit ne finit jamais.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Quando John Murdoch acorda num quarto de hotel desconhecido, descobre que é procurado por uma série de assassínios brutais. O problema é que ele não se lembra de nada. Perseguido pela polícia e atormentado por estranhos seres misteriosos, que possuem a capacidade de parar o tempo e alterar a realidade, John procura descobrir o enigma da sua identidade. Mas numa cidade onde a realidade é a maior ilusão, descobrir a verdade pode ser fatal.",
+          "runtime": 100,
+          "tagline": "Eles construíram a cidade para ver como funcionamos. Na noite passada um de nós despertou.",
+          "title": "Cidade Misteriosa"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Убийцу, не помнящего своего имени и прошлого, преследует полицейский инспектор Фрэнк Бастед. Его ищет жена Эмма, за ним охотятся чужаки, а он по обрывкам воспоминаний пытается разобраться, что происходит.",
+          "runtime": 100,
+          "tagline": "«Ты не тот, кто ты думаешь»",
+          "title": "Тёмный город"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "John Murdock, bir sabah nasıl geldiğini bilmediği yabancı bir otel odasında uyanır ve vahşice işlenmiş cinayetlerin katili olarak arandığını fark eder. Hafızasını kaybetmiş olduğu için cinayetleri işleyip işlemediğini dahi hatırlıyamamaktadır. Yeraltında yaşayan garip canlılarla karşılaşır. The Strangers olarak tanımlanan, zamanı durdurma ve dünyanın fiziksel yapısını değiştirme gücüne sahip olan bu yaratıklar, direkt olarak insan beynine hakim olabilmekte ve olayları istedikleri şekilde yönlendirebilmektedirler. Bu yaratıkların bir şekilde yokedilmesi gerekmektedir ve bunu yapabilecek tek kişi de Murdocktur. Esrarengiz Dr. Schreber'in yardımıyla bir adım ileri giderek çocukluğundan ve karısı Emma ile ilgili anılardan birşeyler hatırlamaya başlayan Murdock, bu anılar sayesinde suçlandığı cinayetlerle ilgili kendisine yardımcı olacak bir takım ipuçları elde etmeyi başarır.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Karanlık Şehir"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "John Murdoch wacht in einem Badezimmer eines ihm unbekannten Hotels auf: Im Schlafzimmer liegt eine Frauenleiche und er kann sich an nichts aus seinem Leben erinnern. Ein Doktor namens Daniel Schreber rät ihm per Telefonanruf zur Flucht. Gesagt, getan. Murdoch flieht und beginnt Nachforschungen anzustellen. Dabei findet er heraus, dass er offensichtlich ein gesuchter Serienkiller ist. Doch die Stadt, aus der es kein Entkommen zu geben schein, ist merkwürdig: Die Sonne scheint nie und alle Menschen fallen gegen Mitternacht in einen kurzen komatösen Schlaf. Und schon bald sind ihm nicht nur Polizisten auf den Fersen…",
+          "runtime": 100,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Rzeczywistość z pogranicza jawy i snu. Młody mężczyzna budzi się w pokoju hotelowym. Nic nie pamięta, a na podłodze znajduje trupa dziewczyny. Z dokumentów, które przy sobie znajduje dowiaduje się, że nazywa się John Murdoch. Ucieka z obcego sobie miejsca, a jego tropem podąża policja i dziwni ludzie w czarnych ubraniach o bladych twarzach. Okazuje się, że to ci ostatni sterują wydarzeniami tego świata. O północy miasto zamiera: wszyscy - nawet na stojąco - zasypiają, a tajemnicze czarne postaci przenoszą ich bezwładne ciała z jednego miejsca w inne wymazując z ich mózgu wspomnienia... John ma bardzo niewiele czasu na rozwikłanie zagadki, gdyż po piętach depcze mu inspektor policji...",
+          "runtime": 100,
+          "tagline": "",
+          "title": "Mroczne miasto"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "John Murdoch egyedül ébred egy furcsa hotelszobában. Kiderül, hogy ő az első számú gyanúsítottja egy brutális sorozatgyilkosságnak, azonban ő semmire sem emlékszik, azt sem tudja, hogy ki is ő valójában. Kétségbeesetten próbálja megtalálni elvesztett személyiségét, miközben egyre közelebb kerül a városban tanyázó tar koponyájú különösen viselkedő idegenekhez. Az árnyékszerű figurák képesek megállítani az időt és birtokba venni a fizikai valóságot. Fajuk fennmaradása érdekében éjjelente elrabolják a \"felső\" világ polgárait, kiszívják az emlékeiket és érzéseiket.",
+          "runtime": 89,
+          "tagline": "Lépj be a világba, ahol az illúzió a valóság...",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Al despertar solo en un extraño hotel y habiendo perdido la memoria, John Murdoch se ve envuelto en una peligrosa búsqueda de su identidad en una ciudad donde la noche parece nunca terminar, mientras es perseguido por las autoridades como el autor de una serie de sádicos y brutales asesinatos.",
+          "runtime": 100,
+          "tagline": "Todos tenemos miedo a la oscuridad.",
+          "title": "Dark City"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "似乎永无止境的黑夜，笼罩着破败冰冷的现代化大都市，空气中弥漫着不祥的气息。约翰·默多（卢夫斯·塞维尔 Rufus Sewell 饰）在某旅馆的浴缸中醒来，对于之前发生的一切毫无印象，甚至忘记了自己的身份和姓名。神秘的电话、冰冷的尸体以及不明身份的追杀者，这一切都令他无所适从。他凭借仅有的线索开始追查自己的身份以及这一切混乱的肇因。关于这个黑暗世界离奇的一面，也在他的调查中慢慢揭开面纱…… 　　本片荣获1998年美国科幻恐怖电影学院最佳科幻电影奖、1998年阿姆斯特丹奇幻电影节银屏奖、1999年布鲁塞尔国际奇幻电影节佩格萨斯观众奖、1999年澳大利亚影评人协会最佳原创剧本奖。",
+          "runtime": 111,
+          "tagline": "",
+          "title": "移魂都市"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "John Murdoch vaknar ensam i ett främmande hotellrum. Han väcks av ett anonymt telefonsamtal där en röst säger att han är efterlyst för en serie brutala mord. Murdoch grips av panik - hans minns ingenting av sitt förflutna. När han försöker reda ut gåtan möter han en grupp olycksbådande varelser, vars kollektiva minne gör det möjligt att stoppa tiden, och förändra verkligheten.",
+          "runtime": 97,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "John Murdoch wordt alleen wakker in een hotel. Hij is z'n geheugen kwijt, en wordt gezocht voor een aantal bizarre moorden. Terwijl hij probeert om z'n verleden te achterhalen komt hij er achter dat er een groep wezens is die de gehele wereld om hem heen controleert.",
+          "runtime": 100,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "John Murdoch se jednoho dne probudí v hotelové vaně. Ztratil paměť, ale ví, že se stalo něco hrozného. Zavolá mu šílený doktor, a nabádá ho, aby rychle utekl. Na stopě je mu jednak detektiv, který ho hledá pro vraždu šesti prostitutek, jednak záhadní Cizinci,létající mimozemšťané v dlouhých černých pláštích a kloboucích. John prchá temnými, špinavými uličkami, snaží se odhalit svou identitu, identitu tajemné ženy, kterou kdysi miloval, a původ záhadných schopností „promítání myšlenek“, kterými je obdařen.",
+          "runtime": 100,
+          "tagline": "",
+          "title": "Smrtihlav"
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "homepage": "",
+          "overview": "Џон Мурдок се буди сам у непознатом хотелу и открива да је изгубио памћење и да је тражен због низа бруталних и бизарних убистава. Док покушава спојити делове своје прошлости запиње у сотонском подземљу контролисаном од групе познате као Странци који имају способност успављивања људи и измењивања града и становника. Мурдок их мора зауставити док нису преузели контролу над његовим умом и уништили га...",
+          "runtime": 100,
+          "tagline": "",
+          "title": "Град таме"
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "John Murdoch vågner op på et fremmed hotel og finder gennem et anonymt telefonopkald ud af, at han er eftersøgt for en række brutale mord. Murdoch gribes af en isnende panik, for han ved ikke, hvordan han er havnet på hotellet, eller om han har begået mordene eller ej. Nogen har stjålet hans minder og efterladt et mikroskopisk blødende sår i panden som kvittering. Hvem eller hvad ligger bag den totale galskab i denne mærkelige og mørke by, hvor alle synes enten at lide af hukommelsestab eller at være blevet vanvittige?  Forklaringen viser sig at være endnu mere skræmmende, end John kunne forstille sig.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "Ο Τζον Μέρντοχ ξυπνά ξαφνικά σε ένα άγνωστο ξενοδοχείο για να βρει τον εαυτό του να καταζητείται από έναν ντετέκτιβ για πολυάριθμους φόνους. Δυστυχώς γι αυτόν δεν θυμάται αν τους διέπραξε ή όχι, και για την ακρίβεια δεν θυμάται τίποτα. Στην πορεία της εξιχνίασης θα ανακαλύψει ότι ...",
+          "runtime": 100,
+          "tagline": "Ένας κόσμος όπου η νύχτα δεν τελειώνει ποτέ.",
+          "title": "Σκοτεινή Πόλη"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "낯선 호텔에서 깨어난 존 머독은 자신이 누구인지조차 기억하지 못한다. 자신이 연쇄살인으로 쫓기는 중이라는 사실을 알게 되고 형사의 추적을 피하며 잊혀진 기억을 찾아 나간다.",
+          "runtime": 100,
+          "tagline": "밤이 끝나지 않는 세계",
+          "title": "다크 시티"
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "בעולם עתידני לא מוגדר, מתעורר ג'ון מרדוק במלון זר ומגלה לחרדתו שאיבד את זכרונו. עכשיו הוא נרדף בידי המשטרה על מעשי רצח שלא ביצע ובידי קבוצה מסתורית בשם \"הזרים\" בגלל כוחות מיוחדים שנתגלו אצלו.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "עיר אפלה"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "Despărțit de soția sa Emma, amnezicul John Murdoch se trezește într-o dimineață, singur, într-o cadă plină de gheață dintr-o cameră sordidă de hotel, alături de cadavrul unei femei necunoscute. Imediat după aceea află cu stupefacție că este considerat vinovat pentru moartea femeii și căutat pentru o serie de alte crime odioase. Neputându-și aminti dacă într-adevăr a comis sau nu aceste orori, Murdoch va atrage atenția excentricului psihiatru Schreber și a ciudatului detectiv Frank Bumstead.",
+          "runtime": 100,
+          "tagline": "O lume în care noaptea nu se termină niciodată.",
+          "title": "Orașul întunecat"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "homepage": "",
+          "overview": "Primer fou la foscor. Després vingueren els forasters... Un home lluita amb la seva dubtosa memòria, incloent una esposa que no recorda, en un món de nit eterna, sense sol...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Dark city"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Um homem luta com as lembranças de seu passado, que incluem uma esposa da qual não se lembra e um mundo de pesadelo sem um sol. Separado da esposa Emma, John Murdoch acorda sozinho em um estranho hotel e descobre que é procurado por vários assassinatos brutais, mas não lembra se é ou não o assassino.",
+          "runtime": 100,
+          "tagline": "Um mundo onde a noite nunca acaba. Onde o homem não tem passado. E a humanidade não tem futuro.",
+          "title": "Cidade das Sombras"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "似乎永無止境的黑夜，籠罩著破敗冰冷的現代化大都市，空氣中瀰漫著不祥的氣息。約翰·默多（盧夫斯·塞維爾 Rufus Sewell 飾）在某旅館的浴缸中醒來，對於之前發生的一切毫無印象，甚至忘記了自己的身份和姓名。神秘的電話、冰冷的屍體以及不明身份的追殺者，這一切都令他無所適從。他憑借僅有的線索開始追查自己的身份以及這一切混亂的肇因。關於這個黑暗世界離奇的一面，也在他的調查中慢慢揭開面紗……  　　本片榮獲1998年美國科幻恐怖電影學院最佳科幻電影獎、1998年阿姆斯特丹奇幻電影節銀屏獎、1999年布魯塞爾國際奇幻電影節佩格薩斯觀眾獎、1999年澳大利亞影評人協會最佳原創劇本獎。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "極光追殺令"
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Se réveillant sans aucun souvenir dans une chambre d'hôtel impersonnelle, John Murdoch découvre bientôt qu'il est recherché pour une série de meurtres sadiques. Traqué par l'inspecteur Bumstead, il cherche à retrouver la mémoire et ainsi comprendre qui il est. Il s'enfonce dans un labyrinthe mystérieux où il croise des créatures douées de pouvoirs effrayants. Grâce au docteur Schreber, Murdoch réussit à se remémorer certains détails de son passé trouble.",
+          "runtime": 95,
+          "tagline": "Un monde où la nuit ne s'arrête jamais.",
+          "title": "Cité obscure"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Човек се бори със спомени от миналото си, които включват съпруга, която не може да си спомни, и кошмарен свят, от който изглежда никой друг не се събужда.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Градът на мрак"
+        }
+      },
+      {
+        "iso_3166_1": "EE",
+        "iso_639_1": "ee",
+        "name": "Èʋegbe",
+        "english_name": "Ewe",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Pimeduse linn"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "John Murdoch se budi u nepoznatom hotelu te shvati kako je izgubio pamćenje. Istovremeno saznaje kako ga traže zbog niza brutalnih i bizarnih ubojstava. Dok se pokušava prisjetiti svoje prošlosti naiđe na đavolski podzemni svijet kojeg vodi grupa bića znanih pod imenom Stranci (Strangers), koji imaju sposobnost uspavljivanja ljudi te mijenjanja gradova i njihovih stanovnika. Murdoch mora naći način kako ih zaustaviti prije nego preuzmu kontrolu nad njegovim umom i unište ga zauvijek.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Grad tame"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "https://www.warnerbros.com/movies/dark-city",
+          "overview": "Al despertar solo en un extraño hotel y habiendo perdido la memoria, John Murdoch se ve envuelto en una peligrosa búsqueda de su identidad en una ciudad donde la noche parece nunca terminar, mientras es perseguido por las autoridades como el autor de una serie de sádicos y brutales asesinatos.",
+          "runtime": 100,
+          "tagline": "Un mundo donde la noche nunca termina.",
+          "title": "Ciudad en tinieblas"
+        }
+      },
+      {
+        "iso_3166_1": "SI",
+        "iso_639_1": "sl",
+        "name": "slovenščina",
+        "english_name": "Slovenian",
+        "data": {
+          "homepage": "",
+          "overview": "Futuristični thriller o borbi človeka, ki želi ponovno prevzeti kontrolo nad svojimi mislimi in usodo, je režiral Alex Proyas. John Murdoch se zbudi v neznanem hotelu in ugotovi, da ga policija išče zaradi serije okrutnih umorov. Problem je v tem, da se ne more spomniti ali je umore tudi v resnici zagrešil ali ne. Še več. Večina njegovih spominov je povsem izginila in za trenutek ima občutek, da stoji na robu blaznosti.  Medtem ko beži pred detektivom Bumsteadom in njegovimi policisti, skuša rešiti zapleteno uganko svoje osebnosti in identitete ter dogodkov, ki so ga pripeljali do te srhljive situacije. Na svojem begu naleti na skrivnostni podzemni svet, ki ga vodi skupina zloveščih bitij imenovanih Tujci. Te sencam podobne kreature imajo sposobnost, da ustavijo čas in spremenijo fizično resničnost s procesom imenovanim tuning. Zaradi evolucijske anomalije ima sposobnost preobrazbe tudi Murdoch in se je zato edini zmožen upreti moči Tujcev nad svojimi mislimi.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Mesto teme"
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "John Murdoch herää yksin vieraassa hotellihuoneessa puhelimen soittoon. Tuntematon ääni ilmoittaa Johnin olevan etsintäkuulutettu julmista sarjamurhista. Murdoch menee paniikkiin; hän ei muista lähimenneisyydestään mitään, ei edes kuka hän on! Onko hän raakalaismainen murhaaja? Joku on vienyt hänen muistinsa ja jättänyt kuitiksi vain pienen haavan otsaan.",
+          "runtime": 0,
+          "tagline": "He rakensivat kaupungin nähdäkseen miten ihmiset toimivat. Viime yönä yksi ihminen suistui raiteiltaan.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Головний герой, сам не знаючи як, опинився у Темному місті, де ніколи не світить сонце. Опівночі всі люди засинають, і з'являються таємничі особи в плащах та капелюхах, які призначають жителям міста нові ролі. Лише головний герой їм непідвладний. І за ним починається гонитва...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Темне місто"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "「アイ、ロボット」のアレックス・プロヤス×「24」のキーファー・サザーランドで贈る、全てが“謎”に包まれた新世紀SFスリラー!暗闇の中、目覚める一人の男。自分が誰なのか思い出せないまま、その男は「早く逃げろ」というの電話に追い立てられるように漆黒の街を彷徨い続ける。次々と出会う人物は謎めき、妻と名乗る美しい女の記憶すらない。一体この街で何が起きているのか…。",
+          "runtime": 0,
+          "tagline": "闇の都市に渦まく<謎>の複合体",
+          "title": "ダークシティ"
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "homepage": "",
+          "overview": "Džono gyvenimas pavirto košmaru. Vieną rytą jis pabunda, praradęs atmintį. Jį persekioja policija už nusikaltimus, apie kuriuos Džonas nieko nežino. Jo ieško moteris, kuri tikina esanti jo žmona. Su juo nori šnekėti paslaptingas gydytojas. Džonas bėga, tikėdamasis pabėgti iš miesto, tačiau niekas jam negali nurodyti kelio. Jis stengiasi įminti savo supainiotos tapatybės mįslę. Besiaiškindamas šią paslaptį, jis aptinka požeminį pasaulį, valdomą grupės grėsmingų ateivių. Šie panašūs į šešėlius gyviai sugeba sustabdyti laiką, keisti tikrovę bei aplinką. Evoliucinės anomalijos dėka Mardokas taip pat apdovanojamas šia stebuklinga galia, o be to jis vienintelis, kurio minčių ateiviai kontroliuoti negali...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Tamsos miestas"
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "homepage": "",
+          "overview": "John Murdoch sa jedného dňa prebudí v hotelovej vani. Stratil pamäť, ale vie, že sa stalo niečo hrozné. Zavolá mu šialený doktor, a nabáda ho, aby rýchlo utiekol. Na stope je mu jednak detektív, ktorý ho hľadá pre vraždu šiestich prostitútok, jednak záhadní Cudzinci, lietajúci mimozemšťania v dlhých čiernych plášťoch a klobúkoch. John uteká temnými, špinavými uličkami, snaží sa odhaliť svoju identitu, identitu tajomnej ženy, ktorú kedysi miloval, a pôvod záhadných schopností \"premietaním myšlienok\", ktorými je obdarený.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Smrtihlav"
+        }
+      },
+      {
+        "iso_3166_1": "IR",
+        "iso_639_1": "fa",
+        "name": "فارسی",
+        "english_name": "Persian",
+        "data": {
+          "homepage": "",
+          "overview": "جان صبح در يک هتل ناشناس و عجيب تنها از خواب بر می خيزد. او حافظه اش را از دست داده و پليس نيز بخاطر يکسری جنايت که او هيچ چيزی در موردشان به ياد نمی آورد، در تعقيب اوست. زماني که او می کوشد تا گذشته اش را بخاطر آورد وارد يک دنيای زير زمينی می شود که توسط يکسری موجودات بسيار قدرتمند که به بيگانه مشهور هستند کنترل می شود. اين بيگانه ها دارای اين قدرت هستند که افراد را به خواب ببرند و شهر و اهالی آن را دچار تغيير کنند. اکنون جان بايستی راهی را برای متوقف کردن آنها قبل از اينکه کنترل ذهن وی را بدست گرفته و او را نابود کنند، پيدا کند.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "شهر تاریک"
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "يكافح رجل مع ذكريات ماضيه ، بما في ذلك الزوجة التي لا يتذكرها ، في عالم مرعب بلا شمس ، وتديره كائنات تمتلك قوى التحريك الذهني وتبحث عن أرواح البشر.",
+          "runtime": 0,
+          "tagline": "عالم حيث الليل لا ينتهي.",
+          "title": "المدينة المظلمة"
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "homepage": "",
+          "overview": "Thành Phố Bóng Đêm bắt đầu từ một người đàn ông khỏa thân đang nằm trong một cái bồn tắm và nhận được một cuộc gọi điện thoại từ một Tiến sĩ tên là Daniel Schreber cảnh báo với anh ta rằng anh nên rời khỏi phòng khách sạn nếu không anh sẽ bị bắt. Trước khi rời khỏi phòng, anh ta tìm thấy thi thể của một người phụ nữ và một con dao. Ngay sau đó một nhóm những người lạ mặt truy đuổi anh ta nhưng anh đã trốn thoát thành công. Trước khi rời khỏi khách sạn, lễ tân cho biết ví tiền của anh ta đang ở trong một nhà hàng. Anh lấy ví của mình và biết tên của anh là John Murdoch, một người lập gia đình có vợ tên là Emma.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Thành Phố Bóng Đêm"
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "จอห์น (รูฟัส ซีเวลล์) ตื่นขึ้นมาในเช้าวันใหม่ โดยที่เขาจำอะไรไม่ได้เลย เขาจำไม่ได้แม้แต่ เอ็มม่า (เจนนิเฟอร์ คอนเนลลี) ผู้เป็นภรรยามีเพียงเศษเสี้ยวของความทรงจำที่ไม่ปะติดปะต่อแวบเข้ามาเป็นช่วง ๆ เท่านั้น ชีวิตใหม่เหมือนไรัตัวตนและเต็มไปด้วยความน่ากลัว เขาถูกตามล่าจากกลุ่มคนแปลกหน้า และถูกตำรวจกล่าวหาว่าเป็นฆาตกร อะไรอยู่เบื้องหลังเหตุการณ์ทั้งหมด กลุ่มชายแปลกหน้าต้องการอะไรจากเขา ความจริง จอห์น เป็นใครกันแน่? คำตอบวนเวียนอยู่ในเมืองแห่งนี้ เมืองที่คุณไม่ควรย่างกรายเข้าได้",
+          "runtime": 0,
+          "tagline": "",
+          "title": "เมืองเปลี่ยนสมอง มนุษย์ผิดคน"
+        }
+      },
+      {
+        "iso_3166_1": "BE",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "John Murdoch wordt alleen wakker in een hotel. Hij is z'n geheugen kwijt, en wordt gezocht voor een aantal bizarre moorden. Terwijl hij probeert om z'n verleden te achterhalen komt hij er achter dat er een groep wezens is die de gehele wereld om hem heen controleert.",
+          "runtime": 100,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "AT",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "John Murdoch wacht in einem Badezimmer eines ihm unbekannten Hotels auf: Im Schlafzimmer liegt eine Frauenleiche und er kann sich an nichts aus seinem Leben erinnern. Ein Doktor namens Daniel Schreber rät ihm per Telefonanruf zur Flucht. Gesagt, getan. Murdoch flieht und beginnt Nachforschungen anzustellen. Dabei findet er heraus, dass er offensichtlich ein gesuchter Serienkiller ist. Doch die Stadt, aus der es kein Entkommen zu geben schein, ist merkwürdig: Die Sonne scheint nie und alle Menschen fallen gegen Mitternacht in einen kurzen komatösen Schlaf. Und schon bald sind ihm nicht nur Polizisten auf den Fersen…",
+          "runtime": 100,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CH",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "John Murdoch wacht in einem Badezimmer eines ihm unbekannten Hotels auf: Im Schlafzimmer liegt eine Frauenleiche und er kann sich an nichts aus seinem Leben erinnern. Ein Doktor namens Daniel Schreber rät ihm per Telefonanruf zur Flucht. Gesagt, getan. Murdoch flieht und beginnt Nachforschungen anzustellen. Dabei findet er heraus, dass er offensichtlich ein gesuchter Serienkiller ist. Doch die Stadt, aus der es kein Entkommen zu geben schein, ist merkwürdig: Die Sonne scheint nie und alle Menschen fallen gegen Mitternacht in einen kurzen komatösen Schlaf. Und schon bald sind ihm nicht nur Polizisten auf den Fersen…",
+          "runtime": 100,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "似乎永無止境的黑夜，罩著破敗冰冷的現代化大都市，空氣中籠著不祥的氛圍。\r 約翰·默多爾·魯弗斯·休厄爾 在某旅館的浴缸中醒來，對於之前發生的一切印象，甚至忘記了自己的身份和姓名。神秘的電話、冰冷的屍體以及身份不明的追殺者，這一切都令他無所適從。他憑藉僅有的線索追查自己的身份以及這一切的肇因。關於這個黑暗世界離奇的一面，同時他的調查中慢慢揭開面紗……",
+          "runtime": 0,
+          "tagline": "",
+          "title": "移魂都市"
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "homepage": "",
+          "overview": "I en marerittaktig verden uten sol våkner John Murdoch med et hukommelsestap på åstedet for et brutalt drap. Når han begynner å sette sammen minnene sine, innser han snart at han ikke er den han trodde han var.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "EE",
+        "iso_639_1": "et",
+        "name": "Eesti",
+        "english_name": "Estonian",
+        "data": {
+          "homepage": "",
+          "overview": "John (Rufus Sewell) ärkab motellitoas ja avastab, et tema elust on saanud tõeline õudusunenägu. Politsei jälitab teda mõrvade pärast, millest ta midagi ei tea, keegi tundmatu naine väidab, et on tema abikaasa ja salapärane arst (Kiefer Sutherland) on samuti tema kannul. Kõige hullem on aga see, et rühm ülivõimsaid olendeid, kes muudavad pidevalt linna ja seal elavaid inimesi, tahavad Johni tema telekineetiliste võimete pärast oma kontrolli alla saada.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Pimeduse linn"
+        }
+      },
+      {
+        "iso_3166_1": "AZ",
+        "iso_639_1": "az",
+        "name": "Azərbaycan türkçəsi",
+        "english_name": "Azerbaijani",
+        "data": {
+          "homepage": "",
+          "overview": "Günəşin olmadığı, insanların ruhlarını ələ keçirməyə çalışan telekinetik gücə malik varlıqların hökm sürdüyü kabusvari bir dünyada bir kişi keçmişinin xatirələri – o cümlədən artıq xatırlaya bilmədiyi həyat yoldaşı ilə bağlı xatirələr – ilə mübarizə aparır.",
+          "runtime": 101,
+          "tagline": "",
+          "title": "Qaranlıq şəhər"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "US",
+        "title": "Dark Empire",
+        "type": "working title"
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "Dark World",
+        "type": "working title"
+      },
+      {
+        "iso_3166_1": "AZ",
+        "title": "Zülmət Şəhər",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0118929",
+    "wikidata_id": "Q1127281",
+    "facebook_id": "darkcityofficial",
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/wIq1SuC8mZWzvKePoNqUfk2xtAF.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dvLLP7pO5B3vitp9sCP8xpsg85H.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sWi4SSeVPii4NU365Df9vzX1yOX.jpg",
+        "vote_average": 2.278,
+        "vote_count": 4,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bmAzESah8IUNRQX5MqeyUrhE5Pr.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/a3feuQry3eflAmOcG6I9GYozAA3.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6XJqHZ8Z2w45suyiYFIyqlk55TJ.jpg",
+        "vote_average": 1.75,
+        "vote_count": 6,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cS992RPEJQ4S45IiNSLqlMl2ins.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6KychqgDpABqqH3Rj9qd85znOry.jpg",
+        "vote_average": 1.066,
+        "vote_count": 5,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gHvcE5pdzrht0AzmAEsIiVbw9lJ.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6Q77J7WGYrtaeUfbVF5gUZw7cmN.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/q3LOJscvxKVJmTCorwNnK6zyU0e.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/s438kT0RQUy1Mrjh5bhSm4c4xAg.jpg",
+        "vote_average": 0.5,
+        "vote_count": 5,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pNuwck4v3dBylK7hhYoWahFiCsL.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/v9iOBJCZJCv2TV9fwW4NnuSmFAq.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8w0ZWLitsLea6DDSwiCigoOft7D.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/x2xmrPqnLv0IEO9sNqc6ccQQPNB.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7BkbebhBP2MslORFM76UmIXF2Rc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/j2k31OjG7ZHODrBYbOVDSgSyGiX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xbwZRbNMJD1cwHR7RcIcczWNnC3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oy5DjiDPOjtz8ymYcE52yWttigB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2LN2hudwE9cNpaRpyZzt5Zr1xEV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fe5oz6C4qsLdZnMK56SZtDW2gMp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7zhP6p4EcAz71L8lusiQ8cToPmC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fnxZVcgoZOoCd0DXu6mxH6aDx9F.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9VbwYg6uGPo69SgZ2OQ4o9twm38.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8i2QD3mckkN5Br2m43b9wCCxkfQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 802,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/x3O23niC42A0ytssfGMZrCOzFaY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1426
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 802,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/u3ao4Jx5CJV5wPt1NXfwmm8osIQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1426
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 802,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xuvUpW8cunLAw9YAnG25pJdog64.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1426
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 802,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mmYV4rXdCdrALSj45CWDIW2c3qH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1426
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 802,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tQpaa8t9WqfePi05PPD3eN6Z9dF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1426
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 802,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b25eJw4Q6jNpAp9jdvo1QCjpkHn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1426
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8d9CZ9JdcJw9odeW6QXZMewiKoj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 1267,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/d2UytZtZKcD8ChbyC1ZLpDf6xwk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2254
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 1259,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sN2TkzHYGqgrGzXtqJbgsqCPLtK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2240
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 1267,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gclTM3MSuLEa5EqoEtujAlUsMOg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2254
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1250,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/i1tyq4PGFRThadXOJwBxQIAOByV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2222
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1261,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3cKHYgK3dVsBVMBksbX0MxcxMv6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2241
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 1259,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/s3Zyf0Gj1qmnq8XdESd5IQI3HWb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2240
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1259,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pjiWqU9SdYaF4dUuszDKkfz2RQy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2239
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1262,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3doAuqnyADXMFNCmmMrQz1vG0uA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2242
+      },
+      {
+        "aspect_ratio": 1.78,
+        "height": 1255,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wH9OBIS2vJwmXYfC39bH8xSXm5a.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2234
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1262,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5vU9Sh9TOyOnNb3ZpOp43zIQoC4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2242
+      },
+      {
+        "aspect_ratio": 1.78,
+        "height": 1252,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nqBVLIN7Ag5Cf8C6n17NwDtBDFP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2228
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 1259,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jYPyubpy8mMj7ua9Iqs4fuahQ5W.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2240
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1397,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wLiZfNmCO4m2ckngDkFOlhI3grQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2482
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/upBwvFjkhDTyi2LTzaR2tUQisNd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/l0KLmtlqJ2BapL2Nx31oGi9wvxQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2560
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 6.162,
+        "height": 154,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/eoDFJMMuxjb05juLnZnH74Jegbi.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 949
+      },
+      {
+        "aspect_ratio": 4.569,
+        "height": 197,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/luZBu3tChqMzIZPKqoqYwAdWlXz.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 900
+      },
+      {
+        "aspect_ratio": 13.042,
+        "height": 95,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dRnq1zEiPEc4e2Ezskf5sFCVEBa.png",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1239
+      },
+      {
+        "aspect_ratio": 6.418,
+        "height": 251,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kHQw3ooShfg0Ig9EYU4ZlYf9LvK.png",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1611
+      },
+      {
+        "aspect_ratio": 3.219,
+        "height": 274,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/hxah2MAFG57f3XLWHKML4vCqiUq.png",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 882
+      },
+      {
+        "aspect_ratio": 4.823,
+        "height": 164,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/j3K2ags5TW2eWN9xr7wXmC6DkLt.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 791
+      },
+      {
+        "aspect_ratio": 4.981,
+        "height": 158,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pB9UVUcDpH98cHuJXJwS08ohn1w.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 787
+      },
+      {
+        "aspect_ratio": 3.885,
+        "height": 269,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/uXo5CrTseoFyndNIQ0nH4ojVz0w.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1045
+      },
+      {
+        "aspect_ratio": 6.162,
+        "height": 462,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/blKWoFL4DiDWjT7IOh34DzjWFOd.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2847
+      },
+      {
+        "aspect_ratio": 6.162,
+        "height": 462,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jBTzmH4GQFFKCyh3pD41DRizAcj.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2847
+      },
+      {
+        "aspect_ratio": 6.162,
+        "height": 462,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5p5nHv6yUwSBIdWz5Cq8yIi8cu4.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2847
+      },
+      {
+        "aspect_ratio": 5.97,
+        "height": 268,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mlKssnkzIRoJyEgJTKzVIHwsw7r.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1600
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tNPEGju4DpTdbhBphNmZoEi9Bd3.jpg",
+        "vote_average": 6.312,
+        "vote_count": 8,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4WRQwCnM70ddDaYmH4QBz01kB11.jpg",
+        "vote_average": 5.844,
+        "vote_count": 16,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/npg0scvhSvu28X0Mi2e5KMQoKN6.jpg",
+        "vote_average": 5.25,
+        "vote_count": 14,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/AdBe2ow8hdlT2aLBYuUjs0Xkqkw.jpg",
+        "vote_average": 5.06,
+        "vote_count": 25,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.64,
+        "height": 2744,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/eudlRpBPNQQKezaHxEavNecvc1X.jpg",
+        "vote_average": 4.3,
+        "vote_count": 10,
+        "width": 1755
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6gDMQwnWPQfk0IqnkZHkrNSPQY4.jpg",
+        "vote_average": 4.3,
+        "vote_count": 10,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.68,
+        "height": 1471,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2XDCADXnPPSTgGnSvzDWtWHbWnf.jpg",
+        "vote_average": 4.3,
+        "vote_count": 10,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/wmw2I9fdveRxV6zi0ckjiS1MSd0.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mw9TSghWtFAD0yHXB6V4MwKvUnL.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2409,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6fh8uTi92fvSZWDXChEyWuhUOjA.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1606
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/1cRJqFhnf15wrJtFmsQqknrNmsE.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1600,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kyPi0LSiEgrX5eC0nu6dnnQnez5.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1067
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2422,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kwCBae1W4FGIRdv7M0Ox6Q11bEB.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1615
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2422,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mcqPqOt4R1PaNs9pTwwjsDzqWiX.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1615
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nRFfQsyWoDlU0JEUZzlPkDDopBb.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2870,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/leQ0nxIzMwN2x4vVYIUsTIz2iLS.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1913
+      },
+      {
+        "aspect_ratio": 0.665,
+        "height": 2720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vbW8ZDouVtKLdMardVadPIjoOay.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1810
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hKOFeOJR8etf1wrx2i9Ix00Xl2v.jpg",
+        "vote_average": 1.714,
+        "vote_count": 7,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/muei0ZddbNg4y3DZhen1LPvJ0nl.jpg",
+        "vote_average": 1.562,
+        "vote_count": 8,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/loNQRtd5IEqHLg9OxB2y8vgcXyn.jpg",
+        "vote_average": 1.562,
+        "vote_count": 8,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nKk5B7vZrORhZGDIcmj643NaFZM.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2400,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7uakXTyPQH9W0ZXQI15VusZSCHv.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bJjpI852MDk5kiPCxgEulEP7lOx.jpg",
+        "vote_average": 1.35,
+        "vote_count": 10,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2250,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5LJP5xYV3VIqr8P91lLhauByOhh.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bdrA2BsBiNYkdtNbTuEefP5VmAZ.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2850,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hcXrGGomHZq2IgePg9iHsbee0G1.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1900
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rlRzjl1rOhY7A2mm1M9iehAhos6.jpg",
+        "vote_average": 1.208,
+        "vote_count": 8,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fgNGhkhi9tYLkvUhrIRoG1WAvDA.jpg",
+        "vote_average": 1.066,
+        "vote_count": 5,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mWBVx9JGjMdeiC4PsFttZTzFlDV.jpg",
+        "vote_average": 1.066,
+        "vote_count": 5,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qsZLn9NSOM3sDfnVu142CNaatg7.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2250,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/wmdw4zveBLYaazSLK7tNsTMUnCY.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2250,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2JJtzzqmdblyBaaLQFEZEci0Kj0.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/PmrGVdg60QarAOIz1oNdJM6gZk.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.75,
+        "height": 2560,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vHx2lMfPK0qD3fzczgKOJmGSofK.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1t2ATajN1jMsJ3UEAMcJGLaq5KV.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.703,
+        "height": 854,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/e4AQePE0egSLPWiP6TAyMqqsSwG.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bzuxRIy1FZWlyLLZ92O1rovighb.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1095,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qdQcQNd8Snt6AvVmMhgTI1mv6Cl.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 730
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 2222,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7QvUMSPxbRh0WOxryemTh1vpD6O.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1110,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pJNtlbYwiNmZlawFYJDNwqNXZq6.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 740
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gqQhmb55lbQTXIjBIoW9VLzUTqa.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1024,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rvgzgY0Hvtv8y90aZeWBytXceMG.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 683
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/sKV0QjGg8ttjU1RXCHicAYK1pZu.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ndsd5WV6A4Bxq7tLiaMMVPBc6wk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.64,
+        "height": 2744,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/99rifOiOXYNzD8ZxtJCPtzIA2A.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1755
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1110,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tmRzUc3K5tE2m3WYSQ8LSuh8dTm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 740
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gl8iRUpYjaG9PJcmiklFt1fzYc5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2268,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fjJFPa6pifK8fzDEVSJe9h4P4SE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1512
+      },
+      {
+        "aspect_ratio": 0.671,
+        "height": 1319,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1ZFqF0BZHMnnKUDr5d0fa8DyKC4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 885
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qRyvoe0rqhZqnLON6w9tQ4g7Jwm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/t717CCAlCPvj8tWOxYLFmOyvmo4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/cM9SrEsZcTfTxwRBw4zHhEFF5mW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6csPySQ7gKL5rqFDytrDAEg9w18.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vhO0VRVFPPpxp7W2YqQScsh4PIG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fNydwcGLv9hOGKg6UtHTkrIdKjh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/s7qP2CyicNIDgwiCV037GzuzJmY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/loot5SPtDXgzVlFBt5kCu7i3RPH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kH8wnuadUnvEpVA4XgamDESGuN3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vde3jNwut2x45DBYUH266iKqa7V.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/15C2ij0Gl4CDNzJGr7Az2GHT8Ll.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oPx1q6nt6qReFOpCK8mf2Inl3Ez.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pF9lOIprU4FirIxDIRFZMdDliyq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/z5YprxZYyVKOLIaP5R4NyZ42E2N.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/113hm63Stj6kt8MZyImGSKwtFes.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vRoWQZu06XJzo9awetGnI51Bo7q.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/f3HppCvHITf5vkno86KzR0uS2fd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1191,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pY7Xt4QG6qIJzuEIx7MXnImx9xr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 794
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2422,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mKnwZQrGOcXS8hCoFA7jLLfWRoP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1615
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AR",
+        "release_dates": [
+          {
+            "certification": "+16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-10-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "M",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-08-06T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "14",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Lançamento",
+            "release_date": "1998-11-06T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "14",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Certificado SBT",
+            "release_date": "2001-01-23T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "14A",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-02-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CZ",
+        "release_dates": [
+          {
+            "certification": "18+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2009-09-21T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-08-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DK",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-04-24T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-05-16T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FI",
+        "release_dates": [
+          {
+            "certification": "K-16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-12-11T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-05-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-05-29T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GR",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-11-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HU",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-09-24T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IS",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-08-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "T",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-02-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-11-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-12-05T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "LT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-11-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MX",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-10-16T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MY",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-08-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2008-08-14T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "V8",
+            "release_date": "2003-04-20T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NO",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Filmquart Film Festival",
+            "release_date": "1998-07-02T00:00:00.000Z",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NZ",
+        "release_dates": [
+          {
+            "certification": "M",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-10-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PT",
+        "release_dates": [
+          {
+            "certification": "M/12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-06-05T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SE",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Fantastisk Film Festival Lund",
+            "release_date": "1998-09-16T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "VHS",
+            "release_date": "1999-01-05T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2001-01-10T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "TV1000",
+            "release_date": "2000-06-04T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SG",
+        "release_dates": [
+          {
+            "certification": "NC16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-07-02T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TR",
+        "release_dates": [
+          {
+            "certification": "18+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-10-16T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1998-02-27T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A weirder movie than The Matrix",
+        "key": "J9-puf5nPuI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6aeb78fb2366814bcfdd659c",
+        "published_at": "2026-11-04T18:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Battle For The City",
+        "key": "DAHR_aWNb2Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69d838cbe399a6c30612713c",
+        "published_at": "2026-03-26T14:00:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "DARK CITY miniature effects",
+        "key": "522jx5PWn-s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "6978336960ec0fc23d695195",
+        "published_at": "2026-01-25T17:45:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "4K UHD Unboxing",
+        "key": "AB3Hnoz8TMM",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Featurette",
+        "official": true,
+        "id": "68529a0c5aa8fc392afb521c",
+        "published_at": "2025-06-18T09:52:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Trailer",
+        "key": "30mmoegSQCs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67e6ce87f846794e9910f63c",
+        "published_at": "2025-03-28T15:51:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "ZZKKJzWjas4",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "622e5cc7498bc20045aeefdb",
+        "published_at": "2014-07-08T22:38:24.000Z"
+      }
+    ]
+  }
+}

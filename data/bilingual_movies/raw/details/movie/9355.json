@@ -1,0 +1,3458 @@
+{
+  "adult": false,
+  "backdrop_path": "/cO8zcdPhLT3UdykkXCvfhIVrgHK.jpg",
+  "belongs_to_collection": {
+    "id": 8945,
+    "name": "Mad Max Collection",
+    "poster_path": "/tRxkZboyyXnFgCthoViWBwISZ0r.jpg",
+    "backdrop_path": "/zI0q2ENcQOLECbe0gAEGlncVh2j.jpg"
+  },
+  "budget": 10000000,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 12,
+      "name": "Adventure"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    }
+  ],
+  "homepage": "",
+  "id": 9355,
+  "imdb_id": "tt0089530",
+  "origin_country": [
+    "AU"
+  ],
+  "original_language": "en",
+  "original_title": "Mad Max Beyond Thunderdome",
+  "overview": "Mad Max becomes a pawn in a decadent oasis of a technological society, and when exiled, becomes the deliverer of a colony of children.",
+  "popularity": 6.75,
+  "poster_path": "/jJlxcEVVUHnrUeEkQ0077VeHQpb.jpg",
+  "production_companies": [
+    {
+      "id": 2537,
+      "logo_path": null,
+      "name": "Kennedy Miller Productions",
+      "origin_country": "AU"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "AU",
+      "name": "Australia"
+    }
+  ],
+  "release_date": "1985-06-29",
+  "revenue": 36230219,
+  "runtime": 107,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Hold out for Mad Max. This is his greatest adventure.",
+  "title": "Mad Max Beyond Thunderdome",
+  "video": false,
+  "vote_average": 6.22,
+  "vote_count": 3463,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2461,
+        "known_for_department": "Acting",
+        "name": "Mel Gibson",
+        "original_name": "Mel Gibson",
+        "popularity": 5.0209,
+        "profile_path": "/jnqHMaOslt8cef2atSmOpGRvNla.jpg",
+        "cast_id": 1,
+        "character": "Max Rockatansky",
+        "credit_id": "52fe44ecc3a36847f80b2133",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1459,
+        "known_for_department": "Acting",
+        "name": "Tina Turner",
+        "original_name": "Tina Turner",
+        "popularity": 1.2886,
+        "profile_path": "/rqL6OCQi5IzZPYCZPvtqbKNUKGA.jpg",
+        "cast_id": 2,
+        "character": "Aunty Entity",
+        "credit_id": "52fe44ecc3a36847f80b2137",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 57424,
+        "known_for_department": "Acting",
+        "name": "Helen Buday",
+        "original_name": "Helen Buday",
+        "popularity": 0.799,
+        "profile_path": "/irvUmcrwIGYZImJKVAk7HqZYTh8.jpg",
+        "cast_id": 5,
+        "character": "Savannah Nix",
+        "credit_id": "52fe44ecc3a36847f80b213f",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 27752,
+        "known_for_department": "Acting",
+        "name": "Bruce Spence",
+        "original_name": "Bruce Spence",
+        "popularity": 1.1356,
+        "profile_path": "/fnbUK4kKMdnCdT553EyvsJk6jZt.jpg",
+        "cast_id": 3,
+        "character": "Jedediah the Pilot",
+        "credit_id": "52fe44ecc3a36847f80b213b",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 97985,
+        "known_for_department": "Acting",
+        "name": "Angelo Rossitto",
+        "original_name": "Angelo Rossitto",
+        "popularity": 0.8076,
+        "profile_path": "/rq7EWZ2rHOmA1WIOdOfjRXP9lrK.jpg",
+        "cast_id": 17,
+        "character": "Master",
+        "credit_id": "52fe44ecc3a36847f80b2179",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1001970,
+        "known_for_department": "Acting",
+        "name": "Adam Cockburn",
+        "original_name": "Adam Cockburn",
+        "popularity": 0.4237,
+        "profile_path": "/irSlKaf3SiR8vyPZmkS0Bt6FgHl.jpg",
+        "cast_id": 23,
+        "character": "Jedediah Jr.",
+        "credit_id": "52fe44ecc3a36847f80b219b",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10025,
+        "known_for_department": "Acting",
+        "name": "Frank Thring",
+        "original_name": "Frank Thring",
+        "popularity": 0.8965,
+        "profile_path": "/uuXtWasXbPKH34kDS9gaMIdtAAO.jpg",
+        "cast_id": 34,
+        "character": "The Collector",
+        "credit_id": "53053fa79251413497069917",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 952227,
+        "known_for_department": "Acting",
+        "name": "Paul Larsson",
+        "original_name": "Paul Larsson",
+        "popularity": 0.7024,
+        "profile_path": "/yO2quH8eJbgzLfyYHADqx33o1qv.jpg",
+        "cast_id": 25,
+        "character": "Blaster",
+        "credit_id": "52fe44ecc3a36847f80b21a3",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 220829,
+        "known_for_department": "Acting",
+        "name": "Angry Anderson",
+        "original_name": "Angry Anderson",
+        "popularity": 0.6066,
+        "profile_path": "/mVej9CFhTKYUx7v7L7r2lkeYTBe.jpg",
+        "cast_id": 26,
+        "character": "Ironbar",
+        "credit_id": "52fe44ecc3a36847f80b21a7",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 127135,
+        "known_for_department": "Acting",
+        "name": "Robert Grubb",
+        "original_name": "Robert Grubb",
+        "popularity": 0.5,
+        "profile_path": "/7PesS3q2lMtkg060LNGeulAmGkd.jpg",
+        "cast_id": 27,
+        "character": "Pig Killer",
+        "credit_id": "52fe44ecc3a36847f80b21ab",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 938578,
+        "known_for_department": "Acting",
+        "name": "George Spartels",
+        "original_name": "George Spartels",
+        "popularity": 0.2422,
+        "profile_path": "/xVED0q9ux4VkV8bqfgdz7i2yZkf.jpg",
+        "cast_id": 28,
+        "character": "Blackfinger",
+        "credit_id": "52fe44ecc3a36847f80b21af",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 79376,
+        "known_for_department": "Acting",
+        "name": "Edwin Hodgeman",
+        "original_name": "Edwin Hodgeman",
+        "popularity": 0.2601,
+        "profile_path": "/a2f0pv2exp3nhno0ytuv00mntBK.jpg",
+        "cast_id": 29,
+        "character": "Dr. Dealgood",
+        "credit_id": "52fe44ecc3a36847f80b21b3",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 187134,
+        "known_for_department": "Acting",
+        "name": "Bob Hornery",
+        "original_name": "Bob Hornery",
+        "popularity": 0.22,
+        "profile_path": "/AsqN9tA1Fl0r98nfokkHuT4IZ8f.jpg",
+        "cast_id": 30,
+        "character": "Waterseller",
+        "credit_id": "52fe44ecc3a36847f80b21b7",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1125226,
+        "known_for_department": "Acting",
+        "name": "Andrew Oh",
+        "original_name": "Andrew Oh",
+        "popularity": 0.0402,
+        "profile_path": null,
+        "cast_id": 31,
+        "character": "Ton Ton Tattoo",
+        "credit_id": "52fe44ecc3a36847f80b21bb",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 138580,
+        "known_for_department": "Acting",
+        "name": "Ollie Hall",
+        "original_name": "Ollie Hall",
+        "popularity": 0.3536,
+        "profile_path": "/oKzkXitXMDWLaL8MPF8oxFbOAf1.jpg",
+        "cast_id": 32,
+        "character": "Aunty's Guard",
+        "credit_id": "52fe44ecc3a36847f80b21bf",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1125227,
+        "known_for_department": "Acting",
+        "name": "Lee Rice",
+        "original_name": "Lee Rice",
+        "popularity": 0.0503,
+        "profile_path": null,
+        "cast_id": 33,
+        "character": "Aunty's Guard",
+        "credit_id": "52fe44ecc3a36847f80b21c3",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 65058,
+        "known_for_department": "Acting",
+        "name": "Tushka Bergen",
+        "original_name": "Tushka Bergen",
+        "popularity": 0.7011,
+        "profile_path": "/fXrX8m7fdb1gJq5KpKNBziOxLUF.jpg",
+        "cast_id": 36,
+        "character": "Guardian",
+        "credit_id": "5ba7afb50e0a2635ec02d78f",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 214387,
+        "known_for_department": "Acting",
+        "name": "Tom Jennings",
+        "original_name": "Tom Jennings",
+        "popularity": 0.3175,
+        "profile_path": "/s2US0jmnpx2PdwMoOORkWwykzDy.jpg",
+        "cast_id": 37,
+        "character": "Slake",
+        "credit_id": "5f0f8aec1684f70036a07da6",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 115720,
+        "known_for_department": "Acting",
+        "name": "Rebekah Elmaloglou",
+        "original_name": "Rebekah Elmaloglou",
+        "popularity": 0.4588,
+        "profile_path": "/gEPicJVLGh8pUvEzk0k2HzhZX6S.jpg",
+        "cast_id": 38,
+        "character": "Gatherer",
+        "credit_id": "60918db94e4dff00297c5acb",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 587978,
+        "known_for_department": "Acting",
+        "name": "Mark Spain",
+        "original_name": "Mark Spain",
+        "popularity": 0.2934,
+        "profile_path": "/2cYpp87GcCsezHheQDz2n8dpso.jpg",
+        "cast_id": 88,
+        "character": "Mr. Skyfish",
+        "credit_id": "6327762da14e10007e4c04de",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1243564,
+        "known_for_department": "Acting",
+        "name": "Mark Kounnas",
+        "original_name": "Mark Kounnas",
+        "popularity": 0.1724,
+        "profile_path": "/4uIlelpSofroOGqIAZPOBgt342O.jpg",
+        "cast_id": 89,
+        "character": "Gekko",
+        "credit_id": "6327765689b5610080b0a449",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 79692,
+        "known_for_department": "Acting",
+        "name": "Justine Clarke",
+        "original_name": "Justine Clarke",
+        "popularity": 0.8203,
+        "profile_path": "/nqNBHuEWSLr9mKExkUSiTNhIs2e.jpg",
+        "cast_id": 93,
+        "character": "Anna Goanna",
+        "credit_id": "65a39d8ce9c0dc0126a47a97",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 88370,
+        "known_for_department": "Acting",
+        "name": "Rod Zuanic",
+        "original_name": "Rod Zuanic",
+        "popularity": 0.1334,
+        "profile_path": "/mb5Jkx9YM315okbuTfN25INmAga.jpg",
+        "cast_id": 90,
+        "character": "Scrooloose",
+        "credit_id": "6327767924f2ce007eb07647",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3511715,
+        "known_for_department": "Acting",
+        "name": "Shane Tickner",
+        "original_name": "Shane Tickner",
+        "popularity": 0.1905,
+        "profile_path": "/afE6f3nTNT8LEegtoFvLfeOxmMG.jpg",
+        "cast_id": 92,
+        "character": "Eddie",
+        "credit_id": "6327779653866e008f052c74",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3042689,
+        "known_for_department": "Acting",
+        "name": "Miguel López",
+        "original_name": "Miguel López",
+        "popularity": 0.1069,
+        "profile_path": null,
+        "cast_id": 98,
+        "character": "Hunter",
+        "credit_id": "69d60c31f9861299c56ae77a",
+        "order": 24
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3108,
+        "known_for_department": "Production",
+        "name": "Alison Barrett",
+        "original_name": "Alison Barrett",
+        "popularity": 0.2198,
+        "profile_path": null,
+        "credit_id": "52fe44ecc3a36847f80b2191",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 62743,
+        "known_for_department": "Art",
+        "name": "Graham \"Grace\" Walker",
+        "original_name": "Graham \"Grace\" Walker",
+        "popularity": 0.3463,
+        "profile_path": null,
+        "credit_id": "52fe44ecc3a36847f80b2197",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 20629,
+        "known_for_department": "Directing",
+        "name": "George Miller",
+        "original_name": "George Miller",
+        "popularity": 1.801,
+        "profile_path": "/35NQ8HjFXQlGYDz9UkhT08lKl5C.jpg",
+        "credit_id": "52fe44ecc3a36847f80b2175",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2704,
+        "known_for_department": "Sound",
+        "name": "Maurice Jarre",
+        "original_name": "Maurice Jarre",
+        "popularity": 0.6285,
+        "profile_path": "/44sZGwLqOKdHIkP3Mbz4ArXHT3w.jpg",
+        "credit_id": "52fe44ecc3a36847f80b218b",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11452,
+        "known_for_department": "Writing",
+        "name": "Terry Hayes",
+        "original_name": "Terry Hayes",
+        "popularity": 0.4135,
+        "profile_path": "/savVqAZNKdhA4eimLd2Oq1B6Mv2.jpg",
+        "credit_id": "52fe44ecc3a36847f80b216f",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6581,
+        "known_for_department": "Editing",
+        "name": "Richard Francis-Bruce",
+        "original_name": "Richard Francis-Bruce",
+        "popularity": 0.5115,
+        "profile_path": "/pZUcIBbaWsX64d5Qy3SyGKcl88U.jpg",
+        "credit_id": "52fe44ecc3a36847f80b2145",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4501,
+        "known_for_department": "Camera",
+        "name": "Dean Semler",
+        "original_name": "Dean Semler",
+        "popularity": 0.355,
+        "profile_path": "/6GewzjGfuCc6fsf4f2ZsmDWp4Dl.jpg",
+        "credit_id": "52fe44ecc3a36847f80b214b",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 20629,
+        "known_for_department": "Directing",
+        "name": "George Miller",
+        "original_name": "George Miller",
+        "popularity": 1.801,
+        "profile_path": "/35NQ8HjFXQlGYDz9UkhT08lKl5C.jpg",
+        "credit_id": "52fe44ecc3a36847f80b2151",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 57433,
+        "known_for_department": "Directing",
+        "name": "George Ogilvie",
+        "original_name": "George Ogilvie",
+        "popularity": 0.123,
+        "profile_path": "/cUUUQ0KdIiFdQIJWgx7rRRLFLVs.jpg",
+        "credit_id": "52fe44ecc3a36847f80b2169",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 20629,
+        "known_for_department": "Directing",
+        "name": "George Miller",
+        "original_name": "George Miller",
+        "popularity": 1.801,
+        "profile_path": "/35NQ8HjFXQlGYDz9UkhT08lKl5C.jpg",
+        "credit_id": "52fe44ecc3a36847f80b2163",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1871657,
+        "known_for_department": "Crew",
+        "name": "Spike Cherrie",
+        "original_name": "Spike Cherrie",
+        "popularity": 0.1618,
+        "profile_path": null,
+        "credit_id": "6272a3f45800c40050dbea64",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2503661,
+        "known_for_department": "Crew",
+        "name": "Marijke Rikki van Gyen",
+        "original_name": "Marijke Rikki van Gyen",
+        "popularity": 0.1086,
+        "profile_path": null,
+        "credit_id": "6272a3e5c04429006b2ca57e",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3536301,
+        "known_for_department": "Crew",
+        "name": "Zenda Graves",
+        "original_name": "Zenda Graves",
+        "popularity": 0.1063,
+        "profile_path": null,
+        "credit_id": "6272b360676ce2009ec32bcd",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3078909,
+        "known_for_department": "Acting",
+        "name": "Rangi Nikora",
+        "original_name": "Rangi Nikora",
+        "popularity": 0.1543,
+        "profile_path": null,
+        "credit_id": "6272b375c56d2d357c9dd533",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2749490,
+        "known_for_department": "Acting",
+        "name": "Ian Lind",
+        "original_name": "Ian Lind",
+        "popularity": 0.1094,
+        "profile_path": null,
+        "credit_id": "6272b391676ce2009ec32c89",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 59793,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Norma Moriceau",
+        "original_name": "Norma Moriceau",
+        "popularity": 0.1599,
+        "profile_path": null,
+        "credit_id": "61d8f7646331b200990ac01b",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11651,
+        "known_for_department": "Production",
+        "name": "Doug Mitchell",
+        "original_name": "Doug Mitchell",
+        "popularity": 0.3357,
+        "profile_path": "/cb6TTZ76XNB7ay7MQfW3HMCYmwh.jpg",
+        "credit_id": "61d8f8295ed8e9001d413e6b",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2298125,
+        "known_for_department": "Directing",
+        "name": "Stuart Freeman",
+        "original_name": "Stuart Freeman",
+        "popularity": 0.1156,
+        "profile_path": null,
+        "credit_id": "61d903400e64af0042fa6aa0",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 957789,
+        "known_for_department": "Production",
+        "name": "Steve Amezdroz",
+        "original_name": "Steve Amezdroz",
+        "popularity": 0.1638,
+        "profile_path": null,
+        "credit_id": "61d8fdc36dea3a00a5f08305",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2365327,
+        "known_for_department": "Directing",
+        "name": "Ian Kenny",
+        "original_name": "Ian Kenny",
+        "popularity": 0.106,
+        "profile_path": null,
+        "credit_id": "61d9040c9e4012001995a023",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11452,
+        "known_for_department": "Writing",
+        "name": "Terry Hayes",
+        "original_name": "Terry Hayes",
+        "popularity": 0.4135,
+        "profile_path": "/savVqAZNKdhA4eimLd2Oq1B6Mv2.jpg",
+        "credit_id": "61d8f835b0040a006796369c",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2105371,
+        "known_for_department": "Sound",
+        "name": "Bruce Lamshed",
+        "original_name": "Bruce Lamshed",
+        "popularity": 0.054,
+        "profile_path": null,
+        "credit_id": "61d9003d6dea3a00a5f08ced",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1292186,
+        "known_for_department": "Sound",
+        "name": "Roger Savage",
+        "original_name": "Roger Savage",
+        "popularity": 0.3339,
+        "profile_path": null,
+        "credit_id": "61d8ff4897fdec00a2269605",
+        "department": "Sound",
+        "job": "Sound Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1805787,
+        "known_for_department": "Directing",
+        "name": "Chris Webb",
+        "original_name": "Chris Webb",
+        "popularity": 0.3065,
+        "profile_path": null,
+        "credit_id": "61d903efc68b6900197443b2",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5486,
+        "known_for_department": "Directing",
+        "name": "Steve E. Andrews",
+        "original_name": "Steve E. Andrews",
+        "popularity": 0.2254,
+        "profile_path": null,
+        "credit_id": "61d900ff9e4012006c86e1b2",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6625,
+        "known_for_department": "Production",
+        "name": "Su Armstrong",
+        "original_name": "Su Armstrong",
+        "popularity": 0.2011,
+        "profile_path": null,
+        "credit_id": "61d8f917c3aa3f00197fd508",
+        "department": "Production",
+        "job": "Executive In Charge Of Production"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1519062,
+        "known_for_department": "Art",
+        "name": "Anni Browning",
+        "original_name": "Anni Browning",
+        "popularity": 0.0798,
+        "profile_path": null,
+        "credit_id": "61d8ff11b0040a009030919c",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1372126,
+        "known_for_department": "Directing",
+        "name": "Murray Robertson",
+        "original_name": "Murray Robertson",
+        "popularity": 0.1702,
+        "profile_path": null,
+        "credit_id": "61d9056a97fdec004102fb4f",
+        "department": "Directing",
+        "job": "Third Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 957391,
+        "known_for_department": "Production",
+        "name": "Antonia Barnard",
+        "original_name": "Antonia Barnard",
+        "popularity": 0.1165,
+        "profile_path": null,
+        "credit_id": "61d8f87972d855006cae6b71",
+        "department": "Production",
+        "job": "Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11650,
+        "known_for_department": "Editing",
+        "name": "Marcus D'Arcy",
+        "original_name": "Marcus D'Arcy",
+        "popularity": 0.1849,
+        "profile_path": null,
+        "credit_id": "61d8fddf6dea3a00a5f08368",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2921751,
+        "known_for_department": "Sound",
+        "name": "Joe Spinelli",
+        "original_name": "Joe Spinelli",
+        "popularity": 0.2177,
+        "profile_path": null,
+        "credit_id": "61d90990c3aa3f00675be0cf",
+        "department": "Sound",
+        "job": "Boom Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1558209,
+        "known_for_department": "Sound",
+        "name": "Tim Jordan",
+        "original_name": "Tim Jordan",
+        "popularity": 0.068,
+        "profile_path": null,
+        "credit_id": "61d90a2b97fdec0019621da5",
+        "department": "Sound",
+        "job": "Dialogue Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 75294,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Rosalina Da Silva",
+        "original_name": "Rosalina Da Silva",
+        "popularity": 0.1882,
+        "profile_path": null,
+        "credit_id": "61d908d62938350068865e4d",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1961752,
+        "known_for_department": "Crew",
+        "name": "Annabelle Sheehan",
+        "original_name": "Annabelle Sheehan",
+        "popularity": 0.1269,
+        "profile_path": null,
+        "credit_id": "61d90a3f6dea3a001f01bf3b",
+        "department": "Sound",
+        "job": "Dialogue Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 75047,
+        "known_for_department": "Sound",
+        "name": "Lloyd Carrick",
+        "original_name": "Lloyd Carrick",
+        "popularity": 0.1431,
+        "profile_path": null,
+        "credit_id": "61d909a69824c8001c469e66",
+        "department": "Sound",
+        "job": "Sound Recordist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1546436,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Cheryl Newton",
+        "original_name": "Cheryl Newton",
+        "popularity": 0.1114,
+        "profile_path": null,
+        "credit_id": "61d909256331b26c337c7ab4",
+        "department": "Costume & Make-Up",
+        "job": "Wigmaker"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 75148,
+        "known_for_department": "Sound",
+        "name": "Frank Lipson",
+        "original_name": "Frank Lipson",
+        "popularity": 0.0704,
+        "profile_path": null,
+        "credit_id": "61d90aba9824c800a394b3ba",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3029548,
+        "known_for_department": "Camera",
+        "name": "Pat Nash",
+        "original_name": "Pat Nash",
+        "popularity": 0.1298,
+        "profile_path": null,
+        "credit_id": "61d908980e64af001cabc6d5",
+        "department": "Camera",
+        "job": "Grip"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1273016,
+        "known_for_department": "Editing",
+        "name": "Louise Innes",
+        "original_name": "Louise Innes",
+        "popularity": 0.2586,
+        "profile_path": null,
+        "credit_id": "61d909f820e6a5001d4dbdfd",
+        "department": "Editing",
+        "job": "First Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2105367,
+        "known_for_department": "Crew",
+        "name": "Billy Malcolm",
+        "original_name": "Billy Malcolm",
+        "popularity": 0.0713,
+        "profile_path": null,
+        "credit_id": "61d90be172d855006caeb918",
+        "department": "Crew",
+        "job": "Key Scenic Artist"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1606139,
+        "known_for_department": "Directing",
+        "name": "Daphne Paris",
+        "original_name": "Daphne Paris",
+        "popularity": 0.279,
+        "profile_path": "/xudKVWMjV6dmgQvsMGFk0Xe39Ra.jpg",
+        "credit_id": "61d907c65ed8e90096c59200",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3089226,
+        "known_for_department": "Production",
+        "name": "George Mannix",
+        "original_name": "George Mannix",
+        "popularity": 0.0822,
+        "profile_path": null,
+        "credit_id": "61d90851c68b69006b406eab",
+        "department": "Production",
+        "job": "Location Manager"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3238534,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Julie Frankham",
+        "original_name": "Julie Frankham",
+        "popularity": 0.0558,
+        "profile_path": null,
+        "credit_id": "61d908bc5c5cc8009aa73182",
+        "department": "Costume & Make-Up",
+        "job": "Seamstress"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1551221,
+        "known_for_department": "Camera",
+        "name": "Jim Sheldon",
+        "original_name": "Jim Sheldon",
+        "popularity": 0.3394,
+        "profile_path": "/wiaWPnQ2daWCLobPRfDhFbgFant.jpg",
+        "credit_id": "61d90b09c3aa3f00675be75a",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1577057,
+        "known_for_department": "Crew",
+        "name": "Claire O'Brien",
+        "original_name": "Claire O'Brien",
+        "popularity": 0.0644,
+        "profile_path": null,
+        "credit_id": "61d90a0550733c00902ee2f8",
+        "department": "Editing",
+        "job": "First Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1564734,
+        "known_for_department": "Sound",
+        "name": "Karin Whittington",
+        "original_name": "Karin Whittington",
+        "popularity": 0.175,
+        "profile_path": null,
+        "credit_id": "61d90a35e1ad79001c1fea57",
+        "department": "Sound",
+        "job": "Dialogue Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 129268,
+        "known_for_department": "Crew",
+        "name": "Grant Page",
+        "original_name": "Grant Page",
+        "popularity": 0.3791,
+        "profile_path": "/hhk9bmhpBTmuHpPUqYIlzt18NYX.jpg",
+        "credit_id": "61d90c7f5ed8e9001d418e36",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21103,
+        "known_for_department": "Sound",
+        "name": "Tim Chau",
+        "original_name": "Tim Chau",
+        "popularity": 0.2472,
+        "profile_path": null,
+        "credit_id": "61d90ad99e40120040d5739a",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2518863,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Elizabeth Ann Fardon",
+        "original_name": "Elizabeth Ann Fardon",
+        "popularity": 0.0351,
+        "profile_path": null,
+        "credit_id": "61d908f50e5aba0066fa73fc",
+        "department": "Costume & Make-Up",
+        "job": "Key Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1689958,
+        "known_for_department": "Sound",
+        "name": "Craig Carter",
+        "original_name": "Craig Carter",
+        "popularity": 0.1298,
+        "profile_path": null,
+        "credit_id": "61d90ac99e4012006c870af3",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3089234,
+        "known_for_department": "Art",
+        "name": "Martin O'Neill",
+        "original_name": "Martin O'Neill",
+        "popularity": 0.0077,
+        "profile_path": null,
+        "credit_id": "61d909406dea3a00a5f0ace3",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2274005,
+        "known_for_department": "Production",
+        "name": "Ian Freeman",
+        "original_name": "Ian Freeman",
+        "popularity": 0.0468,
+        "profile_path": null,
+        "credit_id": "61d907b3c3aa3f0019800777",
+        "department": "Directing",
+        "job": "Third Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 598,
+        "known_for_department": "Production",
+        "name": "Mike Fenton",
+        "original_name": "Mike Fenton",
+        "popularity": 0.372,
+        "profile_path": "/oIKCBb2w47iZps9neDo2GY29g1y.jpg",
+        "credit_id": "61d9083933a5330019894cc1",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1838164,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Helen Evans",
+        "original_name": "Helen Evans",
+        "popularity": 0.1126,
+        "profile_path": null,
+        "credit_id": "61d908e2c3aa3f004150d1dd",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11650,
+        "known_for_department": "Editing",
+        "name": "Marcus D'Arcy",
+        "original_name": "Marcus D'Arcy",
+        "popularity": 0.1849,
+        "profile_path": null,
+        "credit_id": "61d909ea9824c800a394b0e4",
+        "department": "Crew",
+        "job": "Post Production Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 9593,
+        "known_for_department": "Visual Effects",
+        "name": "Steve Courtley",
+        "original_name": "Steve Courtley",
+        "popularity": 0.2307,
+        "profile_path": null,
+        "credit_id": "61d90bc0a6fdaa001cf7083b",
+        "department": "Crew",
+        "job": "Special Effects Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1664320,
+        "known_for_department": "Crew",
+        "name": "Ray Pedler",
+        "original_name": "Ray Pedler",
+        "popularity": 0.157,
+        "profile_path": null,
+        "credit_id": "61d90c4920e6a5006e34bd2f",
+        "department": "Crew",
+        "job": "Scenic Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2643064,
+        "known_for_department": "Camera",
+        "name": "Irvine G. McLaughlin",
+        "original_name": "Irvine G. McLaughlin",
+        "popularity": 0.0595,
+        "profile_path": null,
+        "credit_id": "61d90889e1ad7900659d6742",
+        "department": "Camera",
+        "job": "Key Grip"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1803758,
+        "known_for_department": "Visual Effects",
+        "name": "Michael Wood",
+        "original_name": "Michael Wood",
+        "popularity": 0.2425,
+        "profile_path": null,
+        "credit_id": "58ffb5a3c3a3680fa70022eb",
+        "department": "Visual Effects",
+        "job": "Special Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 197930,
+        "known_for_department": "Crew",
+        "name": "Scott J. Ateah",
+        "original_name": "Scott J. Ateah",
+        "popularity": 0.2936,
+        "profile_path": null,
+        "credit_id": "6732c9be575d069d39fc7851",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1459,
+        "known_for_department": "Acting",
+        "name": "Tina Turner",
+        "original_name": "Tina Turner",
+        "popularity": 1.2886,
+        "profile_path": "/rqL6OCQi5IzZPYCZPvtqbKNUKGA.jpg",
+        "credit_id": "681bfb85c79c359e34c1d908",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3712763,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Brian Wood",
+        "original_name": "Brian Wood",
+        "popularity": 0.134,
+        "profile_path": null,
+        "credit_id": "68bc58c5e2761164679bbe86",
+        "department": "Crew",
+        "job": "Special Effects Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2653458,
+        "known_for_department": "Crew",
+        "name": "Vic Wilson",
+        "original_name": "Vic Wilson",
+        "popularity": 0.3067,
+        "profile_path": null,
+        "credit_id": "6949754c53fa4b5e778ebd97",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1093164,
+        "known_for_department": "Camera",
+        "name": "Toby Phillips",
+        "original_name": "Toby Phillips",
+        "popularity": 0.1601,
+        "profile_path": null,
+        "credit_id": "6a7251807c5e6313de46bb70",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 57161,
+        "known_for_department": "Camera",
+        "name": "David Burr",
+        "original_name": "David Burr",
+        "popularity": 0.3802,
+        "profile_path": null,
+        "credit_id": "6a725198363f6d809ab5f26f",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1244651,
+        "known_for_department": "Camera",
+        "name": "Louis Irving",
+        "original_name": "Louis Irving",
+        "popularity": 0.158,
+        "profile_path": "/2P3cqOjnuUvvG2BwVzzwkxJwAT7.jpg",
+        "credit_id": "6a7251b06028aad804d23857",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1394971,
+        "known_for_department": "Camera",
+        "name": "Richard Merryman",
+        "original_name": "Richard Merryman",
+        "popularity": 0.2599,
+        "profile_path": null,
+        "credit_id": "6a7251d3ff9119bf38b5f2b7",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2976521,
+        "known_for_department": "Sound",
+        "name": "Terry Britten",
+        "original_name": "Terry Britten",
+        "popularity": 0.1653,
+        "profile_path": "/aFy3n7UrfPGLzIPjHmENChjjwmg.jpg",
+        "credit_id": "6acd70090e4dbe5d4daab312",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6544813,
+        "known_for_department": "Sound",
+        "name": "Graham Lyle",
+        "original_name": "Graham Lyle",
+        "popularity": 0.0612,
+        "profile_path": null,
+        "credit_id": "6acd76853b944269c5aab350",
+        "department": "Sound",
+        "job": "Songs"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 5657,
+        "name": "australia"
+      },
+      {
+        "id": 1395,
+        "name": "arena"
+      },
+      {
+        "id": 604,
+        "name": "dwarf"
+      },
+      {
+        "id": 407,
+        "name": "dictator"
+      },
+      {
+        "id": 4565,
+        "name": "dystopia"
+      },
+      {
+        "id": 1965,
+        "name": "sandstorm"
+      },
+      {
+        "id": 4458,
+        "name": "post-apocalyptic future"
+      },
+      {
+        "id": 3289,
+        "name": "villain"
+      },
+      {
+        "id": 4717,
+        "name": "camel"
+      },
+      {
+        "id": 10148,
+        "name": "tribe"
+      },
+      {
+        "id": 8440,
+        "name": "ex-cop"
+      },
+      {
+        "id": 8516,
+        "name": "desert oasis"
+      },
+      {
+        "id": 9663,
+        "name": "sequel"
+      },
+      {
+        "id": 10689,
+        "name": "wasteland"
+      },
+      {
+        "id": 18034,
+        "name": "desert"
+      },
+      {
+        "id": 157701,
+        "name": "psychotic"
+      },
+      {
+        "id": 175428,
+        "name": "adventurer"
+      },
+      {
+        "id": 194713,
+        "name": "post nuclear"
+      },
+      {
+        "id": 200918,
+        "name": "angry"
+      },
+      {
+        "id": 208156,
+        "name": "frantic"
+      },
+      {
+        "id": 210162,
+        "name": "grim"
+      },
+      {
+        "id": 219404,
+        "name": "action hero"
+      },
+      {
+        "id": 269233,
+        "name": "good versus evil"
+      },
+      {
+        "id": 325813,
+        "name": "exuberant"
+      },
+      {
+        "id": 325816,
+        "name": "forceful"
+      },
+      {
+        "id": 325823,
+        "name": "harsh"
+      },
+      {
+        "id": 325839,
+        "name": "ominous"
+      },
+      {
+        "id": 325855,
+        "name": "urgent"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Mad Max becomes a pawn in a decadent oasis of a technological society, and when exiled, becomes the deliverer of a colony of children.",
+          "runtime": 107,
+          "tagline": "Hold out for Mad Max. This is his greatest adventure.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Mad Max, der letzte wahre Kämpfer nach der barbarischen Apokalypse, gelangt auf der Suche nach seinem gestohlenen Dromedargespann an den Wüstenhandelsplatz Bartertown. Hier herrscht Aunty Entity mit Strenge und Gewalt. Sie schlägt Max einen Handel vor: wenn er den riesenhaften Blaster im Zweikampf unter der Donnerkuppel besiegt, soll er seine Ausrüstung zurückerhalten. Max gewinnt die erbarmungslose Auseinandersetzung, bei der alle Waffen erlaubt sind, doch er schenkt Blaster und seinem Herrn Master, einem Gnom, das Leben. Wütend läßt Aunty ihn fesseln und in die Wüste jagen. Aber Mad Max kehrt zurück nach Bartertown. Härter und unerbittlicher als je zuvor. Bei einer rasanten Verfolgungsjagd durch die unendliche Wüste kommt es zur spektakulären Entscheidung...",
+          "runtime": 107,
+          "tagline": "Zwei Männer treten ein. Ein Mann geht.",
+          "title": "Mad Max - Jenseits der Donnerkuppel"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Il guerriero Mad Max si trova a Barteltown, dove gli abitanti sono iper tecnologici. Gli viene tesa una trappola dalla regina Auntie che lo abbandona nel deserto. Ma in suo aiuto accorrerà una banda di bambini.",
+          "runtime": 107,
+          "tagline": "",
+          "title": "Mad Max - Oltre la sfera del tuono"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "В городе Батертауне правит коварная властительница Энтити. Для укрепления своей власти она пытается использовать Макса, непревзойдённого мастера дорожных схваток. Но теперь завораживающую череду автомобильных разборок под испепеляющим солнцем начинают сменять невероятные рукопашные бои.",
+          "runtime": 107,
+          "tagline": "«Входят двое, выходит только один»",
+          "title": "Безумный Макс 3: Под куполом грома"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Max, de retour, s'est fait dépouiller de son maigre bien. Suivant le voleur, il arrive à la Ville du Troc, où règne Entity. Celle-ci l'engage pour qu'il la débarrasse de Master et Blaster, rois du Monde souterrain. N'ayant voulu tuer Blaster, Max est abandonné en plein désert, d'où il ressurgit à la tête d'une troupe d'enfants pour faire exploser la Ville du Troc.",
+          "runtime": 107,
+          "tagline": "Deux hommes entrent. Un homme sort.",
+          "title": "Mad Max :  Au-delà du dôme du tonnerre"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Geçen maceranın üzerinden 15 yıl geçmiş ve nükleer savaş, uygarlık adına ne varsa silip süpürmüştür. Çılgın Max, kendisi için bir sığınak ararken çölün kıyısındaki Bartertown’a gelir. Bir süre sonra kendisini üçüncü kez, bulunduğu yeri ve çölü korurken bulacaktır.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Mad Max 3: Gök Kubbenin Ardında"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Tras la catástrofe nuclear, Mad Max cruza un desierto donde pierde su caravana de camellos. Llega a una ciudad donde le proponen cambiárselos a cambio de que ataque al tirano de la ciudad subterránea, un enano que fabrica gas metano con excrementos de cerdo.",
+          "runtime": 107,
+          "tagline": "Dos hombres entran, uno sale.",
+          "title": "Mad Max III. Más allá de la cúpula del trueno"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Após a destruição da civilização surge Bartertown, uma cidade no deserto com regras primitivas e mortais que tem uma governante (Tina Turner) que deseja consolidar seu poder a qualquer preço. Até que lá chega Max (Mel Gibson), que é forçado a participar de uma luta e, por ter se recusado a matar seu oponente, acaba sendo banido no deserto. Até que um grupo de jovens selvagens o salvam e passam a considerá-lo um messias que os levará até uma nova terra.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Mad Max : Além da Cúpula do Trovão"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Max (Gibson) wordt beroofd van al zijn bezittingen en kan nog net de stad Bartertown bereiken, die gerund wordt door Aunt Entity (Turner). Hij sluit een deal met Entity en vecht namens haar in de Thunderdome, een kooi waarin gevechten op leven en dood worden gehouden. Entity belazert hem en gooit hem de woestijn in. Met hulp van een groep kinderen die hij bij een oase vindt, gaat Max weer terug naar Bartertown, om met Entity af te rekenen.",
+          "runtime": 107,
+          "tagline": "",
+          "title": "Mad Max 3"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "A túlélhetetlen jövő örök vándora, Mad Max újfent a túlélésért küzd. Az elhagyott sivatagban épült különös város úrnője gladiátorjátékokkal szórakoztatja magát. Mad Max kiállja a próbát, mégis halára ítélik. Ám a nukleáris katasztrófa utáni világ mindig újabb meglepetéseket tartalmaz: egy különös, csak gyerekekből álló törzs menti meg őt, és segíti bosszúját.",
+          "runtime": 103,
+          "tagline": "Két férfi lép be. Egy ember távozik.",
+          "title": "Mad Max 3: Az igazság csarnokán innen és túl"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Dva muži vstoupí. Odchází jen jeden. Taková jsou pravidla arény v Dómu hromů ve městě Bartertown. Zákonodárkyně Aunty Entity bude muset brzy přidat ještě jedno pravidlo: „Neštvete šíleného Maxe!“ Šílený Max a Dóm hromů s Melem Gibsonem (Smrtonosná zbraň, Maverick) v hlavní roli hrdiny Maxe, který bojuje proti barbarům post-katastrofické budoucnosti. Tentokrát se stává zachráncem kmene ztracených dětí. Hudební hvězda Tina Turner září v roli dominantní Aunty Entity, která chce v touze po moci využít Maxe k posílení své vlády nad Bartertownem. Režiséři George Miller a George Ogilvie stvořili další apokalypsu na kolech. Ve filmu uvidíte jednu z nejlepších bojových scén mezi Maxem a gladiátorem Blasterem, kdy oba používají palice, řetězové pily a cokoliv jiného, co není k podlaze Dómu hromů přibito. Po zhlédnutí Šíleného Maxe a Dómu hromů budete souhlasit s písní z filmového soundtracku „We Dont Need Another Hero.”",
+          "runtime": 107,
+          "tagline": "Vydržte, až přijde Mad Max. Tohle je jeho největší dobrodružství.",
+          "title": "Šílený Max a Dóm hromů"
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "\"Kaksi miestä ilmestyy paikalle. Yksi mies poistuu\". Se on laki Bartertownin Thunderdome-areenalla. Mutta lainsäätäjä Aunty Entity lisää pian uuden lain. Älä suututa Maxia! Mad Max - Ukkosmyrsky -elokuvan pääosaa esittää Mel Gibson kolmatta kertaa sankarin nimiroolissa, joka haastaa ydintuhon jälkeisen tulevaisuuden barbaarit - ja tällä kertaa hänestä tulee kadonneiden lasten pelastaja.",
+          "runtime": 107,
+          "tagline": "",
+          "title": "Mad Max - ukkosmyrsky"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Бившото ченге се озовава в пост-апокалиптичен пустинен град на име Бартъртаун. Той е нарочен от лидера на града Онти Ентити да се бие в гладиаторски битки на арена наречена Тъндърдом. По-късно той е пропъден и открива група деца оцелели от самолетна катастрофа през войната. Те вярват, че той е бившият им пилот капитан Уолкър. Някои от децата тръгват в търсене на измислената си обетована земя, така че Макс отново се явява като спасител. Този път той трябва да предпази децата от пустинята и Бартъртаун.",
+          "runtime": 107,
+          "tagline": "Двама влизан. Един излиза.",
+          "title": "Лудия Макс 3: Отвъд Гръмотевичния Свод"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "Den före detta polisen Mad Max har blivit bestulen på alla sina ägodelar av en lågflygande pilot och hans son. Han möter Aunty Entity i Bartertown. Hon lovar att han ska få sina ägodelar tillbaka, bara han först dödar Blaster, en av de två män som kontrollerar stadens metangaskraftverk. Efter att ha brutit sitt avtal med Aunty Entity lämnas Mad Max utan mat och vatten i öknen för att dö. Där räddas han av en grupp med barn och nu gäller det att hjälpa dem att ta sig därifrån.",
+          "runtime": 107,
+          "tagline": "",
+          "title": "Mad Max bortom Thunderdome"
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "homepage": "",
+          "overview": "Макс и даље лута кроз пустоши Аустралије. Једног дана, његов аутомобил и све што поседује украду отац и син који су лопови. Да би се опремио најосновнијим стварима, Макс завршава у Бартетауну, постапокалиптичном граду, у којем се такође воде битке за превласт. У низу бизарних сукоба, Макс је тешко рањен... Њега спашава група тинејџера и деце, који су заправо потомци жртава авионске несреће и који чекају да се капетан Вокер, пилот авиона, врати по њих и одведе их назад у цивилизацију. Они одбијају да поверују да Макс није Вокер и да градови из којих су потекли више не постоје…",
+          "runtime": 107,
+          "tagline": "Побеснели Макс 3: Под куполом",
+          "title": "Побеснели Макс 3: Под куполом"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "麦斯抵达巴顿镇，凭着一身好本领，被女皇聘为雇佣兵，消灭操纵地下世界的智武者。麦斯却被女皇的左右手巴斯逐出沙漠。一群居住在世外桃源的野孩子奉麦斯为神，带领他们走出沙漠，几个孩子为了理想，毅然奔向巴顿镇，麦斯为救他们，再入虎穴。",
+          "runtime": 107,
+          "tagline": "",
+          "title": "疯狂的麦克斯3"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "荒野を彷徨い続けるマックスは、航空機を操る謎の親子連れに乗り物や装備を奪われる。  徒歩でたどり着いた“バータータウン”は、物々交換で成り立つ街だった。街の支配者であるアウンティに腕前を買われたマックスは、自分の持ち物を取り戻すべく、全ての問題を解決するために設けられたステージ“サンダードーム”にて、街の裏の支配者であるマスター・ブラスターと戦うことになる。",
+          "runtime": 107,
+          "tagline": "マックスがむかえた最強の敵！",
+          "title": "マッドマックス／サンダードーム"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Po wojnie nuklearnej świat wygląda jak pustynia. Max (Mel Gibson) zostaje obrabowany i udaje się do najbliższego miasta, żeby uzupełnić swoje zapasy. Tam podstępna władczyni, Entity (Tina Turner), wciąga go w spisek, mający na celu pokonanie Master Blastera. Max jest zmuszony do stoczenia pojedynku w Świątyni Gromu, a następnie zostaje wygnany z miasta. Na pustyni spotyka osadę dzieci, które biorą go za znanego z wyroczni mężczyznę.",
+          "runtime": 107,
+          "tagline": "Trzymajcie się Mad Maxa. To jego największa przygoda.",
+          "title": "Mad Max pod Kopułą Gromu"
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "Jorden er ikke et rart sted efter atomkrigen. Mest ørken og få byer. En af dem er Bartertown, hvor Entity og Master/Blaster kæmper om magten. Da iskolde Max kommer til byen, øjner de begge en chance få overtaget. Men Max bestemmer selv - det skal Bartertowns befolkning og bare lige forstå.",
+          "runtime": 107,
+          "tagline": "",
+          "title": "Mad Max i tordenkuplen"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "Ο Μαξ, ένας από τους λίγους επιζήσαντες του πυρηνικού ολοκαυτώματος, περιπλανιέται στις έρημες πεδιάδες της Αυστραλίας όπου θα συναντήσει μια παράξενη γυναίκα που ακούει στο όνομα \"Θεία\" και πιστεύει ότι θα κτίσει ένα νέο πολιτισμό. Η \"Θεία\" θα χρησιμοποιήσει τον Μαντ Μαξ εναντίον των εχθρών της αλλά γρήγορα αυτός θα έρθει σε σύγκρουση μαζί της. Η Aunty Entity (Tina Turner) είναι μια δυναμική γυναίκα που είναι αποφασισμένη να κατακτήσει τη Θάντερντομ, μια κατεστραμμένη πόλη. Ο Mad Max (Mel Gibson) αναζητώντας καταφύγιο πηγαίνει στη Θάντερντομ και έρχεται αντιμέτωπος με τους βαρβάρους.",
+          "runtime": 107,
+          "tagline": "Δύο μπαίνουν. Ένας βγαίνει",
+          "title": "Μαντ Μαξ: Απόδραση από το Βασίλειο του Κεραυνού"
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "לאחר שכל האספקה של מקס נגנבת, הוא נאלץ למצוא מחסה בעיר מושחתת הנשלטת ע\"י אשה אכזרית. במהרה הוא מוצא את עצמו מעורב במשחקי הכח, וכעת לא רק שעליו לשרוד את המדבר ואת העיר, הוא גם צריך להציל חבורת ילדים תמימים.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "מקס הזועם 3: כיפת הרעם"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Наша цивілізація практично самознищилась. Після мандрів пустелею Макс потрапив до міста Батертаун, де править владна жінка Аунті Ентіті разом із карликом Майстром. Для зміцнення свого положення Ентіті має на меті використати Макса. Він має поборотися зі слугою Майстра. Виживе в цьому бою лише один.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Скажений Макс: Під куполом грому"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Em uma era pós-apocalíptica, Mad Max chega a uma cidade cheia de desordeiros e governada por Turner. Lá, ele se torna um gladiador e é abandonado no deserto. Um bando de órfãos selvagens, os quais procuram por ajuda há muitos anos, acaba resgatando Mad Max. Quando vários dos órfãos acreditam que a chegada de Max é um sinal, ele decide retornar para a cidade.",
+          "runtime": 107,
+          "tagline": "Ser herói é o destino de alguns",
+          "title": "Mad Max: Além da Cúpula do Trovão"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "폐허를 방황하던 맥스는 자신의 짐을 훔쳐간 헬기 조종사를 쫓던중 뜻밖에 문명이 존재하는 바타타운이라는 도시에 들어가게 된다. 도시에서 소동을 일으키다 잡힌 맥스에게 도시의 지배자인 여왕 엔티 엔티티는 자신의 조건을 들어주면 짐을 찾아주겠다고 제안한다. 그 조건은 바로 도시의 지하에 있는 블라스터라는 거인을 해치우라는 것. 이 도시의 에너지원은 지하의 메탄 가스에서 만들어지고 있는데, 이곳의 발전기를 다루는 마스터가 호위 격인 블라스터를 믿고 여왕에게 모욕을 주었기 때문이다. 맥스는 블라스터와의 싸움을 준비하고, 고전 끝에 그를 제압하는 데에 성공한다. 하지만 차마 그를 죽이지 못하고, 여왕은 맥스를 사막으로 추방해 버리는데...",
+          "runtime": 108,
+          "tagline": "맥스가 만난 최강의 적!",
+          "title": "매드 맥스 3: 썬더돔"
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "ครั้งนี้แตกต่างกว่าทุกทีเพราะเขาไม่มีทางเลือก ครั้งนี้แม็กซ์ (Mel Gibson) ต้องไปเผชิญกับอานตี้ แอนติตี้ (Tina Turner) ผู้ครองอาณาจักรกลางทะเลทรายที่เป็นเจ้าของที่ทรงอำนาจที่สุด แม็กซ์หมดทางเลือกที่จะดำรงชีวิตอยู่ต่ออย่างไม่มีอะไรเลยทำให้เขาต้องแวะเมืองนี้ท่ามกลางทะเลที่ขาดน้ำ ด้วยความสามารถทีมีและความต้องการอาหารและพลังงานทำให้แม็กซ์มีข้อตกลงสัญญาบางอย่างกับแอนติตี้และเป็นผลให้เขาต้องเข้าไปในธันเดอร์โดมที่มีกฎของเมืองบังคับ คือถ้ามีเรื่องให้เข้าไปสู้ในนั้นโดยไม่มีกฎกติกาข้อห้ามอะไร สามารถทำได้ทุกอย่าง แต่มีสิ่งเดียวที่บังคับสำหรับคนที่จะออกคือเมื่อเข้าไปสองต้องกลับมาหนึ่ง และแม็กซ์ต้องกลับมาสู้อีกครั้งเพื่อชีวิตรอด",
+          "runtime": 120,
+          "tagline": "",
+          "title": "แมดแม็กซ์ 3 : โดมบันลือโลก"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "homepage": "",
+          "overview": "Després de la catàstrofe nuclear, Mad Max creua un desert on perd la seva caravana de camells. Arriba a una ciutat on li proposen canviar-se'ls a canvi que ataqui al tirà de la ciutat subterrània, un nan que fabrica gas metà amb excrements de porc.",
+          "runtime": 0,
+          "tagline": "Dos homes entren, un surt.",
+          "title": "Mad Max: Més enllà de la cúpula del tro"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "在末日荒野流浪的麥斯獨自來到活躍的城市巴特鎮，在這裡他遇見了亞馬遜女王般的統治者，並被迫捲入電力資源爭奪戰之中。在這個文明崩毀、資源稀缺的世界中，「千山我獨行」的麥斯找回人性與靈魂，幫助一群抱有夢想的兒童逃離荒原、重建文明。",
+          "runtime": 107,
+          "tagline": "",
+          "title": "衝鋒飛車隊續集"
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "homepage": "",
+          "overview": "Etter å ha blitt forvist fra den mest avanserte byen i post-apokalyptiske Australia, reiser en omstreifer med en gruppe forlatte barn for å gjøre opprør mot byens dronning.",
+          "runtime": 107,
+          "tagline": "",
+          "title": "Mad Max etter Thunderdome"
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "homepage": "",
+          "overview": "Dvaja muži vstúpia. Odchádza len jeden. Také sú pravidlá arény v Dóme hromov v meste Bartertown. Zákonodarkyňa Aunty Entity bude musieť čoskoro pridať ešte jedno pravidlo: \"Neserte Mad Maxa!\" Max tentoraz bojuje proti barbarom post-katastrofické budúcnosti a stáva sa záchrancom kmeňa stratených detí.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Šialený Max 3: Dóm hromu"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Tras la catástrofe nuclear, Mad Max cruza un desierto donde pierde su caravana de camellos. Llega a una ciudad donde le proponen cambiárselos a cambio de que ataque al tirano de la ciudad subterránea, un enano que fabrica gas metano con excrementos de cerdo.",
+          "runtime": 107,
+          "tagline": "",
+          "title": "Mad Max 3: Más Allá de la Cúpula del Trueno"
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Max, de retour, s'est fait dépouiller de son maigre bien. Suivant le voleur, il arrive à la Ville du Troc, où règne Entity. Celle-ci l'engage pour qu'il la débarrasse de Master et Blaster, rois du Monde souterrain. N'ayant voulu tuer Blaster, Max est abandonné en plein désert, d'où il ressurgit à la tête d'une troupe d'enfants pour faire exploser la Ville du Troc.",
+          "runtime": 107,
+          "tagline": "Attendez Mad Max. C'est sa plus grande aventure.",
+          "title": "Mad Max : Au-delà du dôme du tonnerre"
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "homepage": "",
+          "overview": "Buvęs policininkas Maksas keliaudamas po Australiją, užklysta į nuošalų miestelį, kurime vyksta karas dėl įtakos ir valdžios. Maksas priverstas palaikyti vieną pusę ir kautis gladiatorių arenoje. Laimėjęs kovą naujiems vadams jis tampa nebereikalingas ir tuoj pat ištremiamas be teisės grįžti. Tačiau Maksas nepasiduoda. Negana to, jis ketina išvaduoti ir kitus tremtyje įkliuvusius žmones...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Pašėlęs Maksas. Griaustinio karalystė"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "U svojoj trećoj pustolovini Pobješnjeli Max obračunava se s vladaricom grada u kojem se rađa nova civilizacija. Nakon što mu ukradu deve i prijevozno sredstvo, Max Rockatansky stiže u Bartertown, gradić usred australske pustoši u kojem vladarica Aunty Entity pokušava započeti novu civilizaciju. Max ubrzo sazna da je podzemlje Bartertowna golema svinjogojska farma u kojoj se od svinjskog izmeta proizvodi gorivo korišteno za razvoj grada, a kojim upravlja Master Blaster, dvojac sastavljen od iznimno pametnog patuljka i mentalno zaostalog snagatora. Kad mu Aunty obeća da će mu vratiti sve što mu je ukradeno, Max pristaje na borbu protiv Blastera u zloglasnoj kupoli Thunderdome.",
+          "runtime": 0,
+          "tagline": "Zadržite se zbog Pobješnjelog Maxa. Ovo je njegova najveća pustolovina.",
+          "title": "Pobješnjeli Max 3"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "在沙漠附近，麥斯的補給品被偷去而要滯留在落後的城市。麥斯發現了一群可憐的孩子極度需要他的幫助。要在這個蠻荒之地生存，又要拯救那些孩子，麥斯能否逃出生天呢？",
+          "runtime": 0,
+          "tagline": "",
+          "title": "開路先鋒 3"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "Max (Mel Gibson) descinde de această dată în orașul Bartertown pentru a descoperi niște posesiuni furate. El nimerește în mijlocul unui adevărat război declanșat între conducătorii orașului: Auntu Entity (Tina Turner) pe de-o parte și perechea Master-Blaster pe de altă parte. Master este un pitic al cărui geniu tehnologic subjuga Bartertown și al cărui protector este Blaster (Paul Larsson). Max va trebui până la urmă să se lupte pe viață și pe moarte în spectaculoasa arenă a gladiatorilor din oraș - Thunderdome.",
+          "runtime": 107,
+          "tagline": "Doi bărbați intră. Un bărbat pleacă.",
+          "title": "Mad Max: Cupola Tunetului"
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "homepage": "",
+          "overview": "Mad Max trở thành con tốt trong ốc đảo suy đồi của một xã hội công nghệ, và khi bị lưu đày, anh trở thành người giải cứu một đàn trẻ em.",
+          "runtime": 0,
+          "tagline": "Hãy chờ đón Mad Max. Đây là cuộc phiêu lưu vĩ đại nhất của anh ấy.",
+          "title": "Max Điên 3 Đón Bão"
+        }
+      },
+      {
+        "iso_3166_1": "IR",
+        "iso_639_1": "fa",
+        "name": "فارسی",
+        "english_name": "Persian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "مکس دیوانه: در آن سوی تاندردوم"
+        }
+      },
+      {
+        "iso_3166_1": "GE",
+        "iso_639_1": "ka",
+        "name": "ქართული",
+        "english_name": "Georgian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "შეშლილი მაქსი 3: ჭექა-ქუხილის მიღმა"
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "يصل ماكس إلى بلدة بارترتاون التي تحكمها آنتي، فيجد نفسه مضطرًا لمواجهة المقاتل ماستر بلاستر في قتال داخل قبة الرعد. وبعد نفيه، يلتقي بمجموعة من الأطفال الذين يرونه قائدًا قادرًا على إنقاذهم.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "CZ",
+        "title": "Šílený Max 3: Dóm hromu",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "CZ",
+        "title": "Šílený Max 3",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "KR",
+        "title": "매드 맥스 3",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "KR",
+        "title": "매드 맥스 썬더돔",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "KR",
+        "title": "매드 맥스 3: 썬더돔",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "KR",
+        "title": "매드 맥스 3: 비욘드 썬더돔",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "AU",
+        "title": "Mad Max 3",
+        "type": "working title"
+      },
+      {
+        "iso_3166_1": "CA",
+        "title": "Mad Max au-delà du dôme du tonnerre",
+        "type": "French Title"
+      },
+      {
+        "iso_3166_1": "FI",
+        "title": "Mad Max - Ukkosmyrsky",
+        "type": "Video Box Title"
+      },
+      {
+        "iso_3166_1": "FI",
+        "title": "Mad Max 3 - Ukkosmyrsky",
+        "type": "TV Title"
+      },
+      {
+        "iso_3166_1": "FI",
+        "title": "Mad Max III - Ukkosmyrsky",
+        "type": "TV Title"
+      },
+      {
+        "iso_3166_1": "NL",
+        "title": "Mad Max in de donderkooi",
+        "type": "Informal Literal Title"
+      },
+      {
+        "iso_3166_1": "PH",
+        "title": "Mad Max III",
+        "type": "English Title"
+      },
+      {
+        "iso_3166_1": "PL",
+        "title": "Mad Max 3: Pod Kopułą Gromu",
+        "type": "video title"
+      },
+      {
+        "iso_3166_1": "ES",
+        "title": "Mad Max i la cúpula del tro",
+        "type": "Catalan Title"
+      },
+      {
+        "iso_3166_1": "TW",
+        "title": "衝鋒飛車隊第二集",
+        "type": "alternative title"
+      },
+      {
+        "iso_3166_1": "TR",
+        "title": "Mad Max 3: Gök Kubbenin Ardında",
+        "type": "Turkish, Alternative Title"
+      },
+      {
+        "iso_3166_1": "UY",
+        "title": "Mad Max 3: Más allá de la cúpula del trueno",
+        "type": "Original Subtitled Version"
+      },
+      {
+        "iso_3166_1": "AU",
+        "title": "Mad Max: Beyond Thunderdome",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DE",
+        "title": "Mad Max 3",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "Mad Max 3",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "CN",
+        "title": "勇闯雷电堡",
+        "type": "VHS title"
+      },
+      {
+        "iso_3166_1": "CH",
+        "title": "Mad Max 3 - Jenseits der Donnerkuppel",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0089530",
+    "wikidata_id": "Q426663",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cO8zcdPhLT3UdykkXCvfhIVrgHK.jpg",
+        "vote_average": 6.722,
+        "vote_count": 6,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/br1zDvgmBPa1EbBrUmEDaXXgykq.jpg",
+        "vote_average": 5.25,
+        "vote_count": 8,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9fFAFgOuQZ1maUIgYcw1pcgbR1m.jpg",
+        "vote_average": 2.542,
+        "vote_count": 4,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qlWeNnr4FoREFtdRjDiSLKM0BJW.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cxLUuuu4eixQCajmLljjv8YlDjD.jpg",
+        "vote_average": 1.75,
+        "vote_count": 6,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mSy1Ytpvuy05aTNJJ0pPRtdMG85.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gYFhnTtvBbItt0uJJql49Stflln.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1013,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ujwNIdxZj0GRaBLHvlReBbrydpm.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1800
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1125,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/r3gt6kjVXIbSWum7PnKQkuxDaQO.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/diCwgPwcwVinDxlzxf6WCvmQxTI.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/r0vh86P6M4B7n1bsglVKwWTDQWU.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nFEzcsyCVi0tr8aXJUXNcCQNE0c.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 748,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8dxEKlQJzZANjwPwlTS9lD8vV9M.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1330
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8oCSd897LKfHpYsqbnD0tufca23.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/147CVgISg3ohLHCdKtlPNBZhkPV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/c8b3qtmOfb3dSy9PFEFnOzuesJl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 786,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yPivvW7HxWr2QPrUvr5iSaGXnRP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1398
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5OPTDzc2d2cLzXE7C5YpdeYwHhJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2560
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4ZfxuFvR3eMmEn3As4QWnYhBC5f.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1259,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9Sw7y9nz3t3diQsQdywTWOhh5GV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2239
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1260,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7Uirq9h40HQZtz64y6BrVyTno7l.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2240
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1267,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rPQfJmXElXtAzpfXYVbkw0WT3cv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2253
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1260,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bOELOpLholpITlQnPWBc8yhf7gs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2240
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gRNW56ZV4D3JT3FhO6xs6fMcXqi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7z8z4ivfw9GybIivrm2PwuKDSs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hDdjoHgcD0QBUvtCJRnlst2sQQc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2560
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 3.964,
+        "height": 252,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/yaHX7aQy5ezPDrjNqf4gkoBbgie.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 999
+      },
+      {
+        "aspect_ratio": 6.322,
+        "height": 205,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/hGSIlmsY6RPjskigKzq0tU5Ch48.png",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1296
+      },
+      {
+        "aspect_ratio": 1.743,
+        "height": 378,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/me2jaAonbh3z8lsWdoc8beywecU.png",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 659
+      },
+      {
+        "aspect_ratio": 3.526,
+        "height": 371,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vb1rFrapheyQoNlRyyZzZgk7PtP.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1308
+      },
+      {
+        "aspect_ratio": 3.345,
+        "height": 235,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zS9yHBAGm1CDhmuvyExvqSYcP5R.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 786
+      },
+      {
+        "aspect_ratio": 3.529,
+        "height": 263,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/ujfouiNHdvRUI1Ib84vvJeSCYUx.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 928
+      },
+      {
+        "aspect_ratio": 1.303,
+        "height": 1143,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dbMpNDxD9MV8fcEARoZcHEwdzwc.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1489
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jJlxcEVVUHnrUeEkQ0077VeHQpb.jpg",
+        "vote_average": 5.778,
+        "vote_count": 9,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7sYv92wr9FN5WIg4fFpJ20cVuXb.jpg",
+        "vote_average": 5.778,
+        "vote_count": 10,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rNVAgZFaifg7zhnPsqR3Bhyhp4X.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/unhFES4BpqoS4RXt0SgX3xjmTUc.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/3KrLPMkDheG6pxuGatq7FScZSJ6.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/jLS467GRcGCiFkpPx7yU2miF87p.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2943,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/3WtUIzUTkrU6xC4bSnMgsfZwtEr.jpg",
+        "vote_average": 1.75,
+        "vote_count": 7,
+        "width": 1962
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rlYQJ6yCjpBRmR4fK5KFh1Nv3Qa.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2700,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bS4RBS9qgP3qHdwwOgb7LhEN8sE.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/33n1rfN5vPgkZSNKybwQmzaOXbv.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2844,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/j0mKpzb95B5RnUh7BhoazOFqJVJ.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1896
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/i1hDMQQGhu1Q35YMnTrgGoqPSnH.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hYUYOX7zOHeTRJwIBZQ8UNLaJPx.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/iPolj5W78XbWGhnfMdP9Z0EHino.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jEjtkUbqJYufo9zKkRXI1hZoYS2.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zO7HXsAduM9NbnYFP0ZuotiBrkl.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2700,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/37ULFrRUW4NhPs3t5fdFjITrQMG.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5jiT84uAUBK9wGGFn3nsxPaPeBE.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qZ6R3QS9s9zR6Y6ScikvcNhVxkX.jpg",
+        "vote_average": 1.066,
+        "vote_count": 5,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1zKvMJ10zVnLFftwjGmBR3o78es.jpg",
+        "vote_average": 0.958,
+        "vote_count": 5,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2400,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/sqsoSn7g5Z0WJlw427LIA295taC.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dzGqG2WNOlm4kg4Li76NLVurgC9.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/a4S157ItAZ7wtOooSRCyhBIQBcb.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/nOqzlB7fPcVxlHKkL8beqhrnm3S.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/nPO7DlfoW4CIbypnH7kiP0JwlOu.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1467,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/t4z6u9Nvyd2hzf9AFNRXGxT9B17.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 978
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tx2igzCeassFWvh3VeWP5wQkpRO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/y4teNtF29ACSGULq03FGnceSHk5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nkJXOJkbAdEyceU9FQf40B4PwBG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.657,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/i2q3GsRRgCcqeCwlKq2jJFsRR79.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 986
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rmqbEFHxo9Q1a6uXoEFQXRCmcAG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pQzQEFjptnSof4HbFjyDrw0XvoO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/u4mJZIqzWhnX4iLUKUxY68ZQivn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/60TtBPxMGZMClCiwdZMvEvIYBXi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1929,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6s1mfdAkvExqMDF8qClm36JshCU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1284
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2801,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/3ShmnMENnQlraWkI5NND6pFhwtC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1867
+      },
+      {
+        "aspect_ratio": 0.68,
+        "height": 1152,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9N5e4oLrdgoHxueWMwcc67XqKqC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 783
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fQzBeFpf91l6vjNORNcRmx4l1M7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/lhT6y7kTAP4yLiS3MLI8d3N71q.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 1240,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dvP8BJdxtAv1zVl784tdmiWyoLf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 828
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2943,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nIvBBRxdGaL0jme2ZQT5SVoBXXk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1962
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2943,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vye6v1l4GPDIKkVeI0gAb6nPILU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1962
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4di7Akq2uqt9kzpjC0VpRbOlzFf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1607,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pGIOBTo4A4BaYBZKaAMfIamYTRD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1071
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2700,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ttQAy8Wxw7JKFqSs5GC7yppK2jz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7Gu03jq1NaWSqKf4iyh14fRFpNl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1227,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kdvktKnaiuIq20llaSwqKaw4eDF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 828
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rdINUQfewkgp7gQMPpZ4el05kLB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/lJCi9uA164FaYuiLUXW7NADlVsm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vxCqxoAVvWyX4alt08OyfSzBuun.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vRWH6WrFzkTswEHQ1c169UxXbhZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7SVTwbcq93rq3lAEDwGXs8jHFEL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/d9ZpdD8xxpvYSHQND6RmlcuoEPT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1152,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rwsI5Xb1sOrHB2ArjzHs7ISsRvK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 768
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/7j1euIXqXcQLyIqPbaWF3aPLDqW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2048,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/AnuoQVG6xsptjEZHIZuxMWeAIH3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 1365
+      },
+      {
+        "aspect_ratio": 0.711,
+        "height": 2516,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6K5sGca8sHYO7OT6t1Sz3W4cVc7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1789
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "M",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-08-06T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BE",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-06-29T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "14",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-10-31T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "1985-08-22T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Beijing International Film Festival",
+            "release_date": "2019-04-07T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "YOUKU",
+            "release_date": "2013-03-21T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "IQIYI",
+            "release_date": "2017-01-20T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "bilibili",
+            "release_date": "2020-10-10T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CO",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-06-19T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-09-25T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DK",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-11-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-10-06T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FI",
+        "release_dates": [
+          {
+            "certification": "K-16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-10-11T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Cinémathèque Française",
+            "release_date": "2021-07-10T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "TP",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Visa CNC 60714",
+            "release_date": "1985-09-25T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Arte",
+            "release_date": "2025-07-06T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-10-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GR",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-10-14T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "1999-01-27T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IE",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-10-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IS",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-12-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-10-03T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-06-29T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-09-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MX",
+        "release_dates": [
+          {
+            "certification": "A",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-11-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-06-29T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NO",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-11-21T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PT",
+        "release_dates": [
+          {
+            "certification": "M/16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-06-29T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "RU",
+        "release_dates": [
+          {
+            "certification": "18+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2002-08-07T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SE",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-10-11T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "1999-02-05T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu-ray",
+            "release_date": "2013-08-14T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "PG-13",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-07-08T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "PG-13",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "1997-07-30T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Max vs. Master Blaster",
+        "key": "FwznhDF3TgA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67e332764c52746665dcb8d0",
+        "published_at": "2025-03-25T14:15:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Extended Preview",
+        "key": "TYwvyk_Rwyg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6557b3450816c7011a0cf68b",
+        "published_at": "2023-11-17T17:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "4K Trailer",
+        "key": "vynTmqiizog",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "63d319a1e72fe8008e6177d8",
+        "published_at": "2021-09-28T19:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Theatrical Trailer",
+        "key": "YOol44WGats",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "555234b6c3a368436d003aa7",
+        "published_at": "2015-05-11T21:43:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Not Enough Runway\" Scene",
+        "key": "tpjtlN2Zm_M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63d31aa0031a1d00c0954ce5",
+        "published_at": "2013-05-29T00:58:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Thunderdome Fight\" Scene",
+        "key": "wEgy_vIrTs4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63d319e2cb71b8007c1bd94a",
+        "published_at": "2013-05-29T00:52:05.000Z"
+      }
+    ]
+  }
+}

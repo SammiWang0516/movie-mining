@@ -1,0 +1,5 @@
+# Large intermediate files (rankings, vectors, MinHash signatures) that scripts can regenerate
+data/cache/
+
+# Notebook autosaves
+.ipynb_checkpoints/

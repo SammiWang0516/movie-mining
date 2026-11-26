@@ -1,0 +1,893 @@
+{
+  "adult": false,
+  "backdrop_path": "/rL1agLvoquKFIsPlXaMpD7XW9wH.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 12,
+      "name": "Adventure"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 27,
+      "name": "Horror"
+    }
+  ],
+  "homepage": "",
+  "id": 28676,
+  "imdb_id": "tt0091902",
+  "origin_country": [
+    "IT"
+  ],
+  "original_language": "it",
+  "original_title": "Schiave bianche: violenza in Amazzonia",
+  "overview": "A young woman seeks vengeance and finds love when her parents are killed in the Amazon and she is taken prisoner by an indigenous tribe of headhunters.",
+  "popularity": 2.468,
+  "poster_path": "/bvRjoKZkHgZxP7I9QY45Gw8M5hE.jpg",
+  "production_companies": [
+    {
+      "id": 132764,
+      "logo_path": null,
+      "name": "Cinevega",
+      "origin_country": ""
+    },
+    {
+      "id": 132765,
+      "logo_path": null,
+      "name": "G.P.I. Grandi Produzioni Italiane",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IT",
+      "name": "Italy"
+    }
+  ],
+  "release_date": "1985-08-09",
+  "revenue": 0,
+  "runtime": 90,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    },
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Only one thing kept her alive.",
+  "title": "Amazonia: The Catherine Miles Story",
+  "video": false,
+  "vote_average": 6.004,
+  "vote_count": 251,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 100057,
+        "known_for_department": "Acting",
+        "name": "Elvire Audray",
+        "original_name": "Elvire Audray",
+        "popularity": 0.5654,
+        "profile_path": "/iFoIhn1B20VyoqQZPWgSrGDiQVW.jpg",
+        "cast_id": 9,
+        "character": "Catherine Miles Armstrong",
+        "credit_id": "52fe45a9c3a368484e067ca9",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 101563,
+        "known_for_department": "Acting",
+        "name": "Will Gonzales",
+        "original_name": "Will Gonzales",
+        "popularity": 0.0991,
+        "profile_path": null,
+        "cast_id": 10,
+        "character": "Umukai",
+        "credit_id": "52fe45a9c3a368484e067cad",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 230677,
+        "known_for_department": "Acting",
+        "name": "Andrea Coppola",
+        "original_name": "Andrea Coppola",
+        "popularity": 0.1991,
+        "profile_path": "/6p3IvpjDRnsctxy1fWthFruKpS2.jpg",
+        "cast_id": 11,
+        "character": "Catherine's Uncle",
+        "credit_id": "52fe45a9c3a368484e067cb1",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1151233,
+        "known_for_department": "Acting",
+        "name": "Dick Campbell",
+        "original_name": "Dick Campbell",
+        "popularity": 0.185,
+        "profile_path": null,
+        "cast_id": 13,
+        "character": "",
+        "credit_id": "52fe45a9c3a368484e067cb5",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1331413,
+        "known_for_department": "Acting",
+        "name": "Dick Marshall",
+        "original_name": "Dick Marshall",
+        "popularity": 0.1589,
+        "profile_path": null,
+        "cast_id": 14,
+        "character": "",
+        "credit_id": "53a028d70e0a265079002230",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1331415,
+        "known_for_department": "Acting",
+        "name": "Alma Vernon",
+        "original_name": "Alma Vernon",
+        "popularity": 0.0954,
+        "profile_path": null,
+        "cast_id": 15,
+        "character": "",
+        "credit_id": "53a028e20e0a2650750021a8",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1331417,
+        "known_for_department": "Acting",
+        "name": "Grace Williams",
+        "original_name": "Grace Williams",
+        "popularity": 0.068,
+        "profile_path": null,
+        "cast_id": 16,
+        "character": "",
+        "credit_id": "53a028ec0e0a26508100218d",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1331418,
+        "known_for_department": "Acting",
+        "name": "Sara Fleszer",
+        "original_name": "Sara Fleszer",
+        "popularity": 0.0659,
+        "profile_path": null,
+        "cast_id": 17,
+        "character": "",
+        "credit_id": "53a028f50e0a265067002068",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1331419,
+        "known_for_department": "Directing",
+        "name": "Mark Cannon",
+        "original_name": "Mark Cannon",
+        "popularity": 0.0941,
+        "profile_path": null,
+        "cast_id": 18,
+        "character": "",
+        "credit_id": "53a028ff0e0a26506e0021aa",
+        "order": 8
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 50750,
+        "known_for_department": "Editing",
+        "name": "Gianfranco Amicucci",
+        "original_name": "Gianfranco Amicucci",
+        "popularity": 0.1254,
+        "profile_path": "/haPeC7X8Mu9SToQA3nusurYosVG.jpg",
+        "credit_id": "52fe45a9c3a368484e067c87",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 32672,
+        "known_for_department": "Crew",
+        "name": "Aldo Gasparri",
+        "original_name": "Aldo Gasparri",
+        "popularity": 0.2155,
+        "profile_path": null,
+        "credit_id": "52fe45a9c3a368484e067ca5",
+        "department": "Crew",
+        "job": "Special Effects"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 101561,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Franco Di Girolamo",
+        "original_name": "Franco Di Girolamo",
+        "popularity": 0.1642,
+        "profile_path": null,
+        "credit_id": "52fe45a9c3a368484e067c9f",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 21540,
+        "known_for_department": "Sound",
+        "name": "Franco Campanino",
+        "original_name": "Franco Campanino",
+        "popularity": 0.1249,
+        "profile_path": null,
+        "credit_id": "52fe45a9c3a368484e067c93",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 100419,
+        "known_for_department": "Directing",
+        "name": "Mario Gariazzo",
+        "original_name": "Mario Gariazzo",
+        "popularity": 0.316,
+        "profile_path": null,
+        "credit_id": "52fe45a9c3a368484e067c81",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 49901,
+        "known_for_department": "Camera",
+        "name": "Silvano Ippoliti",
+        "original_name": "Silvano Ippoliti",
+        "popularity": 0.143,
+        "profile_path": null,
+        "credit_id": "52fe45a9c3a368484e067c8d",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 99437,
+        "known_for_department": "Directing",
+        "name": "Franco Prosperi",
+        "original_name": "Franco Prosperi",
+        "popularity": 0.3388,
+        "profile_path": null,
+        "credit_id": "6402586b58361b03dd32c4ee",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 56035,
+        "known_for_department": "Production",
+        "name": "Vittorio Galiano",
+        "original_name": "Vittorio Galiano",
+        "popularity": 0.1339,
+        "profile_path": null,
+        "credit_id": "640258a21e922500a5908f2b",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1469136,
+        "known_for_department": "Production",
+        "name": "Antonio Almeida",
+        "original_name": "Antonio Almeida",
+        "popularity": 0.0824,
+        "profile_path": null,
+        "credit_id": "640258e8c7176d00a8e9dd11",
+        "department": "Production",
+        "job": "Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1960339,
+        "known_for_department": "Camera",
+        "name": "Massimo Galiano",
+        "original_name": "Massimo Galiano",
+        "popularity": 0.1101,
+        "profile_path": null,
+        "credit_id": "640258f4699fb700c64b881f",
+        "department": "Production",
+        "job": "Unit Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 99437,
+        "known_for_department": "Directing",
+        "name": "Franco Prosperi",
+        "original_name": "Franco Prosperi",
+        "popularity": 0.3388,
+        "profile_path": null,
+        "credit_id": "640258639653f6007c1e7b87",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 68262,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Rosario Prestopino",
+        "original_name": "Rosario Prestopino",
+        "popularity": 0.2065,
+        "profile_path": null,
+        "credit_id": "640258cf9653f600b58cd44d",
+        "department": "Costume & Make-Up",
+        "job": "Assistant Makeup Artist"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 1563,
+        "name": "prisoner"
+      },
+      {
+        "id": 5968,
+        "name": "amazon rainforest"
+      },
+      {
+        "id": 14895,
+        "name": "cannibal"
+      },
+      {
+        "id": 14906,
+        "name": "slave"
+      },
+      {
+        "id": 47972,
+        "name": "native peoples"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "A young woman seeks vengeance and finds love when her parents are killed in the Amazon and she is taken prisoner by an indigenous tribe of headhunters.",
+          "runtime": 90,
+          "tagline": "Only one thing kept her alive.",
+          "title": "Amazonia: The Catherine Miles Story"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Die blonde Catherine Miles, die wohlbehütet in einem Internat in London lebt, besucht an ihrem 18. Geburtstag ihre vermögenden Eltern im brasilianischen Amazonasgebiet. Kurz nach ihrer Ankunft wird sie von Familienangehörigen und zwei verarmten Verwandten, ihrer Tante María nebst zwielichtigem Ehemann José, begrüßt. Ihr Onkel hatte einst sein ganzes Hab und Gut mit dubiosen Spekulationsgeschäften verloren und arbeitet seitdem als Verwalter auf der Miles-Plantage, die er eines Tages zu erben erhofft. Nach einem Vorschlag Josés unternimmt Catherine gemeinsam mit ihren Eltern eine Bootsfahrt, um in einer kaum erforschten Region des Amazonas zu picknicken.",
+          "runtime": 85,
+          "tagline": "",
+          "title": "Amazonia: Kopfjagd im Regenwald"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Alors qu'elle comparait en justice pour le meurtre de son oncle et de sa tante, Catherine Miles explique à la cour comment elle en est arrivée là. En vacances en Amazonie, la jeune femme et ses parents ont été agressés par des indigènes. Après avoir perdu connaissance, Catherine se réveil et trouve ses parents décapités. Gardée comme esclaves par les indigènes, la jeune femme ne pense qu'à une chose : se venger.",
+          "runtime": 86,
+          "tagline": "Pour venger ses parents, elle vivra l'enfer",
+          "title": "Amazonia, l'esclave blonde"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Una estudiante universitaria viaja a la plantación familiar del Amazonas para pasar unos días. Mientras dan un paseo plácido en un barco, son atacados por un grupo de caníbales, siendo ella la única superviviente. Es adoptada por los indígenas y, viviendo junto a ellos, descubrirá que el ataque no fue tan accidental como ella creía.",
+          "runtime": 95,
+          "tagline": "",
+          "title": "Holocausto caníbal 2: La historia de Catherine Miles"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "18岁的白人少女凯瑟琳（Elvire Audray 饰）利用假期和父母到亚马逊丛林游玩，然而在靠岸的一刹那，他们的游船遭到一伙野蛮人的攻击。凯瑟琳的父母双双遇害，并被残忍阁下头颅，而她则被野蛮人们当作俘虏押回寨子，并卖给了勇猛的战士乌木凯（Will Gonzales 饰）。在这片原始部落中，凯瑟琳为了活命只得小心遵守当地的习俗。她经历了野蛮痛苦的破处仪式，目睹了因通奸而被残忍杀害的男女。经过一段时间交往，她渐渐接受乌木凯。在乌木凯的帮助下，凯瑟琳开始寻找杀害父母的真正凶手……",
+          "runtime": 90,
+          "tagline": "",
+          "title": "白奴"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Az exploitation filmek között sok olyan akad, ami Dél-Amerika sűrű dzsungeleiben játszódik, a Zöld Pokolban, ahol a vad természet az úr. Általában ezen filmek középpontjában egy bennszülött népcsoport áll, különös életmóddal, vallással.\r Cathy Miles egy gazdag és sikeres házaspár fiatal gyermeke. Londonban tanul, miközben szülei az Amazonas mentén élnek. Vakációja idejére szüleihez utazik. 18. születésnapján tragédia éri: szüleit a szeme láttára ölik meg. A támadás során ő is megsérül, egy mérgezett nyíl megsebzi. Túlélését egy bennszülött csoport tagjának, Umukai-nak köszönheti, aki népének falucskájába viszi. Cathy ott tartózkodása első időszakában sok megrázkódtatáson megy keresztül: szüzességét elveszti, szülei holttestét meggyalázzák...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Amazónia: A Catherine Miles története"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Catherine, una studentessa statunitense, si reca in Amazzonia. Lì la sua famiglia viene sterminata dagli indios, che rapiscono la ragazza, ma a poco a poco questa s'adatta alla prigionia e s'innamora d'un indigeno che le svelerà il segreto della morte dei suoi genitori, ad opera della zia; di qui Catherine escogiterà e attuerà una tremenda vendetta.",
+          "runtime": 94,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Deze film vertelt het verhaal van Catherine Miles, die bijna twee jaar door de 'Guanira-koppensnellers' uit het Amazonegebied gevangen werd gehouden. Nadat haar ouders tijdens een boottrip op de Orinoco-rivier op beestachtige wijze zijn vermoord, wordt Catherine meegevoerd naar het Guanira-indianendorp. Daar moet zij een reeks hallucinerende ervaringen doormaken alvorens ze weet te ontsnappen en op zoek kan gaan naar vergelding.",
+          "runtime": 90,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Кэтрин Майлз приехала на свой восемнадцатый день рождения к родителям в Амазонию. Во время водной прогулки ее родители были убиты, а сама она попала в руки воинов туземного племени…",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Амазония"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 90,
+          "tagline": "",
+          "title": "Αμαζόνιος"
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "En ung kvinde søger hævn og finder kærlighed, når hendes forældre dræbes i Amazonas, og hun bliver taget til fange af en indfødt stamme af headhunters.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Pralesní dobrodružství se mění v boj o holý život. Měl to být příjemný výlet, kterým by osmnáctiletá Catherine Milesová oslavila ukončení svých studií na střední škole. Spolu s rodiči se na člunu vydávají do srdce Amazonie, kde jsou však ze zálohy přepadeni divochy. Rodiče jsou mrtví a Catherine unesena pralesními lidmi. Aby přežila, musí se přizpůsobit zvykům a obyčejům domorodců, mnohdy brutálním a pro civilizovaného člověka nepochopitelným. Pomalu ale střádá plány na útěk zpět do civilizace, spojený s krvavou pomstou…",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Krvavá Amazonka"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Catherine Miles, uma jovem de 18 anos, faz uma viagem com seus pais para a Amazônia. Em um passeio de barco, seus pais são brutalmente assassinados por uma tribo de canibais e ela é feita prisioneira. Para sobreviver, ela adota os costumes da tribo com a ajuda de um guerreiro que se apaixonou por ela.",
+          "runtime": 95,
+          "tagline": "Só uma coisa a mantinha viva.",
+          "title": "Holocausto Canibal 2: A Historia de Catherine Miles"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "아마조니아"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Londra'daki yatılı okulunda korunaklı bir hayat süren Catherine Miles, 18. yaş gününde Amazon ormanlarındaki zengin ailesini ziyarete gider. Eski şüpheli işler nedeniyle servetini kaybeden ve şimdi ailenin plantasyonunda çalışan amcası José ile tanışır. José, Catherine ve ailesini Amazon'un keşfedilmemiş bir bölgesine tekne gezisine davet eder. Bu masum görünen piknik, Catherine'nin hayatını değiştirecek bir maceranın başlangıcı olacaktır...",
+          "runtime": 0,
+          "tagline": "Onu hayatta tutan tek bir şey vardı.",
+          "title": "Yeşil Kraliçe"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "18 歲的白人少女凱瑟琳（Elvire Audray 飾）利用假期和父母到亞馬遜叢林遊玩，然而在靠岸的一剎那，他們的遊船遭到一夥野蠻人的攻擊。凱瑟琳的父母雙雙遇害，並被殘忍閣下頭顱，而她則被野蠻人們當作俘虜押回寨子，並賣給了勇猛的戰士烏木凱（Will Gonzales 飾）。在這片原始部落中，凱瑟琳為了活命只得小心遵守當地的習俗。她經歷了野蠻痛苦的破處儀式，目睹了因通姦而被殘忍殺害的男女。經過一段時間交往，她漸漸接受烏木凱。在烏木凱的幫助下，凱瑟琳開始尋找殺害父母的真正兇手……",
+          "runtime": 0,
+          "tagline": "",
+          "title": "白奴"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "DE",
+        "title": "Cannibal Massaker - Kopfjagd im Regenwald",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "Cannibal Holocaust 2",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "White Slave",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "Forest Slave",
+        "type": "alternative title"
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "L'esclave blonde",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "Captive Women VII: White Slave",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "ES",
+        "title": "Holocausto caníbal 2",
+        "type": "video title"
+      },
+      {
+        "iso_3166_1": "CN",
+        "title": "亚马逊食人族2",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "BR",
+        "title": "Holocausto Canibal 2: A Historia de Catherine Miles",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0091902",
+    "wikidata_id": "Q456491",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rL1agLvoquKFIsPlXaMpD7XW9wH.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/s8QoowY0USWFO4KvhSVT65f99cR.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6iFmogBSjdLM07dfontp73it6nV.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2aEfwSFQXrHMwC8KtlFMdxL05rW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 900,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/a2XQTedAmRl88lIpEsdhYLJtgq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ayka1ZSGz2GHhAjoKsUdQcyDbeE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 4.281,
+        "height": 185,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/p2rwVCp8TPWe9g7U0jpROoi026M.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 792
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bvRjoKZkHgZxP7I9QY45Gw8M5hE.jpg",
+        "vote_average": 2.542,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4nczNsUzQkDbyBlcIMJe7XcJKLI.jpg",
+        "vote_average": 10.0,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 966,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/sOxRHN3tUHmgidmerZHa3eic5gL.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 644
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/r1mxVTpLzhAz0106rlz7WnB5IS.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/uEw7zqAtqwRONc7PBqy5PUqtS11.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.662,
+        "height": 1000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zGi8A7bPZJYGrlOdBKgXEEFcIG8.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 662
+      },
+      {
+        "aspect_ratio": 0.662,
+        "height": 973,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/k3KaIBzO6uk0RYU8suWAhprrRHY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 644
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1713,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vdJ5VPpZlNi270y1IsQLd2JV2zt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1142
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1429,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6GVuxwFq1jgYVdEHFdGiu1COOph.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 953
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-09-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-02-19T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-08-09T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-10-02T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Amazonia AKA White Slave (1985) ORIGINAL TRAILER [HQ]",
+        "key": "Hl5pA84_Imo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62f848bdcffeed007d9edeba",
+        "published_at": "2022-01-31T09:06:58.000Z"
+      }
+    ]
+  }
+}

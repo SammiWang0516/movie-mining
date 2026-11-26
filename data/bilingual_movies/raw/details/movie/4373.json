@@ -1,0 +1,742 @@
+{
+  "adult": false,
+  "backdrop_path": "/n1YfxmzLwI8mWLsK9PRA0sLNaCK.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 4373,
+  "imdb_id": "tt0066113",
+  "origin_country": [
+    "US",
+    "GB"
+  ],
+  "original_language": "en",
+  "original_title": "My Lover, My Son",
+  "overview": "A woman deals with an unhappy marriage, the death of her lover, and her son's involvement in a crime.",
+  "popularity": 1.7424,
+  "poster_path": "/qQTASCy90UIaJztaNgvbyouttFB.jpg",
+  "production_companies": [
+    {
+      "id": 21,
+      "logo_path": "/usUnaYV6hQnlVAXP6r4HwrlLFPG.png",
+      "name": "Metro-Goldwyn-Mayer",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1970-05-13",
+  "revenue": 0,
+  "runtime": 96,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "\"I wish my mother would stop treating me like a man\"",
+  "title": "My Lover, My Son",
+  "video": false,
+  "vote_average": 4.2,
+  "vote_count": 14,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6250,
+        "known_for_department": "Acting",
+        "name": "Romy Schneider",
+        "original_name": "Romy Schneider",
+        "popularity": 1.7637,
+        "profile_path": "/7ZM51RfI5oMx8Q5hpyYZ7MyD6Do.jpg",
+        "cast_id": 1,
+        "character": "Francesca Anderson",
+        "credit_id": "52fe43bdc3a36847f806bea5",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 38358,
+        "known_for_department": "Acting",
+        "name": "Donald Houston",
+        "original_name": "Donald Houston",
+        "popularity": 0.651,
+        "profile_path": "/uWiT7yeYebQgNF0mxDrzfHESHYP.jpg",
+        "cast_id": 3,
+        "character": "Robert",
+        "credit_id": "52fe43bdc3a36847f806beaf",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 38359,
+        "known_for_department": "Acting",
+        "name": "Dennis Waterman",
+        "original_name": "Dennis Waterman",
+        "popularity": 0.6909,
+        "profile_path": "/uqi9gVPbiJZ8XQ6OgL6JPuFIlJs.jpg",
+        "cast_id": 4,
+        "character": "James Anderson",
+        "credit_id": "52fe43bdc3a36847f806beb3",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 192872,
+        "known_for_department": "Acting",
+        "name": "Patricia Brake",
+        "original_name": "Patricia Brake",
+        "popularity": 0.4478,
+        "profile_path": "/yqUqNKUA9F6TbgSa0FgkBoLlAUW.jpg",
+        "cast_id": 10,
+        "character": "Julie",
+        "credit_id": "57351809c3a36802530001c9",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 7317,
+        "known_for_department": "Acting",
+        "name": "Peter Sallis",
+        "original_name": "Peter Sallis",
+        "popularity": 0.9547,
+        "profile_path": "/yaqyKiizBKTEDhpKeQ4QNDNaK3d.jpg",
+        "cast_id": 11,
+        "character": "Sir Sidney Brent",
+        "credit_id": "57351814c3a3680258000172",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 940011,
+        "known_for_department": "Acting",
+        "name": "William Dexter",
+        "original_name": "William Dexter",
+        "popularity": 0.6418,
+        "profile_path": "/fbFVVuj7yITd7py68Kwg0lCqWxo.jpg",
+        "cast_id": 21,
+        "character": "Parks",
+        "credit_id": "692c6384d843b81c7e3b88c5",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 105159,
+        "known_for_department": "Acting",
+        "name": "Alexandra Bastedo",
+        "original_name": "Alexandra Bastedo",
+        "popularity": 0.7166,
+        "profile_path": "/hKflpBezpRpP0pnBrxqXi7QIFSM.jpg",
+        "cast_id": 22,
+        "character": "Cicely Clarkson",
+        "credit_id": "692c63c6b5897659149ae4a6",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3980753,
+        "known_for_department": "Acting",
+        "name": "Mark Hawkins",
+        "original_name": "Mark Hawkins",
+        "popularity": 0.1303,
+        "profile_path": null,
+        "cast_id": 23,
+        "character": "Macer - Francesca's lover",
+        "credit_id": "692c63ed284767d4853b8878",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 102043,
+        "known_for_department": "Acting",
+        "name": "Maggie Wright",
+        "original_name": "Maggie Wright",
+        "popularity": 0.5404,
+        "profile_path": null,
+        "cast_id": 24,
+        "character": "Prostitute",
+        "credit_id": "692c642db5897659149ae4b0",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 219130,
+        "known_for_department": "Acting",
+        "name": "Arthur Howard",
+        "original_name": "Arthur Howard",
+        "popularity": 0.4503,
+        "profile_path": "/c09vRgzucVv9xGXV7WuKOW82XRW.jpg",
+        "cast_id": 25,
+        "character": "Judge",
+        "credit_id": "692c6796847926957b17d116",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1220095,
+        "known_for_department": "Acting",
+        "name": "Janet Brown",
+        "original_name": "Janet Brown",
+        "popularity": 0.4468,
+        "profile_path": "/ooPaJbZ4XlOwEayDLv9TfKbcb5L.jpg",
+        "cast_id": 26,
+        "character": "Mrs. Woods",
+        "credit_id": "692c67e0d1fcf5a4102480ea",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 82548,
+        "known_for_department": "Acting",
+        "name": "Peter Gilmore",
+        "original_name": "Peter Gilmore",
+        "popularity": 0.4807,
+        "profile_path": "/yjJigElW0mCkD4xwIA6lrY1e43N.jpg",
+        "cast_id": 27,
+        "character": "Barman",
+        "credit_id": "692c6808107d8e0c843b895d",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3831650,
+        "known_for_department": "Acting",
+        "name": "Robert Wilde",
+        "original_name": "Robert Wilde",
+        "popularity": 0.074,
+        "profile_path": null,
+        "cast_id": 28,
+        "character": "Parks' Assistant",
+        "credit_id": "692c6a786b139e4f62247fb6",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 184900,
+        "known_for_department": "Acting",
+        "name": "Michael Forrest",
+        "original_name": "Michael Forrest",
+        "popularity": 0.2497,
+        "profile_path": null,
+        "cast_id": 29,
+        "character": "Chidley",
+        "credit_id": "692c6ac9d7bd6bcedd24f150",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1502435,
+        "known_for_department": "Acting",
+        "name": "Cleo Sylvestre",
+        "original_name": "Cleo Sylvestre",
+        "popularity": 0.6979,
+        "profile_path": "/iYn0Vz1rdlUthTy35oC2JY5Pxz.jpg",
+        "cast_id": 30,
+        "character": "Dressmaker",
+        "credit_id": "692c6af463680a89c6aa42ff",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 31943,
+        "known_for_department": "Acting",
+        "name": "Paul Dawkins",
+        "original_name": "Paul Dawkins",
+        "popularity": 0.3026,
+        "profile_path": "/mCHAevmNKIZKM3BmzAr3prB4aIh.jpg",
+        "cast_id": 31,
+        "character": "Foreman of the Jury",
+        "credit_id": "692c6b4230d27f173a8fb7ae",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1065887,
+        "known_for_department": "Acting",
+        "name": "Tom Chatto",
+        "original_name": "Tom Chatto",
+        "popularity": 0.159,
+        "profile_path": null,
+        "cast_id": 32,
+        "character": "Woods (uncredited)",
+        "credit_id": "692c6c061c749dd6e61ec4ae",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5847969,
+        "known_for_department": "Acting",
+        "name": "Rosalie Horner",
+        "original_name": "Rosalie Horner",
+        "popularity": 0.0517,
+        "profile_path": null,
+        "cast_id": 33,
+        "character": "Receptionist (uncredited)",
+        "credit_id": "692c6c60f1f8ede11d1ec445",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 130479,
+        "known_for_department": "Acting",
+        "name": "Chrissie Shrimpton",
+        "original_name": "Chrissie Shrimpton",
+        "popularity": 0.0707,
+        "profile_path": null,
+        "cast_id": 34,
+        "character": "Kenworthy's Friend (uncredited)",
+        "credit_id": "692c6c879d32b8a9423b8972",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5570,
+        "known_for_department": "Acting",
+        "name": "David Warbeck",
+        "original_name": "David Warbeck",
+        "popularity": 0.5494,
+        "profile_path": "/h8VeTyz7SrYyCRpIx0Z8OA5Tb1i.jpg",
+        "cast_id": 35,
+        "character": "Kenworthy (uncredited)",
+        "credit_id": "692c6cc08a98c2bb76aa4282",
+        "order": 19
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15766,
+        "known_for_department": "Directing",
+        "name": "John Newland",
+        "original_name": "John Newland",
+        "popularity": 0.6054,
+        "profile_path": "/14R1MvDdlHlgG4sPaDVJmYzAhOG.jpg",
+        "credit_id": "52fe43bdc3a36847f806beab",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 38360,
+        "known_for_department": "Sound",
+        "name": "Norrie Paramor",
+        "original_name": "Norrie Paramor",
+        "popularity": 0.145,
+        "profile_path": null,
+        "credit_id": "52fe43bdc3a36847f806bebf",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15408,
+        "known_for_department": "Production",
+        "name": "Wilbur Stark",
+        "original_name": "Wilbur Stark",
+        "popularity": 0.3196,
+        "profile_path": null,
+        "credit_id": "52fe43bdc3a36847f806beb9",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 38362,
+        "known_for_department": "Editing",
+        "name": "Peter Musgrave",
+        "original_name": "Peter Musgrave",
+        "popularity": 0.1543,
+        "profile_path": null,
+        "credit_id": "52fe43bdc3a36847f806becb",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 30761,
+        "known_for_department": "Camera",
+        "name": "Moray Grant",
+        "original_name": "Moray Grant",
+        "popularity": 0.1212,
+        "profile_path": null,
+        "credit_id": "573517dec3a3680247000199",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1829366,
+        "known_for_department": "Camera",
+        "name": "David Muir",
+        "original_name": "David Muir",
+        "popularity": 0.1041,
+        "profile_path": null,
+        "credit_id": "59369301c3a3685ae200d6eb",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1770272,
+        "known_for_department": "Writing",
+        "name": "William Marchant",
+        "original_name": "William Marchant",
+        "popularity": 0.1684,
+        "profile_path": null,
+        "credit_id": "5ef4fdb0ab1bc70034978d53",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1276584,
+        "known_for_department": "Sound",
+        "name": "Michael Vickers",
+        "original_name": "Michael Vickers",
+        "popularity": 0.1394,
+        "profile_path": null,
+        "credit_id": "5ef4fd61bccf1e00353b07f2",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2691651,
+        "known_for_department": "Writing",
+        "name": "Edward Grierson",
+        "original_name": "Edward Grierson",
+        "popularity": 0.0953,
+        "profile_path": null,
+        "credit_id": "5ef4fd8abccf1e00353b08c3",
+        "department": "Writing",
+        "job": "Novel"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2691650,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Gail Ansell",
+        "original_name": "Gail Ansell",
+        "popularity": 0.0066,
+        "profile_path": null,
+        "credit_id": "5ef4fd46d185720033d1328c",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1368372,
+        "known_for_department": "Writing",
+        "name": "Jenni Hall",
+        "original_name": "Jenni Hall",
+        "popularity": 0.1004,
+        "profile_path": null,
+        "credit_id": "5ef4fd98d185720035d15fc3",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1078629,
+        "known_for_department": "Art",
+        "name": "William C. Andrews",
+        "original_name": "William C. Andrews",
+        "popularity": 0.0988,
+        "profile_path": null,
+        "credit_id": "5ef4fd3bec370c003625cc0d",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15408,
+        "known_for_department": "Production",
+        "name": "Wilbur Stark",
+        "original_name": "Wilbur Stark",
+        "popularity": 0.3196,
+        "profile_path": null,
+        "credit_id": "5ef4fdbfd185720035d161c7",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 33841,
+        "name": "incest"
+      },
+      {
+        "id": 240237,
+        "name": "mother son relationship"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "A woman deals with an unhappy marriage, the death of her lover, and her son's involvement in a crime.",
+          "runtime": 96,
+          "tagline": "\"I wish my mother would stop treating me like a man\"",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Francesca liebt ihren Sohn und tötet dessen Vater.",
+          "runtime": 96,
+          "tagline": "",
+          "title": "Inzest"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Uccidi uccidi, ma con dolcezza"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Una mujer trata con un matrimonio infeliz, la muerte de su amante y la participación de su hijo en un crimen.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Francesca Anderson et son mari Robert forment un couple malheureux. Elle prête d'autant plus attention à son fils James qui lui rappelle son ancien amant Macer. À part Francesca, personne ne sait que James est vraiment non pas le fils de Robert, mais de Macer. Ainsi, Francesca réagit jalousement quand James tombe amoureux de Julie.",
+          "runtime": 96,
+          "tagline": "",
+          "title": "L'Inceste"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "　　妻子爱上了长得像自己死去的情人的儿子，丈夫发现了这个秘密一怒之下欲杀妻，却被儿子误伤致死。儿子另有所爱，欲离开母亲，才知父亲其实被母亲所杀。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "我的情人我的儿子"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "妻子愛上了長得像自己死去的情人的兒子，丈夫發現了這個秘密一怒之下欲殺妻，卻被兒子誤傷致死。兒子另有所愛，欲離開母親，才知父親其實被母親所殺。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "我的情人我的兒子"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": []
+  },
+  "external_ids": {
+    "imdb_id": "tt0066113",
+    "wikidata_id": "Q847625",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/n1YfxmzLwI8mWLsK9PRA0sLNaCK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/z0P6FbIPbJ1YP5Zyw2zM69dVMgr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.123,
+        "height": 389,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6Z63Rkax15TZTpd1fJFD0JeIIP7.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 437
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1209,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qQTASCy90UIaJztaNgvbyouttFB.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 806
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 901,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nzo1qYNxunCUPtRXvzato7NGKoa.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 601
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/uKlNJGBm9KtiW4vIYzwcLIlkPTI.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/c9JzXkU4voKRxLsEjvpUYniRwIy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1970-05-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "My Lover My Son (1969) \"what,s on your mind\"",
+        "key": "GDkONzDa8do",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "6929f7a5abfaa75736eaab98",
+        "published_at": "2012-03-04T12:17:41.000Z"
+      }
+    ]
+  }
+}

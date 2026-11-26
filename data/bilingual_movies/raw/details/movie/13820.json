@@ -1,0 +1,3438 @@
+{
+  "adult": false,
+  "backdrop_path": "/5K5oPo1NJrAVUeaPzcXFH13Xplo.jpg",
+  "belongs_to_collection": {
+    "id": 911076,
+    "name": "The Repo Collection",
+    "poster_path": "/qFEA1W1hPxndF180zP0ZItvPi9m.jpg",
+    "backdrop_path": null
+  },
+  "budget": 1500000,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    }
+  ],
+  "homepage": "",
+  "id": 13820,
+  "imdb_id": "tt0087995",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Repo Man",
+  "overview": "A down and out young punk gets a job working with a seasoned repo man, but what awaits him in his new career is a series of outlandish adventures revolving around aliens, the CIA, and a most wanted '64 Chevy.",
+  "popularity": 3.1072,
+  "poster_path": "/bjuu5UceuVUNUjnOC2fBzL3hZKC.jpg",
+  "production_companies": [
+    {
+      "id": 226795,
+      "logo_path": null,
+      "name": "Edge City Productions",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1984-03-02",
+  "revenue": 2300000,
+  "runtime": 92,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    }
+  ],
+  "status": "Released",
+  "tagline": "It’s 4 a.m. Do you know where your car is?",
+  "title": "Repo Man",
+  "video": false,
+  "vote_average": 6.617,
+  "vote_count": 729,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2880,
+        "known_for_department": "Acting",
+        "name": "Emilio Estevez",
+        "original_name": "Emilio Estevez",
+        "popularity": 2.1666,
+        "profile_path": "/6TNIik0wBLo8DTvmJNDkKDqKWme.jpg",
+        "cast_id": 1,
+        "character": "Otto Maddox",
+        "credit_id": "52fe45a79251416c7505de43",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5048,
+        "known_for_department": "Acting",
+        "name": "Harry Dean Stanton",
+        "original_name": "Harry Dean Stanton",
+        "popularity": 2.0544,
+        "profile_path": "/9zOTpVMwMHNjPFBNoPy9vOBT1NC.jpg",
+        "cast_id": 2,
+        "character": "Bud",
+        "credit_id": "52fe45a79251416c7505de47",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3801,
+        "known_for_department": "Acting",
+        "name": "Tracey Walter",
+        "original_name": "Tracey Walter",
+        "popularity": 1.223,
+        "profile_path": "/9aALfdCcP0PDYcBmqB6auHF0Eud.jpg",
+        "cast_id": 18,
+        "character": "Miller",
+        "credit_id": "52fe45a79251416c7505de9b",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 65554,
+        "known_for_department": "Acting",
+        "name": "Olivia Barash",
+        "original_name": "Olivia Barash",
+        "popularity": 0.8482,
+        "profile_path": "/rpeqFYMy6sciLI9nFOmiUMtQ83m.jpg",
+        "cast_id": 19,
+        "character": "Leila",
+        "credit_id": "52fe45a89251416c7505de9f",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 58623,
+        "known_for_department": "Acting",
+        "name": "Sy Richardson",
+        "original_name": "Sy Richardson",
+        "popularity": 0.5976,
+        "profile_path": "/jxZkTx1sGh3AkPvezh62cBJhbat.jpg",
+        "cast_id": 31,
+        "character": "Lite",
+        "credit_id": "52fe45a89251416c7505decb",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 104059,
+        "known_for_department": "Acting",
+        "name": "Susan Barnes",
+        "original_name": "Susan Barnes",
+        "popularity": 0.4833,
+        "profile_path": "/uToxda0KL8I9Rn8JhLPbMKleKL1.jpg",
+        "cast_id": 21,
+        "character": "Agent Rogersz",
+        "credit_id": "52fe45a89251416c7505dea3",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 97701,
+        "known_for_department": "Acting",
+        "name": "Fox Harris",
+        "original_name": "Fox Harris",
+        "popularity": 0.4242,
+        "profile_path": "/hbV1t2YfLSW79IVtl42Wlm3G5r6.jpg",
+        "cast_id": 22,
+        "character": "J. Frank Parnell",
+        "credit_id": "52fe45a89251416c7505dea7",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 154713,
+        "known_for_department": "Acting",
+        "name": "Tom Finnegan",
+        "original_name": "Tom Finnegan",
+        "popularity": 0.5119,
+        "profile_path": "/uYbXwLibA17bmDq9aepXycBDNMW.jpg",
+        "cast_id": 23,
+        "character": "Oly",
+        "credit_id": "52fe45a89251416c7505deab",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 100062,
+        "known_for_department": "Acting",
+        "name": "Del Zamora",
+        "original_name": "Del Zamora",
+        "popularity": 0.5342,
+        "profile_path": "/lPeWF6B0eBA1RFpCUyvxL402TOA.jpg",
+        "cast_id": 24,
+        "character": "Lagarto",
+        "credit_id": "52fe45a89251416c7505deaf",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 88031,
+        "known_for_department": "Acting",
+        "name": "Eddie Velez",
+        "original_name": "Eddie Velez",
+        "popularity": 0.9864,
+        "profile_path": "/mnITDWkqvMWFdjtaXItRFKP0rv8.jpg",
+        "cast_id": 25,
+        "character": "Napo",
+        "credit_id": "52fe45a89251416c7505deb3",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 99404,
+        "known_for_department": "Acting",
+        "name": "Zander Schloss",
+        "original_name": "Zander Schloss",
+        "popularity": 0.0836,
+        "profile_path": "/bdvmwG3XYMI3vFN6NeWeiJ1WVTm.jpg",
+        "cast_id": 26,
+        "character": "Kevin",
+        "credit_id": "52fe45a89251416c7505deb7",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 58629,
+        "known_for_department": "Acting",
+        "name": "Jennifer Balgobin",
+        "original_name": "Jennifer Balgobin",
+        "popularity": 0.6388,
+        "profile_path": "/lbbXjAay2CUcX4kWuuaOtCTSddc.jpg",
+        "cast_id": 27,
+        "character": "Debbi",
+        "credit_id": "52fe45a89251416c7505debb",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 58622,
+        "known_for_department": "Acting",
+        "name": "Dick Rude",
+        "original_name": "Dick Rude",
+        "popularity": 0.4684,
+        "profile_path": "/Ac0Tq1zWRfhiav8dA9lBuxEpnqe.jpg",
+        "cast_id": 3,
+        "character": "Duke",
+        "credit_id": "52fe45a79251416c7505de4b",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 30488,
+        "known_for_department": "Acting",
+        "name": "Miguel Sandoval",
+        "original_name": "Miguel Sandoval",
+        "popularity": 1.3486,
+        "profile_path": "/v5tHxTkgOqcdWgjoEhUj0a50NIK.jpg",
+        "cast_id": 7,
+        "character": "Archie",
+        "credit_id": "52fe45a79251416c7505de5b",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6780,
+        "known_for_department": "Acting",
+        "name": "Vonetta McGee",
+        "original_name": "Vonetta McGee",
+        "popularity": 0.656,
+        "profile_path": "/wxJvtEoQatK2fUSKqMngkYIcxy4.jpg",
+        "cast_id": 28,
+        "character": "Marlene",
+        "credit_id": "52fe45a89251416c7505debf",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 47771,
+        "known_for_department": "Acting",
+        "name": "Richard Foronjy",
+        "original_name": "Richard Foronjy",
+        "popularity": 0.4801,
+        "profile_path": "/zNerBPOQawN4PxT35WmqwFd9PMu.jpg",
+        "cast_id": 29,
+        "character": "Plettschner",
+        "credit_id": "52fe45a89251416c7505dec3",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1018001,
+        "known_for_department": "Sound",
+        "name": "Bruce White",
+        "original_name": "Bruce White",
+        "popularity": 0.2069,
+        "profile_path": null,
+        "cast_id": 30,
+        "character": "Reverend Larry",
+        "credit_id": "52fe45a89251416c7505dec7",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 42525,
+        "known_for_department": "Acting",
+        "name": "Sue Kiel",
+        "original_name": "Sue Kiel",
+        "popularity": 0.5135,
+        "profile_path": null,
+        "cast_id": 37,
+        "character": "Ms. Magruder",
+        "credit_id": "5c0c5fc892514147aa0847ed",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 111872,
+        "known_for_department": "Acting",
+        "name": "Helen Martin",
+        "original_name": "Helen Martin",
+        "popularity": 0.8247,
+        "profile_path": "/vgx3N9pRkJIyw3xCflbbwQzw0hG.jpg",
+        "cast_id": 38,
+        "character": "Mrs. Parks",
+        "credit_id": "5c0c5fd9c3a368252308c933",
+        "order": 18
+      },
+      {
+        "adult": true,
+        "gender": 1,
+        "id": 98241,
+        "known_for_department": "Acting",
+        "name": "Angelique Pettyjohn",
+        "original_name": "Angelique Pettyjohn",
+        "popularity": 0.0,
+        "profile_path": "/jWUycuJJwbQceR5IIzGoC2CPZIB.jpg",
+        "cast_id": 39,
+        "character": "Repo Wife #2",
+        "credit_id": "5c0c602c9251414798089abf",
+        "order": 19
+      },
+      {
+        "adult": true,
+        "gender": 2,
+        "id": 104433,
+        "known_for_department": "Acting",
+        "name": "Con Covert",
+        "original_name": "Con Covert",
+        "popularity": 0.0,
+        "profile_path": "/nzVpdgGqgnRoiqBFSTCPbLv4FFp.jpg",
+        "cast_id": 40,
+        "character": "Harry Pace",
+        "credit_id": "5c0c604b0e0a2638cc092523",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1916,
+        "known_for_department": "Acting",
+        "name": "Biff Yeager",
+        "original_name": "Biff Yeager",
+        "popularity": 0.9923,
+        "profile_path": "/z74HHf0EsD7Lv5g2LJZrAGDUWiE.jpg",
+        "cast_id": 41,
+        "character": "Agent B",
+        "credit_id": "5f398a86c5840d00359be937",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1428708,
+        "known_for_department": "Acting",
+        "name": "Ed Pansullo",
+        "original_name": "Ed Pansullo",
+        "popularity": 0.1258,
+        "profile_path": null,
+        "cast_id": 42,
+        "character": "Agent E",
+        "credit_id": "5f398aad519bbb003371999f",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 164696,
+        "known_for_department": "Acting",
+        "name": "Jon St. Elwood",
+        "original_name": "Jon St. Elwood",
+        "popularity": 0.1098,
+        "profile_path": "/65ecqeVmP2rN4OpUAu64M4nnIP7.jpg",
+        "cast_id": 43,
+        "character": "Miner",
+        "credit_id": "5f398afe397df000359a2d9f",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 99848,
+        "known_for_department": "Acting",
+        "name": "David Chung",
+        "original_name": "David Chung",
+        "popularity": 0.4694,
+        "profile_path": null,
+        "cast_id": 44,
+        "character": "Sheriff",
+        "credit_id": "5f398b2715a4a10033020b80",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 45392,
+        "known_for_department": "Acting",
+        "name": "Cynthia Szigeti",
+        "original_name": "Cynthia Szigeti",
+        "popularity": 0.4254,
+        "profile_path": "/ov6fmxPmQFmc0UGrr4uc4oXo2IQ.jpg",
+        "cast_id": 45,
+        "character": "U.F.O. Lady",
+        "credit_id": "5f398b50c8f3c40035dc207d",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2058642,
+        "known_for_department": "Acting",
+        "name": "Jonathon Hugger",
+        "original_name": "Jonathon Hugger",
+        "popularity": 0.1131,
+        "profile_path": null,
+        "cast_id": 46,
+        "character": "Otto Dad",
+        "credit_id": "5f398b70c5840d00339cb398",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2198131,
+        "known_for_department": "Acting",
+        "name": "Dale Reynolds",
+        "original_name": "Dale Reynolds",
+        "popularity": 0.1714,
+        "profile_path": null,
+        "cast_id": 47,
+        "character": "Peason",
+        "credit_id": "5f398b907390c000376006d5",
+        "order": 27
+      },
+      {
+        "adult": true,
+        "gender": 1,
+        "id": 1922275,
+        "known_for_department": "Acting",
+        "name": "Dolores DeLuce",
+        "original_name": "Dolores DeLuce",
+        "popularity": 0.0,
+        "profile_path": "/xDBg5cIDBrwVKXF09rx9gQUNYK5.jpg",
+        "cast_id": 49,
+        "character": "Nurse",
+        "credit_id": "5f398bc8519bbb003272e2cf",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 85870,
+        "known_for_department": "Acting",
+        "name": "Luis Contreras",
+        "original_name": "Luis Contreras",
+        "popularity": 0.549,
+        "profile_path": "/xWM5f9ryzSM9CM09WWYxES0QNWE.jpg",
+        "cast_id": 51,
+        "character": "Mr. Humphries' Security Guard",
+        "credit_id": "5f398c1bc8f3c40034dc0266",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 31493,
+        "known_for_department": "Directing",
+        "name": "Alex Cox",
+        "original_name": "Alex Cox",
+        "popularity": 0.8742,
+        "profile_path": "/z6EfePu3eDjgvws8IiwzYqzD1Wr.jpg",
+        "cast_id": 52,
+        "character": "Carwash Attendant",
+        "credit_id": "5f398c3fc0ae3600356bf13c",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 82776,
+        "known_for_department": "Acting",
+        "name": "Michael Nesmith",
+        "original_name": "Michael Nesmith",
+        "popularity": 0.6584,
+        "profile_path": "/nhVOWojEJmuPl9jumBSa0t41zlu.jpg",
+        "cast_id": 53,
+        "character": "Rabbi",
+        "credit_id": "5f398c55c5840d00339cb56f",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956403,
+        "known_for_department": "Acting",
+        "name": "Steve Mattson",
+        "original_name": "Steve Mattson",
+        "popularity": 0.0347,
+        "profile_path": null,
+        "cast_id": 64,
+        "character": "Agent S",
+        "credit_id": "6013a03bccde04003f29ec86",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2840419,
+        "known_for_department": "Acting",
+        "name": "Thomas Boyd",
+        "original_name": "Thomas Boyd",
+        "popularity": 0.0576,
+        "profile_path": null,
+        "cast_id": 65,
+        "character": "Agent T",
+        "credit_id": "6013a1a7b5bc21003d97ba98",
+        "order": 33
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1893212,
+        "known_for_department": "Directing",
+        "name": "Charles Hopkins",
+        "original_name": "Charles Hopkins",
+        "popularity": 0.0502,
+        "profile_path": null,
+        "cast_id": 66,
+        "character": "Mr. Humphries",
+        "credit_id": "6013a26add83fa003d9f99a2",
+        "order": 34
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956406,
+        "known_for_department": "Acting",
+        "name": "Kelitta Kelly",
+        "original_name": "Kelitta Kelly",
+        "popularity": 0.0151,
+        "profile_path": null,
+        "cast_id": 67,
+        "character": "Delilah",
+        "credit_id": "6013a2b6e72fe80040ee7392",
+        "order": 35
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2956407,
+        "known_for_department": "Acting",
+        "name": "Varnum Honey",
+        "original_name": "Varnum Honey",
+        "popularity": 0.0041,
+        "profile_path": null,
+        "cast_id": 68,
+        "character": "Motorcycle Cop",
+        "credit_id": "6013a2df46f3540040b807ae",
+        "order": 36
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956412,
+        "known_for_department": "Acting",
+        "name": "Dorothy Bartlett",
+        "original_name": "Dorothy Bartlett",
+        "popularity": 0.0368,
+        "profile_path": null,
+        "cast_id": 69,
+        "character": "English Dustbin Lady",
+        "credit_id": "6013a4011511aa003e5083d7",
+        "order": 37
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956414,
+        "known_for_department": "Acting",
+        "name": "Sharon Gregg",
+        "original_name": "Sharon Gregg",
+        "popularity": 0.0253,
+        "profile_path": null,
+        "cast_id": 70,
+        "character": "Otto Mom",
+        "credit_id": "6013a44f1b70ae003c5e2207",
+        "order": 38
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1646202,
+        "known_for_department": "Art",
+        "name": "Jac McAnelly",
+        "original_name": "Jac McAnelly",
+        "popularity": 0.104,
+        "profile_path": null,
+        "cast_id": 71,
+        "character": "Pakman",
+        "credit_id": "6013a4b8e72fe80040ee758b",
+        "order": 39
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 994073,
+        "known_for_department": "Acting",
+        "name": "Jimmy Buffett",
+        "original_name": "Jimmy Buffett",
+        "popularity": 0.7092,
+        "profile_path": "/FJFdL1O3qzSOrdERFrCdimdXvz.jpg",
+        "cast_id": 48,
+        "character": "Additional Blond Agent",
+        "credit_id": "5f398bacc4f5520035012afc",
+        "order": 40
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956417,
+        "known_for_department": "Acting",
+        "name": "Shep Wickham",
+        "original_name": "Shep Wickham",
+        "popularity": 0.0163,
+        "profile_path": null,
+        "cast_id": 72,
+        "character": "Additional Blond Agent",
+        "credit_id": "6013a4ed99d5c3003e5a98bf",
+        "order": 41
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956418,
+        "known_for_department": "Acting",
+        "name": "Gregg Taylor",
+        "original_name": "Gregg Taylor",
+        "popularity": 0.0167,
+        "profile_path": null,
+        "cast_id": 73,
+        "character": "Additional Blond Agent",
+        "credit_id": "6013a50c458199003c2551d1",
+        "order": 42
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956420,
+        "known_for_department": "Acting",
+        "name": "Jon Fondy",
+        "original_name": "Jon Fondy",
+        "popularity": 0.0316,
+        "profile_path": null,
+        "cast_id": 74,
+        "character": "Additional Blond Agent",
+        "credit_id": "6013a5255b0714003ff3a64a",
+        "order": 43
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956421,
+        "known_for_department": "Acting",
+        "name": "Keith Miley",
+        "original_name": "Keith Miley",
+        "popularity": 0.0316,
+        "profile_path": null,
+        "cast_id": 75,
+        "character": "Additional Blond Agent",
+        "credit_id": "6013a52de72fe80040ee760f",
+        "order": 44
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956424,
+        "known_for_department": "Acting",
+        "name": "Michael Bennett",
+        "original_name": "Michael Bennett",
+        "popularity": 0.0511,
+        "profile_path": null,
+        "cast_id": 76,
+        "character": "Additional Blond Agent",
+        "credit_id": "6013a57c1511aa003e50857d",
+        "order": 45
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956425,
+        "known_for_department": "Acting",
+        "name": "Brad Jamieson",
+        "original_name": "Brad Jamieson",
+        "popularity": 0.0246,
+        "profile_path": null,
+        "cast_id": 77,
+        "character": "Additional Blond Agent",
+        "credit_id": "6013a59dd96c3c003e0cbb0d",
+        "order": 46
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956431,
+        "known_for_department": "Acting",
+        "name": "Janet Chan",
+        "original_name": "Janet Chan",
+        "popularity": 0.0482,
+        "profile_path": null,
+        "cast_id": 78,
+        "character": "Repo Wife #1",
+        "credit_id": "6013a6775ad76b004070d6f8",
+        "order": 47
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2956435,
+        "known_for_department": "Acting",
+        "name": "Logan Carter",
+        "original_name": "Logan Carter",
+        "popularity": 0.1029,
+        "profile_path": "/yUOiA8yeCS0wE4qYQQ8eyyaLeMa.jpg",
+        "cast_id": 80,
+        "character": "Repo Wife #3",
+        "credit_id": "6013a6a2ea84c7003dbf6968",
+        "order": 48
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1446008,
+        "known_for_department": "Acting",
+        "name": "Laura Sorrenson",
+        "original_name": "Laura Sorrenson",
+        "popularity": 0.1961,
+        "profile_path": null,
+        "cast_id": 81,
+        "character": "Repo Wife #4",
+        "credit_id": "6013a6c65b0714003ff3a9ca",
+        "order": 49
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 100799,
+        "known_for_department": "Acting",
+        "name": "George Sawaya",
+        "original_name": "George Sawaya",
+        "popularity": 0.541,
+        "profile_path": "/z45qaRI3GOb2BpqdNBPPMU6iV8.jpg",
+        "cast_id": 82,
+        "character": "First Repo Victim",
+        "credit_id": "6013a700ccde0400402bef65",
+        "order": 50
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956437,
+        "known_for_department": "Acting",
+        "name": "Connie Ponce",
+        "original_name": "Connie Ponce",
+        "popularity": 0.0,
+        "profile_path": null,
+        "cast_id": 83,
+        "character": "Repo Victim's Wife",
+        "credit_id": "6013a747dd83fa00409b2a11",
+        "order": 51
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2956439,
+        "known_for_department": "Acting",
+        "name": "Bob Ellis",
+        "original_name": "Bob Ellis",
+        "popularity": 0.0725,
+        "profile_path": null,
+        "cast_id": 84,
+        "character": "Soda Jerk",
+        "credit_id": "6013a876dd83fa003e996f28",
+        "order": 52
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956440,
+        "known_for_department": "Acting",
+        "name": "Quentin Gutierrez",
+        "original_name": "Quentin Gutierrez",
+        "popularity": 0.0671,
+        "profile_path": null,
+        "cast_id": 85,
+        "character": "Tow Truck Driver",
+        "credit_id": "6013a8b2c4f552003ff0d247",
+        "order": 53
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2956441,
+        "known_for_department": "Acting",
+        "name": "Richard Furukawa",
+        "original_name": "Richard Furukawa",
+        "popularity": 0.0102,
+        "profile_path": null,
+        "cast_id": 86,
+        "character": "Liquor Store Clerk #1",
+        "credit_id": "6013a8dc5ad76b004070dae4",
+        "order": 54
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956443,
+        "known_for_department": "Acting",
+        "name": "'Earthquake' Hesson",
+        "original_name": "'Earthquake' Hesson",
+        "popularity": 0.0235,
+        "profile_path": null,
+        "cast_id": 87,
+        "character": "Liquor Store Clerk #2",
+        "credit_id": "6013a92ac4f552003ff0d2d7",
+        "order": 55
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1112133,
+        "known_for_department": "Acting",
+        "name": "Keith Morris",
+        "original_name": "Keith Morris",
+        "popularity": 0.2847,
+        "profile_path": "/qwX58UbQrpmsaI8Rn2cAlb82Ctn.jpg",
+        "cast_id": 88,
+        "character": "Nightclub Band Member",
+        "credit_id": "6013a963b5bc21003d97c103",
+        "order": 56
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1348250,
+        "known_for_department": "Acting",
+        "name": "Greg Hetson",
+        "original_name": "Greg Hetson",
+        "popularity": 0.2249,
+        "profile_path": null,
+        "cast_id": 89,
+        "character": "Nightclub Band Member",
+        "credit_id": "6013a9acaafebd003e19f442",
+        "order": 57
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2426632,
+        "known_for_department": "Acting",
+        "name": "Chuck Biscuits",
+        "original_name": "Chuck Biscuits",
+        "popularity": 0.3217,
+        "profile_path": "/dboil6WuEpoWkdxFtmOQ7AQcyNi.jpg",
+        "cast_id": 90,
+        "character": "Nightclub Band Member",
+        "credit_id": "6013a9ffc8a2d40040f473bd",
+        "order": 58
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2956454,
+        "known_for_department": "Acting",
+        "name": "Earl Liberty",
+        "original_name": "Earl Liberty",
+        "popularity": 0.0388,
+        "profile_path": null,
+        "cast_id": 91,
+        "character": "Nightclub Band Member",
+        "credit_id": "6013aa6e5b07140040f38132",
+        "order": 59
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956456,
+        "known_for_department": "Acting",
+        "name": "Clyde Grimes",
+        "original_name": "Clyde Grimes",
+        "popularity": 0.0213,
+        "profile_path": null,
+        "cast_id": 92,
+        "character": "Scooter Guys Member",
+        "credit_id": "6013ab2d0e597b003f3a632f",
+        "order": 60
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2252499,
+        "known_for_department": "Art",
+        "name": "Chuck Askerneese",
+        "original_name": "Chuck Askerneese",
+        "popularity": 0.1792,
+        "profile_path": null,
+        "cast_id": 93,
+        "character": "Scooter Guys Member",
+        "credit_id": "6013ab59dd83fa003d9fa325",
+        "order": 61
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956459,
+        "known_for_department": "Acting",
+        "name": "Kevin Long",
+        "original_name": "Kevin Long",
+        "popularity": 0.0188,
+        "profile_path": null,
+        "cast_id": 94,
+        "character": "Scooter Guys Member",
+        "credit_id": "6013aba00e597b003f3a6488",
+        "order": 62
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956460,
+        "known_for_department": "Acting",
+        "name": "Jerry Miller",
+        "original_name": "Jerry Miller",
+        "popularity": 0.0025,
+        "profile_path": null,
+        "cast_id": 95,
+        "character": "Scooter Guys Member",
+        "credit_id": "6013abd6c3c891003d41f350",
+        "order": 63
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956461,
+        "known_for_department": "Acting",
+        "name": "Rob Lampron",
+        "original_name": "Rob Lampron",
+        "popularity": 0.0126,
+        "profile_path": null,
+        "cast_id": 96,
+        "character": "Scooter Guys Member",
+        "credit_id": "6013abf70e597b004139b759",
+        "order": 64
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956462,
+        "known_for_department": "Acting",
+        "name": "Josh Harris",
+        "original_name": "Josh Harris",
+        "popularity": 0.0257,
+        "profile_path": null,
+        "cast_id": 97,
+        "character": "Scooter Guys Member",
+        "credit_id": "6013ac2d3009aa0041b58823",
+        "order": 65
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956463,
+        "known_for_department": "Acting",
+        "name": "Herman Askerneese",
+        "original_name": "Herman Askerneese",
+        "popularity": 0.011,
+        "profile_path": null,
+        "cast_id": 98,
+        "character": "Scooter Guys Member",
+        "credit_id": "6013ac50028420003f2e317b",
+        "order": 66
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1754042,
+        "known_for_department": "Acting",
+        "name": "Kim Williams",
+        "original_name": "Kim Williams",
+        "popularity": 0.0411,
+        "profile_path": null,
+        "cast_id": 99,
+        "character": "Laundry Person",
+        "credit_id": "6013ac8846f3540041bb6106",
+        "order": 67
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956465,
+        "known_for_department": "Acting",
+        "name": "Michele Person",
+        "original_name": "Michele Person",
+        "popularity": 0.0159,
+        "profile_path": null,
+        "cast_id": 100,
+        "character": "Laundry Person",
+        "credit_id": "6013aca80816c7004082f60f",
+        "order": 68
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956466,
+        "known_for_department": "Acting",
+        "name": "Wally Cronin",
+        "original_name": "Wally Cronin",
+        "popularity": 0.0129,
+        "profile_path": null,
+        "cast_id": 101,
+        "character": "Doctor",
+        "credit_id": "6013acb4b5bc21003e9b41b3",
+        "order": 69
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1566344,
+        "known_for_department": "Directing",
+        "name": "Monona Wali",
+        "original_name": "Monona Wali",
+        "popularity": 0.0431,
+        "profile_path": null,
+        "cast_id": 102,
+        "character": "Nurse",
+        "credit_id": "6013acc90e597b00403b95b1",
+        "order": 70
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956468,
+        "known_for_department": "Acting",
+        "name": "Cosmo Mata",
+        "original_name": "Cosmo Mata",
+        "popularity": 0.0242,
+        "profile_path": null,
+        "cast_id": 103,
+        "character": "Bouncer",
+        "credit_id": "6013ad06aafebd003f19d824",
+        "order": 71
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 95484,
+        "known_for_department": "Acting",
+        "name": "Rodney Bingenheimer",
+        "original_name": "Rodney Bingenheimer",
+        "popularity": 0.2481,
+        "profile_path": "/fR63MA5HdwgYpgTsJXA2hlke5OX.jpg",
+        "cast_id": 50,
+        "character": "Club Owner",
+        "credit_id": "5f398bdb519bbb003473a309",
+        "order": 72
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1051834,
+        "known_for_department": "Acting",
+        "name": "Jorge Martínez",
+        "original_name": "Jorge Martínez",
+        "popularity": 0.3086,
+        "profile_path": "/igpPJ1UmWz1UtT0wxNTfOf3rwMO.jpg",
+        "cast_id": 104,
+        "character": "Tennis Player",
+        "credit_id": "6013ae393009aa003fb51e2a",
+        "order": 73
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2956477,
+        "known_for_department": "Acting",
+        "name": "Melanie Schloss",
+        "original_name": "Melanie Schloss",
+        "popularity": 0.0091,
+        "profile_path": null,
+        "cast_id": 105,
+        "character": "Tennis Player",
+        "credit_id": "6013ae6b458199003c256050",
+        "order": 74
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 67846,
+        "known_for_department": "Editing",
+        "name": "Nancy Richardson",
+        "original_name": "Nancy Richardson",
+        "popularity": 0.599,
+        "profile_path": null,
+        "cast_id": 106,
+        "character": "Tennis Player",
+        "credit_id": "6013ae99458199003c25609e",
+        "order": 75
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 31493,
+        "known_for_department": "Directing",
+        "name": "Alex Cox",
+        "original_name": "Alex Cox",
+        "popularity": 0.8742,
+        "profile_path": "/z6EfePu3eDjgvws8IiwzYqzD1Wr.jpg",
+        "credit_id": "52fe45a79251416c7505de51",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 31493,
+        "known_for_department": "Directing",
+        "name": "Alex Cox",
+        "original_name": "Alex Cox",
+        "popularity": 0.8742,
+        "profile_path": "/z6EfePu3eDjgvws8IiwzYqzD1Wr.jpg",
+        "credit_id": "52fe45a79251416c7505de57",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1017996,
+        "known_for_department": "Production",
+        "name": "Peter McCarthy",
+        "original_name": "Peter McCarthy",
+        "popularity": 0.1429,
+        "profile_path": null,
+        "credit_id": "52fe45a79251416c7505de61",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 82776,
+        "known_for_department": "Acting",
+        "name": "Michael Nesmith",
+        "original_name": "Michael Nesmith",
+        "popularity": 0.6584,
+        "profile_path": "/nhVOWojEJmuPl9jumBSa0t41zlu.jpg",
+        "credit_id": "52fe45a79251416c7505de67",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 196769,
+        "known_for_department": "Directing",
+        "name": "Jonathan Wacks",
+        "original_name": "Jonathan Wacks",
+        "popularity": 0.2826,
+        "profile_path": null,
+        "credit_id": "52fe45a79251416c7505de6d",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1632,
+        "known_for_department": "Camera",
+        "name": "Robby Müller",
+        "original_name": "Robby Müller",
+        "popularity": 0.3316,
+        "profile_path": "/1YeDTwdFQNxM6hDADl0bKfuX7Fx.jpg",
+        "credit_id": "52fe45a79251416c7505de73",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 66810,
+        "known_for_department": "Editing",
+        "name": "Dennis Dolan",
+        "original_name": "Dennis Dolan",
+        "popularity": 0.0974,
+        "profile_path": null,
+        "credit_id": "52fe45a79251416c7505de79",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1017997,
+        "known_for_department": "Art",
+        "name": "Cheryl Cutler",
+        "original_name": "Cheryl Cutler",
+        "popularity": 0.0469,
+        "profile_path": null,
+        "credit_id": "52fe45a79251416c7505de7f",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1017998,
+        "known_for_department": "Sound",
+        "name": "Steven Hufsteter",
+        "original_name": "Steven Hufsteter",
+        "popularity": 0.1222,
+        "profile_path": null,
+        "credit_id": "52fe45a79251416c7505de85",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 53763,
+        "known_for_department": "Acting",
+        "name": "Tito Larriva",
+        "original_name": "Tito Larriva",
+        "popularity": 0.7804,
+        "profile_path": "/fs5yxJAYBXCQU4ovIGGZhtbVJUm.jpg",
+        "credit_id": "52fe45a79251416c7505de8b",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1017999,
+        "known_for_department": "Art",
+        "name": "Lynda Burbank",
+        "original_name": "Lynda Burbank",
+        "popularity": 0.1003,
+        "profile_path": null,
+        "credit_id": "52fe45a79251416c7505de91",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1018000,
+        "known_for_department": "Art",
+        "name": "J. Rae Fox",
+        "original_name": "J. Rae Fox",
+        "popularity": 0.1356,
+        "profile_path": null,
+        "credit_id": "52fe45a79251416c7505de97",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1395290,
+        "known_for_department": "Directing",
+        "name": "Sharron Reynolds-Enriquez",
+        "original_name": "Sharron Reynolds-Enriquez",
+        "popularity": 0.2699,
+        "profile_path": null,
+        "credit_id": "564283dac3a3686a66000e21",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1378209,
+        "known_for_department": "Directing",
+        "name": "Brenda Weisman",
+        "original_name": "Brenda Weisman",
+        "popularity": 0.1499,
+        "profile_path": null,
+        "credit_id": "564283e9c3a3686a58000ff2",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1530166,
+        "known_for_department": "Sound",
+        "name": "Kathy Nelson",
+        "original_name": "Kathy Nelson",
+        "popularity": 0.4451,
+        "profile_path": null,
+        "credit_id": "56428413c3a3686a58000ffe",
+        "department": "Sound",
+        "job": "Music Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 151663,
+        "known_for_department": "Crew",
+        "name": "Eddie Hice",
+        "original_name": "Eddie Hice",
+        "popularity": 0.3594,
+        "profile_path": "/flL90ZTRxCHSJ6ADSD899n4vtpO.jpg",
+        "credit_id": "564284b0c3a3686a53000ed6",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 13604,
+        "known_for_department": "Acting",
+        "name": "Iggy Pop",
+        "original_name": "Iggy Pop",
+        "popularity": 1.6555,
+        "profile_path": "/kZwFoGujhS3D39R1uyuyNbgSPr0.jpg",
+        "credit_id": "66258e02b2681f0160722bdc",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1017999,
+        "known_for_department": "Art",
+        "name": "Lynda Burbank",
+        "original_name": "Lynda Burbank",
+        "popularity": 0.1003,
+        "profile_path": null,
+        "credit_id": "66258e2e221ba6017c14b4ef",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1338375,
+        "known_for_department": "Crew",
+        "name": "Robbie Knott",
+        "original_name": "Robbie Knott",
+        "popularity": 0.14,
+        "profile_path": null,
+        "credit_id": "66258e8062f3350164d88b09",
+        "department": "Crew",
+        "job": "Special Effects"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2496811,
+        "known_for_department": "Crew",
+        "name": "Danny Costa",
+        "original_name": "Danny Costa",
+        "popularity": 0.3008,
+        "profile_path": null,
+        "credit_id": "66258ee863d937014a7167df",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2840419,
+        "known_for_department": "Acting",
+        "name": "Thomas Boyd",
+        "original_name": "Thomas Boyd",
+        "popularity": 0.0576,
+        "profile_path": null,
+        "credit_id": "66258ef262f3350164d88b18",
+        "department": "Crew",
+        "job": "Stunt Double"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12772,
+        "known_for_department": "Crew",
+        "name": "Rick Barker",
+        "original_name": "Rick Barker",
+        "popularity": 0.321,
+        "profile_path": "/c9TxrxFyyy9RF5LfhpkkFO7kEhW.jpg",
+        "credit_id": "66258f0063d9370164723236",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1574696,
+        "known_for_department": "Acting",
+        "name": "Fred Scheiwiller",
+        "original_name": "Fred Scheiwiller",
+        "popularity": 0.2617,
+        "profile_path": null,
+        "credit_id": "66258f0acb6db50186af906a",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 9569,
+        "known_for_department": "Crew",
+        "name": "Rick Seaman",
+        "original_name": "Rick Seaman",
+        "popularity": 0.4079,
+        "profile_path": null,
+        "credit_id": "66258f13221ba6017c14b530",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2725371,
+        "known_for_department": "Crew",
+        "name": "Michael Sinclair Walter",
+        "original_name": "Michael Sinclair Walter",
+        "popularity": 0.1341,
+        "profile_path": null,
+        "credit_id": "66258f27221ba6017c14b53a",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 999709,
+        "known_for_department": "Crew",
+        "name": "Harry Wowchuk",
+        "original_name": "Harry Wowchuk",
+        "popularity": 0.2987,
+        "profile_path": null,
+        "credit_id": "66258f41cb5c8e018740ce9e",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2889,
+        "known_for_department": "Sound",
+        "name": "Richard Beggs",
+        "original_name": "Richard Beggs",
+        "popularity": 0.2921,
+        "profile_path": null,
+        "credit_id": "66258f58af9590017d69394b",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1546875,
+        "known_for_department": "Sound",
+        "name": "Christopher Flick",
+        "original_name": "Christopher Flick",
+        "popularity": 0.513,
+        "profile_path": null,
+        "credit_id": "66258f622dda890164e11a46",
+        "department": "Sound",
+        "job": "Assistant Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1335122,
+        "known_for_department": "Sound",
+        "name": "Donald Flick",
+        "original_name": "Donald Flick",
+        "popularity": 0.3361,
+        "profile_path": null,
+        "credit_id": "66258f7563e6fb017efc2b4a",
+        "department": "Sound",
+        "job": "Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2686660,
+        "known_for_department": "Sound",
+        "name": "Kim Fowler",
+        "original_name": "Kim Fowler",
+        "popularity": 0.0522,
+        "profile_path": null,
+        "credit_id": "66258f7fcb5c8e01643f9bc7",
+        "department": "Sound",
+        "job": "Foley Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1269306,
+        "known_for_department": "Sound",
+        "name": "Warren Hamilton Jr.",
+        "original_name": "Warren Hamilton Jr.",
+        "popularity": 0.2264,
+        "profile_path": null,
+        "credit_id": "66258f93cb5c8e01643f9bce",
+        "department": "Sound",
+        "job": "Supervising Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 68127,
+        "known_for_department": "Editing",
+        "name": "Bonnie Koehler",
+        "original_name": "Bonnie Koehler",
+        "popularity": 0.2899,
+        "profile_path": null,
+        "credit_id": "66258fbf62f335017dd9ceb4",
+        "department": "Sound",
+        "job": "ADR Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1399141,
+        "known_for_department": "Sound",
+        "name": "Michael Minkler",
+        "original_name": "Michael Minkler",
+        "popularity": 0.7155,
+        "profile_path": null,
+        "credit_id": "66258fc9b9a0bd0147d461c3",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2053738,
+        "known_for_department": "Sound",
+        "name": "Steve R. Nelson",
+        "original_name": "Steve R. Nelson",
+        "popularity": 0.213,
+        "profile_path": "/yLpUyQ0Qeoy0ION6hTK1fz6cZhY.jpg",
+        "credit_id": "66258ff162f3350164d88b53",
+        "department": "Sound",
+        "job": "Production Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1378201,
+        "known_for_department": "Sound",
+        "name": "John Post",
+        "original_name": "John Post",
+        "popularity": 0.1446,
+        "profile_path": null,
+        "credit_id": "66258ffbcb5c8e014a3ec9ba",
+        "department": "Sound",
+        "job": "Foley Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1629423,
+        "known_for_department": "Sound",
+        "name": "Philip Rogers",
+        "original_name": "Philip Rogers",
+        "popularity": 0.2011,
+        "profile_path": null,
+        "credit_id": "66259007af9590017d69398a",
+        "department": "Sound",
+        "job": "Sound Recordist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 9645,
+        "known_for_department": "Camera",
+        "name": "Greg Gardiner",
+        "original_name": "Greg Gardiner",
+        "popularity": 0.2786,
+        "profile_path": "/hWs1ZgyIHgFZwvifHcB97fGdVSt.jpg",
+        "credit_id": "66259022e894a6014a3a0441",
+        "department": "Lighting",
+        "job": "Gaffer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1559512,
+        "known_for_department": "Camera",
+        "name": "Martin J. Layton",
+        "original_name": "Martin J. Layton",
+        "popularity": 0.1787,
+        "profile_path": null,
+        "credit_id": "66259033197de401642a9685",
+        "department": "Camera",
+        "job": "First Assistant Camera"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1327595,
+        "known_for_department": "Camera",
+        "name": "Daniel Hainey",
+        "original_name": "Daniel Hainey",
+        "popularity": 0.0711,
+        "profile_path": null,
+        "credit_id": "66259048197de401642a968b",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1604352,
+        "known_for_department": "Art",
+        "name": "Robert Dawson",
+        "original_name": "Robert Dawson",
+        "popularity": 0.381,
+        "profile_path": null,
+        "credit_id": "66259070cb6db50149ad6d91",
+        "department": "Art",
+        "job": "Main Title Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 103570,
+        "known_for_department": "Crew",
+        "name": "Roger George",
+        "original_name": "Roger George",
+        "popularity": 0.1251,
+        "profile_path": null,
+        "credit_id": "64cbbde278570e00c7c7f578",
+        "department": "Crew",
+        "job": "Special Effects"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 55164,
+        "known_for_department": "Production",
+        "name": "Gerald T. Olson",
+        "original_name": "Gerald T. Olson",
+        "popularity": 0.119,
+        "profile_path": null,
+        "credit_id": "5f398ca6a3b5e60034f04eed",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 547,
+        "known_for_department": "Production",
+        "name": "Victoria Thomas",
+        "original_name": "Victoria Thomas",
+        "popularity": 0.6297,
+        "profile_path": "/rlZzeWW7LDeN4cRaQFP6aso7mfw.jpg",
+        "credit_id": "5f398ce3a3b5e60036ec4242",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1927151,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Sharon Francis",
+        "original_name": "Sharon Francis",
+        "popularity": 0.1238,
+        "profile_path": null,
+        "credit_id": "5f398d24c4f55200320134ab",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1569468,
+        "known_for_department": "Production",
+        "name": "Allen Alsobrook",
+        "original_name": "Allen Alsobrook",
+        "popularity": 0.1267,
+        "profile_path": null,
+        "credit_id": "5f398d3d46aed40036603abf",
+        "department": "Production",
+        "job": "Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1571649,
+        "known_for_department": "Directing",
+        "name": "Betsy Magruder",
+        "original_name": "Betsy Magruder",
+        "popularity": 0.0757,
+        "profile_path": null,
+        "credit_id": "5f398d55c8f3c40035dc27a7",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1610255,
+        "known_for_department": "Directing",
+        "name": "Rip Murray",
+        "original_name": "Rip Murray",
+        "popularity": 0.3174,
+        "profile_path": null,
+        "credit_id": "5f398d8046aed4003560bde3",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1341130,
+        "known_for_department": "Art",
+        "name": "Douglas Dick",
+        "original_name": "Douglas Dick",
+        "popularity": 0.0832,
+        "profile_path": null,
+        "credit_id": "5f398d97397df00033990aa2",
+        "department": "Art",
+        "job": "Construction Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1403085,
+        "known_for_department": "Art",
+        "name": "Douglas Fox",
+        "original_name": "Douglas Fox",
+        "popularity": 0.2001,
+        "profile_path": null,
+        "credit_id": "5f398db2c5840d00329f07c5",
+        "department": "Art",
+        "job": "Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 65678,
+        "known_for_department": "Directing",
+        "name": "John Lafia",
+        "original_name": "John Lafia",
+        "popularity": 0.4676,
+        "profile_path": "/qbs77g149SJUWlXhPGJR1rPsnka.jpg",
+        "credit_id": "5f398dc8c0ae3600346bdd07",
+        "department": "Art",
+        "job": "Leadman"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2057059,
+        "known_for_department": "Art",
+        "name": "Ron Seigel",
+        "original_name": "Ron Seigel",
+        "popularity": 0.2054,
+        "profile_path": null,
+        "credit_id": "5f398ddf46aed40034611bac",
+        "department": "Art",
+        "job": "Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1476557,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Theda DeRamus",
+        "original_name": "Theda DeRamus",
+        "popularity": 0.0494,
+        "profile_path": null,
+        "credit_id": "686a771bd489a9c32a53f9fd",
+        "department": "Costume & Make-Up",
+        "job": "Costume Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10629,
+        "known_for_department": "Art",
+        "name": "William Cruse",
+        "original_name": "William Cruse",
+        "popularity": 0.2555,
+        "profile_path": null,
+        "credit_id": "686a777b8a675c21b2702929",
+        "department": "Visual Effects",
+        "job": "Visual Effects"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 6149,
+        "name": "police"
+      },
+      {
+        "id": 592,
+        "name": "capitalism"
+      },
+      {
+        "id": 10123,
+        "name": "dark comedy"
+      },
+      {
+        "id": 4470,
+        "name": "punk rock"
+      },
+      {
+        "id": 8201,
+        "name": "satire"
+      },
+      {
+        "id": 9887,
+        "name": "surrealism"
+      },
+      {
+        "id": 9951,
+        "name": "alien"
+      },
+      {
+        "id": 9741,
+        "name": "radioactivity"
+      },
+      {
+        "id": 3681,
+        "name": "economy"
+      },
+      {
+        "id": 9738,
+        "name": "ufo"
+      },
+      {
+        "id": 10410,
+        "name": "conspiracy"
+      },
+      {
+        "id": 10907,
+        "name": "consumerism"
+      },
+      {
+        "id": 12670,
+        "name": "los angeles, california"
+      },
+      {
+        "id": 14760,
+        "name": "scientist"
+      },
+      {
+        "id": 160327,
+        "name": "nonconformism"
+      },
+      {
+        "id": 164861,
+        "name": "repossession"
+      },
+      {
+        "id": 183573,
+        "name": "genre bending"
+      },
+      {
+        "id": 208289,
+        "name": "1980s"
+      },
+      {
+        "id": 225012,
+        "name": "satirical"
+      },
+      {
+        "id": 303822,
+        "name": "car trunk"
+      },
+      {
+        "id": 309974,
+        "name": "absurd"
+      },
+      {
+        "id": 331608,
+        "name": "anti-authoritarianism"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "A down and out young punk gets a job working with a seasoned repo man, but what awaits him in his new career is a series of outlandish adventures revolving around aliens, the CIA, and a most wanted '64 Chevy.",
+          "runtime": 92,
+          "tagline": "It’s 4 a.m. Do you know where your car is?",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "Efter at have mistet sin kæreste, sit job og sin opsparing, får Otto et arbejde hos et firma der beslaglægger ejendele fra dårlige betalere, som assistent for den besynderlige Bud, og bliver trukket ind i en skæv verden og bliver introduceret til de typer der lever der.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Otto e Bud, que têm por trabalho recuperar bens que não foram pagos a bancos, envolvem-se numa série de complicações com agentes governamentais, bandidos, e grupos de observadores de OVNIs para recuperar um Chevrolet de 1964 que guarda um segredo inaudito.",
+          "runtime": 92,
+          "tagline": "",
+          "title": "O Clandestino"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Repo Man nedir? Yasadışı bir suç örgütü müdür? Ya da \"punk hayat tarzı\" yaşamayı seçen gençler için en münasip bir meslek midir? Otto'ya sorarsanız ikinci şıktır. Otto, alternatif hayat tarzıyla en uyumlu işi idame ettirmektedir: Oto hırsızlığı! En az kendisi kadar \"pislik\" arkadaşı Bud'ın önerisiyle girdiği bu yol, kentte aynı mesleği paylaştığı diğer Repo Man'ler ile gireceği rekabet ile giderek hızlanır. Ancak 1964 model bir Chevrolet Malibu arayan Bud ve Otto'yu bir sürpriz beklemektedir. Ayrıca araba, FBI ajanı bir kadın ve ekibi tarafından da aranmaktadır.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Zorlu Yarış"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Kultovní americká akční sci-fi komedie Repo Man, u nás téměř neznámá, je divoká jízda, kterou mnozí označují za jeden z vrcholů punkové filmové produkce. V jejím středu stojí otrhaný rocker Otto, kterému už leze krkem konzumní život a skládání krabic v supermarketu, a proto se rozhodne vykašlat se na budoucnost, odejít ze zaměstnání a přijmout poněkud nekonvenční džob vymahače nezaplacených pohledávak. Ale to zdaleka nemá ponětí, co ho v jeho nové práci čeká. Takzvaní „Repo Mani“ žijí v džungli, kde nic nedává smysl, všichni si jdou po krku, všude vládne konspirace a do jejich života zjevně zasahují jakési zvláštní kosmické síly, o jejichž existenci Otto dříve četl jen na prvních stránkách záhadologických časopisů. Přesto je nutné se v tomto bizarním světě rychle zorientovat a začít se starat o první nedobrovolné zákazníky. Přičemž i ti mají, stejně jako náklady jejich zabavovaných aut, k normálnosti často opravdu daleko.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Repo Man"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Le imprese di alcuni addetti al recupero di auto tenute da acquirenti morosi si mescolano a intrighi di scienziati impazziti, Cia, avvistatrici di Ufo e fenomeni di radioattività.",
+          "runtime": 93,
+          "tagline": "Sono le 4 del mattino. Sai dov'è la tua macchina?",
+          "title": "Repo Man - Il recuperatore"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "I 1980-talets ruffiga Los Angeles får den unge punkaren Otto jobb som \"repo man\" – en som återtar bilar för personer som missat avbetalningarna – och lärs upp av veteranen Bud. En dag får firman löfte om en stor belöning om man hittar en viss Chevrolet med något mystiskt i bagageluckan.",
+          "runtime": 92,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Otto, un joven que acaba de perder su trabajo, decide que quiere vivir todo tipo de aventuras. Casualmente, se verá implicado en una investigación del gobierno sobre una extraña sustancia que provoca extraños efectos en aquellos que la observan.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Repo Man (El recuperador)"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "作为1980年代最纯粹的邪典经典之一，亚历克斯·考克斯这部独树一帜的科幻喜剧中，永远迷人的哈里·迪恩·斯坦顿饰演洛杉矶荒凉街区里饱经风霜的追讨者，艾米利奥·艾斯特维兹饰演他收留的虚无主义中产朋克青年。当两人卷入追讨一辆带有高额悬赏的神秘超现实雪佛兰马利布时，这份工作远超预期。影片以八十年代初洛杉矶朋克乐巅峰原声为底色，这部脏兮兮的荒诞奥德赛，亦是对里根总统内外政策的尖锐政治讽喻。[标准收藏]",
+          "runtime": 0,
+          "tagline": "",
+          "title": "追讨者"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Otto est un punk à qui rien ne sourit. Alors qu'il vient de perdre son travail, sa petite-amie le quitte pour un autre. Perdu, le jeune homme erre dans Los Angeles et fait la connaissance de Bud qui lui propose de travailler pour lui. Désormais, Otto est un Repo Man, repreneur chargé de récupérer les voitures impayées...",
+          "runtime": 92,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Das ist der verrückteste Film, den Sie je gesehen haben.  „Repro Man“ ist die Geschichte von Otto, eines jungen Punkers aus Los Angeles, der sich von dem versoffenen Bud anwerben läßt, um als Repro Man im Auftrag von Kreditinstituten die Autos zu klauen, für die noch Raten zu zahlen sind. Es ist ein schmutziger und gefährlicher Job, und als die beiden für die Wiederbeschaffung eines alten Chevrolet 20.000 Dollar versprochen bekommen, wittern sie sofort Unheil …",
+          "runtime": 92,
+          "tagline": "Ich heisse Otto und bin 18. Ich hab' 'nen geilen Job. Ich klaue Autos, legal. Wenn Du Deine Raten nicht zahlst, hol' ich Deine Karre ab. Man kann 'ne Menge erleben als Repo-Man. Manchmal fast zuviel.",
+          "title": "Repoman"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Сердитый молодой парень с серьгой в ухе, уволенный из супермаркета за неуживчивый характер и незамысловатую привычку посылать всех на три буквы, знакомится с экспроприатором, и это меняет его судьбу. Эти люди должны возвращать купленные в рассрочку автомобили, если покупатели прекращают выплачивать взносы, что сопряжено зачастую с опасностью. Но не это главное. ФБР разыскивает автомобиль «Шевроле Малибу», в багажнике которого лежит радиоактивный труп инопланетянина. Всякий, открывший багажник, превратится в пепел. Бригада экспроприаторов начинает охоту за опасной машиной, за рулём которой — физик-ядерщик…",
+          "runtime": 92,
+          "tagline": "",
+          "title": "Конфискатор"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Otto egyazon napon veszíti el az állását és a barátnőjét. Nem nagyon tud mit kezdeni magával, magányosan járja Los Angeles utcáit. Hamarosan összeismerkedik Buddal, aki \"behajtás\"-sal keresi a kenyerét, vagyis visszaszerzi a kocsit attól, aki nem fizeti a számláját. Otto hamarosan Los Angeles legnagyobb és legügyesebb \"behajtó\" bandájának, a Segítő Kezeknek lesz a tagja. Egyik nap találkozik Leilával, aki négy földönkívüli tetemének visszaszerzésével bízza meg. Az idegenek egy Chevy Malibu csomagtartójában vannak.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Segítő kezek"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "http://www.alexcox.com/dir_repoman.htm",
+          "overview": "Ο πάνκης Ότο χτυπάει έναν συνάδελφο του και χάνει τη δουλειά του, την ίδια μέρα που θα φύγει και η κοπέλα του. Αφού θα ανακαλύψει και ότι οι γονείς του έκαναν δωρεά τα δίδακτρα για το κολέγιο του, θα στρατολογηθεί από έναν περίεργο πράκτορα αυτοκινήτων. Μαζί θα μπει και στον κόσμο του εγκλήματος",
+          "runtime": 92,
+          "tagline": "Είναι 4 π.μ., ξέρεις που είναι το αυτοκίνητο σου;",
+          "title": "Η Λάμψη που Σκοτώνει"
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "מעשה במעקלי מכוניות מטעם חברת ביטוח, שהם אנשים מאוד לא נחמדים (בלשון המעטה). אמיליו אסטבז מתגלגל איכשהו לעניין, ויחד עם הארי דין סטנטון הקשוח תר אחרי שברולט 64'. אותה מכונית, שיש בתוכה כלי המדיף ניחוחות רדיואקטיביים, וסוחבת עימה סיפור אהבה ויצור מכוכב אחר. הכל מגיע לשיא בלילה פנקיסטי אלים, שזכה לביטוי קולנועי הולם עם מצלמתו של רובי מילר הכישרוני (סרטיו של ונדרס ו\"לשבור את הגלים\"), ולביטוי מוסיקלי הולם. איגי פופ סיפק את שיר הפתיחה.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "המעקלים"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Otto neemt ontslag van zijn baan bij de groentezaak. Hij raakt bevriend met een 'Reposession Man' en raakt aangetrokken tot het beroep. Tegelijkertijd wordt een pakje uit een overheidslab meegenomen. Het pakje heeft vreemde effecten op iedereen die het ziet en het is verstopt in een auto waar de overheid veel geld voor over heeft...",
+          "runtime": 92,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Em Los Angeles um jovem é contratado para trabalhar como repo man (repossessor), ou seja, sua função é recuperar carros que não foram integralmente pagos. Em uma de suas missões acaba se envolvendo com um cientista louco, que roubou quatro alienígenas de uma base americana e os colocou na mala do seu carro. Quando uma pessoa abre o porta-malas, simplesmente se desintegra.",
+          "runtime": 92,
+          "tagline": "São 4 da manhã. Você sabe onde está seu carro?",
+          "title": "Repo Man: A Onda Punk"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Otto, młody człowiek, który właśnie stracił pracę, decyduje się na przeżycie wielkiej przygody. Przypadkowo zostanie wplątany w rządowe śledztwo w sprawie dziwnej substancji, która wywołuje niesamowite skutki u tych, którzy ją obserwują ...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Komornicy"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "마트에서 해고되고 여자친구마저 떠난 펑크 청년 오토는 로스앤젤레스 거리를 떠돌다가 낯선 남자 버드의 부탁으로 자동차를 옮겨 준다. 그것이 할부금을 갚지 못한 사람의 차를 회수하는 일이었음을 알게 된 그는 생계를 위해 압류 회사에 들어간다. 버드에게 거친 현장의 요령을 배우던 중, 낡은 쉐보레 말리부 한 대에 이만 달러의 현상금이 걸린다. 우연히 차에 태운 레일라는 그 트렁크 안에 외계 존재가 있다며 사진을 보여 주고, 정부 요원들도 같은 차를 찾아 움직인다. 경쟁 압류업자와 오토의 옛 친구들까지 뒤엉키면서, 평범해 보이는 자동차는 도시 곳곳에서 주인을 바꾸어 간다. 돈이 궁했던 신참에게 이번 일의 가장 까다로운 조건은 트렁크를 함부로 열지 않는 것이다.",
+          "runtime": 92,
+          "tagline": "",
+          "title": "리포 맨"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "レポマン"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "Mladi Otto zaposli se u agenciji koja plijeni automobile neplatišama i koja dobiva specijalan zadatak ući u trag Chevrolet Malibuu iz 1964. godine, u čijem prtljažniku pomaknuti znanstvenik vozi tajanstveni teret koji je otuđio iz tajnog vladina laboratorija. Istodobno, Otto upozna djevojku Leilu, koja je također povezana s tim zbivanjima, te svjedoči prepuštanju kriminalnim vodama svojih prijatelja punkera, Debbie, Dukea i Archieja.",
+          "runtime": 0,
+          "tagline": "Mladi punker započinje karijeru utjerivača dugova",
+          "title": "Utjerivač dugova"
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "Kulttielokuva punkkarista, joka löytää kutsumuksensa autojen takavarikoijana ja törmää sitten vuoden 1964 Chevy Malibun takakontista löytyvään salaliittoon.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Сердитий хлопець з сережкою у вусі, звільнений з супермаркету за важкий характер і нехитру звичку посилати всіх на три букви, знайомиться з конфіскатором, і це змінює його життя. Ці люди повинні вилучати куплені в розстрочку автомобілі, якщо покупці припиняють виплачувати внески. ФБР розшукує автомобіль «Шевроле-Малібу», в багажнику якого лежить радіоактивний труп інопланетянина. Всякий, хто відкрив багажник, перетворюється на попіл. Дві конкуруючі бригади конфіскаторів починають полювання на небезпечну машину, за кермом якої - фізик-ядерник.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Конфіскатор"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "這部迎合美國知識份子口味的影片一上市，即蠃得了美國公眾的一致好評。導演本人亦藉此一舉成名．該片講述由斯坦頓飾演的洛杉磯青年奧圖，他在失去工作之後，協助一個思想極為頑固的老頭賣舊汽車，從而引發一聯串情節離奇的事件。此片以其新穎獨特的手法生動勾畫出洛杉磯不同類型文化的人物形象，節奏明快，影像鮮明，深具時代藝術電影色彩。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "追討者"
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "homepage": "",
+          "overview": "Ото Медли је млади лосанђелески панк рокер који након губитка посла у супермаркету и тешког разочарања у пријатеље случајно упознаје Буда, искусног агента за заплину имовине. Буд му нуди брзу зараду, па Ото улази у суров и бизаран свет одузимања аутомобила од дужника који не плаћају своје рачуне. Његова свакодневица постаје хаотични вихор јурњаве и уличних обрачуна, али све поприма надреалну димензију када се у gradu појави мистериозни Chevrolet Malibu из 1964. године. За овим конкретним возилом очајнички трагају тајни владини агенти, НЛО ентузијасти, али и ривалски криминалци, јер се у његовом пртљажнику крије смртоносни и ванземаљски радиоактивни терет који лако може да спржи сваког ко му се приближи.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Репо Ман"
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "شاب بائس من فتيان البانك يحصل على عمل مع محترف مخضرم في استرداد السيارات المرهونة، لكن ما ينتظره في مهنته الجديدة سلسلة من المغامرات الغريبة التي تدور حول كائنات فضائية ووكالة الاستخبارات المركزية وسيارة شيفروليه طراز 1964 مطلوبة بشدة.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "AR",
+        "title": "El reclamador",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "BR",
+        "title": "Repo Man - A Onda Punk",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "La mort en prime",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "GR",
+        "title": "I lampsi pou skotonei",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "GR",
+        "title": "Paizontas me ton kindyno",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "HU",
+        "title": "Segítő kezek",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "IT",
+        "title": "Repo Man: Il Recuperatore",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "PL",
+        "title": "Handlarz",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "PT",
+        "title": "O Clandestino",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RS",
+        "title": "Zaplenjivač",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "TR",
+        "title": "Zorlu Yaris",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RU",
+        "title": "Конфискатор",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "JP",
+        "title": "レポマン",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0087995",
+    "wikidata_id": "Q1280565",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5K5oPo1NJrAVUeaPzcXFH13Xplo.jpg",
+        "vote_average": 6.312,
+        "vote_count": 8,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/koWJdu2Yi7craMPUhgc8l5qO0gc.jpg",
+        "vote_average": 4.722,
+        "vote_count": 9,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 844,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hsNjq0tU8pXEdKeDTNDoYXvvYVB.jpg",
+        "vote_average": 4.154,
+        "vote_count": 13,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1125,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3nR56BtxCsmJPMiFaD1MLUEDhbz.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yd6T3AkId1r4JrvGuTweCr2bpFV.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2wnpntszENat3OKeGUqqMv33eZ4.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zSej8yzNKAhLYIV7Sox9PMryIlf.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kLuQg6sHBiXSjVvVrHCWeXiXhAi.jpg",
+        "vote_average": 2.542,
+        "vote_count": 4,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/p8dOn15Km28pjPwxyfwKwIwmkfL.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xoPFmvBGycoksXIjUlbevFUYhXD.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/d3Gq3mzNbwVngLwuq3K1FXZObWg.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sd6B6Ec67nRP40VLe57vpnbvgN1.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qn0ol3lB7WSxoknlMCiI7miRj3q.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yMVNBD8N3jRZl6r7dIZGsoCvMri.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hzQ5k4NrwjafVCWSHG8r6wjEfSE.jpg",
+        "vote_average": 1.562,
+        "vote_count": 8,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2F9zQDXdhJ6xfbyMMVSgY7vc0GC.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/srcRIZzlfwPNI5CzFVQf8LuWXAu.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/uiQswjUJK45xfuyjwSrBsUVMsO6.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2150,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rT9TlaHREwIT9mxWeMFlRDmf26z.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 3822
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/orBSkRNFtgW3a1dNIUDGh6g5cJz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 974,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aXAaGHx5Zk3y8QoiBcXbj6PTl6X.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1732
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/14SKusz9ULJ2a1ZSvCmB8iWyzV5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1118,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vTtATwrtkntUrUHRLVQ1iYEWszY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1988
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8vpFNTcehnT2bXpDiMJOYvMFhUQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mjxARwWBd9ndLrZeBFNeX2HJVMg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xHUjF5ARv1nYIJrrJQy16afqDUu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lOI1bND55SvAH4KNj0YNgywwASC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/re7VlzYiszDpRM1i6DkiFaE1gGx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/n9N8IrIEZpZoxRS3KkyvPSK42Yr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5ld5zNGa2WGPEfh5scX43dyWTf2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xSUXietDL65OsVyrnxt2mKdfShX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7BacwEsJhoeXHsN4kuqxYqR1ho9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zJw4Wmwk5Yr0zd9voDTDiyBcQ3j.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jAcjil4rSRDgrzROvOe7yhio1Tm.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eL1apdwg8WBpqAbYlcuUbRyr2Mo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2560
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.215,
+        "height": 884,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/brEz9cdqepoNt2n7RK5z1SflzQb.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1074
+      },
+      {
+        "aspect_ratio": 1.215,
+        "height": 884,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7dUQMaCkasuZ705iK2ul58ZI6bG.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1074
+      },
+      {
+        "aspect_ratio": 2.076,
+        "height": 301,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/sqrc0zDzlJi2m0dGf6ZwLHfWQud.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 625
+      },
+      {
+        "aspect_ratio": 1.124,
+        "height": 290,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bsjBpCJEI15Qaig6GDN7tZirjxK.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 326
+      },
+      {
+        "aspect_ratio": 3.419,
+        "height": 468,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/m6gC8maMfkOZ4LW0IVlq6VoILjX.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1600
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bjuu5UceuVUNUjnOC2fBzL3hZKC.jpg",
+        "vote_average": 7.19,
+        "vote_count": 7,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1600,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9xsOilxwYiaYg2Bjbdf2fkGVwTG.jpg",
+        "vote_average": 5.928,
+        "vote_count": 14,
+        "width": 1067
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qtiUcFWN3ZiuWtJ4WZ8nNhpBmpK.jpg",
+        "vote_average": 5.786,
+        "vote_count": 7,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1H9qUTymhZnihUQ4bfZ82IATauL.jpg",
+        "vote_average": 4.818,
+        "vote_count": 11,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2560,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/o4ebvSc2rWuwULA2RJQ6ap3S7xI.jpg",
+        "vote_average": 4.722,
+        "vote_count": 9,
+        "width": 1707
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2250,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/73p6dIIPLT4mFS18bO9pZYNJ2VA.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 0.751,
+        "height": 1431,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mzDMRRyHRDw3yzO4xeMIYTfZtsg.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1074
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nmbczUmtjCEWTiUty575NuJYMft.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dUMf8qiu5IfEzmWBhekO0Y6LU0g.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1575,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kke37JQAAb0U2AIza6lKR8sZZcu.jpg",
+        "vote_average": 3.334,
+        "vote_count": 3,
+        "width": 1050
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ztGqcLalcNOvrQauv0EJBTeGg8c.jpg",
+        "vote_average": 2.542,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1028,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rscCIjFSm8FFSlxkfpZNWoSCxdU.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 686
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/w1haDLyHMZFKxkCIoumHOJZXPur.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.719,
+        "height": 800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/v9YEebGiFwBvgPdSwzErSX3lsSK.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 575
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rQcTOH2Bh4KsHCDGOvoGLtLgQyl.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 533
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hECHNicRZsR0leFiOgUiJqxd41v.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2850,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vyBKTtdfmOu2kGjZzHzliWBlLA0.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1900
+      },
+      {
+        "aspect_ratio": 0.75,
+        "height": 1333,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nnbZRazb9dGlyWL0U4IrJTJco8y.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6rrf7gQA7c4L5lo2q8wKGgd6N5J.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tnlyKmLETEyhHCHX5fUvs9gA0n3.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9eF4ptur8UKPRHs2CmWuYUMMWAf.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/y8UfhiW2KtztNKBPC9UfP7Lqe7O.jpg",
+        "vote_average": 1.444,
+        "vote_count": 6,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2880,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4jqQWD1LJUNzCHS2S4MmglQ3lnh.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2132,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2hG3hmVr0KDEA3kqSVhQQhfpZym.jpg",
+        "vote_average": 1.31,
+        "vote_count": 7,
+        "width": 1421
+      },
+      {
+        "aspect_ratio": 0.653,
+        "height": 1792,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xGp9Zfov7a54VHNNcPWgImCOM4s.jpg",
+        "vote_average": 1.31,
+        "vote_count": 7,
+        "width": 1171
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vq3Sg5xn2Nuv6aYxQw2EHTO9mHh.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2010,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qhAwpDGMyfXvjUo37ULABtwHCmc.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1340
+      },
+      {
+        "aspect_ratio": 0.655,
+        "height": 2048,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jW1JWo8y2aRUbhqLY9x09R6y6Ze.jpg",
+        "vote_average": 0.5,
+        "vote_count": 4,
+        "width": 1341
+      },
+      {
+        "aspect_ratio": 0.712,
+        "height": 2132,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8Lc3KHCMhC9FrDWDhPHntDK3RHK.jpg",
+        "vote_average": 0.5,
+        "vote_count": 4,
+        "width": 1517
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kRLZsROXZ7or1PDy1IccvYMdfDp.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2012,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/wzEVzCy0SyF6nk2VIi1CULeqCUb.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1341
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1969,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ur66OQM3eXN9lLpHwPMEfOxGjWd.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1313
+      },
+      {
+        "aspect_ratio": 0.754,
+        "height": 1273,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mS2WLMCfBdcZqIcnOV2mI82beKJ.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 960
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/SDJrkggQ15Ya3OsuEQxIJYZwC0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2400,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nu1AyhiMiymEzR52lnmQCjyeYzc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 0.704,
+        "height": 800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/3QlrDg6KD290QRx9XzCz9izFBmH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 563
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1200,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dLcRztz5SZ55vS3qMkMBheo31bT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 810
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/chmrP4IEOpK8LqHqD2mzEhPB7zd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 560
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1969,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8imX7Std6ExmMdZEpzq1LEhdmKN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 1313
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/aYObyU2uyjrAGKGqQ8yFrhkypxh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pRizBf0nb2EcSDj2u16kgV4tdkx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9djvWdhSSJsDfzk7KU3ibHw55d9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1144,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jJ6jzgTY90KhSukg0ze8doDiqii.jpg",
+        "vote_average": 0.0,
+        "vote_count": 1,
+        "width": 763
+      },
+      {
+        "aspect_ratio": 0.762,
+        "height": 903,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zANtlA8OZxSiMZaWbYuU94cn1vc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 688
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AR",
+        "release_dates": [
+          {
+            "certification": "+18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1984-05-24T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "R 18+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-09-26T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "4K / Blu-ray",
+            "release_date": "2024-09-03T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Berlin International Film Festival",
+            "release_date": "1984-02-26T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1984-08-31T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1988-03-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "TP",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-06-19T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1984-09-16T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IE",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-06-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1987-01-31T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1985-04-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PL",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2013-04-13T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PT",
+        "release_dates": [
+          {
+            "certification": "M/16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1987-10-02T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1984-03-02T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "4K / Blu-ray",
+            "release_date": "2024-09-03T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "25 Bucks for Looking After a Car Extended Preview",
+        "key": "M35Xc9Nc2qs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64d35345db4ed600c55edc5e",
+        "published_at": "2023-07-28T14:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Trailer",
+        "key": "rl1Nn3BgoXk",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": true,
+        "id": "55206062c3a3684dda00231b",
+        "published_at": "2015-04-04T03:30:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Iggy Pop on Meeting Alex Cox and Repo Man",
+        "key": "3LqgT4pirAQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "533ec675c3a36854480025f8",
+        "published_at": "2013-04-25T19:19:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Three Reasons: Repo Man",
+        "key": "Y13LOuBgtOY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "533ec675c3a36854480025f7",
+        "published_at": "2013-04-15T17:17:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "NK8ETgSLRpA",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "66258ae763d9370187734f22",
+        "published_at": "2011-07-01T23:11:29.000Z"
+      }
+    ]
+  }
+}

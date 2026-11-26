@@ -1,0 +1,2565 @@
+{
+  "adult": false,
+  "backdrop_path": "/jJJQ1PPXUEchqyZ9YyWzgSNU39Z.jpg",
+  "belongs_to_collection": null,
+  "budget": 6500000,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "homepage": "",
+  "id": 581528,
+  "imdb_id": "tt10208198",
+  "origin_country": [
+    "KR"
+  ],
+  "original_language": "ko",
+  "original_title": "악인전",
+  "overview": "After barely surviving a brutal attack by a sadistic serial killer, crime boss Jang Dong-su is left humiliated. Determined to catch the killer known as K, he forms an uneasy alliance with Jung Tae-seok, a relentless and incorruptible detective who often disrupts his illegal business. However, while Jang Dong-su wants K dead, Jung Tae-suk is determined to bring him to justice. With a deal in place—whoever finds K first will decide his fate—the hunt begins, blurring the lines between crime and law.",
+  "popularity": 9.7849,
+  "poster_path": "/oHlM4abRm6BzrRcz9Nup1uidw9H.jpg",
+  "production_companies": [
+    {
+      "id": 113584,
+      "logo_path": "/8BSD4OLpa5DnXdXYX4jwf5cyb6D.png",
+      "name": "Acemaker Movieworks",
+      "origin_country": "KR"
+    },
+    {
+      "id": 84678,
+      "logo_path": "/8pjrX8L669kQUdCqCCpv3uWOSBC.png",
+      "name": "BA Entertainment",
+      "origin_country": "KR"
+    },
+    {
+      "id": 114520,
+      "logo_path": null,
+      "name": "Kiwi Media Group",
+      "origin_country": "KR"
+    },
+    {
+      "id": 162133,
+      "logo_path": null,
+      "name": "B&C Content",
+      "origin_country": "KR"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "KR",
+      "name": "South Korea"
+    }
+  ],
+  "release_date": "2019-05-15",
+  "revenue": 25775371,
+  "runtime": 110,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Korean",
+      "iso_639_1": "ko",
+      "name": "한국어"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Don't let the devil win.",
+  "title": "The Gangster, the Cop, the Devil",
+  "video": false,
+  "vote_average": 7.889,
+  "vote_count": 1627,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1024395,
+        "known_for_department": "Acting",
+        "name": "Don Lee",
+        "original_name": "마동석",
+        "popularity": 3.8924,
+        "profile_path": "/xqnARIEzfyr3BalhFBWHmCusLKH.jpg",
+        "cast_id": 1,
+        "character": "Jang Dong-su",
+        "credit_id": "5c622bb80e0a267df997288d",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 84788,
+        "known_for_department": "Acting",
+        "name": "Kim Moo-yul",
+        "original_name": "김무열",
+        "popularity": 2.832,
+        "profile_path": "/wLuVca9icDLjUkOG84IlEmfP52b.jpg",
+        "cast_id": 2,
+        "character": "Jung Tae-suk",
+        "credit_id": "5c622bbfc3a3684f97d6f97f",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2159394,
+        "known_for_department": "Acting",
+        "name": "Kim Sung-kyu",
+        "original_name": "김성규",
+        "popularity": 1.3945,
+        "profile_path": "/72FPYyk1Zxzr3L2KZhjMmAVchfK.jpg",
+        "cast_id": 3,
+        "character": "Kang Gyeong-ho",
+        "credit_id": "5c622bfd0e0a267df99728ba",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1332468,
+        "known_for_department": "Acting",
+        "name": "Heo Dong-won",
+        "original_name": "허동원",
+        "popularity": 1.3295,
+        "profile_path": "/eq2C51s3oDjN7bjjblozl7WGDTL.jpg",
+        "cast_id": 11,
+        "character": "Choi Moon-sik",
+        "credit_id": "5cbb3f569251417d39f5d9eb",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1336804,
+        "known_for_department": "Acting",
+        "name": "Yoo Jae-myung",
+        "original_name": "유재명",
+        "popularity": 1.178,
+        "profile_path": "/zuFVYiE4y6DjGqFZCEZqwDyEpPi.jpg",
+        "cast_id": 21,
+        "character": "Heo Sang-do",
+        "credit_id": "5cd446b8c3a36869dafbec7c",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2204527,
+        "known_for_department": "Acting",
+        "name": "Lee Seo-hwan",
+        "original_name": "이서환",
+        "popularity": 1.3825,
+        "profile_path": "/xy6JlnuWWtEgb4I6tPuTpYc7hxp.jpg",
+        "cast_id": 12,
+        "character": "Choi Jeong-gyu",
+        "credit_id": "5cc3c7a20e0a264509ebec25",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1338162,
+        "known_for_department": "Acting",
+        "name": "Oh Hee-jun",
+        "original_name": "오희준",
+        "popularity": 0.6403,
+        "profile_path": "/wPkHSNSz2SQYt6ksKMbEfScg8wq.jpg",
+        "cast_id": 13,
+        "character": "Kim Dong-chul",
+        "credit_id": "5cc3c7b192514102f9f2c947",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1246931,
+        "known_for_department": "Acting",
+        "name": "Kim Gyu-ri",
+        "original_name": "김규리",
+        "popularity": 1.0734,
+        "profile_path": "/q48drWt7V9pARReR3gRcB3Qf0q9.jpg",
+        "cast_id": 22,
+        "character": "Cha Seo-jin",
+        "credit_id": "5cd446d1c3a36869c8fbf2fd",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1128004,
+        "known_for_department": "Acting",
+        "name": "Yoo Seung-mok",
+        "original_name": "유승목",
+        "popularity": 1.3736,
+        "profile_path": "/jbHLHMMSuWYR27znM8ZSA6m2kJw.jpg",
+        "cast_id": 20,
+        "character": "Ahn Ho-bong",
+        "credit_id": "5cd446a192514103313b90a1",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1136064,
+        "known_for_department": "Acting",
+        "name": "Ryu Tae-ho",
+        "original_name": "류태호",
+        "popularity": 0.6718,
+        "profile_path": "/3vnSlWZNQJXXS0UMW5LC95lslhh.jpg",
+        "cast_id": 23,
+        "character": "Mr. Ahn",
+        "credit_id": "5cd4471fc3a36869c6fbffce",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2101538,
+        "known_for_department": "Acting",
+        "name": "Cha Soon-bae",
+        "original_name": "차순배",
+        "popularity": 0.591,
+        "profile_path": "/7oDDNlBZRUb9M7VxM5X1p1eXw4c.jpg",
+        "cast_id": 24,
+        "character": "Judge",
+        "credit_id": "5cd4473c92514103313b9180",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1572347,
+        "known_for_department": "Acting",
+        "name": "Jeon Bae-soo",
+        "original_name": "전배수",
+        "popularity": 1.7498,
+        "profile_path": "/7EhOO3xFN5FvEJwl0b0Eudab5bI.jpg",
+        "cast_id": 25,
+        "character": "Chief of the Criminal Department",
+        "credit_id": "5cd4475d92514103123b94bb",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3202770,
+        "known_for_department": "Acting",
+        "name": "Lee Eun-saem",
+        "original_name": "이은샘",
+        "popularity": 1.1204,
+        "profile_path": "/6zv1p5MNhJq24AfFPRXd4b2ejQB.jpg",
+        "cast_id": 38,
+        "character": "Student",
+        "credit_id": "611d137a85c0a2005ddc1ba7",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3295325,
+        "known_for_department": "Acting",
+        "name": "Yoon Young-kyun",
+        "original_name": "윤영균",
+        "popularity": 0.3722,
+        "profile_path": "/kMqLUuabqQ1KHaW7s40OyMGilcy.jpg",
+        "cast_id": 39,
+        "character": "Newbie agent",
+        "credit_id": "618290cf3e2ec8008d1b54f0",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2407910,
+        "known_for_department": "Acting",
+        "name": "Bae Min-jun",
+        "original_name": "배민준",
+        "popularity": 0.3774,
+        "profile_path": "/zIHWYzU6qAntjOkrnYEXrrceTiZ.jpg",
+        "cast_id": 49,
+        "character": "Mercedes-Benz Man's Son",
+        "credit_id": "64512c7f93bd6900f01af962",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2561872,
+        "known_for_department": "Acting",
+        "name": "Moon Soon-ju",
+        "original_name": "문순주",
+        "popularity": 0.2794,
+        "profile_path": "/e8J6voHsb9luwpzJ2BBBCtFujlk.jpg",
+        "cast_id": 52,
+        "character": "Gositel Owner",
+        "credit_id": "64c6379b63aad2020c3b36e5",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4198667,
+        "known_for_department": "Acting",
+        "name": "Lee So-jin",
+        "original_name": "이소진",
+        "popularity": 0.1755,
+        "profile_path": "/tZAkQLondwPviMzOQ51lTL4C4Oj.jpg",
+        "cast_id": 53,
+        "character": "Student",
+        "credit_id": "64ce4c284d679100e2401d67",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2807917,
+        "known_for_department": "Acting",
+        "name": "Woo Kang-min",
+        "original_name": "우강민",
+        "popularity": 0.5782,
+        "profile_path": "/r0YknNEiODaQ9YCsdbLZg9XK2dR.jpg",
+        "cast_id": 54,
+        "character": "Ha Moo-young",
+        "credit_id": "65e3cda22ac4990163edb7fe",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3555452,
+        "known_for_department": "Acting",
+        "name": "Park Bo-kyung",
+        "original_name": "박보경",
+        "popularity": 1.0087,
+        "profile_path": "/mHM4Zf1Knw6MdPrTsyfzrCckyaV.jpg",
+        "cast_id": 55,
+        "character": "Victim's Wife",
+        "credit_id": "66016aaa60620a016329ed92",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 552570,
+        "known_for_department": "Acting",
+        "name": "Kim Yoon-sung",
+        "original_name": "김윤성",
+        "popularity": 0.6141,
+        "profile_path": "/tw117QnaVKw4CxYbanmDx3pJjeM.jpg",
+        "cast_id": 56,
+        "character": "Bae Soon-ho",
+        "credit_id": "660e09986dc5070164563008",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3329897,
+        "known_for_department": "Acting",
+        "name": "Kong Seong-ha",
+        "original_name": "공성하",
+        "popularity": 0.7962,
+        "profile_path": "/u6qDnQ2EdtA3HDwtHfTrk969DPR.jpg",
+        "cast_id": 59,
+        "character": "Sale Company Employee",
+        "credit_id": "6782749790f42c32837b0b59",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5473875,
+        "known_for_department": "Acting",
+        "name": "Shin Gi-rok",
+        "original_name": "신기록",
+        "popularity": 0.1084,
+        "profile_path": null,
+        "cast_id": 61,
+        "character": "Manager of Study Room",
+        "credit_id": "683a780f62c60d42522882de",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2863366,
+        "known_for_department": "Acting",
+        "name": "Woo Sang-jeon",
+        "original_name": "우상전",
+        "popularity": 0.3882,
+        "profile_path": "/j6tZRBus3TtFEgrnKBhxLmKOJ1m.jpg",
+        "cast_id": 62,
+        "character": "Dog kennel",
+        "credit_id": "687cf8e36199336bf12443d3",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2931936,
+        "known_for_department": "Acting",
+        "name": "Moon Dong-hyeok",
+        "original_name": "문동혁",
+        "popularity": 0.5693,
+        "profile_path": "/jvBYQNKI31wre5AjD2m25bNsMzn.jpg",
+        "cast_id": 66,
+        "character": "Oh Dal Ho",
+        "credit_id": "69317d1fe983c016202eed29",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6286128,
+        "known_for_department": "Acting",
+        "name": "Bae Jin-ho",
+        "original_name": "배진호",
+        "popularity": 0.0465,
+        "profile_path": null,
+        "cast_id": 69,
+        "character": "Violent Crimes Unit 1, Team 2",
+        "credit_id": "6a2f47ddfcdb2f369ca4f3c2",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5629095,
+        "known_for_department": "Acting",
+        "name": "Lee Dong-joon",
+        "original_name": "이동준",
+        "popularity": 0.0513,
+        "profile_path": null,
+        "cast_id": 71,
+        "character": "Zeus Spa 1",
+        "credit_id": "6a92d02d2f9a44fc6de0582d",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 5474031,
+        "known_for_department": "Acting",
+        "name": "Jeong Mi-kyeong",
+        "original_name": "정미경",
+        "popularity": 0.2476,
+        "profile_path": "/jJZcWBBsA4yDd1cBCtn7T0cldz1.jpg",
+        "cast_id": 73,
+        "character": "Victim's Family 1",
+        "credit_id": "6a959d702677e3d0305afb81",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3967481,
+        "known_for_department": "Acting",
+        "name": "Kim Jin-ok",
+        "original_name": "김진옥",
+        "popularity": 0.2671,
+        "profile_path": "/mWSIWtauPsGTIwtDc2Dnj5VfmHB.jpg",
+        "cast_id": 72,
+        "character": "Victim's Family 2",
+        "credit_id": "6a92f0d9d264207bf9e05958",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6606015,
+        "known_for_department": "Acting",
+        "name": "Oh Sang-jun",
+        "original_name": "오상준",
+        "popularity": 0.0892,
+        "profile_path": null,
+        "cast_id": 74,
+        "character": "Police chief",
+        "credit_id": "6aee067470f6d3b6b1a6b678",
+        "order": 28
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2197563,
+        "known_for_department": "Visual Effects",
+        "name": "Hong Jang-pyo",
+        "original_name": "홍장표",
+        "popularity": 0.4089,
+        "profile_path": null,
+        "credit_id": "6210668d96670e00417a476d",
+        "department": "Visual Effects",
+        "job": "Special Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3553493,
+        "known_for_department": "Art",
+        "name": "Shin Bo-ra",
+        "original_name": "신보라",
+        "popularity": 0.1841,
+        "profile_path": null,
+        "credit_id": "6283b755dcf875334cbf4154",
+        "department": "Art",
+        "job": "Props"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3567980,
+        "known_for_department": "Crew",
+        "name": "Yoon Seong-min",
+        "original_name": "윤성민",
+        "popularity": 0.2,
+        "profile_path": null,
+        "credit_id": "629320f8df86a87626085715",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3697990,
+        "known_for_department": "Visual Effects",
+        "name": "Bae Sang-min",
+        "original_name": "Bae Sang-min",
+        "popularity": 0.135,
+        "profile_path": null,
+        "credit_id": "631f394ce559370091899de9",
+        "department": "Visual Effects",
+        "job": "Matte Painter"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 16483,
+        "known_for_department": "Acting",
+        "name": "Sylvester Stallone",
+        "original_name": "Sylvester Stallone",
+        "popularity": 9.054,
+        "profile_path": "/gn3pDWthJqR0VDYGViGD3048og7.jpg",
+        "credit_id": "636bf78921621b00cd61506c",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3200681,
+        "known_for_department": "Sound",
+        "name": "Han Cheol-hui",
+        "original_name": "한철희",
+        "popularity": 0.1846,
+        "profile_path": null,
+        "credit_id": "62077084e640d60067caa909",
+        "department": "Sound",
+        "job": "Production Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3891527,
+        "known_for_department": "Art",
+        "name": "Kim Min-hye",
+        "original_name": "김민혜",
+        "popularity": 0.2111,
+        "profile_path": null,
+        "credit_id": "63d27f469f51af00829a6573",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4018524,
+        "known_for_department": "Production",
+        "name": "Choi Ji-young",
+        "original_name": "최지영",
+        "popularity": 0.106,
+        "profile_path": null,
+        "credit_id": "643feb98eb0932049b1e4a6c",
+        "department": "Production",
+        "job": "Line Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4129902,
+        "known_for_department": "Camera",
+        "name": "Cha Min-jung",
+        "original_name": "Cha Min-jung",
+        "popularity": 0.1525,
+        "profile_path": null,
+        "credit_id": "6497d3fd62f33500ca438c7b",
+        "department": "Camera",
+        "job": "Still Photographer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 937709,
+        "known_for_department": "Visual Effects",
+        "name": "Park Eui-dong",
+        "original_name": "박의동",
+        "popularity": 0.2901,
+        "profile_path": null,
+        "credit_id": "6696a1e0199b9dcf715dd107",
+        "department": "Visual Effects",
+        "job": "Visual Effects"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3041394,
+        "known_for_department": "Production",
+        "name": "Kim Min-jun",
+        "original_name": "Kim Min-jun",
+        "popularity": 0.141,
+        "profile_path": null,
+        "credit_id": "64c628f9eec5b500ff521cbf",
+        "department": "Production",
+        "job": "Line Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1910480,
+        "known_for_department": "Directing",
+        "name": "Lee Won-tae",
+        "original_name": "이원태",
+        "popularity": 0.5331,
+        "profile_path": "/c2zEovcnUXCrKyxEn5a9Y1TkG3P.jpg",
+        "credit_id": "5c622c0c0e0a267df4973f2f",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2297809,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Nam Ji-soo",
+        "original_name": "남지수",
+        "popularity": 0.1192,
+        "profile_path": null,
+        "credit_id": "5cc3c87b0e0a266b96023ec1",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1915917,
+        "known_for_department": "Editing",
+        "name": "Heo Sun-mi",
+        "original_name": "허선미",
+        "popularity": 0.2032,
+        "profile_path": null,
+        "credit_id": "5cc3cacec3a36820b5808cc6",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2188865,
+        "known_for_department": "Editing",
+        "name": "Han Young-kyu",
+        "original_name": "한영규",
+        "popularity": 0.1533,
+        "profile_path": null,
+        "credit_id": "5cc3cb500e0a260b0ff041e4",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2078584,
+        "known_for_department": "Sound",
+        "name": "Kim Chang-sub",
+        "original_name": "김창섭",
+        "popularity": 0.2522,
+        "profile_path": null,
+        "credit_id": "5cc3cc249251417d3902271c",
+        "department": "Sound",
+        "job": "Sound Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1295398,
+        "known_for_department": "Production",
+        "name": "Billy Acumen",
+        "original_name": "장원석",
+        "popularity": 0.4503,
+        "profile_path": "/3hCfIEOIaN44IqcBxmhvc3QlBHD.jpg",
+        "credit_id": "5cb87c5692514108d5f7ac89",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2159401,
+        "known_for_department": "Production",
+        "name": "Seo Kang-ho",
+        "original_name": "Seo Kang-ho",
+        "popularity": 0.1676,
+        "profile_path": "/W6i8lltrvJqoDSv5i1Tad3sW8X.jpg",
+        "credit_id": "5cb87c8dc3a3686b0785f2b8",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 37930,
+        "known_for_department": "Sound",
+        "name": "Cho Young-wuk",
+        "original_name": "조영욱",
+        "popularity": 0.5711,
+        "profile_path": "/9injXBIOwYpqNZByoKmA1EQBsyj.jpg",
+        "credit_id": "5cb881bdc3a3686b0485c724",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 38017,
+        "known_for_department": "Art",
+        "name": "Cho Hwa-sung",
+        "original_name": "조화성",
+        "popularity": 0.4116,
+        "profile_path": "/rTGVRfvIoWcXVVVPFW0gcFTT5xR.jpg",
+        "credit_id": "5cb881d10e0a266b98f163a2",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1326166,
+        "known_for_department": "Camera",
+        "name": "Park Se-seung",
+        "original_name": "Park Se-seung",
+        "popularity": 0.0924,
+        "profile_path": null,
+        "credit_id": "5cb881ebc3a3686b0785fc17",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1957567,
+        "known_for_department": "Art",
+        "name": "Jeong Yi-jin",
+        "original_name": "Jeong Yi-jin",
+        "popularity": 0.1882,
+        "profile_path": null,
+        "credit_id": "5cdd492bc3a36836f6c81715",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2308562,
+        "known_for_department": "Production",
+        "name": "Jung Cheol-ung",
+        "original_name": "Jung Cheol-ung",
+        "popularity": 0.1026,
+        "profile_path": null,
+        "credit_id": "5cd44be2c3a36869dcfbeded",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2198557,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Kim Hyun-jung",
+        "original_name": "김현정",
+        "popularity": 0.1802,
+        "profile_path": null,
+        "credit_id": "5cd4482d0e0a265dee61282d",
+        "department": "Costume & Make-Up",
+        "job": "Makeup & Hair"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1910480,
+        "known_for_department": "Directing",
+        "name": "Lee Won-tae",
+        "original_name": "이원태",
+        "popularity": 0.5331,
+        "profile_path": "/c2zEovcnUXCrKyxEn5a9Y1TkG3P.jpg",
+        "credit_id": "5d45b410a0be280455a1d383",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2395041,
+        "known_for_department": "Art",
+        "name": "Choi Hong-seob",
+        "original_name": "최홍섭",
+        "popularity": 0.2493,
+        "profile_path": null,
+        "credit_id": "5d616aea6dea3a0015941e9c",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2760071,
+        "known_for_department": "Editing",
+        "name": "An Hyeon-geon",
+        "original_name": "안현건",
+        "popularity": 0.227,
+        "profile_path": null,
+        "credit_id": "5f4b1023eec4f30035d00497",
+        "department": "Editing",
+        "job": "Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2814670,
+        "known_for_department": "Lighting",
+        "name": "Shin Seung-hoon",
+        "original_name": "Shin Seung-hoon",
+        "popularity": 0.0625,
+        "profile_path": null,
+        "credit_id": "5f86929d2d8ef30039bd0703",
+        "department": "Lighting",
+        "job": "Lighting Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2938532,
+        "known_for_department": "Camera",
+        "name": "Ha Jin-kyung",
+        "original_name": "Ha Jin-kyung",
+        "popularity": 0.101,
+        "profile_path": null,
+        "credit_id": "6002f3b81c635b0050f0c33a",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2499771,
+        "known_for_department": "Crew",
+        "name": "Choi Bong-rok",
+        "original_name": "최봉록",
+        "popularity": 0.3413,
+        "profile_path": null,
+        "credit_id": "6002f8abaa659e003f94a671",
+        "department": "Crew",
+        "job": "Fight Choreographer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2942730,
+        "known_for_department": "Crew",
+        "name": "Kim Seon-wung",
+        "original_name": "김선웅",
+        "popularity": 0.349,
+        "profile_path": null,
+        "credit_id": "602d442acedac4003f5198b0",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2261285,
+        "known_for_department": "Crew",
+        "name": "Jang Han-seung",
+        "original_name": "장한승",
+        "popularity": 0.2833,
+        "profile_path": null,
+        "credit_id": "674a7906e2df00a3bb783d4b",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5601352,
+        "known_for_department": "Crew",
+        "name": "Bae Hwan",
+        "original_name": "배환",
+        "popularity": 0.1891,
+        "profile_path": null,
+        "credit_id": "688d929303bd4bc17811d176",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5645711,
+        "known_for_department": "Crew",
+        "name": "Shim Chul-min",
+        "original_name": "심철민",
+        "popularity": 0.197,
+        "profile_path": null,
+        "credit_id": "68aaf7e71b7003509e547f7f",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4727046,
+        "known_for_department": "Directing",
+        "name": "Kim Do-hwon",
+        "original_name": "김도훤",
+        "popularity": 0.2,
+        "profile_path": null,
+        "credit_id": "68b3e2f469e3354a203ccf37",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5890524,
+        "known_for_department": "Crew",
+        "name": "No Kyung-sub",
+        "original_name": "노경섭",
+        "popularity": 0.0744,
+        "profile_path": null,
+        "credit_id": "6947e57474ec27ff2d073a71",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6018230,
+        "known_for_department": "Crew",
+        "name": "Lee Won-haeng",
+        "original_name": "이원행",
+        "popularity": 0.2675,
+        "profile_path": null,
+        "credit_id": "69972741ea628675b53c934b",
+        "department": "Crew",
+        "job": "Stunts"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 6149,
+        "name": "police"
+      },
+      {
+        "id": 3149,
+        "name": "gangster"
+      },
+      {
+        "id": 9672,
+        "name": "based on true story"
+      },
+      {
+        "id": 10714,
+        "name": "serial killer"
+      },
+      {
+        "id": 10726,
+        "name": "gang"
+      },
+      {
+        "id": 311315,
+        "name": "dramatic"
+      },
+      {
+        "id": 325791,
+        "name": "defiant"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "조직 보스 장동수는 비 오는 밤 접촉사고를 당한 뒤, 차에서 내리자마자 낯선 남자의 공격을 받는다. 격투 끝에 가까스로 살아남지만 습격당했다는 사실만으로 조직의 권위는 흔들리고, 동수는 자신을 건드린 상대를 반드시 찾아내려 한다. 연이은 살인을 추적하던 강력반 형사 정태석은 동수를 찾아와 그가 연쇄살인범의 얼굴을 본 유일한 생존자라고 말한다. 서로를 못마땅해하던 두 사람은 동수의 조직력과 자금, 태석의 수사 정보가 필요하다는 이유로 위험한 공조에 합의한다. 다만 누가 먼저 범인을 잡느냐에 따라 처분을 맡기기로 한 탓에, 추적은 처음부터 협력과 경쟁을 동시에 품는다. 복수를 원하는 보스와 법정에 세우려는 형사는 누구든 표적이 될 수 있는 살인자의 흔적을 나란히 쫓는다.",
+          "runtime": 112,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "After barely surviving a brutal attack by a sadistic serial killer, crime boss Jang Dong-su is left humiliated. Determined to catch the killer known as K, he forms an uneasy alliance with Jung Tae-seok, a relentless and incorruptible detective who often disrupts his illegal business. However, while Jang Dong-su wants K dead, Jung Tae-suk is determined to bring him to justice. With a deal in place—whoever finds K first will decide his fate—the hunt begins, blurring the lines between crime and law.",
+          "runtime": 110,
+          "tagline": "Don't let the devil win.",
+          "title": "The Gangster, the Cop, the Devil"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Un puissant chef de gang dont la férocité est redoutée dans le milieu manque de se faire assassiner par un homme qui prend la fuite sans être identifié. S’il a survécu de justesse à l’attaque, le gangster sait que sa réputation est irrémédiablement endommagée : il doit retrouver l’assassin et le faire payer. De son côté, un inspecteur de police, est persuadé que le fameux assassin est l’insaisissable tueur en série nommé \"K\". Le flic et le gangster vont alors unir leurs forces pour attraper l’assassin. Mais si le premier rêve de le voir derrière les barreaux, le deuxième n’a qu’une idée en tête : se venger...",
+          "runtime": 110,
+          "tagline": "Faire un pacte contre le diable",
+          "title": "Le Gangster, le flic et l'assassin"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Il capo di una gang della malavita coreana finisce nel mirino di un killer psicopatico: salvatosi miracolosamente da un attacco, decide con riluttanza di fare squadra con Jung Tae-seok, uno dei migliori poliziotti in circolazione, famoso per la sua spietata e brutale lotta contro il crimine organizzato. I due non potrebbero essere più diversi, ma grazie all'obiettivo comune il bizzarro duo si ritrova dalla stessa parte nella ricerca del folle serial killer.",
+          "runtime": 109,
+          "tagline": "Non lasciare che il diavolo vinca.",
+          "title": "Il Gangster, il Poliziotto, il Diavolo"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "一个雨夜里，凶狠的宙斯帮老大张东秀正开车回家，路上突然被人撞了一下。他刚下车就遭到了毫无预警的袭击，身负重伤的他迅速回击才勉强捡回一条命，但是作为黑帮老大的名声却受到了重创。唯一修复自己名声的办法，就是找到攻击自己的凶手再狠狠地报复回去。张东秀决定和警探郑泰锡合作，郑警探相信这个攻击者正是自己追踪中的连环杀手。郑警探的上司对他的推理不屑一顾，表示并没有任何证据可以支撑他的猜想。因为这个杀手没有留下过任何证据，别无他法的郑警探只能用张东秀的资源来收集关于连环凶手的信息，试图通过相似的作案手段来找到凶手。各自拥有才能和资源的两人联手，开始找寻这个代号为“K”的连环杀手。追寻同一个“猎物”的两人也立下了一条规则：谁先找到，谁就能凭自己的意愿处置他！",
+          "runtime": 0,
+          "tagline": "别让魔鬼得逞。",
+          "title": "恶人传"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "江湖上人人聞風喪膽的黑道幫派老大張東秀，某天在路上遭到連續殺人魔突襲，他雖身受重傷仍命大倖存下來。為了向這名殺人魔報仇，張東秀與重案組警探鄭泰錫決定利用各自的資源與人手分頭緝凶，在黑白兩道雙方鬥智之下，誰才能成功緝捕這名冷血殘酷的連續殺人魔，並依他們自己的方法來伸張正義呢？",
+          "runtime": 109,
+          "tagline": "角頭老大 VS. 超狂刑警 限時緝捕冷血殺人魔",
+          "title": "極惡對決"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "V Čchonanu je v autě brutálně ubodán muž a případu se ujímá detektiv Jung Tae-seok se svým parťákem Bae Soon-hoem. Jung si jako jediný případ spojí s dalšími vraždami, které byly spáchány stejným způsobem, a dojde mu, že je má na svědomí sériový vrah. Když tentýž vrah napadne a pobodá i šéfa gangu Jang Dong-sua, oběma mužům dojde, že musí spojit síly, aby ho dopadli. Každý ovšem sleduje svůj vlastní cíl.",
+          "runtime": 0,
+          "tagline": "Gangster, policajt a ďábel",
+          "title": "Gangster, policajt a ďábel"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "2005 год. Криминальный босс провинциального города Чхонан Чан Дон-су подвергается нападению серийного убийцы и оказывается единственной выжившей жертвой. Репутация подмочена, единственный способ восстановить авторитет в глазах братвы — найти нападавшего и отомстить. Местный детектив Чон Тхэ-сок всей своей полицейской душой ненавидит организованную преступность, но ему приходится объединить силы с бандитом Дон-су, чтобы изловить ещё более ненавистного маньяка.",
+          "runtime": 110,
+          "tagline": "«Не дай дьяволу выиграть»",
+          "title": "Гангстер, коп и дьявол"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Boss mafii hazardowej Jang Dong-su zostaje brutalnie napadnięty przez nożownika. Cudem unika śmierci. Wieść o incydencie szybko obiega lokalny półświatek co poważnie zagraża jego reputacji. Jedynym wyjściem jest zemsta. W tym celu Jang sprzymierza się ze swoim śmiertelnym wrogiem - detektywem Jung Tae-seok by wytropić niedoszłego mordercę.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Gangster, Glina i Diabeł"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Der rebellische und unbestechliche Kommissar Jung Tae-seok hat weder bei seinen Kollegen noch den hiesigen Kriminellen einen guten Stand. Als sich willkürliche Morde in der Stadt mehren, meint er ein Muster und damit einen Serienkiller dahinter zu erkennen. Eines Tages wird zufälligerweise auch der ruppige Gangsterboss Jang Dong-su von dem Serienkiller attackiert und kann schwer verletzt überleben. Damit ist er der einzige, der ihn gesehen hat und identifizieren kann. Dieses Wissen möchte sich Jung bei seinen Untersuchungen zunutze machen und geht mit Jang einen Handel ein. Doch dieser möchte den Killer nicht hinter Gittern, sondern im Sarg sehen.",
+          "runtime": 109,
+          "tagline": "",
+          "title": "The Gangster, The Cop, The Devil"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "A bandavezér Tongszutól (Don Lee) rengetegen tartanak erőszakos fellépése miatt, ám egy esős éjszakán most őt támadják meg és hagyják magára súlyos sérüléseivel. Hiába harcolt meg a támadójával és került ki élve a balhéból, a hírnevén így is csorba esik. Az egyetlen módja, hogy visszaszerezze a méltóságát az, ha megtalálja a támadóját és bosszút áll rajta. A cél eléréséért bármire képes, még egy rendőrrel, Teszokkal (Gim Mu-yeol) is összeáll, aki szerint Tongszu támadója nem más, mint a „K”-ként ismert sorozatgyilkos (Kim Sung-kyu), akit már jó ideje ő maga is üldöz. Teszok „K” felkutatásával eddig azért nem járt sikerrel, mert a sorozatgyilkos nem hagy maga után nyomokat, így kénytelen együttműködni a hírhedt gengszterrel, a gyilkos egyetlen életben maradt áldozatával és egyben szemtanújával.",
+          "runtime": 109,
+          "tagline": "",
+          "title": "A gengszter, a zsaru és az ördög"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "小鎮發生連環兇案，黑幫大佬意外成為殺人狂目標被襲重傷，誓要報復。不按本子辦事的警探為紮職緝捕狂徒，與死對頭聯手合作，更黑白對賭：誰先捉拿兇徒便用自己方法解決。一警一匪的正邪界線癒來癒模糊，訴諸法律的開始不擇手段，以暴制暴的漸見俠義心腸。改編真實案件。",
+          "runtime": 109,
+          "tagline": "",
+          "title": "惡霸‧魔警‧殺人狂"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Después de apenas sobrevivir a un ataque violento de un esquivo asesino en serie, el jefe del crimen Jang Dong-su se encuentra formando una asociación poco probable con el detective local Jung Tae-seok para atrapar al sádico asesino simplemente conocido como “K”.",
+          "runtime": 110,
+          "tagline": "Que el diablo no gane.",
+          "title": "El gángster, el policía y el diablo"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Un jefe de la mafia (Ma Dong-seok) y un oficial de policía responsable de un sanguinario comando (Kim Mu-yeol) tendrán que dejar a un lado sus diferencias para unirse en la persecución de un asesino de nombre K (Kim Sung-kyun).",
+          "runtime": 0,
+          "tagline": "",
+          "title": "El gangster, el policía y el diablo"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "De baas van een gangsterbende, Jang Dong-su genaamd, weet op het nippertje een gewelddadige aanval door een ongrijpbare seriemoordenaar te overleven. Daarop gaat hij een onwaarschijnlijk samenwerkingsverband aan met de lokale detective Jung Tae-seok om de sadistische moordenaar, bekend onder de naam \"K\", in de kraag te vatten.",
+          "runtime": 109,
+          "tagline": "",
+          "title": "The Gangster, the Cop, the Devil"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Depois de sobreviver a um ataque violento, um gângster da Coreia do Sul descobre que foi vítima de um serial killer. Para se vingar e recuperar seu prestígio, ele une forças com um policial violento.",
+          "runtime": 109,
+          "tagline": "Não deixe o diabo ganhar.",
+          "title": "O Gângster, o Policial e o Diabo"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "En gangster och en polis går samman för att fånga en seriemördare.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "The Gangster, the Cop, the Devil"
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "Efter med nød og næppe at have overlevet et angreb fra en drillende seriemorder, indgår mafiabossen Jang Dong-su et uventet partnerskab med betjenten Jung Tar-seok for at fange den sadistiske morder, som går under betegnelsen ”K”.  ”The Gangster, the Cop, the Devil” er en nervepirrende og højspændt action-thriller, der allerede er så hypet, at Sylvester Stallone har den i kikkerten i forhold til et amerikansk remake.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "The Gangster, the Cop, the Devil"
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "homepage": "",
+          "overview": "Có ai ngờ được rằng Jang Dong Su - một tay trùm khét tiếng cũng có lúc trở thành nạn nhân của một kẻ giết người máu lạnh?! Chính sự kiện này đã mở ra một cuộc hợp tác bất đắc dĩ giữa ông trùm và gã cớm để truy bắt hung thủ. Tất nhiên, mặc dù phối hợp với nhau nhưng hai bên vẫn ngấm ngầm sử dụng những luật lệ và giữa cho mình những bí mật riêng. Liệu cuộc vây bắt này sẽ diễn ra như thế nào? Ai sẽ người dành được chiến thắng cuối cùng?",
+          "runtime": 110,
+          "tagline": "",
+          "title": "Trùm, Cớm và Ác Quỷ"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "След като едвам оцелява при нападение с нож от издирваният в цялата страна сериен убиец, престъпният бос и известен гангстер, Чан Дон Су, решава да създаде съюз с местния детектив Чон Те Сок. Въпреки омразата помежду им, и двамата са твърдо решени да заловят серийният убиец, който буквално се гаври с тях...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Гангстерът, Ченгето, Дяволът"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Bir seri katilin saldırısından zar zor kurtulan suç patronu Jang Dong-su, sadist katili bulmak için dedektif Jung Tae-seok ile alışılmadık bir ortaklık kurar.",
+          "runtime": 109,
+          "tagline": "Şeytanın Kazanmasına İzin Verme",
+          "title": "The Gangster, the Cop, the Devil"
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "homepage": "",
+          "overview": "Džang, neľútostný a obávaný šéf gangu zvaného Zeus, sa jednej daždivej noci zapletie do roztržky. Útočník ho napadne bez varovania a Džang skončí s vážnymi zraneniami. Aj keď sa po takmer fatálnom boji pozviecha, jeho reputácia v gangu je nenávratne narušená. Jedinou šancou, ako si napraviť povesť, je vyhľadať útočníka a pomstiť sa. Džang si zavolá na pomoc detektíva Džunga, ktorý sa domnieva, že útočníkom je sériový vrah. Jeho nadriadený odmieta brať do úvahy jeho „dôkazy“, keďže vrah po sebe nezanechal takmer žiadne stopy. Detektív teda nemá inú možnosť, ako využiť prostriedky, ktoré ponúka Džang, a rozhodne sa vraha vystopovať podľa toho mála, čo stihol vypozorovať o jeho vzorcoch správania. Dvaja muži vyzbrojení talentom a vplyvom dajú hlavy dokopy a pomaly odhalia identitu sériového vraha, známeho pod krycím menom „K“.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Gangster, poliš a diabol"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "Αφού μόλις επέζησε μιας βίαιης επίθεσης από έναν αόριστο δολοφόνο,το αφεντικό του εγκλήματος Jang Dong-su βρίσκει τον εαυτό του να σχηματίζει μια απίθανη συνεργασία με τον τοπικό ντετέκτιβ Jung Tae-seok για να πιάσει έναν σαδιστή δολοφόνο που είναι απλά γνωστός ως \"K\".",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Ο γκάνγκστερ, ο μπάτσος, ο διάβολος"
+        }
+      },
+      {
+        "iso_3166_1": "GE",
+        "iso_639_1": "ka",
+        "name": "ქართული",
+        "english_name": "Georgian",
+        "data": {
+          "homepage": "",
+          "overview": "ჩეონანი სერიული მკვლელობები ხდება, რომლებიც სულ უფრო და უფრო საიდუმლოებით მოცულია. პოლიციელი ტაე-სუკი ვარაუდობს, რომ ყველა მკვლელობა ერთი და იმავე პირის ჩადენილია და იწყებს გამოძიებას. ერთ დღეს, ბანდის მეთაურს დონგ-სოს საეჭვო პირი დაესხმის თავს. ტაე-სუკი მიხვდება. რომ ეს სწორედ ის სერიული მკვლელია, ვინმე კ. დონგ სო ერთადერთი მოწმეა და ერთდერთი ადამიანი, ვინც მკვლელს ცოცხალი გადაურჩა.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "განგსტერი, პოლიციელი, სატანა"
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "\"จางดงซู\" (มาดงซอก) เจ้าพ่อแก๊งมาเฟียในย่านชอนัน ถูกหมายหัวโดย ฆาตกรต่อเนื่อง \"คังคยองโฮ\" (คิมซองกยู) เขาเป็นเพียงคนเดียวที่รอดมาได้ เพื่อที่จะแก้แค้น เขาจึงตัดสินใจร่วมมือกับเจ้าหน้าที่สืบสวน \"จองแทซอก\" (คิมมูยุล) เพื่อจับตัวฆาตกร",
+          "runtime": 0,
+          "tagline": "",
+          "title": "The Gangster, The Cop, The Devil"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Після нападу на кримінального авторитета Джан Донг Су, його поплічники починають власне розслідування. Сам мафіозі переконаний, що на нього напали не конкуренти, а психопат. Він хоче вбити божевільного аби помститись та відновити репутацію. Невдовзі його теорію підтверджує поліцейський детектив Тек Су, який полює на серійного вбивцю та впевнений, що він міг скоїти напад і на Джан Донг Су...",
+          "runtime": 0,
+          "tagline": "Не дайте дияволу перемогти.",
+          "title": "Гангстер, коп і диявол"
+        }
+      },
+      {
+        "iso_3166_1": "ID",
+        "iso_639_1": "id",
+        "name": "Bahasa Indonesia",
+        "english_name": "Indonesian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "「新感染　ファイナル・エクスプレス」で一躍トップスターとなり、マーベル・シネマティック・ユニバース（MCU）作品「エターナルズ」でハリウッド進出を果たすマ・ドンソク主演のバイオレンスアクション。凶悪なヤクザの組長チャン・ドンスが、ある夜何者かによってめった刺しにされた。奇跡的に一命をとりとめたドンスは、対立する組織の犯行を疑い、犯人捜しに動き出す。一方、警察サイドで捜査にあたるチョン刑事は暴力的な手段も辞さない荒くれ者として、署内でも問題刑事として知られていた。まだ世間の誰も気づいていない連続無差別殺人鬼がこの事件の犯人であると確信したチョン刑事は、その手がかりを求めてドンスにつきまとう。ドンスとチョン刑事は互いに敵意をむき出しにするが、狡猾な殺人鬼を突き止めるには互いの情報が必要であると悟り、共闘して犯人を追い詰めてゆく。2019年・第32回東京国際映画祭の「シン・ファンタ／復活!?東京国際ファンタスティック映画祭ナイト」（19年11月2日）で上映。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "悪人伝"
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "تدور أحداث الفيلم حول رئيس عصابة ينجو من هجوم قاتل متسلسل استهدفه ليقرر ملاحقته والإنتقام منه، فيضطر شرطي للعمل معه من أجل الإمساك بالقاتل، فمن منهما سيفوز بالرهان ويقبض على الشيطان؟",
+          "runtime": 0,
+          "tagline": "",
+          "title": "رجل العصابة، الشرطي، الشيطان"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Depois de sobreviver a um ataque violento, um gângster da Coreia do Sul descobre que foi vítima de um serial killer. Para se vingar e recuperar seu prestígio, ele une forças com um policial violento.",
+          "runtime": 109,
+          "tagline": "",
+          "title": "O Gângster, o Policia e o Diabo"
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "ג'אנג דונג סו (השחקן מא דונג סוק) הוא הבוס של כנופיה בצ'ונאן. הוא הופך למטרה של הרוצח הסדרתי קאנג קיונג הו (השחקן קים סונג קיו). ג'אנג דונג סו שורד את ניסיון החיסול והוא האדם היחיד שניצל מתקיפה של קאנג קיונג הו. הבלש ג'אנג טה סוק (השחקן קים מו יול) שונא את חברי הפשע המאורגן, אבל הוא עובד עם ג'אנג דונג סו על מנת לתפוס את הרוצח הסדרתי קאנג קיונג הו",
+          "runtime": 110,
+          "tagline": "",
+          "title": "הפושע השוטר והשטן"
+        }
+      },
+      {
+        "iso_3166_1": "MY",
+        "iso_639_1": "my",
+        "name": "",
+        "english_name": "Burmese",
+        "data": {
+          "homepage": "",
+          "overview": "ကိုရီးယားမှာ လူသတ်မှုတွေ ဆက်တိုက်ဖြစ်ပွါးနေပြီး တရားခံတစ်ယောက်တည်းက ကျူးလွန်နေတယ်လို့ ရဲက သံသယရှိနေချိန်၊ တစ်ညမှာ အဆိုပါလူသတ်သမားရဲ့ သားကောင်ဟာ နာမည်ကြီး လူမိုက်ဂိုဏ်းခေါင်းဆောင်ဖြစ်နေတဲ့အခါ ပြန်လည်ခုခံတဲ့အတွက် လူသတ်သမားထွက်ပြေးသွားရတယ်။ လူမိုက်ဂိုဏ်းခေါင်းဆောင်လဲ ဓါးဒဏ်ရာပေါင်းများစွာနဲ့ မသေရုံတမယ် လွတ်မြောက်ခဲ့ရပေမယ့် ဂိုဏ်းလောကမှာ လူမိုက်ခေါင်းလုပ်နေပြီး ဓါးထိုးခံရတယ်ဆိုပြီး အလှောင်ခံရတဲ့အခါ ဘယ်လိုမှ သည်းမခံနိုင်ဘဲ အဆိုပါလူသတ်သမားကို ရအောင်ရှာဖို့ တပည့်တွေနဲ့ အသည်းအသန်ရှာတော့တယ်။ အဲ့ဒီအချိန်မှာပဲ ကွင်းဆက်လူသတ်မှုလို့ယုံကြည်ပြီး တရားခံကိုအသည်းအသန်လိုက်နေတဲ့ ရဲစုံထောက်တစ်ယောက်က အဆိုပါလူမိုက်ဂိုဏ်းခေါင်းဆောင်နဲ့ အပေးအယူလုပ်ကာ လူမိုက်နဲ့ ရဲ ပူးပေါင်းပြီး တရားခံဖမ်းဖို့ကြိုးစားကြတဲ့အခါ ကိုရီးယားမှာ တကယ်ဖြစ်ခဲ့တဲ့ အဖြစ်အပျက်ကို အခြေခံရိုက်ကူးထားတာမို့ ဇာတ်လမ်းက စိတ်ဝင်စားဖို့တကယ်ကောင်းပါတယ်။ စုံထောက်အက်ရှင်ကားဖြစ်ပြီး တစ်ကားလုံး မပျင်းရပါဘူး။",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "homepage": "",
+          "overview": "Gangsterių vadeiva kartu su faru bando susekti serijinį žudiką.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Gangsteris, policininkas, velnias"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "După ce supravieţuieşte cu greu unui atac violent al unui criminal în serie, Jang Dong-su (Don Lee), un cunoscut interlop, e nevoit să formeze un parteneriat improbabil cu detectivul local Jung Tae-seok (Kim Moo Yul) pentru a-l prinde pe sadicul criminal cunoscut numai sub numele de K.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "homepage": "",
+          "overview": "Шеф организованог криминала удружује снаге са полицајцем како би ушли у траг серијском убици.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Гангстер, полицајац, ђаво"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "CZ",
+        "title": "Gangster, policajt a ďábel",
+        "type": "festival title"
+      },
+      {
+        "iso_3166_1": "KR",
+        "title": "Akinjeon",
+        "type": "Revised Romanization of Korean"
+      },
+      {
+        "iso_3166_1": "JP",
+        "title": "あくにんでん",
+        "type": "Hiragana"
+      },
+      {
+        "iso_3166_1": "JP",
+        "title": "悪人伝",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "AZ",
+        "title": "Mafiya, Polis və Şeytan",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RU",
+        "title": "Бандит, полицейский, дьявол",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RS",
+        "title": "Гангстер, полицајац, ђаво",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt10208198",
+    "wikidata_id": "Q63198576",
+    "facebook_id": "",
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2049,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jJJQ1PPXUEchqyZ9YyWzgSNU39Z.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3644
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jtvOhbWcYRWkV60CLNePTjDfCjz.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 2069,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pZduXxpwxhk9ycDmxSNRBFyH7B5.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 3677
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rM26XstSFJnr7CSAE66AzNjkGR3.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1697,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gUCsOyXNnA2vNGfwRtzqZTl9GZx.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 3017
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/erojKXTNCMfzSovcKJrHQEx8SON.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 984,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hNZGSxXr8valBdlIpX1qDqkxEIh.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1750
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1941,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/Ujcp4OSwetxZt2nZC9j0uUWdHT.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3450
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 1486,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dWO7FQz7UtwB1FJCmNfy8SI6wKq.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2643
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wbqc1tYud50JfypaOL0YXB7A6XY.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2560
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1737,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ezXtCSwv12DKiAq8Boaji5x0iw0.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3088
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ecTS0QpWgakZESiZ0aE37XxnTtq.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cVnSC9NuXb6gAK7r4cDm1qRTaLf.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1688,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j4F538AeBlccCTxmj6kRiUOuNOu.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1476,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ncislSKiuv8nhA4lqxDEe3uOKeq.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2624
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/x5xR5waNiNEyX8tqp13vBKPxKGD.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1687,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2oZM5Vild8QmPPK3EcgvZuQ24iK.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 1617,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fRV51viYuGg9aJxURvD2ZYezq6W.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2876
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1418,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9ayHxGPQyeF85XVzC3CgddsTnF3.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2521
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1650,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/px0X1EWywjvk1ygHKucmM3MyLlE.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2934
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1485,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2xjeqZet1gmJElC7kaKdvuuCzRN.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2640
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/a1XyTF5tSAoerSfymqbFpKWwklW.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1125,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jUzlgk6CZd6fIEGH5Mpu45SCh9N.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1969,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/h89JcwKtm1tmuG2UkY6qB7qXOTK.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3500
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qYFv6rsJ4bhLNzb9AkWBixiUEqX.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1497,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8W6hNyAB4OOhV6xHyuHPYPjbFVD.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2662
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1688,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/swAR22Icz9Z9lP1K43aR8gPXFiE.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 2030,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ypMa5gLK1BmNkE5VOogmBVRfXkc.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3608
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1688,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/s7a3mn9O2oV9zLnUQgZ5V3P9pdY.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1643,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1HL91OlDM0NPoZuSDH8dZQDlgh9.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2921
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1586,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8IKCTmDUkWtrNWYAMyqOjElz7rw.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2820
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2005,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zCuw0TdCEdPt7zI8cDKfOV8Fg0e.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3564
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1619,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4OOH3TKlVt5wP6xQTXXsXmwM8sL.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2878
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1598,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3S55NHKdBWmiVTW9tGIAjY6c2mR.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xWDuzxwZszSigAwmjoB4LOtx2Md.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1245,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zfHiPsuSIobM6iWyxmCms0jyvMG.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2213
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rXRQ198E4gWzzzEa16zv6KpKm2x.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2560
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1688,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ewxLdpW48jY8qEnseanX5sOSzxU.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 1059,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3eB0Ixq7jXsfpam6kBNgMgAshc.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1884
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1025,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kryiqsRx8KsCGTMoxPSpeflItc9.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1822
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1498,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zYh9tIOyEyNFGCGBesQZfd0JjEM.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2662
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/i0KgeGKZWz1axZOlR7Va2TiD6t0.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ZGJ9YVSsIjnJtENoxjuwPTCEyx.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tyqNm4pe7amMAy1fLdw8tlLloe1.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zOTAVK8LMQE8G7FcUNywq5mvYkl.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fzX7WPecDFmAaxDmouXqrUGIkiT.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1691,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2u87Q9GWEVrYBW2wBloSeyJlGUd.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3006
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6S0OPG86y4Fyqjfy6WTwKzzJ000.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nyyu8QdTl2nojBlQl0b66ik4lmb.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1125,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tEBmjclGd6oVxin8axu4ELf10bl.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7j20tVoEvGCmDdQCaJC41s9YAnm.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2boPaQUN68wIMMZB2N6OqyJBqQA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oyA1Ak9Hjermeor7R3vGvYFEPXH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/eThLOHOUos7KeNdDXSWXM5smkai.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/8BHUUH9RBFTLIHtF8sJACFzFMsp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/83Wajn7EQ30sZB9l06is6GgIMom.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.134,
+        "height": 329,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/lD7EPTFViCbxpTcQ3bedkRSvdHE.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 702
+      },
+      {
+        "aspect_ratio": 3.185,
+        "height": 248,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hP7JHf0Ndy66PyvXKMp667K1fS2.png",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 790
+      },
+      {
+        "aspect_ratio": 3.223,
+        "height": 1130,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/szVzVxHwg8Xaat8ftq7poulHwh.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3642
+      },
+      {
+        "aspect_ratio": 3.426,
+        "height": 230,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/kuDyRQNm2IaQmAJkDA2BSbriKTQ.png",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 788
+      },
+      {
+        "aspect_ratio": 2.784,
+        "height": 458,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/rnnBz4lIfeSPSQOU8kAsq4zeTRQ.png",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1275
+      },
+      {
+        "aspect_ratio": 4.237,
+        "height": 819,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/2MsF0EkMCzpiuKTZeKgBBWgtxx8.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3470
+      },
+      {
+        "aspect_ratio": 3.223,
+        "height": 1130,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/93uQCSTK9FYN9gnWfoeuaRmqaNb.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3642
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oHlM4abRm6BzrRcz9Nup1uidw9H.jpg",
+        "vote_average": 2.326,
+        "vote_count": 26,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4E8FUstXyqz6rOce1dBMlgoQ4YP.jpg",
+        "vote_average": 8.034,
+        "vote_count": 5,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tbf1kfcOW2hTRj8dbE5jz2DfK3o.jpg",
+        "vote_average": 7.892,
+        "vote_count": 14,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2667,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/q24zgwQ2ktGd5bfgDm0wV07a68Y.jpg",
+        "vote_average": 7.808,
+        "vote_count": 26,
+        "width": 1778
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/3tJlfTIKJVTh4UgstXvlrpKvrnp.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/nIHhXWxpc5ONaqHrLTUsU3PCFdv.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/p1fbMAtLWvn6ZHAxasGOKDJN8jS.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2763,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/VXRmj4W5GbctDSNpOPDn1kyoTM.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1842
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/dYTyBRhwsmghoHp8l1W1OtX0DD9.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.75,
+        "height": 2667,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xF2120jDXbxpxpdeLlomN9BmvnS.jpg",
+        "vote_average": 0.5,
+        "vote_count": 5,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1512,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/77YV8GiGdhwKA8no1tcr5PMfvTI.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 1020
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/qO85ajUA0WSzTQnYyxfJ4Mf6tln.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.695,
+        "height": 768,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/k31v7wRKsfovNc0fMg2H9zKpp47.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 534
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1042,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/gcwVuoLMPDi6oT3Hmre0mwvorTO.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 695
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "file_path": "/jC3na0WL5fLp5F94tVLm2YW9qE1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-10-01T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "18A",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-05-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CH",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-07-07T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-11-29T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Cannes Film Festival",
+            "release_date": "2019-05-22T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-08-14T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-10-01T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-11-15T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu-ray",
+            "release_date": "2019-11-15T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HK",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "HKIFF Cine Fan",
+            "release_date": "2019-08-17T00:00:00.000Z",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IE",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-10-12T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "R18+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2020-07-17T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "19",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-05-15T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "19",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-06-26T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "RU",
+        "release_dates": [
+          {
+            "certification": "18+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "On The Edge East International Film Festival",
+            "release_date": "2019-08-24T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "18+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-12-09T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SG",
+        "release_dates": [
+          {
+            "certification": "NC16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-05-23T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TW",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-06-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu-ray",
+            "release_date": "2019-10-01T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "VN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-05-31T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "D1XANQUYSvk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67cda00446d50f08cf2a7992",
+        "published_at": "2024-03-20T01:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official US Trailer",
+        "key": "_96SVqqFltA",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd656b87f1d8300186229a7",
+        "published_at": "2019-05-23T16:59:47.000Z"
+      }
+    ]
+  }
+}

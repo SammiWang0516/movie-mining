@@ -1,0 +1,3570 @@
+{
+  "adult": false,
+  "backdrop_path": "/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
+  "belongs_to_collection": null,
+  "budget": 5000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "homepage": "",
+  "id": 11216,
+  "imdb_id": "tt0095765",
+  "origin_country": [
+    "IT"
+  ],
+  "original_language": "it",
+  "original_title": "Nuovo Cinema Paradiso",
+  "overview": "A filmmaker recalls his childhood, when he fell in love with the movies at his village's theater and formed a deep friendship with the theater's projectionist.",
+  "popularity": 12.6804,
+  "poster_path": "/aRgPnx4aPS96f7CnhJH7IG5dN1A.jpg",
+  "production_companies": [
+    {
+      "id": 45693,
+      "logo_path": null,
+      "name": "Cristaldifilm",
+      "origin_country": "IT"
+    },
+    {
+      "id": 7110,
+      "logo_path": null,
+      "name": "Les Films Ariane",
+      "origin_country": "FR"
+    },
+    {
+      "id": 155418,
+      "logo_path": "/heXoK24E57zJiXZvp76Ous4C5cR.png",
+      "name": "Rai 3",
+      "origin_country": "IT"
+    },
+    {
+      "id": 356,
+      "logo_path": "/9tW5wZEGotn1Ei5pErA88m47XiD.png",
+      "name": "TF1 Films Production",
+      "origin_country": "FR"
+    },
+    {
+      "id": 185850,
+      "logo_path": null,
+      "name": "Forum Picture",
+      "origin_country": "IT"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "IT",
+      "name": "Italy"
+    },
+    {
+      "iso_3166_1": "FR",
+      "name": "France"
+    }
+  ],
+  "release_date": "1988-11-17",
+  "revenue": 35962062,
+  "runtime": 124,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Italian",
+      "iso_639_1": "it",
+      "name": "Italiano"
+    }
+  ],
+  "status": "Released",
+  "tagline": "An enchanted village. A wonderful friendship. Star-crossed lovers. And the magic of the movies.",
+  "title": "Cinema Paradiso",
+  "video": false,
+  "vote_average": 8.432,
+  "vote_count": 5072,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 24366,
+        "known_for_department": "Acting",
+        "name": "Philippe Noiret",
+        "original_name": "Philippe Noiret",
+        "popularity": 1.343,
+        "profile_path": "/mWPa6A0JK3tfVRQDIzCQGEao19B.jpg",
+        "cast_id": 8,
+        "character": "Alfredo",
+        "credit_id": "52fe44129251416c75027f25",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 20030,
+        "known_for_department": "Acting",
+        "name": "Jacques Perrin",
+        "original_name": "Jacques Perrin",
+        "popularity": 1.3675,
+        "profile_path": "/lGbDfSdDgFg3QHgungWIDsV9uh7.jpg",
+        "cast_id": 9,
+        "character": "Salvatore 'Totò' Di Vita (adult)",
+        "credit_id": "52fe44129251416c75027f29",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 27643,
+        "known_for_department": "Acting",
+        "name": "Marco Leonardi",
+        "original_name": "Marco Leonardi",
+        "popularity": 1.0454,
+        "profile_path": "/5VVhO9rPvRgKsZME2gZKtG9WgWD.jpg",
+        "cast_id": 10,
+        "character": "Salvatore 'Totò' Di Vita (teen)",
+        "credit_id": "52fe44129251416c75027f2d",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 68635,
+        "known_for_department": "Acting",
+        "name": "Salvatore Cascio",
+        "original_name": "Salvatore Cascio",
+        "popularity": 0.8468,
+        "profile_path": "/7t59ZGfLUv30DBgoUcqXXhK0t6Y.jpg",
+        "cast_id": 11,
+        "character": "Salvatore 'Totò' Di Vita (child)",
+        "credit_id": "52fe44129251416c75027f31",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 120152,
+        "known_for_department": "Acting",
+        "name": "Agnese Nano",
+        "original_name": "Agnese Nano",
+        "popularity": 1.0514,
+        "profile_path": "/gUbvX3dm8rIq58phY8jSl3oPgUe.jpg",
+        "cast_id": 12,
+        "character": "Elena Mendola (teen) / Elena's daughter (in Director's cut)",
+        "credit_id": "52fe44129251416c75027f35",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 70083,
+        "known_for_department": "Acting",
+        "name": "Antonella Attili",
+        "original_name": "Antonella Attili",
+        "popularity": 0.8356,
+        "profile_path": "/hoLib8DJzJ7fPQhtUjmo5n4ntu0.jpg",
+        "cast_id": 13,
+        "character": "Maria Di Vita (young)",
+        "credit_id": "52fe44129251416c75027f39",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 25780,
+        "known_for_department": "Acting",
+        "name": "Pupella Maggio",
+        "original_name": "Pupella Maggio",
+        "popularity": 0.4901,
+        "profile_path": "/eLzAnbMwfWNHiOy1Mgylgz0tnUa.jpg",
+        "cast_id": 17,
+        "character": "Maria Di Vita (aged)",
+        "credit_id": "52fe44129251416c75027f49",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1959,
+        "known_for_department": "Acting",
+        "name": "Brigitte Fossey",
+        "original_name": "Brigitte Fossey",
+        "popularity": 1.1945,
+        "profile_path": "/ann78L7w5YBJDG4NzCifq4mzakK.jpg",
+        "cast_id": 60,
+        "character": "Elena Mendola (adult)",
+        "credit_id": "6a58ff8098fdc0c77e4a638f",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 52657,
+        "known_for_department": "Acting",
+        "name": "Enzo Cannavale",
+        "original_name": "Enzo Cannavale",
+        "popularity": 0.7236,
+        "profile_path": "/qKTBcs4UEwBhZIeYBpVcDjZVJKg.jpg",
+        "cast_id": 14,
+        "character": "Spaccafico",
+        "credit_id": "52fe44129251416c75027f3d",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1014911,
+        "known_for_department": "Acting",
+        "name": "Isa Danieli",
+        "original_name": "Isa Danieli",
+        "popularity": 0.53,
+        "profile_path": "/xUETwTcqaEdc4jEO5JzZBxbrGsA.jpg",
+        "cast_id": 15,
+        "character": "Anna",
+        "credit_id": "52fe44129251416c75027f41",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 119992,
+        "known_for_department": "Acting",
+        "name": "Leo Gullotta",
+        "original_name": "Leo Gullotta",
+        "popularity": 0.5546,
+        "profile_path": "/wn9LQjKRZxrXm6a5zyfrLs71ChM.jpg",
+        "cast_id": 16,
+        "character": "Ignazio, usher",
+        "credit_id": "52fe44129251416c75027f45",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 14151,
+        "known_for_department": "Acting",
+        "name": "Leopoldo Trieste",
+        "original_name": "Leopoldo Trieste",
+        "popularity": 0.5854,
+        "profile_path": "/rPvCj39OY7LClFh9CG2OXFKxioB.jpg",
+        "cast_id": 18,
+        "character": "Father Adelfio",
+        "credit_id": "52fe44129251416c75027f4d",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 103627,
+        "known_for_department": "Acting",
+        "name": "Tano Cimarosa",
+        "original_name": "Tano Cimarosa",
+        "popularity": 0.331,
+        "profile_path": "/npEuqZSuc9oq1nfBj1l93hY7Ygc.jpg",
+        "cast_id": 19,
+        "character": "Fabbro, blacksmith",
+        "credit_id": "52fe44129251416c75027f51",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 39618,
+        "known_for_department": "Acting",
+        "name": "Nicola Di Pinto",
+        "original_name": "Nicola Di Pinto",
+        "popularity": 0.4188,
+        "profile_path": "/1TCh4CylEp4uLIaM2o2N6YSyyZg.jpg",
+        "cast_id": 20,
+        "character": "Village idiot",
+        "credit_id": "52fe44129251416c75027f55",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1077256,
+        "known_for_department": "Acting",
+        "name": "Roberta Lena",
+        "original_name": "Roberta Lena",
+        "popularity": 0.3441,
+        "profile_path": "/dXZnqEswGuY5tlMwdQBhHUheHlE.jpg",
+        "cast_id": 21,
+        "character": "Lia",
+        "credit_id": "52fe44129251416c75027f59",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 134215,
+        "known_for_department": "Acting",
+        "name": "Nino Terzo",
+        "original_name": "Nino Terzo",
+        "popularity": 0.4106,
+        "profile_path": "/7ZYo88mFpPYJ1TO9HdonMb0PAQG.jpg",
+        "cast_id": 22,
+        "character": "Peppino's Father",
+        "credit_id": "52fe44129251416c75027f5d",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2102251,
+        "known_for_department": "Acting",
+        "name": "Turi Giuffrida",
+        "original_name": "Turi Giuffrida",
+        "popularity": 0.1068,
+        "profile_path": "/dyz37bcnWYoS18Y1gAtNaWNgHHJ.jpg",
+        "cast_id": 45,
+        "character": "",
+        "credit_id": "6036ea36b76cbb003ecba16c",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1604213,
+        "known_for_department": "Acting",
+        "name": "Mimmo Mignemi",
+        "original_name": "Mimmo Mignemi",
+        "popularity": 0.4333,
+        "profile_path": "/w7OFu6iCH06q67Sj5g2boVVBGH0.jpg",
+        "cast_id": 43,
+        "character": "",
+        "credit_id": "5a1060d9c3a368628303154d",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1479493,
+        "known_for_department": "Acting",
+        "name": "Mariella Lo Giudice",
+        "original_name": "Mariella Lo Giudice",
+        "popularity": 0.108,
+        "profile_path": "/q77WtvouxSRmrKiNqUYwd9Lin1Y.jpg",
+        "cast_id": 24,
+        "character": "",
+        "credit_id": "55cd0c6792514131a20006c3",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1878431,
+        "known_for_department": "Acting",
+        "name": "Giorgio Libassi",
+        "original_name": "Giorgio Libassi",
+        "popularity": 0.0475,
+        "profile_path": null,
+        "cast_id": 42,
+        "character": "",
+        "credit_id": "59a4416dc3a36821dc01489c",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 228148,
+        "known_for_department": "Acting",
+        "name": "Beatrice Palme",
+        "original_name": "Beatrice Palme",
+        "popularity": 0.4267,
+        "profile_path": "/487GyWfBPXetnEV8Dynb5LBBrWN.jpg",
+        "cast_id": 25,
+        "character": "",
+        "credit_id": "55cd0c8c92514131a50006fe",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1503044,
+        "known_for_department": "Acting",
+        "name": "Ignazio Pappalardo",
+        "original_name": "Ignazio Pappalardo",
+        "popularity": 0.152,
+        "profile_path": null,
+        "cast_id": 46,
+        "character": "",
+        "credit_id": "6037b6993e01ea003e7281d9",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2578324,
+        "known_for_department": "Acting",
+        "name": "Angela Leontini",
+        "original_name": "Angela Leontini",
+        "popularity": 0.0319,
+        "profile_path": null,
+        "cast_id": 47,
+        "character": "",
+        "credit_id": "6037b81ee6271900412a0810",
+        "order": 22
+      },
+      {
+        "adult": true,
+        "gender": 2,
+        "id": 1883265,
+        "known_for_department": "Acting",
+        "name": "Turi Killer",
+        "original_name": "Turi Killer",
+        "popularity": 0.0,
+        "profile_path": null,
+        "cast_id": 48,
+        "character": "",
+        "credit_id": "6037ba8297eab40041d4642b",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2535511,
+        "known_for_department": "Acting",
+        "name": "Angelo Tosto",
+        "original_name": "Angelo Tosto",
+        "popularity": 0.1748,
+        "profile_path": "/khguXGTI7sVQrcntOsZIIPaqqGE.jpg",
+        "cast_id": 49,
+        "character": "",
+        "credit_id": "6037baf297eab4003ed5aff2",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 553184,
+        "known_for_department": "Acting",
+        "name": "Franco Catalano",
+        "original_name": "Franco Catalano",
+        "popularity": 0.328,
+        "profile_path": null,
+        "cast_id": 26,
+        "character": "",
+        "credit_id": "55cd0d23925141319c000762",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3141674,
+        "known_for_department": "Acting",
+        "name": "Nellina Lagana",
+        "original_name": "Nellina Lagana",
+        "popularity": 0.1032,
+        "profile_path": null,
+        "cast_id": 53,
+        "character": "",
+        "credit_id": "60dc4c69a12856005eac41b3",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3141675,
+        "known_for_department": "Acting",
+        "name": "Margherita Mignemi",
+        "original_name": "Margherita Mignemi",
+        "popularity": 0.0928,
+        "profile_path": null,
+        "cast_id": 54,
+        "character": "",
+        "credit_id": "60dc4da16c449c002de36e6c",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3141676,
+        "known_for_department": "Acting",
+        "name": "Giuseppe Pellegrino",
+        "original_name": "Giuseppe Pellegrino",
+        "popularity": 0.1062,
+        "profile_path": null,
+        "cast_id": 55,
+        "character": "",
+        "credit_id": "60dc4de3a128560074924c70",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3141677,
+        "known_for_department": "Acting",
+        "name": "Concetta Borpagano",
+        "original_name": "Concetta Borpagano",
+        "popularity": 0.0163,
+        "profile_path": null,
+        "cast_id": 56,
+        "character": "",
+        "credit_id": "60dc4e35b686b9002d5a1a19",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 65314,
+        "known_for_department": "Directing",
+        "name": "Giuseppe Tornatore",
+        "original_name": "Giuseppe Tornatore",
+        "popularity": 1.3544,
+        "profile_path": "/t5PurTT9QuvV5Xs9Q2JzVui5oqF.jpg",
+        "cast_id": 27,
+        "character": "Projectionist (uncredited)",
+        "credit_id": "55fb5336c3a36826e8000a60",
+        "order": 30
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 65314,
+        "known_for_department": "Directing",
+        "name": "Giuseppe Tornatore",
+        "original_name": "Giuseppe Tornatore",
+        "popularity": 1.3544,
+        "profile_path": "/t5PurTT9QuvV5Xs9Q2JzVui5oqF.jpg",
+        "credit_id": "52fe44129251416c75027efd",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 68633,
+        "known_for_department": "Production",
+        "name": "Giovanna Romagnoli",
+        "original_name": "Giovanna Romagnoli",
+        "popularity": 0.0935,
+        "profile_path": null,
+        "credit_id": "52fe44129251416c75027f0f",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1259,
+        "known_for_department": "Sound",
+        "name": "Ennio Morricone",
+        "original_name": "Ennio Morricone",
+        "popularity": 1.1248,
+        "profile_path": "/lMID2Ovs2PUPLfHhA4YgBbiQJEW.jpg",
+        "credit_id": "52fe44129251416c75027f15",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 39614,
+        "known_for_department": "Camera",
+        "name": "Blasco Giurato",
+        "original_name": "Blasco Giurato",
+        "popularity": 0.1401,
+        "profile_path": "/jgrj6D4uTbCbI3JKrItVsiISdcY.jpg",
+        "credit_id": "52fe44129251416c75027f1b",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 65314,
+        "known_for_department": "Directing",
+        "name": "Giuseppe Tornatore",
+        "original_name": "Giuseppe Tornatore",
+        "popularity": 1.3544,
+        "profile_path": "/t5PurTT9QuvV5Xs9Q2JzVui5oqF.jpg",
+        "credit_id": "52fe44129251416c75027f03",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2378,
+        "known_for_department": "Production",
+        "name": "Franco Cristaldi",
+        "original_name": "Franco Cristaldi",
+        "popularity": 0.4063,
+        "profile_path": "/wDQ19zZKLBSiwSIIuTKdX6gszYn.jpg",
+        "credit_id": "52fe44129251416c75027f09",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 33790,
+        "known_for_department": "Editing",
+        "name": "Mario Morra",
+        "original_name": "Mario Morra",
+        "popularity": 0.3069,
+        "profile_path": "/nS9hTUALFrrbOozw2RiFhtAlaje.jpg",
+        "credit_id": "52fe44129251416c75027f21",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1141912,
+        "known_for_department": "Sound",
+        "name": "Alberto Doni",
+        "original_name": "Alberto Doni",
+        "popularity": 0.2437,
+        "profile_path": null,
+        "credit_id": "608c279e05a5330057c8eff4",
+        "department": "Sound",
+        "job": "Sound Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4659,
+        "known_for_department": "Crew",
+        "name": "Giovanni Corridori",
+        "original_name": "Giovanni Corridori",
+        "popularity": 0.3339,
+        "profile_path": null,
+        "credit_id": "56fb3198c3a36808cf000bc7",
+        "department": "Crew",
+        "job": "Special Effects Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 60628,
+        "known_for_department": "Sound",
+        "name": "Andrea Morricone",
+        "original_name": "Andrea Morricone",
+        "popularity": 0.2498,
+        "profile_path": "/cthoyITrrNWZMzwMsHrFyAJePc6.jpg",
+        "credit_id": "57336ba292514140b4000006",
+        "department": "Sound",
+        "job": "Additional Soundtrack"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1026047,
+        "known_for_department": "Acting",
+        "name": "Angelo Ragusa",
+        "original_name": "Angelo Ragusa",
+        "popularity": 0.5227,
+        "profile_path": "/zbYSheDT9EvuKXsTuYamppo7WdW.jpg",
+        "credit_id": "5755aa5592514109a600013a",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1156007,
+        "known_for_department": "Editing",
+        "name": "Luca Montanari",
+        "original_name": "Luca Montanari",
+        "popularity": 0.2199,
+        "profile_path": "/9IIWgdb6Mwr2LEKOheDjkYdW27q.jpg",
+        "credit_id": "5755ab4f9251417e6f000287",
+        "department": "Editing",
+        "job": "Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 105344,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Maurizio Trani",
+        "original_name": "Maurizio Trani",
+        "popularity": 0.1772,
+        "profile_path": null,
+        "credit_id": "5755a9acc3a3687ae1000235",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1631521,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Luigi Bonanno",
+        "original_name": "Luigi Bonanno",
+        "popularity": 0.11,
+        "profile_path": null,
+        "credit_id": "5755aac6c3a3687ae4000296",
+        "department": "Costume & Make-Up",
+        "job": "Assistant Costume Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1595512,
+        "known_for_department": "Directing",
+        "name": "Alvaro Passeri",
+        "original_name": "Alvaro Passeri",
+        "popularity": 0.1244,
+        "profile_path": "/fNN9kWWdnUATCDcsjoeEtf7cG4I.jpg",
+        "credit_id": "5755aa7292514108cf00016a",
+        "department": "Visual Effects",
+        "job": "Animation"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1631520,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Paolo Borselli",
+        "original_name": "Paolo Borselli",
+        "popularity": 0.1234,
+        "profile_path": null,
+        "credit_id": "5755a9749251417e6f000232",
+        "department": "Costume & Make-Up",
+        "job": "Hairstylist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4658,
+        "known_for_department": "Crew",
+        "name": "Danilo Bollettini",
+        "original_name": "Danilo Bollettini",
+        "popularity": 0.2457,
+        "profile_path": null,
+        "credit_id": "5755aa3192514108cf000159",
+        "department": "Crew",
+        "job": "Special Effects"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5557,
+        "known_for_department": "Art",
+        "name": "Andrea Crisanti",
+        "original_name": "Andrea Crisanti",
+        "popularity": 0.2033,
+        "profile_path": null,
+        "credit_id": "5755a908c3a3680862000137",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1349187,
+        "known_for_department": "Production",
+        "name": "Giuseppe Giglietti",
+        "original_name": "Giuseppe Giglietti",
+        "popularity": 0.1397,
+        "profile_path": "/oHacBHauVT7HdjVoiXoXP8rGB2p.jpg",
+        "credit_id": "5755a9e49251417e7900025c",
+        "department": "Directing",
+        "job": "Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1631524,
+        "known_for_department": "Camera",
+        "name": "Giuseppe Di Biase",
+        "original_name": "Giuseppe Di Biase",
+        "popularity": 0.0837,
+        "profile_path": null,
+        "credit_id": "5755ad3b9251417e6f0002d9",
+        "department": "Camera",
+        "job": "Camera Operator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1302372,
+        "known_for_department": "Sound",
+        "name": "Massimo Anzellotti",
+        "original_name": "Massimo Anzellotti",
+        "popularity": 0.3485,
+        "profile_path": "/8F7uEOotxQmtOzhYlK21WpMjU9Q.jpg",
+        "credit_id": "63d9706aa6c104007c06b3cc",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1402070,
+        "known_for_department": "Sound",
+        "name": "Dan Edelstein",
+        "original_name": "Dan Edelstein",
+        "popularity": 0.1847,
+        "profile_path": null,
+        "credit_id": "63d9707cc15b5500843d0290",
+        "department": "Sound",
+        "job": "Supervising Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2366735,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Beatrice Bordone",
+        "original_name": "Beatrice Bordone",
+        "popularity": 0.0897,
+        "profile_path": null,
+        "credit_id": "5d33752dcaab6d3580952e45",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 65314,
+        "known_for_department": "Directing",
+        "name": "Giuseppe Tornatore",
+        "original_name": "Giuseppe Tornatore",
+        "popularity": 1.3544,
+        "profile_path": "/t5PurTT9QuvV5Xs9Q2JzVui5oqF.jpg",
+        "credit_id": "6037e68287a27a003f143f56",
+        "department": "Writing",
+        "job": "Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1145333,
+        "known_for_department": "Sound",
+        "name": "Franco Tamponi",
+        "original_name": "Franco Tamponi",
+        "popularity": 0.1932,
+        "profile_path": null,
+        "credit_id": "6037e5f115959f004087e0f2",
+        "department": "Sound",
+        "job": "Musician"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3778372,
+        "known_for_department": "Writing",
+        "name": "Vanna Paoli",
+        "original_name": "Vanna Paoli",
+        "popularity": 0.068,
+        "profile_path": null,
+        "credit_id": "6a9415b5eed2f3f958b12557",
+        "department": "Writing",
+        "job": "Co-Writer"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 970,
+        "name": "parent child relationship"
+      },
+      {
+        "id": 629,
+        "name": "sicily, italy"
+      },
+      {
+        "id": 886,
+        "name": "movie business"
+      },
+      {
+        "id": 5091,
+        "name": "kiss"
+      },
+      {
+        "id": 10683,
+        "name": "coming of age"
+      },
+      {
+        "id": 9856,
+        "name": "flashback"
+      },
+      {
+        "id": 156597,
+        "name": "magic realism"
+      },
+      {
+        "id": 164246,
+        "name": "nostalgic"
+      },
+      {
+        "id": 173719,
+        "name": "haunted by the past"
+      },
+      {
+        "id": 179428,
+        "name": "censorship"
+      },
+      {
+        "id": 246529,
+        "name": "nuovo cinema paradiso"
+      },
+      {
+        "id": 274951,
+        "name": "movie theater"
+      },
+      {
+        "id": 325832,
+        "name": "joyful"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "A filmmaker recalls his childhood, when he fell in love with the movies at his village's theater and formed a deep friendship with the theater's projectionist.",
+          "runtime": 124,
+          "tagline": "An enchanted village. A wonderful friendship. Star-crossed lovers. And the magic of the movies.",
+          "title": "Cinema Paradiso"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Alfredo ist tot. Das Paradiso ist tot – es lebe das Kino. Cinema Paradiso ist die Geschichte des skurrilen Filmvorführers Alfredo zu dem kleinen Jungen Toto. In Rom wird Toto ein berühmter Regisseur und kehrt erst wieder in seine sizilianische Heimat zurück, als Alfredo stirbt und das schöne, alte Provinzkino abgerissen wird. Alfredos Vermächtnis sind all die zensierten Szenen, die er in vielen Jahren aus so vielen Filmen herausschneiden musste.",
+          "runtime": 155,
+          "tagline": "",
+          "title": "Cinema Paradiso"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "E' la storia dell'amicizia tra Alfredo, proiezionista del cinematografo parrocchiale del paesino di Giancaldo in Sicilia, e Salvatore, diventato poi da grande affermato regista a Roma. Alla notizia della morte di Alfredo, Salvatore ripercorre nella sua memoria i momenti più significativi di questa amicizia e decide di tornare al suo paese per i funerali.Ma tra le altre sorprese scoprirà che la sala del Nuovo Cinema Paradiso sta per essere abbattuta.",
+          "runtime": 155,
+          "tagline": "Un borgo incantato. Una bellissima amicizia. Amanti sfortunati. E la magia dei film.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "O cineasta Salvatore Di Vitta recebe um telefonema da mãe que lhe comunica a morte do seu velho amigo Alfredo. Salvatore – ou Toto – é invadido por recordações, revisitando a sua infância, na sua Sicília natal, quando vivia fascinado pela cabina mágica de Alfredo, o mal-humorado projeccionista do cinema da vila: o Cinema Paraíso.",
+          "runtime": 123,
+          "tagline": "",
+          "title": "Cinema Paraíso"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "https://www.miramax.com/movie/cinema-paradiso/",
+          "overview": "Alfredo vient de mourir. Pour Salvatore, cinéaste en vogue, c’est tout un pan de son passé qui s’écroule. On l’appelait Toto a l’époque. Il partageait son temps libre entre l’office où il était enfant de chœur et la salle de cinéma paroissiale, en particulier la cabine de projection où régnait Alfredo.",
+          "runtime": 167,
+          "tagline": "Une célébration de la jeunesse, de l’amitié et de la magie éternelle des films.",
+          "title": "Cinema Paradiso"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "意大利南部的小镇上，男孩多多从小便痴迷电影，总爱跑到“天堂电影院”观看放映，并因此结识了放映师艾佛特。一个古灵精怪，一个嘴硬心软，两人在一卷卷胶片和无数银幕故事中逐渐成为忘年之交，电影院也成了多多童年最重要的地方。一次意外改变了两人的生活，多多开始更加深入地走进电影的世界。随着年岁增长，他经历了青春、初恋与离别，也逐渐发现小镇之外还有更广阔的人生。在艾佛特的陪伴与指引下，多多不得不面对一个重要的选择：是留在熟悉的故乡，还是离开这里，去寻找真正属于自己的未来……",
+          "runtime": 0,
+          "tagline": "青春、友谊与电影永恒魅力的颂扬。",
+          "title": "天堂电影院"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "En un pequeño pueblo siciliano durante los años previos a la llegada de la televisión (justo al finalizar la Segunda Guerra Mundial) el joven Toto vivía fascinado por el cine. Toto trata de entablar amistad con Alfredo, el proyeccionista del cine local, una persona muy irritable pero con un gran corazón. Todos estos hechos se presentan en forma de nostálgicos recuerdos de Toto que ha crecido hasta convertirse en un cineasta de éxito, y que revive a su infancia cuando recibe la noticia de que Alfredo ha muerto.",
+          "runtime": 155,
+          "tagline": "Una celebración de la juventud, la amistad y la eterna magia del cine.",
+          "title": "Cinema Paradiso"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Это рассказ о счастливых днях, когда итальянское кино ещё не знало о том, что такое «кризис итальянского кинематографа». В центре разделённой как бы на три части картины — сицилийский мальчишка Сальваторе.",
+          "runtime": 124,
+          "tagline": "«Праздник молодости, дружбы и вечной магии кино»",
+          "title": "Новый кинотеатр «Парадизо»"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "https://www.studiosentertainment.se/cinema-paradiso-bio/",
+          "overview": "Den framgångsrika regissören Salvatore Di Vita får bud från sin hemstad att Alfredo dött, ett bud som väcker minnen. Salvatore ser framför sig biografen Paradiso, där maskinisten Alfredo härskade i ensamt majestät. När Alfredo blev blind vid en brand övertog Salvatore hans sysslor och en djup vänskap rådde mellan dem. Paradiso lades ned och Salvatore lovade att aldrig återvända till hemstaden sedan han flyttat därifrån. Trots löftet återvänder Salvatore till Alfredos begravning.",
+          "runtime": 124,
+          "tagline": "",
+          "title": "Cinema Paradiso"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Režisér Salvatore dostane zprávu o smrti svého starého přítele Alfreda. Vrací se zpět do rodného města. Zde se mu vrátí vzpomínky na dětství ovlivněné bručounským Alfredem. Ten mu přiblížil kino, jako místo, kde se sny na okamžik stávají pravdou.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Bio Ráj"
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "Den succesfulde filminstruktør Salvatore Di Vita får besked fra sin hjemby om, at Alfredo er død - en besked, der vækker minder. Salvatore ser biografen Paradiso for sig, hvor maskinisten Alfredo herskede i ensom majestæt. Da Alfredo blev blind under en brand, overtog Salvatore hans arbejde, og et dybt venskab voksede frem imellem dem. Paradiso blev lukket, og Salvatore flyttede fra hjembyen og lovede aldrig mere at vende tilbage. Salvatore trodser nu sit løfte og vender hjem til Alfredos begravelse.",
+          "runtime": 124,
+          "tagline": "",
+          "title": "Mine aftener i Paradis"
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "homepage": "",
+          "overview": "Режисер се присећа детињства, када се заљубио у филмове у биоскопу у свом селу и када је створио дубоко пријатељство са кинооператерем.",
+          "runtime": 155,
+          "tagline": "Биоскоп Парадизо",
+          "title": "Биоскоп Парадизо"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Artık ünlü bir yönetmen olmuş Salvatore, 30 yıl sonra bir arkadaşının öldüğü haberi üzerine doğduğu kasabaya geri döner. Kasabaya geldiğinde eski anıları canlanan Salvatore, Cinema Paradiso adlı sinemada projeksiyoncu olarak çalışan Alfred ile ilişkilerini hatırlar. Küçük bir çocuk olan Salvatore, günlerini Alfred'in yanında geçirmekte, filmlerle ilgili konuşmakta ve Alfred'in sinema konusunda deneyim ve bilgilerinden yararlanmaktadır. Babacan tavırlarıyla Salvatore'nin hayatında önemli bir yere sahip olacak Alfred sayesinde sinemaya olan aşkını ve tutkusu keşfedecektir.",
+          "runtime": 155,
+          "tagline": "",
+          "title": "Cennet Sineması"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "Σε ένα μικρό ιταλικό χωριό, ένα αγόρι γνωρίζει τη μαγεία του σινεμά και των ταινιών, μέσα από τη φιλία του με τον μηχανικό προβολής του τοπικού κινηματογράφου... Ένα νοσταλγικό παραμύθι για την ενηλικίωση.",
+          "runtime": 124,
+          "tagline": "",
+          "title": "Σινεμά ο Παράδεισος"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "어린 시절 영화가 세상의 전부였던 소년 토토는 학교 수업을 마치면 마을 광장에 있는 낡은 시네마 천국이라는 극장으로 달려가 영사 기사 알프레도와 친구로 지내며 어깨너머로 영사기술을 배운다. 어느 날 관객들을 위해 광장에서 야외 상영을 해주던 알프레도가 그만 화재 사고로 실명하게 되고, 토토가 그의 뒤를 이어 시네마 천국의 영상기사로 일하게 된다. 실명한 후에도 토토의 친구이자 아버지로 든든한 정신적 지주가 되어준 알프레도는 청년이 된 토토가 사랑하는 여자 엘레나의 부모님의 반대로 좌절하자 넓은 세상으로 나가서 더 많은 것을 배우라며 권유하는데...",
+          "runtime": 124,
+          "tagline": "영화가 세상의 전부인 소년 토토와 낡은 마을 극장의 영사기사 알프레도의 애틋한 우정",
+          "title": "시네마 천국"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "https://stowarzyszeniekinstudyjnych.pl/film/cinema-paradiso/",
+          "overview": "Włoski reżyser Salvatore po latach powraca pamięcią do czasów dzieciństwa spędzonego w małym sycylijskim miasteczku. Cały świat zaaferowany jest wydarzeniami politycznymi po II wojnie światowej, jednak tutaj, w prowincjonalnym miasteczku, ludzie żyją swoimi sprawami, a ich jedyną rozrywką są filmy wyświetlane w kinie parafialnym 'Paradiso'. Toto, jak nazywają w mieście małego Salvatore, przyjaźni się z miejscowym kinowym operatorem Alfredo, który wprowadza chłopca w magiczny świat ruchomych obrazków.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Cinema Paradiso"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Az apját a háborúban elvesztő Salvatore rajong a filmekért. Ha csak teheti, minden idejét a moziban tölti. A parányi Cinema Paradiso az otthona, a filmek a szülei. A vetítőterem és a gépház serdülőkorának legfontosabb helyszínei, ahol meghatározó élményekben van része. A folyton ott tüsténkedő fiú különös barátságot köt az életvidám középkorú mozigépésszel, Alfredoval, aki tanácsokkal látja el a szerelemről és az élet nagy dolgairól. Salvatore a Cinema Paradisoban dolgozik tanoncként addig a szomorú napig, amikor a mozit tűzvész pusztítja el.",
+          "runtime": 0,
+          "tagline": "A fiatalság, a barátság és a filmek örök varázslatának ünnepe.",
+          "title": "Cinema Paradiso"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Голям режисьор се завръща в родното си селце в Сицилия след близо 30 години. Връхлитат го хиляди спомени - за детството му, за първото момиче, което е обичал, за първите му вълнуващи срещи с киното или началото на една вечна любов.",
+          "runtime": 174,
+          "tagline": "",
+          "title": "Ново кино \"Парадизо\""
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Een beroemde regisseur keert voor het eerst sinds 30 jaar terug naar zijn dorpje op Sicilië. Hij denkt terug aan zijn jeugd die hij doorbracht in de Paradiso bioscoop waar de projecteur Alfredo hem de liefde voor de film bijbracht.",
+          "runtime": 155,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "סלוודור דה וויטה (טוטו), מקבל יום אחד הודעה מאימו שאלפרדו, חברו מהילדות, נפטר. מכאן מתפתח סיפור יפה ונוגע ללב המספר על החברות בין סלוודור, כילד קטן ושובב, ובין אדם מבוגר העובד כמקרין סרטים בבית הקולנוע המקומי. במהלך התבגרותו של סלוודור, היו אירועי שימחה וטרגדיה רבים, שרק חיזקו את הקשר המיוחד ביניהם וזה מה שעיצב את אופן גדילתו לאדם בוגר, אשר עזב את העיירה על מנת להשיג את חלומו.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "סינמה פרדיסו"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Одного разу Сальваторе Ді Віта, відомий режисер, повернувшись додому пізно вночі, дізнається від своєї подруги, що дзвонила його мама і просила сказати йому, що помер Альфредо. Почувши ці слова, Сальваторе так і не зміг заснути, своїми думками він поринув у своє повоєнне дитинство і юність…",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Новий кінотеатр «Парадізо»"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "シチリア島のとある映画館の過去と現在を背景に、少年と映写技師が映画を通して心を通わせていく様と、時を超える映画への愛情を、感動的な音楽と繊細な人物描写で描き出す。本作が長編映画第2作となったG・トルナトーレ監督による映画史に残る至高の名作。日本でも1989年の東京地区単館ロードショーが40週間のロングランを記録。あまりの人気に、50分以上に及ぶ場面を復活させた［３時間オリジナル完全版］も後に公開された。\r 映画監督のサルヴァトーレは故郷の母から、映写技師のアルフレードの訃報を受け取り、トトと呼ばれていた少年時代を振り返る。戦後間もないシチリア島。父が戦地から帰らず、母と妹と暮らしていたトト。当時の彼の一番の楽しみは地元の映画館“パラダイス座”に入りびたることだった。そこで出会った映写技師アルフレードとの交際は後々まで続き、幸せな時もつらい時もトトはアルフレードから人生を学んでいった……。",
+          "runtime": 124,
+          "tagline": "映画から夢が広がった 大切なぼくの宝箱。",
+          "title": "ニュー・シネマ・パラダイス"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Um diretor de cinema relembra como, em sua infância, se apaixonou pelo filmes no cinema de seu vilarejo e iniciou uma profunda amizade com o projetista.",
+          "runtime": 155,
+          "tagline": "Uma celebração da juventude, da amizade e da magia eterna dos filmes.",
+          "title": "Cinema Paradiso"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "homepage": "",
+          "overview": "En Salvatore, un reconegut realitzador de cinema, quan s'assabenta de la mort de l'Alfredo, evoca els temps en què era un nen a qui anomenaven Totò i que acabava de perdre el pare a la guerra. Totò anava regularment a la cabina del cinema del poble a veure l'Alfredo, el projeccionista, i va aprendre a fer funcionar les màquines. Un dia, la pel·lícula s'inflama i Totò salva l'Alfredo de l'incendi que destrueix el cinema. L'Alfredo, però, perd la vista. Es construeix el Nou Cinema Paradiso i Totò substitueix l'Alfredo, que li aconsella que se'n vagi del poble.",
+          "runtime": 0,
+          "tagline": "Una celebració de joventut, amistat i eterna màgia del cinema.",
+          "title": "Cinema Paradiso"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "Acțiunea peliculei este plasată la Roma, în Italia anilor '80, când Salvatore Di Vita, un celebru regizor italian ajunge acasă și prietena lui îi spune că mama acestuia a sunat și a informat-o că un anume Alfredo a murit. Acela este momentul în care se declanșază amintirile lui Salvatore. Restul filmului curge printr-o serie de secvențe retrospective a căror acțiune se desfășoară imediat după cel de-al Doilea Război Mondial, în satul natal al lui Salvatore.  Toto este un copil inteligent, rămas fără tată în urma războiului și îngrijit de mama lui. Descoperă pasiunea pentru filme și are ocazia să-șsi petreacă majoritatea timpului la cinematograful local, Cinema Paradiso, unde dezvoltă o relație apropiată cu proiecționistul Alfredo. Secvențele retrospective ale lui Salvatore ne oferă privilegiul de a observa dezvoltarea prieteniei cu Alfredo, dar și trecerea micului Toto de la copilărie la maturitate.",
+          "runtime": 155,
+          "tagline": "O sărbătorire a tinereței, prieteniei și a magiei veșnice a filmelor.",
+          "title": "Cinema Paradiso"
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "Elokuva rakentuu päähenkilö Salvatoren, lempinimeltään Totò, ja elokuvateatterin pitäjän Alfredon ystävyyden sekä yhteisen intohimon, elokuvan ympärille. Alfredon johdattamana elokuvat avaavat Totòlle täysin uuden maailman, pian pelkät elokuvat eivät riitä vaan Totòn on päästävä paremmin perille tuosta ihmeestä. Alfredosta kehkeytyy Totòlle isähahmo ja tärkeä tuki sodassa kaatuneen isän tilalle. Alfredo taas näkee Totòssa elämäntyönsä jatkajan - työn, jolla ei kenties enää ole tulevaisuutta.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Cinema Paradiso"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "義大利小男孩多多喜愛電影，在 Cinema Paradiso 戲院流聯忘返。他在戲院跟亦師亦友的老放映師學放映，又在戲院嘗到戀愛的甜蜜和心痛。在多多心中，這間戲院一如其名，像天堂樂園一樣。他也許不知道，他的一生從此與電影分不開。有多少影迷與多多一樣，不知不覺間深陷於對電影的熱愛，人生的不同階段都在戲院找到慰藉？",
+          "runtime": 0,
+          "tagline": "",
+          "title": "星光伴我心"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "西西里島小鎮的「天堂戲院」備受居民喜愛，黑暗中發光的銀幕、捲動的菲林、驚奇的情節，陪伴小男孩多多度過無數燦爛時光。長大後的多多遠走他鄉，直到多年後聽聞故人死訊......。托納多雷將成長記憶化作感傷情書，不僅遙寄童年，更回望義大利戰後影史的輝煌。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "新天堂樂園"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "En los años previos a la llegada de la televisión (justo después del final de la Segunda Guerra Mundial), en un pequeño pueblo siciliano, el joven Toto vivía fascinado por el cine. Toto trata de entablar amistad con Alfredo, el proyeccionista del cine local, una persona muy irritable pero con un gran corazón. Todos estos hechos se presentan en forma de nostálgicos recuerdos de Toto que ha crecido hasta convertirse en un cineasta de éxito, y que revive a su infancia cuando recibe la noticia de que Alfredo ha muerto.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Cinema Paradiso"
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "homepage": "",
+          "overview": "Režisér spomína na svoje detstvo, kedy si zamiloval filmy v jeho dedinskom kine a vytvoril si silné priateľstvo s premietačom.",
+          "runtime": 155,
+          "tagline": "",
+          "title": "Kino Raj"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "hi",
+        "name": "हिंदी",
+        "english_name": "Hindi",
+        "data": {
+          "homepage": "",
+          "overview": "एक फिल्म निर्माता अपने बचपन को याद करता है, जब उसे अपने स्थानीय गाँव के सिनेमा में फिल्मों से प्यार हो जाता है और सिनेमा के प्रोजेक्शनिस्ट से गहरी दोस्ती हो जाती है।",
+          "runtime": 123,
+          "tagline": "युवाओं का एक उत्सव, दोस्ती, और फिल्मों का चिरस्थायी जादू।",
+          "title": "सिनेमा पारादीसो"
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "homepage": "",
+          "overview": "Đã mang tiếng là dân mê phim mà chưa xem qua Cinema Paradiso thì quả là một thiếu sót cực lớn! Vì sao ư? Vì đây chính là bộ phim tôn vinh điện ảnh và những fan cuồng của điện ảnh.Với 1 giải Oscar và 1 Golden Globe dành cho phim nói tiếng nước ngoài hay nhất, 1 giải thưởng lớn của BGK tại liên hoan phim Cannes cùng vô số các giải thưởng khác, Cinema Paradiso xứng đáng là một tượng đài trong lòng những người yêu phim. Hãy xem phim để cùng cười, cùng khóc với câu chuyện và những nhân vật. Hãy xem phim để thấy tự hào mình là một người yêu điện ảnh và thêm yêu điện ảnh.Chắc chắn bộ phim sẽ mang lại cho bạn những giây phút cực kỳ vui vẻ nhưng cũng không thiếu đi những khoảng lặng mà cho tới tận lúc ra về bạn vẫn còn cảm thấy xúc ...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Rạp Chiếu Bóng Thiên Đường"
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "homepage": "",
+          "overview": "Filmo veiksmas vystosi mažame Sicilijos miestelyje, kurio visas gyvenimas verda apie kino teatrą egzotišku pavadinimu – „Paradiso“. Filmo dieną sausakimšoje kino salėje susirenka didžioji dauguma miestelėnų – čia vyksta susitikimai darbo klausimais, sprendžiami gyvenimiški klausimai, žmonės įsimyli ir keičia savo gyvenimus.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Naujasis „Paradiso“ kino teatras"
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "ภาพยนตร์ที่เล่าเรื่องความรักในภาพยนตร์ของคนดูหนัง เป็นภาพสะท้อนสภาพสังคมในยุคสมัยหนึ่ง ที่ผ่านการบอกเล่าความทรงจำและการเปลี่ยนแปลงผ่านตัวเอกของเรื่อง โตโต้ เด็กน้อยผู้หลงใหลในภาพยนตร์ เขาใช้ชีวิตอยู่กับภาพยนตร์ เริ่มต้นจากเป็นผู้ชม จากนั้นก็ผันตัวเองมาเป็นคนฉายหนัง สักพักเขาก็ตัดสินใจเข้าสู่โลกภาพยนตร์เต็มตัวด้วยการเริ่มถ่ายภาพยนตร์ โดยแอบเก็บภาพหญิงสาวผู้เป็นที่รักผ่านแผ่นฟิล์ม และเมื่อถึงช่วงที่สำคัญของชีวิต เขากลายเป็นผู้ผลิตภาพยนตร์ที่มีชื่อเสียงในวงการภาพยนตร์ สัมผัสเรื่องราวของ โตโต้ ที่เกิดมาเพื่อภาพยนตร์ ใน Cinema Paradiso",
+          "runtime": 155,
+          "tagline": "",
+          "title": "ซีเนม่า พาราดิโซ"
+        }
+      },
+      {
+        "iso_3166_1": "GE",
+        "iso_639_1": "ka",
+        "name": "ქართული",
+        "english_name": "Georgian",
+        "data": {
+          "homepage": "",
+          "overview": "რეჟისორი იხსენებს ბავშვობას, როდესაც მას შეუყვარდა კინემეტოგრაფი და დაუმეგობრდა სოფელში კინოთეატრის კინომექანიკს.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "ახალი კინოთეატრი \"პარადიზო\""
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Cinema Paradiso"
+        }
+      },
+      {
+        "iso_3166_1": "IR",
+        "iso_639_1": "fa",
+        "name": "فارسی",
+        "english_name": "Persian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "سینما پارادیزو"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "Dirljiva priča o ljubavi dječaka prema filmovima, koja će potrajati cijeli život. Smještena u maleno talijansko selo, radnja prati odrastanje Salvatorea koji kao petogodišnjak dolazi u susret sa zadivljujućom magijom pokretnih slika u lokalnom kinu Paradiso. Kada mu projekcionist Alfredo pristane otkriti sve misterije filma, rađa se duboko prijateljstvo. S vremenom Salvatore odrasta i napušta rodno mjesto kako bi ostvario svoj san i snimio vlastiti film. Trideset godina kasnije primit će poruku koja će ga vratiti u prošlost.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Kino Paradiso"
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "يتذكر مخرج أفلام طفولته عندما يقع في حب الصور في السينما في قريته، ويشكل صداقة عميقة مع عارض السينما.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "سينما باراديزو الجديدة"
+        }
+      },
+      {
+        "iso_3166_1": "SI",
+        "iso_639_1": "sl",
+        "name": "slovenščina",
+        "english_name": "Slovenian",
+        "data": {
+          "homepage": "",
+          "overview": "Filmar se spominja svojega otroštva, ko se je zaljubil v filme, ki so jih predvajali v njegovem vaškem gledališču, in stkal tesno prijateljstvo s kinooperaterjem.",
+          "runtime": 0,
+          "tagline": "Čudežna vasica. Čudovito prijateljstvo. Nesrečna zaljubljenca. In čarobnost filmov.",
+          "title": "Novi kino Paradiž"
+        }
+      },
+      {
+        "iso_3166_1": "LV",
+        "iso_639_1": "lv",
+        "name": "Latviešu",
+        "english_name": "Latvian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Jaunais kinoteātris Paradiso"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "JP",
+        "title": "Nyû shinema paradaisu",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RS",
+        "title": "Bioskop Paradizo",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0095765",
+    "wikidata_id": "Q464032",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1980,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
+        "vote_average": 4.97,
+        "vote_count": 17,
+        "width": 3520
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/LQbept4Ix8zlv1BtUhwSpOeImb.jpg",
+        "vote_average": 4.818,
+        "vote_count": 11,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1687,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/k3SBILYxHRgjORb5tbvA5dm2N4h.jpg",
+        "vote_average": 4.818,
+        "vote_count": 11,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qvKlKCMQ07oXRU3pqeGFd0OkjAl.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/r1SNXvpfN1RPvHScucuDeVf7IsE.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xj3otWsBAf4WyyVn9Fyko8Xkl51.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1557,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fYYEqSkCfXLStEoo9DhiYALKpDc.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2769
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/rXxmd0L1poDEgKy97qy1GkzT1BQ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7lyq8hK0MhPHpUXdnqbFvZYSfkk.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1687,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yLzX0GTF5w4D5E0657gQlUhb7ko.jpg",
+        "vote_average": 1.75,
+        "vote_count": 6,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jOAXZ76GF1lbJ5kX4JIqruS0scC.jpg",
+        "vote_average": 1.714,
+        "vote_count": 7,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mF4hiRmVBMr6QCgYjvseWR1zjIi.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tj5WAcjGJYtuF6dbbeJyOpF17gC.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7oHi3ZVKSFXuLH1UCZzAFIARycr.jpg",
+        "vote_average": 1.066,
+        "vote_count": 5,
+        "width": 2560
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3sQS0JXPeEKPfpkpTLluGQJTuCK.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/46DXB3mI25igpJcSX8VbOtIeGAu.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yBIUodXIoLiH0QANDmTccDpM3fM.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tO8pyvCPn97fYQBwajG8tTBswu.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1687,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jDA4l0rOdKOp9OgwvegoCN2VARP.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1687,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sMIQCZ6qENyK6hAOAVOAodd4Tz3.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1687,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lblxHU69JhOqjoUhCXGP58Dfv30.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1687,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vqK5UJTKm1GSNAi8aGZGPCCs3KR.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ecq4MahQ8RfiJuKBL55bqAsS2vA.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ox5AoBpVgeXYHjZqxWKcbxc6Wxz.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ytuhqoI10vggnRMj7FYTp4V62N3.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hHMphSTvCQ4L8KWo0opHDX2MJsG.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1993,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/spaKGZTqpDg2u16kBKZQVL9jBru.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 3543
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vXV7N3x3paUuHmzllPGvhys3grL.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/feHFNLui3RwRmALU1BIHyqc1tvu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gBeVVBFja8NugzQFu6Kw3IQPDYA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/33e9AO1L1ZqEk5iocQICQ0ovQAu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tStm5pQ0pAFT5PaGTgDBPI6K6lV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6tS1wGZD9T4ac1jIrX1ph5sC1hI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9YuLUly8yKmbcgro4WFOa4hNgu7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1Fp3o5yLBNWtL5t5WqVJDCu04uK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qiDXtMwSQ5VJNvbMuyWVFtEeFX2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1125,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/y1lEuJJigC14xFuvItphPRDSUaP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1125,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dl2J5Zl8yQvwowbxmRMyevrEblD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1125,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7wX6or7s0bWRZqJivP0OQWlygUg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1125,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8WjtFKdk1kNk6P8drNCKVh2EE5H.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1125,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xa32OlwC0kIKQJdjRNmwBelwhfp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1125,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7syGcu1hQ2IXE7qcHTrTWI0yIQU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1125,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xVkTnQozP0srGsEGxV2EHHzOB0X.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1125,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4k3JoTgHx0ZnT3kxxRdJ4GLPDyc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/FoxQbeRWQoKgnP4jmUuylFVi4s.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2rZ4MbCSVGGa4BWdobcJg8o1qSt.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6JeDLq8bC81itC2wNJrdTWclFza.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zcOqgwQzgnge3ui4BWkzv8cfwVG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/d8Zxy4Kv2oDDiGSHXDCph8AHhvR.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1204,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zBeaYE8VH6CWY6bk6d5d6kXPfaS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2140
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1204,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/45so5ISuSrFoa97Ou2445QBlVcr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2140
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1007,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tI9SGYeOYg9oWzMPZxVzHdlFMXp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1790
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 844,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/snlVTkacPOp6mQ6HqezV4HTwYNr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 844,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3cUSRxbNWCUWgA3Z5FbP8ad3343.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1007,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zHzhp0mqgzabupIT5qh7M7ETvrL.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1790
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1007,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2eMsXKIProSvj7vgi7GLaQK254O.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1790
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1007,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5Z3O6LxLoq8JCQ7SFQY07UgNZ7w.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1790
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 755,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kinOKufC8g1txcIA37PN5CZM9bS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1342
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gP3B9LvliJdNvBlqjA8PDs39dc2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lBJwjueOhyxfE7fOhHsm3j3sQEJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/c2vWp1CMOQBPzVKYrb2SJ4r7qPC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/nXOltvjFtDTXkaz5nwax4LCDHd3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4MFS7qFsUouqB1BtsJ64Ds6gmAq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3UbmfvJ7h9aDgzlGKLosQP8tLqs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/o9rfpXwB69S6Fllts8jNHcKnN7B.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1579,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jFKaBvkTwJKQZLKyRW6OxxWVSWk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2807
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1584,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/idEENPa6K6SalgvtOrhwGJLrXkZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2816
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 1586,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vH3V0ve07CUUMGmzUlFqTZS9j4o.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2821
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1574,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/z2yK86dRumXefEobgFNP8PLjNKd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2798
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gaqwhLbEoEcbAc0AaZ7e3bMHABG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 5.652,
+        "height": 230,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/nOqAJXOZEkseK8WfEXdsxtZdtSy.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1300
+      },
+      {
+        "aspect_ratio": 2.953,
+        "height": 403,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ai7T0EYyCL2guG3o62jwuECvEjK.png",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1190
+      },
+      {
+        "aspect_ratio": 1.874,
+        "height": 977,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/g8sNHfdIHrcVaLSFxD4pKOWbLBd.png",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1831
+      },
+      {
+        "aspect_ratio": 1.871,
+        "height": 581,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/qazoK4P2HVdwf8p4sAjwqqNsMHu.png",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1087
+      },
+      {
+        "aspect_ratio": 1.874,
+        "height": 977,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/2hLD5kD263HfVnDn1q2T3gTSnUR.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1831
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/gLFwLAjOdywCT2wwkzmA3Me54xI.jpg",
+        "vote_average": 10.0,
+        "vote_count": 4,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/aRgPnx4aPS96f7CnhJH7IG5dN1A.jpg",
+        "vote_average": 8.034,
+        "vote_count": 5,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/skxi25fiY6AxI43ChoCEZTVvnDq.jpg",
+        "vote_average": 8.034,
+        "vote_count": 5,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rf99GAg2zHKFj79QKn8ed8iPCVF.jpg",
+        "vote_average": 7.076,
+        "vote_count": 13,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9JhfVOveaY00o8njQu2Xrp4YWud.jpg",
+        "vote_average": 6.834,
+        "vote_count": 15,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gCI2AeMV4IHSewhJkzsur5MEp6R.jpg",
+        "vote_average": 6.042,
+        "vote_count": 12,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8SRUfRUi6x4O68n0VCbDNRa6iGL.jpg",
+        "vote_average": 5.616,
+        "vote_count": 13,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/khYsM4UEqOY4nM9Bf8ecyZZkCm0.jpg",
+        "vote_average": 3.666,
+        "vote_count": 12,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/myeMOuOLu9Z7MwRF9HU7p5L4cYB.jpg",
+        "vote_average": 3.666,
+        "vote_count": 12,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/eIFh0DTTUyE9V5n89k2mPF1gaov.jpg",
+        "vote_average": 3.424,
+        "vote_count": 13,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1SfjFmFUEj89uieDerFHBXiR7F7.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 1984,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/23u49mSK2bp5JianlLt6yYwHfHX.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1389
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2576,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/lICZzl1EBZGidtpVaIgFPTa5Wxt.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1717
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2576,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nsA8m7eH2hJB1wHFMBcItQbvRwI.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1717
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1411,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kVtWJcaoZFqkowvJetk3JGnRX6E.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 941
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9xmUBj4hq4cpby8i5WaKcMw8iVt.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/aabXqJIleiFoS3VTrnmzQjXzM72.jpg",
+        "vote_average": 2.542,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tLUECxE84zWCug1rVct2x3p9brq.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6qMUZxdpqfACLlvaX1x21yWRhT1.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/86xIJCjwEbUKWxtglHhukzhRoAi.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/wT3tqZc9vqcKqFARGnQ1Bmzc14a.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2925,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/exMiTpFYR4Id8dk5fySiY7OmNkT.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 1950
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 2832,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/eF63QZWwwPYz92T5UWL1L0WxbB4.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1984
+      },
+      {
+        "aspect_ratio": 0.662,
+        "height": 2991,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pSMZ56CsqxpBeIaJEjSd7PJMtOL.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1981
+      },
+      {
+        "aspect_ratio": 0.662,
+        "height": 2991,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2GIRAcG88y1IkccWIyg8rOUX3tC.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1981
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 1543,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/r50fBi3zy1NlfCUnmZy7cSp5u88.jpg",
+        "vote_average": 1.75,
+        "vote_count": 6,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6X3UYvsgFzS8Fj47ohuAOz4ehOo.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dOfyButofFYPgt8CZqRWEOI1Y5U.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8arMKNtjGOiqmAELNPyHaXsAFWy.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.621,
+        "height": 1840,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5rjYovEJxiBaiymrdMCAt6bPcWI.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1143
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yeeLXoPnDHLwvVGIVdIlqgPLnxW.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vW20XRHtFhN0q9LPRwsrybp0pHP.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/sxFt8lAIk7z9NEhAPINc2pgtmgN.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5ru5gFddLRC5eWaHNKqWXb8AGA9.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yyfmU0TKANrwIlpZJzh5SqqX8iI.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vDtZbCBZC61qbZmXh0T2qNiQ9tQ.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mXRdN4z5wiDvlYA1Ke857doLdS1.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.658,
+        "height": 857,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6XVUOD5ls8WP3DPIZfKYLyZ81ry.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 564
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1514,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6Mj5qK1gqwikEwEZVHNvs3Cf8rj.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1009
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pFKX6NZP5ZTuaCH6uW5HuCp0jgC.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pkcsTWZ4eMzGTgmfoiGY0eSPfxG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.707,
+        "height": 1754,
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "file_path": "/ea2dU0hG7ccyETrZvwT1iZDceZb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1240
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1713,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bzOe7dm3dsWzcpK9lEC3Yd9eU16.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1143
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gbGcNQFthEDptCjiE51Ar0QRYRN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1440,
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "file_path": "/sFq6GumROM7feUMlrwrHBtZLRav.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 960
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2576,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/cxfXafV9E5lOZVDu5pYHDQkO12s.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1717
+      },
+      {
+        "aspect_ratio": 0.672,
+        "height": 1607,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/65iTqdLvmiI3mRnEznOtp3J8EMl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.7,
+        "height": 2856,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/wf4WcKHtHoUrqxI1rT1WhL52K1o.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1922,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/rrfsZIBpyeJpJd2T4lc5wQctRxd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1281
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/naOQuK6P38wF4p0pccKQq1l3WE3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.681,
+        "height": 881,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/caO3OxZMOPl6gvgy2XCmHrgWaEl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.706,
+        "height": 779,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3Yq9Rt6NGmJthbJKcggvd4eSVnu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 550
+      },
+      {
+        "aspect_ratio": 0.697,
+        "height": 1721,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/y4xC8eBNY8qo6RMEmOJKfshdUl6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1536,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/u5bLKsPCxpc584t6gD6TK4idc1k.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1024
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jvgmW336JGvZxx2C3HFbkphT6rK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.704,
+        "height": 1600,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jo53g62kJuZnCPOvLh8N5fNEa0s.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1126
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2496,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/lpEa7Z9dshZcZ5SgWex7IYcc1wM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1664
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-02-08T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "re-release",
+            "release_date": "2014-09-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1989-12-26T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "M",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2006-07-19T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1989-10-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "10",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-03-02T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "14",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2000-01-01T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1989-09-12T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "director's cut",
+            "release_date": "2002-05-24T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CH",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "",
+            "release_date": "1989-09-15T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "de",
+            "note": "",
+            "release_date": "1989-10-25T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-06-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1989-12-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DK",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-01-26T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "re-release",
+            "release_date": "2009-06-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "7",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1989-12-15T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "re-release",
+            "release_date": "2014-09-05T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FI",
+        "release_dates": [
+          {
+            "certification": "S",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1989-12-15T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "K-16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "re-release",
+            "release_date": "2018-03-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Cannes Film Festival",
+            "release_date": "1989-05-21T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1989-09-20T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "re-release",
+            "release_date": "2015-06-10T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "VOD",
+            "release_date": "2011-06-07T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2001-06-13T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu-Ray",
+            "release_date": "2013-09-04T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-02-25T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "re-release",
+            "release_date": "1999-12-17T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2001-05-21T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GR",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-01-19T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "re-release",
+            "release_date": "2018-08-09T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HK",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "director's cut",
+            "release_date": "2001-06-21T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-01-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HU",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "re-release",
+            "release_date": "2018-11-22T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "director's cut",
+            "release_date": "2003-06-06T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-05-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IE",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-04-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IL",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "director's cut",
+            "release_date": "2005-01-20T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1991-08-16T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "UA",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2003-03-03T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "T",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Bari EuropaCinema Festival",
+            "release_date": "1988-09-29T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "T",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1988-11-17T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "re-release",
+            "release_date": "1989-05-25T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1989-12-16T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "director's cut［３時間オリジナル完全版］",
+            "release_date": "1991-11-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "ALL",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Re-release",
+            "release_date": "2013-09-26T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "ALL",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-07-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MX",
+        "release_dates": [
+          {
+            "certification": "A",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2000-01-25T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "9",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-04-13T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "9",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2010-01-19T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NO",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "re-release",
+            "release_date": "2009-07-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NZ",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-07-04T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "re-release",
+            "release_date": "2015-09-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PH",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "ABS-CBN (Holy Week)",
+            "release_date": "1994-04-02T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PT",
+        "release_dates": [
+          {
+            "certification": "M/12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "re-release",
+            "release_date": "2018-04-05T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "M/12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-01-19T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SE",
+        "release_dates": [
+          {
+            "certification": "11",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-01-19T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "11",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Re-release (30th Anniversary)",
+            "release_date": "2018-06-29T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "11",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2003-10-08T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "11",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu-ray",
+            "release_date": "2018-10-03T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "11",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "VHS",
+            "release_date": "1990-10-25T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SI",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-11-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-09-21T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TW",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "re-release",
+            "release_date": "2005-01-14T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-05-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "New York City, New York",
+            "release_date": "1990-02-02T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "director's cut",
+            "release_date": "2002-06-14T00:00:00.000Z",
+            "type": 2
+          },
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-02-23T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "UY",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-04-05T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "VN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2019-01-11T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Cinema Paradiso Official Trailer",
+        "key": "JMyVSD6OvO8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62b5d10fb77d4b0052ad2d7a",
+        "published_at": "2020-11-30T14:34:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Cinema Paradiso Official 25th Anniversary trailer from Arrow Films",
+        "key": "stLekU5BnbI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6683315cfe680e31fe85b09e",
+        "published_at": "2013-11-14T09:45:07.000Z"
+      }
+    ]
+  }
+}

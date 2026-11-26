@@ -1,0 +1,3341 @@
+{
+  "adult": false,
+  "backdrop_path": "/3KQe8Vzma7ZAYE25mJjgIG4Gj5e.jpg",
+  "belongs_to_collection": null,
+  "budget": 37000000,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 12,
+      "name": "Adventure"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    }
+  ],
+  "homepage": "",
+  "id": 10658,
+  "imdb_id": "tt0091225",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Howard the Duck",
+  "overview": "A scientific experiment unknowingly brings extraterrestrial life forms to the Earth through a laser beam. First is the cigar-smoking drake, Howard, from the duck's planet. A few kids try to keep him from the greedy scientists and help him back to his planet, but then a much less friendly being arrives through the beam...",
+  "popularity": 3.9975,
+  "poster_path": "/30tnH0hy6S5FjGCfCdnkBd3wqS2.jpg",
+  "production_companies": [
+    {
+      "id": 1,
+      "logo_path": "/tlVSws0RvvtPBwViUyOFAO0vcQS.png",
+      "name": "Lucasfilm Ltd.",
+      "origin_country": "US"
+    },
+    {
+      "id": 33,
+      "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+      "name": "Universal Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1986-08-01",
+  "revenue": 38000000,
+  "runtime": 110,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "More adventure than humanly possible.",
+  "title": "Howard the Duck",
+  "video": false,
+  "vote_average": 5.449,
+  "vote_count": 1199,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1063,
+        "known_for_department": "Acting",
+        "name": "Lea Thompson",
+        "original_name": "Lea Thompson",
+        "popularity": 2.1507,
+        "profile_path": "/85E9NTEfkRdUdK4kTrrnk5of25w.jpg",
+        "cast_id": 1,
+        "character": "Beverly Switzler",
+        "credit_id": "52fe439d9251416c75017549",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4004,
+        "known_for_department": "Acting",
+        "name": "Jeffrey Jones",
+        "original_name": "Jeffrey Jones",
+        "popularity": 1.5621,
+        "profile_path": "/zLodpqWUb9OzQLpK1ZY9im1Lh0p.jpg",
+        "cast_id": 2,
+        "character": "Dr. Walter Jenning",
+        "credit_id": "52fe439d9251416c7501754d",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 504,
+        "known_for_department": "Acting",
+        "name": "Tim Robbins",
+        "original_name": "Tim Robbins",
+        "popularity": 4.0985,
+        "profile_path": "/3FfJMIVwXgsIXbAT8ECBSZJAncR.jpg",
+        "cast_id": 3,
+        "character": "Phil Blumburtt",
+        "credit_id": "52fe439d9251416c75017551",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1471,
+        "known_for_department": "Acting",
+        "name": "Ed Gale",
+        "original_name": "Ed Gale",
+        "popularity": 0.4676,
+        "profile_path": "/pTX4hpATB8F9lrH17OkFCB9DBjR.jpg",
+        "cast_id": 4,
+        "character": "Howard T. Duck",
+        "credit_id": "52fe439d9251416c75017555",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 90039,
+        "known_for_department": "Acting",
+        "name": "Chip Zien",
+        "original_name": "Chip Zien",
+        "popularity": 1.0181,
+        "profile_path": "/3D3WJOj7dfoIVLStJttNMFNm6c3.jpg",
+        "cast_id": 23,
+        "character": "Howard T. Duck (voice)",
+        "credit_id": "5bf00422c3a36818bb0364ee",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 114761,
+        "known_for_department": "Acting",
+        "name": "Tim Rose",
+        "original_name": "Tim Rose",
+        "popularity": 0.3079,
+        "profile_path": "/7sRwkGOjXq56CUfaXbgtrHwdpoJ.jpg",
+        "cast_id": 80,
+        "character": "Howard T. Duck",
+        "credit_id": "663f0756e466d20874b4ae0e",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4706922,
+        "known_for_department": "Acting",
+        "name": "Steve Sleap",
+        "original_name": "Steve Sleap",
+        "popularity": 0.1406,
+        "profile_path": null,
+        "cast_id": 81,
+        "character": "Howard T. Duck",
+        "credit_id": "663f076114bb5bfc4b121c03",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2596475,
+        "known_for_department": "Acting",
+        "name": "Peter Baird",
+        "original_name": "Peter Baird",
+        "popularity": 0.1496,
+        "profile_path": null,
+        "cast_id": 82,
+        "character": "Howard T. Duck",
+        "credit_id": "663f076cea9f0e7146c15d1d",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4706924,
+        "known_for_department": "Acting",
+        "name": "Mary Wells",
+        "original_name": "Mary Wells",
+        "popularity": 0.0699,
+        "profile_path": null,
+        "cast_id": 83,
+        "character": "Howard T. Duck",
+        "credit_id": "663f0790d875ec20c0d9352c",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1573112,
+        "known_for_department": "Acting",
+        "name": "Lisa Sturz",
+        "original_name": "Lisa Sturz",
+        "popularity": 0.0414,
+        "profile_path": null,
+        "cast_id": 84,
+        "character": "Howard T. Duck",
+        "credit_id": "663f0799700002d1c985899e",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 54476,
+        "known_for_department": "Acting",
+        "name": "Jordan Prentice",
+        "original_name": "Jordan Prentice",
+        "popularity": 1.3058,
+        "profile_path": "/HiDMnnTk03wjmzrkL5RR9CCnld.jpg",
+        "cast_id": 85,
+        "character": "Howard T. Duck",
+        "credit_id": "663f07a2d875ec20c0d93549",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 925,
+        "known_for_department": "Acting",
+        "name": "Paul Guilfoyle",
+        "original_name": "Paul Guilfoyle",
+        "popularity": 1.5375,
+        "profile_path": "/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg",
+        "cast_id": 17,
+        "character": "Lieutenant Welker",
+        "credit_id": "52fe439d9251416c7501759b",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1027773,
+        "known_for_department": "Writing",
+        "name": "Liz Sagal",
+        "original_name": "Liz Sagal",
+        "popularity": 0.5678,
+        "profile_path": "/t4YiF2Ezhv6AtAPcOpL07Rp2aNJ.jpg",
+        "cast_id": 22,
+        "character": "Ronette",
+        "credit_id": "59311b18c3a36869c3008b11",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1012338,
+        "known_for_department": "Acting",
+        "name": "Dominique Davalos",
+        "original_name": "Dominique Davalos",
+        "popularity": 0.1966,
+        "profile_path": "/eSGd7j883MqhzHejQw6aL3s3xed.jpg",
+        "cast_id": 14,
+        "character": "Cal",
+        "credit_id": "52fe439d9251416c7501758f",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 168581,
+        "known_for_department": "Acting",
+        "name": "Holly Robinson Peete",
+        "original_name": "Holly Robinson Peete",
+        "popularity": 0.8646,
+        "profile_path": "/kIIPNgWLBb5jXLceEeKM3wwhJzL.jpg",
+        "cast_id": 15,
+        "character": "K.C.",
+        "credit_id": "52fe439d9251416c75017593",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12965,
+        "known_for_department": "Writing",
+        "name": "Tommy Swerdlow",
+        "original_name": "Tommy Swerdlow",
+        "popularity": 0.6831,
+        "profile_path": "/35Nlzsk4uI1A9zOtvu4tYZcLGT.jpg",
+        "cast_id": 24,
+        "character": "Ginger Moss",
+        "credit_id": "5bf004699251415ccc030b26",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6396,
+        "known_for_department": "Acting",
+        "name": "Richard Edson",
+        "original_name": "Richard Edson",
+        "popularity": 1.1057,
+        "profile_path": "/vuuU7beZrawR6VZB3a2QhDVtkjg.jpg",
+        "cast_id": 18,
+        "character": "Ritchie",
+        "credit_id": "56e898b6c3a3682d650007b0",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 104418,
+        "known_for_department": "Acting",
+        "name": "Miles Chapin",
+        "original_name": "Miles Chapin",
+        "popularity": 0.4703,
+        "profile_path": "/pIVjWKncoQtIhXMXZ5x5lzfsFLH.jpg",
+        "cast_id": 25,
+        "character": "Carter",
+        "credit_id": "5bf004edc3a36818b002d708",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 80416,
+        "known_for_department": "Acting",
+        "name": "Richard McGonagle",
+        "original_name": "Richard McGonagle",
+        "popularity": 0.8707,
+        "profile_path": "/eso1WgiZiqwOb1vp2sOF6uJyJn1.jpg",
+        "cast_id": 26,
+        "character": "First Cop",
+        "credit_id": "5bf005059251415cd1031c9e",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 80990,
+        "known_for_department": "Acting",
+        "name": "Virginia Capers",
+        "original_name": "Virginia Capers",
+        "popularity": 0.7194,
+        "profile_path": "/hX4gKz8BQVgYI7I47PnyMxjUmJs.jpg",
+        "cast_id": 27,
+        "character": "Coramae",
+        "credit_id": "5bf00518c3a36818bb036720",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 19753,
+        "known_for_department": "Acting",
+        "name": "Debbie Lee Carrington",
+        "original_name": "Debbie Lee Carrington",
+        "popularity": 0.8167,
+        "profile_path": "/qTKOgUUKPiSXdT09slpONbLMRsE.jpg",
+        "cast_id": 28,
+        "character": "Additional Ducks (voice)",
+        "credit_id": "5bf005390e0a2626740320dc",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4706929,
+        "known_for_department": "Acting",
+        "name": "Jorli McLain",
+        "original_name": "Jorli McLain",
+        "popularity": 0.0604,
+        "profile_path": null,
+        "cast_id": 86,
+        "character": "Waitress",
+        "credit_id": "663f08397f16a9f59adbffa3",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 30488,
+        "known_for_department": "Acting",
+        "name": "Miguel Sandoval",
+        "original_name": "Miguel Sandoval",
+        "popularity": 1.3486,
+        "profile_path": "/v5tHxTkgOqcdWgjoEhUj0a50NIK.jpg",
+        "cast_id": 29,
+        "character": "Club Owner",
+        "credit_id": "5bf0054bc3a36818b002d7b8",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1577043,
+        "known_for_department": "Acting",
+        "name": "Sheldon Feldner",
+        "original_name": "Sheldon Feldner",
+        "popularity": 0.1881,
+        "profile_path": "/smadIoua6o650P7CTHyBGIHkETd.jpg",
+        "cast_id": 30,
+        "character": "Hot Tub Spa Owner",
+        "credit_id": "5bf0057bc3a36818b002d806",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3263636,
+        "known_for_department": "Acting",
+        "name": "Lee Anthony",
+        "original_name": "Lee Anthony",
+        "popularity": 0.1125,
+        "profile_path": null,
+        "cast_id": 87,
+        "character": "Grossbach",
+        "credit_id": "663f08d9e466d20874b4af40",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 153675,
+        "known_for_department": "Acting",
+        "name": "Paul Comi",
+        "original_name": "Paul Comi",
+        "popularity": 0.4405,
+        "profile_path": "/t7Zi4gKsFwAeeIBx4zwEJeXMHQr.jpg",
+        "cast_id": 31,
+        "character": "Dr. Chapin",
+        "credit_id": "5bf0070b9251415cdd02feca",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3248018,
+        "known_for_department": "Acting",
+        "name": "Maureen Coyne",
+        "original_name": "Maureen Coyne",
+        "popularity": 0.0501,
+        "profile_path": null,
+        "cast_id": 88,
+        "character": "Teacher",
+        "credit_id": "663f091584ffe472adc16461",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 69502,
+        "known_for_department": "Acting",
+        "name": "James Lashly",
+        "original_name": "James Lashly",
+        "popularity": 0.5234,
+        "profile_path": "/v3xrMhBpy5kAxJX4opc3CDzjCIj.jpg",
+        "cast_id": 32,
+        "character": "State Trooper",
+        "credit_id": "5bf00754c3a36818aa031703",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2490735,
+        "known_for_department": "Acting",
+        "name": "Tom Parker",
+        "original_name": "Tom Parker",
+        "popularity": 0.0129,
+        "profile_path": null,
+        "cast_id": 89,
+        "character": "Steve Kanelli",
+        "credit_id": "663f09ff52d68df584a3ea35",
+        "order": 28
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1748787,
+        "known_for_department": "Acting",
+        "name": "Ed Holmes",
+        "original_name": "Ed Holmes",
+        "popularity": 0.1314,
+        "profile_path": null,
+        "cast_id": 90,
+        "character": "TV Duck Hunter",
+        "credit_id": "663f0a7facf498af30c163d2",
+        "order": 29
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 19839,
+        "known_for_department": "Acting",
+        "name": "David Paymer",
+        "original_name": "David Paymer",
+        "popularity": 1.4527,
+        "profile_path": "/owoOdDFgXpls1OFKwmQ104Nkl5.jpg",
+        "cast_id": 19,
+        "character": "Larry, Scientist",
+        "credit_id": "56e898e19251417bb9000764",
+        "order": 30
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1977762,
+        "known_for_department": "Acting",
+        "name": "William Hall",
+        "original_name": "William Hall",
+        "popularity": 0.1026,
+        "profile_path": "/9mXhH1YkBTpwhO7fkRdvdRaTajg.jpg",
+        "cast_id": 33,
+        "character": "Hanson",
+        "credit_id": "5bf009630e0a26266f0329a1",
+        "order": 31
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2644938,
+        "known_for_department": "Acting",
+        "name": "Denny Delk",
+        "original_name": "Denny Delk",
+        "popularity": 0.1189,
+        "profile_path": null,
+        "cast_id": 91,
+        "character": "Sergeant",
+        "credit_id": "663f0ac085fd188feb1226f9",
+        "order": 32
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4706941,
+        "known_for_department": "Acting",
+        "name": "Martin Ganapoler",
+        "original_name": "Martin Ganapoler",
+        "popularity": 0.0317,
+        "profile_path": null,
+        "cast_id": 92,
+        "character": "First Trucker",
+        "credit_id": "663f0acdb5edb65dbc12274e",
+        "order": 33
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 954362,
+        "known_for_department": "Acting",
+        "name": "Tom Rayhall",
+        "original_name": "Tom Rayhall",
+        "popularity": 0.038,
+        "profile_path": null,
+        "cast_id": 93,
+        "character": "Second Trucker",
+        "credit_id": "663f0ad885fd188feb122717",
+        "order": 34
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 33058,
+        "known_for_department": "Acting",
+        "name": "Gary Littlejohn",
+        "original_name": "Gary Littlejohn",
+        "popularity": 0.3957,
+        "profile_path": "/912cR3a9VyTViaGFp6ABEWdHtHs.jpg",
+        "cast_id": 94,
+        "character": "Third Trucker",
+        "credit_id": "663f0ae1e8f19e4a349af17e",
+        "order": 35
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 228814,
+        "known_for_department": "Acting",
+        "name": "Thomas Dolby",
+        "original_name": "Thomas Dolby",
+        "popularity": 0.4164,
+        "profile_path": "/nfvJX96gEa9FMY5EmKxVHiooZwI.jpg",
+        "cast_id": 95,
+        "character": "Bartender in Rock Club",
+        "credit_id": "663f0af1be2294d80647a1e2",
+        "order": 36
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 98554,
+        "known_for_department": "Acting",
+        "name": "Kristopher Logan",
+        "original_name": "Kristopher Logan",
+        "popularity": 0.5425,
+        "profile_path": "/hpOFbwkiA3Cf2ZQFxm0vcGtm00a.jpg",
+        "cast_id": 38,
+        "character": "Punk",
+        "credit_id": "5d605b8ea894d664ba9b1666",
+        "order": 37
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3616068,
+        "known_for_department": "Acting",
+        "name": "Reed Kirk Rahlmann",
+        "original_name": "Reed Kirk Rahlmann",
+        "popularity": 0.0518,
+        "profile_path": null,
+        "cast_id": 96,
+        "character": "Bender",
+        "credit_id": "663f0b8a85fd188feb1227c7",
+        "order": 38
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 84312,
+        "known_for_department": "Acting",
+        "name": "John Fleck",
+        "original_name": "John Fleck",
+        "popularity": 0.7599,
+        "profile_path": "/yA0dLIhTdm1YtD45uK4c43uyJKR.jpg",
+        "cast_id": 34,
+        "character": "Pimples",
+        "credit_id": "5bf00a2c0e0a26265c035913",
+        "order": 39
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4706944,
+        "known_for_department": "Acting",
+        "name": "William McCoy",
+        "original_name": "William McCoy",
+        "popularity": 0.0234,
+        "profile_path": null,
+        "cast_id": 97,
+        "character": "Skin Head",
+        "credit_id": "663f0bc4cc8e45299cb5e207",
+        "order": 40
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1648832,
+        "known_for_department": "Acting",
+        "name": "Steven Kravitz",
+        "original_name": "Steven Kravitz",
+        "popularity": 0.2088,
+        "profile_path": null,
+        "cast_id": 98,
+        "character": "Lover Boy",
+        "credit_id": "663f0bd714bb5bfc4b122073",
+        "order": 41
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4706947,
+        "known_for_department": "Acting",
+        "name": "Anne Tofflemire",
+        "original_name": "Anne Tofflemire",
+        "popularity": 0.0454,
+        "profile_path": null,
+        "cast_id": 99,
+        "character": "Lover Girl",
+        "credit_id": "663f0be56a4be7bc02d93476",
+        "order": 42
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4706948,
+        "known_for_department": "Acting",
+        "name": "Marcia Banks",
+        "original_name": "Marcia Banks",
+        "popularity": 0.0041,
+        "profile_path": null,
+        "cast_id": 100,
+        "character": "Mama Biker",
+        "credit_id": "663f0c0685fd188feb122833",
+        "order": 43
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 42168,
+        "known_for_department": "Acting",
+        "name": "Nancy Fish",
+        "original_name": "Nancy Fish",
+        "popularity": 1.0198,
+        "profile_path": "/4hsbpX8MaxXDQBh9T4IJZD3wGza.jpg",
+        "cast_id": 35,
+        "character": "Bag Lady",
+        "credit_id": "5bf00ad3c3a36818aa031da2",
+        "order": 44
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 559654,
+        "known_for_department": "Acting",
+        "name": "Monty Hoffman",
+        "original_name": "Monty Hoffman",
+        "popularity": 0.3516,
+        "profile_path": "/oRyV4oVZAPLfT3snshlXuPFSQ05.jpg",
+        "cast_id": 101,
+        "character": "Club Bouncer",
+        "credit_id": "663f0c1fe466d20874b4b1c7",
+        "order": 45
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 4706950,
+        "known_for_department": "Acting",
+        "name": "Ted Kurtz",
+        "original_name": "Ted Kurtz",
+        "popularity": 0.0981,
+        "profile_path": null,
+        "cast_id": 102,
+        "character": "Kirby",
+        "credit_id": "663f0c3114bb5bfc4b1220c1",
+        "order": 46
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 123175,
+        "known_for_department": "Acting",
+        "name": "Wood Moy",
+        "original_name": "Wood Moy",
+        "popularity": 0.1743,
+        "profile_path": "/i2EzNRVr4BJnTRSK6j3uwSt92gZ.jpg",
+        "cast_id": 36,
+        "character": "Chef",
+        "credit_id": "5bf00ae59251415ccc031662",
+        "order": 47
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4706952,
+        "known_for_department": "Acting",
+        "name": "Wanda McCaddon",
+        "original_name": "Wanda McCaddon",
+        "popularity": 0.0489,
+        "profile_path": null,
+        "cast_id": 103,
+        "character": "Hostess",
+        "credit_id": "663f0c49198d6128b3858eea",
+        "order": 48
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3248017,
+        "known_for_department": "Acting",
+        "name": "James Brady",
+        "original_name": "James Brady",
+        "popularity": 0.0785,
+        "profile_path": null,
+        "cast_id": 104,
+        "character": "First Tour Guide",
+        "credit_id": "663f0cdacea4ab53fe479d16",
+        "order": 49
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1769340,
+        "known_for_department": "Acting",
+        "name": "Carol McElheney",
+        "original_name": "Carol McElheney",
+        "popularity": 0.074,
+        "profile_path": null,
+        "cast_id": 105,
+        "character": "Screaming Woman",
+        "credit_id": "663f0d1201b15e8499d5d7b7",
+        "order": 50
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3378890,
+        "known_for_department": "Acting",
+        "name": "Jeanne Lauren",
+        "original_name": "Jeanne Lauren",
+        "popularity": 0.0756,
+        "profile_path": null,
+        "cast_id": 107,
+        "character": "Bear",
+        "credit_id": "663f0d337079d0078a08e9dd",
+        "order": 51
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 26660,
+        "known_for_department": "Acting",
+        "name": "Richard Kiley",
+        "original_name": "Richard Kiley",
+        "popularity": 1.2212,
+        "profile_path": "/1s24x1TsT8DxBKGksTeeaCmKYvU.jpg",
+        "cast_id": 108,
+        "character": "The Cosmos (voice)",
+        "credit_id": "663f0d52e466d20874b4b2e3",
+        "order": 52
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 33923,
+        "known_for_department": "Acting",
+        "name": "Mel Blanc",
+        "original_name": "Mel Blanc",
+        "popularity": 2.1076,
+        "profile_path": "/8fevv4K06TmHsYom2XfmxgKrTcd.jpg",
+        "cast_id": 109,
+        "character": "Daffy Duck (voice) (archive sound)",
+        "credit_id": "663f0d5de8f19e4a349af402",
+        "order": 53
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6329905,
+        "known_for_department": "Acting",
+        "name": "Carlos Gómez",
+        "original_name": "Carlos Gómez",
+        "popularity": 0.0377,
+        "profile_path": null,
+        "cast_id": 122,
+        "character": "Extra",
+        "credit_id": "6a4b7e386f071a4d07983447",
+        "order": 54
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2289,
+        "known_for_department": "Sound",
+        "name": "John Barry",
+        "original_name": "John Barry",
+        "popularity": 0.5425,
+        "profile_path": "/5ZDkrb8pj67sD65F5W8J32LT2NO.jpg",
+        "credit_id": "52fe439d9251416c75017573",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 686,
+        "known_for_department": "Writing",
+        "name": "Willard Huyck",
+        "original_name": "Willard Huyck",
+        "popularity": 0.809,
+        "profile_path": "/mGf5F0y0a9A0so2E1CrvPSUyqQo.jpg",
+        "credit_id": "52fe439d9251416c75017561",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 687,
+        "known_for_department": "Writing",
+        "name": "Gloria Katz",
+        "original_name": "Gloria Katz",
+        "popularity": 0.5055,
+        "profile_path": "/6al4WOYceO9Cp0vxSwDmUaOZrdJ.jpg",
+        "credit_id": "52fe439d9251416c7501756d",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 686,
+        "known_for_department": "Writing",
+        "name": "Willard Huyck",
+        "original_name": "Willard Huyck",
+        "popularity": 0.809,
+        "profile_path": "/mGf5F0y0a9A0so2E1CrvPSUyqQo.jpg",
+        "credit_id": "52fe439d9251416c7501755b",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 22483,
+        "known_for_department": "Editing",
+        "name": "Sidney Wolinsky",
+        "original_name": "Sidney Wolinsky",
+        "popularity": 0.3588,
+        "profile_path": "/tSEnHb4weVj3kI0uOGCnS8fande.jpg",
+        "credit_id": "52fe439d9251416c75017585",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1,
+        "known_for_department": "Directing",
+        "name": "George Lucas",
+        "original_name": "George Lucas",
+        "popularity": 2.9614,
+        "profile_path": "/mDLDvsx8PaZoEThkBdyaG1JxPdf.jpg",
+        "credit_id": "52fe439d9251416c7501758b",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 687,
+        "known_for_department": "Writing",
+        "name": "Gloria Katz",
+        "original_name": "Gloria Katz",
+        "popularity": 0.5055,
+        "profile_path": "/6al4WOYceO9Cp0vxSwDmUaOZrdJ.jpg",
+        "credit_id": "52fe439d9251416c75017567",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1762,
+        "known_for_department": "Camera",
+        "name": "Richard H. Kline",
+        "original_name": "Richard H. Kline",
+        "popularity": 0.1879,
+        "profile_path": null,
+        "credit_id": "52fe439d9251416c75017579",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4009,
+        "known_for_department": "Editing",
+        "name": "Michael Chandler",
+        "original_name": "Michael Chandler",
+        "popularity": 0.1604,
+        "profile_path": null,
+        "credit_id": "52fe439d9251416c7501757f",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1740491,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Gracie Atherton",
+        "original_name": "Gracie Atherton",
+        "popularity": 0.0931,
+        "profile_path": null,
+        "credit_id": "6110ae753876510048b5bd5d",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 34933,
+        "known_for_department": "Writing",
+        "name": "Steve Gerber",
+        "original_name": "Steve Gerber",
+        "popularity": 0.349,
+        "profile_path": null,
+        "credit_id": "6110ae56afa1b00030b28b3a",
+        "department": "Writing",
+        "job": "Characters"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15014,
+        "known_for_department": "Art",
+        "name": "Peter Jamison",
+        "original_name": "Peter Jamison",
+        "popularity": 0.3869,
+        "profile_path": null,
+        "credit_id": "615f306467e0f7006304a7c6",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 19753,
+        "known_for_department": "Acting",
+        "name": "Debbie Lee Carrington",
+        "original_name": "Debbie Lee Carrington",
+        "popularity": 0.8167,
+        "profile_path": "/qTKOgUUKPiSXdT09slpONbLMRsE.jpg",
+        "credit_id": "653c59ca5907de00c495aa10",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1862956,
+        "known_for_department": "Editing",
+        "name": "John Watson",
+        "original_name": "John Watson",
+        "popularity": 0.08,
+        "profile_path": null,
+        "credit_id": "6533558de0ec5100ac7bea69",
+        "department": "Editing",
+        "job": "Assistant Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 228814,
+        "known_for_department": "Acting",
+        "name": "Thomas Dolby",
+        "original_name": "Thomas Dolby",
+        "popularity": 0.4164,
+        "profile_path": "/nfvJX96gEa9FMY5EmKxVHiooZwI.jpg",
+        "credit_id": "65e874d52b1b4401876a0850",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 7727,
+        "known_for_department": "Visual Effects",
+        "name": "Phil Tippett",
+        "original_name": "Phil Tippett",
+        "popularity": 0.7197,
+        "profile_path": "/qIjrlRrM6MwNkbCYwRbPYbvq9P7.jpg",
+        "credit_id": "588fd71d92514101a900d9d7",
+        "department": "Visual Effects",
+        "job": "Visual Effects"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 7727,
+        "known_for_department": "Visual Effects",
+        "name": "Phil Tippett",
+        "original_name": "Phil Tippett",
+        "popularity": 0.7197,
+        "profile_path": "/qIjrlRrM6MwNkbCYwRbPYbvq9P7.jpg",
+        "credit_id": "588fdbb4c3a3680b940000fd",
+        "department": "Visual Effects",
+        "job": "Creature Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2497606,
+        "known_for_department": "Art",
+        "name": "Gary Heider",
+        "original_name": "Gary Heider",
+        "popularity": 0.0389,
+        "profile_path": null,
+        "credit_id": "66ae76f3089fe1f033c05c15",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 9987,
+        "known_for_department": "Production",
+        "name": "Ian Bryce",
+        "original_name": "Ian Bryce",
+        "popularity": 0.4128,
+        "profile_path": "/y45uZM4RTXmC02XwsMseFMObUAF.jpg",
+        "credit_id": "66ae76a56432e95c0740ef9f",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1221,
+        "known_for_department": "Production",
+        "name": "Dianne Crittenden",
+        "original_name": "Dianne Crittenden",
+        "popularity": 0.2535,
+        "profile_path": null,
+        "credit_id": "66ae76deddf49698466aad0b",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1961865,
+        "known_for_department": "Acting",
+        "name": "Margarita Farrell",
+        "original_name": "Margarita Farrell",
+        "popularity": 0.1759,
+        "profile_path": null,
+        "credit_id": "66ae77ecb086e9ff6a650cf0",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3777829,
+        "known_for_department": "Production",
+        "name": "John Liberti",
+        "original_name": "John Liberti",
+        "popularity": 0.1325,
+        "profile_path": null,
+        "credit_id": "66ae77623d69ac94fd173c02",
+        "department": "Directing",
+        "job": "Second Unit First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1644474,
+        "known_for_department": "Crew",
+        "name": "Paul M. Lane",
+        "original_name": "Paul M. Lane",
+        "popularity": 0.1811,
+        "profile_path": "/4Jq34nGCw6YcEUPm550aiT3dogY.jpg",
+        "credit_id": "66ae77f6020752268da7d403",
+        "department": "Crew",
+        "job": "Stunt Driver"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 26984,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Joe I. Tompkins",
+        "original_name": "Joe I. Tompkins",
+        "popularity": 0.2651,
+        "profile_path": null,
+        "credit_id": "66ae770bba348c1af90b65d7",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2507275,
+        "known_for_department": "Directing",
+        "name": "Rodney Allen Hooks",
+        "original_name": "Rodney Allen Hooks",
+        "popularity": 0.083,
+        "profile_path": null,
+        "credit_id": "66ae775227e70e655cc05664",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 14654,
+        "known_for_department": "Production",
+        "name": "Robert Latham Brown",
+        "original_name": "Robert Latham Brown",
+        "popularity": 0.1874,
+        "profile_path": null,
+        "credit_id": "66ae76b386490141f339df32",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 13585,
+        "known_for_department": "Production",
+        "name": "Nancy Nayor",
+        "original_name": "Nancy Nayor",
+        "popularity": 0.5185,
+        "profile_path": null,
+        "credit_id": "66ae76d82147f2aeeca34cb8",
+        "department": "Production",
+        "job": "Additional Casting"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3851020,
+        "known_for_department": "Acting",
+        "name": "Bill Yarbrough",
+        "original_name": "Bill Yarbrough",
+        "popularity": 0.0948,
+        "profile_path": null,
+        "credit_id": "66ae780ad0e38827125b4f26",
+        "department": "Crew",
+        "job": "Utility Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 91242,
+        "known_for_department": "Acting",
+        "name": "Bob Herron",
+        "original_name": "Bob Herron",
+        "popularity": 0.6477,
+        "profile_path": "/uY9xIZFTlVd41PzUSC39IH5tidh.jpg",
+        "credit_id": "64c58d2ecadb6b00ac659f9e",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1340327,
+        "known_for_department": "Crew",
+        "name": "Don Ruffin",
+        "original_name": "Don Ruffin",
+        "popularity": 0.4037,
+        "profile_path": "/dHi2WgbxQoIOodiUvJFm0BISKS2.jpg",
+        "credit_id": "5bf5581fc3a36818a30c1bec",
+        "department": "Crew",
+        "job": "Stunts"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 25459,
+        "known_for_department": "Visual Effects",
+        "name": "Michael J. McAlister",
+        "original_name": "Michael J. McAlister",
+        "popularity": 0.1409,
+        "profile_path": null,
+        "credit_id": "5d6b0630549dda1cba7da1a8",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 670,
+        "known_for_department": "Sound",
+        "name": "Ben Burtt",
+        "original_name": "Ben Burtt",
+        "popularity": 1.1015,
+        "profile_path": "/7asFDWjls2bYQSfXJf5StjXmlhI.jpg",
+        "credit_id": "5d6b0679549dda7e327da212",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 670,
+        "known_for_department": "Sound",
+        "name": "Ben Burtt",
+        "original_name": "Ben Burtt",
+        "popularity": 1.1015,
+        "profile_path": "/7asFDWjls2bYQSfXJf5StjXmlhI.jpg",
+        "credit_id": "5d6b0697549dda00137dd6e9",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 42267,
+        "known_for_department": "Sound",
+        "name": "Randy Thom",
+        "original_name": "Randy Thom",
+        "popularity": 0.8465,
+        "profile_path": "/oWv5U4r7NcIlQjs0IxMWE3dsx2l.jpg",
+        "credit_id": "5d6b0656aede5937f2110c97",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 42267,
+        "known_for_department": "Sound",
+        "name": "Randy Thom",
+        "original_name": "Randy Thom",
+        "popularity": 0.8465,
+        "profile_path": "/oWv5U4r7NcIlQjs0IxMWE3dsx2l.jpg",
+        "credit_id": "5d6b064565686e55e98771e6",
+        "department": "Sound",
+        "job": "Sound Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1425978,
+        "known_for_department": "Sound",
+        "name": "Gary Summers",
+        "original_name": "Gary Summers",
+        "popularity": 0.6257,
+        "profile_path": null,
+        "credit_id": "5d6b069faede5900111144cf",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1378162,
+        "known_for_department": "Art",
+        "name": "Stacey S. McIntosh",
+        "original_name": "Stacey S. McIntosh",
+        "popularity": 0.1651,
+        "profile_path": null,
+        "credit_id": "60046ce94ca676003f08ca87",
+        "department": "Art",
+        "job": "Construction Foreman"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1458533,
+        "known_for_department": "Sound",
+        "name": "Christopher Brooks",
+        "original_name": "Christopher Brooks",
+        "popularity": 0.3978,
+        "profile_path": null,
+        "credit_id": "60046e67f6787a003c2ea31b",
+        "department": "Sound",
+        "job": "Supervising Music Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 3992,
+        "known_for_department": "Sound",
+        "name": "Gloria S. Borders",
+        "original_name": "Gloria S. Borders",
+        "popularity": 0.1269,
+        "profile_path": null,
+        "credit_id": "60046e8bfe5c91003d35e516",
+        "department": "Sound",
+        "job": "Supervising Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2940288,
+        "known_for_department": "Art",
+        "name": "Dwight Williams",
+        "original_name": "Dwight Williams",
+        "popularity": 0.0623,
+        "profile_path": null,
+        "credit_id": "60046dcdcb3084003edea748",
+        "department": "Art",
+        "job": "Construction Foreman"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1589724,
+        "known_for_department": "Production",
+        "name": "Rory Enke",
+        "original_name": "Rory Enke",
+        "popularity": 0.1065,
+        "profile_path": null,
+        "credit_id": "60046ef2a67254003e12e100",
+        "department": "Production",
+        "job": "Location Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1442504,
+        "known_for_department": "Art",
+        "name": "Robert Bonino",
+        "original_name": "Robert Bonino",
+        "popularity": 0.0791,
+        "profile_path": null,
+        "credit_id": "60046cd5a76ac5003daca119",
+        "department": "Art",
+        "job": "Construction Foreman"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1546454,
+        "known_for_department": "Production",
+        "name": "L. Dean Jones Jr.",
+        "original_name": "L. Dean Jones Jr.",
+        "popularity": 0.1958,
+        "profile_path": null,
+        "credit_id": "6004601c904f6d003dc3cff6",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 14654,
+        "known_for_department": "Production",
+        "name": "Robert Latham Brown",
+        "original_name": "Robert Latham Brown",
+        "popularity": 0.1874,
+        "profile_path": null,
+        "credit_id": "60045ea3cb3084003ede8b98",
+        "department": "Production",
+        "job": "Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11815,
+        "known_for_department": "Production",
+        "name": "Dan Kolsrud",
+        "original_name": "Dan Kolsrud",
+        "popularity": 0.2276,
+        "profile_path": null,
+        "credit_id": "60045f91e8d0b400402cdf96",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12843,
+        "known_for_department": "Production",
+        "name": "Richard Hashimoto",
+        "original_name": "Richard Hashimoto",
+        "popularity": 0.2066,
+        "profile_path": null,
+        "credit_id": "60045f480328b9003ee24053",
+        "department": "Production",
+        "job": "Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2324806,
+        "known_for_department": "Directing",
+        "name": "Patrick Cosgrove",
+        "original_name": "Patrick Cosgrove",
+        "popularity": 0.1104,
+        "profile_path": null,
+        "credit_id": "600460030328b9003ce20076",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10628,
+        "known_for_department": "Art",
+        "name": "Mark Billerman",
+        "original_name": "Mark Billerman",
+        "popularity": 0.1792,
+        "profile_path": null,
+        "credit_id": "600464dc904f6d003fc45814",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1563432,
+        "known_for_department": "Directing",
+        "name": "Louise Jaffe",
+        "original_name": "Louise Jaffe",
+        "popularity": 0.1866,
+        "profile_path": null,
+        "credit_id": "60046329f6787a003c2e8ebe",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 7888,
+        "known_for_department": "Art",
+        "name": "Harley Jessup",
+        "original_name": "Harley Jessup",
+        "popularity": 0.3157,
+        "profile_path": "/ukDqqxb9jmVdzkMLjlDGfb2xcu9.jpg",
+        "credit_id": "60046553fe5c91003e35d74c",
+        "department": "Art",
+        "job": "Assistant Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4056,
+        "known_for_department": "Camera",
+        "name": "Bobby Byrne",
+        "original_name": "Bobby Byrne",
+        "popularity": 0.1132,
+        "profile_path": null,
+        "credit_id": "60046411cb3084003ede9749",
+        "department": "Camera",
+        "job": "Second Unit Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1891627,
+        "known_for_department": "Art",
+        "name": "Pamela Marcotte",
+        "original_name": "Pamela Marcotte",
+        "popularity": 0.1259,
+        "profile_path": null,
+        "credit_id": "6004660f1108a800409009bc",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1338109,
+        "known_for_department": "Crew",
+        "name": "Everett Creach",
+        "original_name": "Everett Creach",
+        "popularity": 0.3229,
+        "profile_path": null,
+        "credit_id": "6004645cb0040a0040930f5d",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2940209,
+        "known_for_department": "Art",
+        "name": "Blake Russell",
+        "original_name": "Blake Russell",
+        "popularity": 0.0607,
+        "profile_path": null,
+        "credit_id": "600464fd420228003eef1170",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12652,
+        "known_for_department": "Art",
+        "name": "Jim Pohl",
+        "original_name": "Jim Pohl",
+        "popularity": 0.0966,
+        "profile_path": null,
+        "credit_id": "600465fb7f6c8d003e73cf85",
+        "department": "Art",
+        "job": "Set Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1640689,
+        "known_for_department": "Art",
+        "name": "Phillip Norwood",
+        "original_name": "Phillip Norwood",
+        "popularity": 0.1559,
+        "profile_path": null,
+        "credit_id": "60046178e8d0b4003e2c37d4",
+        "department": "Crew",
+        "job": "Visual Effects Art Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 8573,
+        "known_for_department": "Directing",
+        "name": "Thomas J. Wright",
+        "original_name": "Thomas J. Wright",
+        "popularity": 0.4988,
+        "profile_path": null,
+        "credit_id": "600463a2aa659e003f96a375",
+        "department": "Directing",
+        "job": "Second Unit Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 14608,
+        "known_for_department": "Art",
+        "name": "John Warnke",
+        "original_name": "John Warnke",
+        "popularity": 0.1909,
+        "profile_path": null,
+        "credit_id": "600465c1cb3084003ddbbe19",
+        "department": "Art",
+        "job": "Assistant Art Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2540081,
+        "known_for_department": "Art",
+        "name": "Robert Krume",
+        "original_name": "Robert Krume",
+        "popularity": 0.0323,
+        "profile_path": null,
+        "credit_id": "60046adca9b9a4003e8aa320",
+        "department": "Art",
+        "job": "Construction Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 960971,
+        "known_for_department": "Art",
+        "name": "Jim Poynter",
+        "original_name": "Jim Poynter",
+        "popularity": 0.3231,
+        "profile_path": null,
+        "credit_id": "600467a1719aeb003d470804",
+        "department": "Art",
+        "job": "Leadman"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12437,
+        "known_for_department": "Art",
+        "name": "Phil Abramson",
+        "original_name": "Phil Abramson",
+        "popularity": 0.1628,
+        "profile_path": null,
+        "credit_id": "60046701a6725400401352d3",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2940228,
+        "known_for_department": "Production",
+        "name": "Chuck Roseberry",
+        "original_name": "Chuck Roseberry",
+        "popularity": 0.0122,
+        "profile_path": null,
+        "credit_id": "600466a3a67254003e12d424",
+        "department": "Production",
+        "job": "Production Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 13223,
+        "known_for_department": "Editing",
+        "name": "Jim Passon",
+        "original_name": "Jim Passon",
+        "popularity": 0.4789,
+        "profile_path": null,
+        "credit_id": "682c84efbdd07163dd2f7997",
+        "department": "Editing",
+        "job": "Color Timer"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 1339,
+        "name": "duck"
+      },
+      {
+        "id": 9715,
+        "name": "superhero"
+      },
+      {
+        "id": 9717,
+        "name": "based on comic"
+      },
+      {
+        "id": 175629,
+        "name": "alternative reality"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "A scientific experiment unknowingly brings extraterrestrial life forms to the Earth through a laser beam. First is the cigar-smoking drake, Howard, from the duck's planet. A few kids try to keep him from the greedy scientists and help him back to his planet, but then a much less friendly being arrives through the beam...",
+          "runtime": 110,
+          "tagline": "More adventure than humanly possible.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Howard sitzt, gemütlich Zigarre paffend, vor dem Fernseher zuhause auf dem Entenplaneten. Doch plötzlich wirbelt es ihn durch den Weltraum. Wenig später landet er wieder im Sessel ? Der steht dieses Mal allerdings auf der Erde, im Hinterhof einer Punk-Bar in Cleveland. Der intelligente Enterich wundert sich weniger über den Lokalitätenwechsel als über die \"haarlosen Affen\", die etwas zurückgeblieben zu sein scheinen. Erst als die Rocksängerin Beverly auftaucht, findet Howard Gefallen an den Menschen. Doch unter allen Umständen will er zurück in seine Entenwelt. Der Wissenschaftler Dr. Jenning, dessen missglücktes Experiment für Howards Erdenbesuch verantwortlich ist, soll ihn mit seiner Laserkanone dorthin zurückbefördern. Doch etwas geht schief. Statt in seinem Fernsehsessel zu landen, sieht Howard sich einem Monster gegenüber.",
+          "runtime": 110,
+          "tagline": "",
+          "title": "Howard - Ein tierischer Held"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Il papero alieno Howard viene trasportato a Cleveland (Ohio) da un esperimento fallito con un laser. Il fascio di luce ha trascinato con sè anche lo spirito di uno degli Occulti Super Sovrani dell'Universo, deciso a distruggere la Terra. Ad aiutare Howard è la cantante rock Beverly Switzler.",
+          "runtime": 110,
+          "tagline": "Crederai che un'anatra possa parlare.",
+          "title": "Howard e il destino del mondo"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Howard, le canard mâcheur de cigares et amateur de bière, arrivant de la planète des Canards, se trouve propulsé sur Terre, à Cleveland. Cette nouvelle situation est aussi incroyable pour lui que pour nous, terriens ! Il tombe amoureux de la star du rock Lea Thompson, se bat contre le méchant Dark Overlord alors qu'il tente, tant bien que mal, de retourner sur sa chère planète.",
+          "runtime": 111,
+          "tagline": "Vous finirez par croire qu'un canard peut parler.",
+          "title": "Howard… une nouvelle race de héros"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Desde un lejano planeta, y debido a un error de un laboratorio espacial, llega a La Tierra teletransportado un extraño personaje, un pato que dice llamarse Howard. Es acogido en casa de Beberly, una joven que es vocal de un grupo de rock. Cuando el doctor Jenin intenta devolverle a su planeta, la energia diabólica del experimento le atrapa, transformandole en el terrible Señor de las Tinieblas y Howard tendrá que enfrentarse a él.",
+          "runtime": 111,
+          "tagline": "Creerás que los patos hablan.",
+          "title": "Howard. Un nuevo héroe"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Ez a vidám és egyben romantikus film egy gyorsbeszédű, szivart pöfékelő, sörivó kacsa történetét meséli el, aki egy más világból valami módon Cleveland-be csöppent. Howard-nak, mindenki üdvöskéjének, aki ráadásul még beleszeret egy rock-énekesnőbe is, hogy visszatérhessen saját bolygójára, kemény csatát kell vívnia a gonosz Sötét Urasággal.",
+          "runtime": 0,
+          "tagline": "Egy újfajta hős.",
+          "title": "Howard, a kacsa"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Появление Говарда на Земле стало следствием эксперимента, проведённого земными учёными. Говарда «выдернул» из привычного мира луч лазера, направленный учёными на его планету. На Земле Говард открывает для себя множество приятных вещей. Он пьёт пиво, всегда ходит с сигарой, зажатой в клюве, он знакомится с рокерами, подругой Говарда становится юная солистка рок-группы Беверли Швицлер. Но однажды через лазерный луч на Землю проникает очень неприятное инопланетное существо. Появление второго пришельца портит жизнь Говарду. В конце концов у него возникает желание вернуться обратно на свою утиную планету...",
+          "runtime": 110,
+          "tagline": "«Больше приключений, чем в человеческих силах»",
+          "title": "Говард-утка"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "Spider-Man, Iron Man och X-Men i all ära, men långt innan dessa hjältar i seriejätten Marvels stjärnstall begick sin biodebut var det Howard the Duck som gällde. Filmidén kläcktes av självaste George Lucas, som i 15 år planerade att göra bioidol av ankan från en galax långt, långt härifrån. Och god hjälp fick han av de Oscarnominerade författarna till Indiana Jones och de fördömdas tempel. Steve Gerber skapade succéserien, vilken stämdes på mångmiljonbelopp av Disney. De menade att ankan var alldeles för lik deras egen. Till utseendet alltså. I övrigt är Howard mer svin än fågelfä och varvar jakten på ett rymdmonster med att supa, svära och lägra en läcker rockbrud. Snacka om tidelag!  Rollistan toppas av Lea Thompson från Tillbaka till framtiden och Oscarbelönade Tim Robbins.",
+          "runtime": 111,
+          "tagline": "",
+          "title": "Ingen plockar Howard"
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "Som følge af et mislykket videnskabeligt forsøg ankommer anden Howard til Jorden fra Ande-planeten. Den talende, cigarrygende and prøver at få det bedst mulige ud af sit ufrivillige ophold. Forskerne bag eksperimentet lugter penge og berømmelse, og de prøver af fange den festglade Howard. I mellemtiden er en anden fremmed livsform ankommet til jorden, og den har ikke fredelige hensigter.",
+          "runtime": 110,
+          "tagline": "",
+          "title": "Howard - helten over alle helte"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Zcela unikátní kombinací komiksu, hororových i vědecko-fantastických filmů a romantických příběhů je ambiciózní projekt od producenta Hvězdných válek George Lucase a scenáristů Indiana Jonese. Howard T. Duck je kačer v kačeřím světě, který je téměř alternativní kopií toho našeho. Jednoho dne je vytržen ze svého pohodlí a i s křeslem přistane kdesi ve špinavých uličkách New Yorku. Seznamuje se s mladou zpěvačkou Beverly (LEA THOMPSON) a společně se snaží přijít na kloub tomu, jak dostat excentrického a osamělého kačera zpět domů. Na pomoc přispěchá potrhlý vědátor Phil (TIM ROBBINS), který společně s kolegy zjistí, že Howard byl náhodou přenesen jejich urychlovačem částic. Při dalším pokusu se do doktora Waltera (JEFFREY JONES) dostane mocná příšera z alternativního vesmíru, která jej nakonec ovládne a začne připravovat cestu svým příbuzným, toužícím obsadit celou Zemi. A kdo jiný může zabránit zničení našeho světa, než roztomilý bílý kačer s neodolatelným zobákem?",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Kačer Howard"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Um pato com características de ser humano que vive em um outro planeta, é atingido por um raio laser disparado por uma máquina experimental da Terra. Assim, totalmente por acaso, ele é trazido pelo raio até o planeta dos homens, só que junto com ele também vem um alienígena que quer dominar o mundo. Ele então conhece uma menina chamada Beverly Switzler (Lea Thompson) que vira sua única amiga, e que depois terá um envolvimento romântico com o pato. Mesmo com um pouco de confusão, pessoas bondosas tentarão afastar ele de cientistas maldosos e oferecerão ajuda para ele voltar para o seu planeta.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Howard e o Destino do Mundo"
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "קאלט אייטיז. ברווז מכוכב אחר מונחת לקליבלנד בטעות ומתיידד עם כוכבת פאנק, לאחר שהציל אותה מתוקפיה. הבחורה לוקחת אותו למיטתה, למרות שהוא ציפור, עד שמגיעים המדענים שהטעות שלהם הובילה להנחתתו על כדור הארץ. במהלך הניסיונות שלהם להחזיר אותו הביתה, הוא צריך ללמוד כמה שיעורים על החברה האנושית. נראה שהוא מוצא עניין גדול בסיגרים עבים ובבירה.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "הווארד: גיבור מגזע אחר"
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Howard est un canard qui vit en paix sur sa planète. Jusqu'au soir où une mystérieuse tornade l'arrache à son fauteuil. Le palmipède se retrouve projeté dans l'espace intersidéral et finit par atterrir dans l'arrière-salle d'un bar punk, à Cleveland, dans l'Ohio. Une jeune chanteuse de rock, Beverly Switzler, s'y produit. À la fin de son numéro et alors qu'elle s'apprête à regagner ses pénates, deux loubards l'agressent. Howard vole à son secours. Reconnaissante, Beverly accueille ce courageux canard sous son toit. Sa nouvelle vie ne déplaît pas à l'animal, que son sens de la répartie cinglante protège des sarcasmes des Terriens. L'un d'entre eux pourtant ne songe pas à se moquer de lui : Phil, un ami de Beverly qui travaille au muséum d'histoire naturelle, s'intéresse même de très près à son cas...",
+          "runtime": 111,
+          "tagline": "Plus d'aventures qu'il n'est humainement possible d'en vivre.",
+          "title": "Howard, une nouvelle race de héros"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Howard é um simpático pato de temperamento sarcástico que chega à Terra por meio de um estranho experimento científico. Além de estar em um planeta desconhecido, terá de enfrentar outra criatura alienígena, que pegou carona no mesmo experimento e é bem menos amigável que ele. Embora cercado de problemas, algumas pessoas tentam afastá-lo de cientistas maldosos, oferecendo ajuda para ele voltar ao seu planeta.",
+          "runtime": 110,
+          "tagline": "Aventuras mais que humanamente possíveis.",
+          "title": "Howard, o Super-Herói"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "Μια ανθρωποειδή πάπια με μπόλικο σαρκασμό καταφτάνει στη Γη για να σταματήσει εισβολή εξωγήινων.",
+          "runtime": 0,
+          "tagline": "Θα πιστέψετε ότι μια πάπια μπορεί να μιλάει.",
+          "title": "Χάουαρντ, ο Αχτύπητος"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Ördek Howard, dünyadaki uzaylı istilasını durdurmak üzere yaşadığı gezegenden dünyaya gitmek durumunda kalır. Artık dünyada bulunma nedeni ve tek çaresi insanlara yardım etmek ve bu korkunç istilayı durdurmaktır.",
+          "runtime": 110,
+          "tagline": "İnsansı bir ördek... Hem de daha önce hiç de görmediğimiz türden...",
+          "title": "Ördek Howard"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "地球研究所向太空发离子光束，不料却把其它星球的动物及妖魔吸到地球来，最后还是透过星际鸭人把妖魔给打败。",
+          "runtime": 110,
+          "tagline": "",
+          "title": "天降神兵"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "В научен експеримент, лазерен лъч неволно довежда на Земята извънземни форми на живот. Пръв идва патока-пушач Хауърд от планетата на патките. Няколко деца се опитват да го скрият от алчните научни и му помагат да се върне у дома.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Хауърд патицата"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Цинічний і саркастичний людиноподібний качур, який випадково опинився на нашій планеті, стараннями земних вчених, повинен зупинити інопланетне вторгнення ...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Говард-качка"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Wynikiem nieudanych eksperymentów naukowych na ziemie trafia sympatyczny kaczor imieniem Howard. Czekają go tu zabawne perypetie i uroki \"ziemskiego życia\", a także ważna misja do spełnienia: ocalenie świata ziemskiego przed inwazją obcych stworzeń.",
+          "runtime": 110,
+          "tagline": "",
+          "title": "Kaczor Howard"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "오리들이 사람처럼 살아가는 행성에서 평범한 하루를 보내던 하워드는 정체불명의 힘에 끌려 지구 한복판에 떨어진다. 낯선 도시에서 불량배에게 위협받던 록 가수 비버리를 도와준 그는 그녀의 집에 머물며 돌아갈 방법을 찾는다. 말하는 오리를 처음 본 사람들의 반응은 제각각이고, 하워드는 자신을 신기한 구경거리로 여기는 세상에 적응해야 한다. 비버리의 지인 필을 통해 과학자들과 연결되면서 그를 불러온 장치가 귀향의 실마리가 될 수 있다는 희망이 생긴다. 하지만 실험 과정에서 우주의 다른 존재까지 지구로 넘어올 위험이 드러나고, 비버리 또한 그 위협에 휘말린다. 고향만 바라보던 하워드는 자신을 받아 준 친구를 지키기 위해 엉뚱하고도 위험한 모험에 나선다.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "하워드 덕"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Desde un lejano planeta, y debido a un error de un laboratorio espacial, llega a La Tierra teletransportado un extraño personaje, un pato que dice llamarse Howard. Es acogido en casa de Beberly, una joven que es vocal de un grupo de rock. Cuando el doctor Jenin intenta devolverle a su planeta, la energia diabólica del experimento le atrapa, transformandole en el terrible Señor de las Tinieblas y Howard tendrá que enfrentarse a él.",
+          "runtime": 0,
+          "tagline": "Creerás que los patos hablan.",
+          "title": "Howard, el superhéroe"
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "homepage": "https://www.lucasfilm.com/productions/howard-the-duck/",
+          "overview": "Káčer Howard T. Duck si spokojne nažíva v svojom káčerom svete, ktorý je takmer identickou kópiou toho nášho. Jedného dňa ho však tajomné sily vytrhnú z domáceho pohodlia a prenesú do ulíc New Yorku aj s milovaným kreslom. Howard sa zoznámi s mladou rockovou speváčkou Beverly Switzlerovou a spoločne sa snažia vymyslieť spôsob, ako pomôcť osamelému a excentrickému káčerovi, aby sa dostal domov. Na pomoc im prichádza šialený vedec Phil Blumburtt, ktorý spoločne s kolegami zistí, že celú šlamastiku spôsobil ich urýchľovač častíc, ktorý nedopatrením preniesol káčera Howarda do nášho sveta. Pri ďalšom vedeckom pokuse vnikne do tela doktora Waltera Jenninga príšera z alternatívneho vesmíru, ktorá ho celkom ovládne a začne tak pripravovať inváziu svojich príbuzných, ktorí zatúžili kolonizovať Zem. Nuž, a kto iný by mohol zabrániť votrelcom z vesmíru zničiť náš svet, než roztomilý biely káčer s neodolateľným zobákom?",
+          "runtime": 110,
+          "tagline": "Uväznený vo svete, ktorý nikdy nevytvoril.",
+          "title": "Káčer Howard"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Een wetenschappelijk experiment brengt buitenaards leven naar de Aarde. De eerste hiervan is de sigaarrokende eend Howard. Een paar kinderen proberen hem weg te houden van de hebberige wetenschappers, en hem terug naar zijn planeet te helpen. Maar dan arriveert er een veel minder vriendelijk wezen...",
+          "runtime": 110,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "ฮาเวิร์ด ฮีโร่พันธุ์ใหม่"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "スティーヴ・ガーバーと画家バル・メイエリックが創造した人気コミックの映画化。アヒル星で暮らしていた主人公が、突然地球に送り込まれる。墜落した所は未成年立ち入り禁止の会場だった。その後ビバリーに会い、共に暮らすことになる。次の日ビバリーは奇妙なダックをフィルに見せに行くが、まったく役に立たなかった。",
+          "runtime": 111,
+          "tagline": "",
+          "title": "ハワード・ザ・ダック/暗黒魔王の陰謀"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "地球研究所向太空發離子光束，不料卻把其它星球的動物及妖魔吸到地球來，最後還是透過星際鴨人把妖魔給打敗。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "天降神兵"
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "تجلب تجربة علمية دون قصد كائنات فضائية إلى الأرض عبر شعاع ليزر، أولها بطّ مدخّن للسيجار قادم من كوكب البط. يحاول بعض الشباب حمايته من العلماء الجشعين ومساعدته على العودة إلى كوكبه، لكن كائنًا أقل ودًّا بكثير يصل عبر الشعاع.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "GB",
+        "title": "Howard: A New Breed of Hero",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "Howard",
+        "type": "short title"
+      },
+      {
+        "iso_3166_1": "JP",
+        "title": "Who Prosecuted Howard the Duck?",
+        "type": "English title"
+      },
+      {
+        "iso_3166_1": "SE",
+        "title": "Howard The Duck",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "KR",
+        "title": "하워드 덕",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "MX",
+        "title": "Howard El Pato",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "ES",
+        "title": "Howard El Pato",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "NL",
+        "title": "Howard... 'n Beest van een Held",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "NL",
+        "title": "Howard: A New Breed of Hero",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "Howard le canard",
+        "type": "Streaming services title"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0091225",
+    "wikidata_id": "Q1146570",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5mOA43zk1Ln9lyKub80zFAO2zTh.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3KQe8Vzma7ZAYE25mJjgIG4Gj5e.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eWNKQuZI5yEVqz3ATgc0ezYWgJH.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4kmyw5lovbR99AF8vE5OQtGN4EM.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dLPNIfWtfhT4amnbWOQ3Vnk4fM5.jpg",
+        "vote_average": 1.75,
+        "vote_count": 3,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uiFvf7rKju8Zd7kTqpKzFjaRvZ2.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3EmR9TUSnTPBJt0mmeypgiB19be.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7Oss7WBg955kzTMmYrDJkJqGeMW.jpg",
+        "vote_average": 1.714,
+        "vote_count": 7,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/t3wX0hMH0esnx4SZEbugYCnCoMl.jpg",
+        "vote_average": 1.714,
+        "vote_count": 7,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/a60QDTbISwyMWauftHmCLiN7GLc.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zjlm1zUVuVA3VVHREytYhGKkPxm.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jeq5ysYJ6X89CBmJrUFyrkUX4ln.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ojhGN0LFHlS6yQhWmpTclhrE06J.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1fL3soeVzLEK1wlNBufLZZlqg2D.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jiPA86THTZR5lRvANrmAIfJoqWF.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/srmu4KEEugZVWVSu0Uibu0M2Usw.jpg",
+        "vote_average": 1.208,
+        "vote_count": 8,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gdkjHuMPwsdE3mw5dchAeRI1Wl2.jpg",
+        "vote_average": 0.972,
+        "vote_count": 6,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/e7qSnY26Y3Ox1SxzVqh6oPckcvZ.jpg",
+        "vote_average": 0.972,
+        "vote_count": 6,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hkDidqjLttPBvSQOq5C0rEYp4BX.jpg",
+        "vote_average": 0.972,
+        "vote_count": 6,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1301,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/g4hE0hWC2lj6RewTtYiVUpZCXxQ.jpg",
+        "vote_average": 0.972,
+        "vote_count": 6,
+        "width": 2313
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/eRw0qRtV5DO3tIwsYCc4SsaIeVX.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/cNuqITXgLpHdGxgxawuqBj0AsCQ.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1040,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/A644DemHYBAMcR2PzY5yl75MxBF.jpg",
+        "vote_average": 0.166,
+        "vote_count": 3,
+        "width": 1849
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/km8MWifVPuZX0EJp3VrtT1oIdsW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1125,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vqY5hLDPwhgFj6RIQE8weddyhuT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ffmAlyQ0bX2z6geQKeJh7JWBtHa.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/asSfoOZ1BlWNCN6DjkxC3U7zalX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vijEuaVAFfQkLmc0h3UCEx2ioLs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wqmkA3hwxuLrMkkPuNBzA2VdgNO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1627,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pbnOQVc4HKhq4zYofOsubn0Qdwx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2893
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1634,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/52sTdkIbo8O7Wni7oBWiHhsqqxk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2905
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1638,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kI2MtQf1UVWiIMLq7i43CsiiZW9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2912
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1634,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qHnGl1UX9IIYZ3RqAAzNfMBRJaG.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2905
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1636,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/inYrtpaNOIo1LdgwbB54muLRcFb.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2909
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1632,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/DyYbf88GtPbIDwBajukCOKuryg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2901
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1622,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/o6EYHyQPFLX6A8CcNDLiByCIaDa.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2884
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1642,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jJ7hI49nQiyhvoXyPS1xRs5Eb9v.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2919
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1640,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bjoo28rowRylFeGpRJ86WeXcscX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2916
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1634,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fKvpTF3bX8XzRenV8hQjLeeGkqI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2905
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wSTyYMnGehBI6V19jCD7qKjHoJH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/f21BjH31HTzCkPQZ0Slg2s013p6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.148,
+        "height": 1051,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5AM4R0tEecwGnC527CpQtxNGGvo.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2258
+      },
+      {
+        "aspect_ratio": 2.545,
+        "height": 587,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/a0xftOkHdpuW98ggemcYl5KLYAs.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1494
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/30tnH0hy6S5FjGCfCdnkBd3wqS2.jpg",
+        "vote_average": 6.722,
+        "vote_count": 6,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/eU0dWo8PJgsSAZFbcyHiUpuLSyW.jpg",
+        "vote_average": 5.25,
+        "vote_count": 8,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wgcKVmKhpvt8ckjMuQZ6NSGECPi.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jIHyjKdh1CoWTlfDRS9HDU9kZCN.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/lQuduf02C4diWl4taCtQz38pFsL.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9pMU3KjVl6862JLLbLpWPRymVSi.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.707,
+        "height": 1941,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jnK6IKeuGBFK4GnlsDELoyJur8h.jpg",
+        "vote_average": 1.714,
+        "vote_count": 7,
+        "width": 1373
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/csBulWjE442zMwu0lT0DiEcTWQK.jpg",
+        "vote_average": 1.444,
+        "vote_count": 6,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bTzhbm2zERPZYvvSCe8kziWBBV4.jpg",
+        "vote_average": 1.444,
+        "vote_count": 6,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/wNCqwzGoslikNaWYPg75Cycs7qQ.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.655,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jpeW0BmKymEntp00ygVechig6LV.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1965
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2YoSTlB2dFYORweHElllbyoN8Sf.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2400,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mAClGAdOcdNUVQ78WjePEV6w7xx.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/mquWQINqqWfvfRKRWsT54w8ri92.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tFrYCTmdl11c0nptSHUJWZnJJPx.jpg",
+        "vote_average": 0.972,
+        "vote_count": 6,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.633,
+        "height": 1000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2wvcFw1GCl0MZWptoWwjHMjwleP.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 633
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/resFzzn9ik6d9qUImGIoUTfOMnb.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2400,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/o5dn2gPyZNfMNieaJYfGwXkrWZV.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 1600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2699,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vFK4vBaG2lolsUK27pZT2xPGZoa.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1799
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2907,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nObYMN63TScKteclBcx1Z5jSAIw.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1938
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oBzFequIiAtmTP1oexWwmwgfMu9.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.674,
+        "height": 1599,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/uMgRjGZWqHmFRuVbRWS6AenZO8G.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1077
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2931,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fi4Ed9O77Fu6MSNED2BrhpGHAYX.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1954
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/m9PI8NpEkJbtI8fcIXwBmbw0JmD.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2931,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9cjyFNRp5UdgZsuidJ3JK75T5it.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1954
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2909,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dMQ6Hu8YEJcBvro3Si84qcPYhKd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1938
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4sTDUTbEl8u4BkoIbhnGQGgmlkY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jm2dkB5u8uiYX0b2wfCPLEUJ7tj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gkUuU9gqzd4cnH0hBXwyTb86Ixr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1536,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/aa5ydUTkkXBZqfgVUm93SGA2XfK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1024
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2Ui4EPWXREWtWyWXBu1aSMZB4VW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gWoka8rK6VnOfVIYjozBd7XsqWo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8H9Zk1kYrdKKXGGjIWcuMkvaNi4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hCU4xXmEZKbsdX2x2wbQInIedS2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AS",
+        "release_dates": [
+          {
+            "certification": "M13",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "1986-08-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-12-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "14",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-08-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-08-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CH",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Neuchatel International Fantastic Film Festival",
+            "release_date": "2017-07-02T00:00:00.000Z",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CO",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-12-25T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "16",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-12-17T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DK",
+        "release_dates": [
+          {
+            "certification": "11",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-12-29T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "APTA",
+            "descriptors": [],
+            "iso_639_1": "es",
+            "note": "",
+            "release_date": "1986-11-26T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-12-10T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-12-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HU",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1990-06-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IE",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-12-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "T",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-12-23T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-12-06T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1987-12-24T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MX",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2009-03-10T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "14",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-08-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NO",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-12-26T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1987-01-29T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SE",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1986-12-18T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TW",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1987-01-29T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "1986-08-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Howard the Duck News Featurette",
+        "key": "9soe5tE251I",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": false,
+        "id": "6674931f1d0f02d10cc4f7f5",
+        "published_at": "2023-09-20T15:04:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Dark Overlord's Final Form (Howard The Duck Final Scene) | Science Fiction Station",
+        "key": "IXnPFeTC6_Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "68f09d55e435eba02e1e2054",
+        "published_at": "2023-09-13T17:00:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Howard The Duck Fights The Dark Overlord | Howard The Duck (1986) | Science Fiction Station",
+        "key": "z1SKMKS6dI0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "68f09d3c27428cf359a82ce8",
+        "published_at": "2023-09-12T17:00:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Dark Overlord Shows Off His Superpowers | Howard The Duck (1986) | Science Fiction Station",
+        "key": "DzIhIdKV-t8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "68f09d2a59ee4c520f502fcc",
+        "published_at": "2023-09-07T17:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Doctor Jenning Is Possessed By The Dark Overlord | Howard The Duck (1986) | Science Fiction Station",
+        "key": "WaCG2dHaBfA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "68f09cd1cdef0a1d751e1ff4",
+        "published_at": "2023-09-06T17:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Howard The Duck Arrives On Earth (Opening Scene) | Howard The Duck (1986) | Science Fiction Station",
+        "key": "lk_HyEEeH8Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "68f09cbeb2be5e3772c23d05",
+        "published_at": "2023-09-05T17:00:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Behind The Scenes on HOWARD THE DUCK (1986)",
+        "key": "bSx2i_fnnEw",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "667492fe02f84f97b0d8cba4",
+        "published_at": "2023-04-13T22:05:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Howard the Duck | Quack Fu & Telekinesis at Joe Roma's Cajun Sushi Diner in 4K HDR",
+        "key": "UG60BDOBAEg",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "62f58646ba4802007a13480f",
+        "published_at": "2021-07-28T16:45:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Howard The Duck (35th Anniversary) | 4K Ultra HD | No More Mr. Nice Duck",
+        "key": "mgO-SwM_x-s",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "62f5861b873f0000821c76e6",
+        "published_at": "2021-07-28T16:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Howard the Duck Official Trailer #1 - Tim Robbins, Lea Thompson Movie (1986) HD",
+        "key": "ghsR1rYytGo",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Teaser",
+        "official": false,
+        "id": "68f0991becec473ad3502fa9",
+        "published_at": "2012-01-10T07:20:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Howard the Duck Official Trailer #2 - Tim Robbins Movie (1986) HD",
+        "key": "yeU4UlDWfKI",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "68f0971a8115aa681150301d",
+        "published_at": "2012-01-10T07:13:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Howard the Duck 1986 TV trailer",
+        "key": "ll6HwvEiVK4",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Teaser",
+        "official": false,
+        "id": "68f09978fd3b788e9ca82d1e",
+        "published_at": "2011-12-01T22:52:51.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,924 @@
+{
+  "adult": false,
+  "backdrop_path": "/8vWezom2WvhZ4k9vob1sbUsya28.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 27,
+      "name": "Horror"
+    }
+  ],
+  "homepage": "",
+  "id": 27395,
+  "imdb_id": "tt0068654",
+  "origin_country": [
+    "ES"
+  ],
+  "original_language": "es",
+  "original_title": "El gran amor del conde Drácula",
+  "overview": "Four women spending the night in a deserted sanitarium on a mountain fall into the hands of an evil doctor with a terrible secret.",
+  "popularity": 1.6984,
+  "poster_path": "/2RS1moMU7VsPFPgTkzEJTMIr9DZ.jpg",
+  "production_companies": [
+    {
+      "id": 198828,
+      "logo_path": null,
+      "name": "Janus Films",
+      "origin_country": "ES"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "ES",
+      "name": "Spain"
+    }
+  ],
+  "release_date": "1973-05-12",
+  "revenue": 0,
+  "runtime": 85,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Sharing his hunger for female flesh was his thirst for human blood...",
+  "title": "Count Dracula's Great Love",
+  "video": false,
+  "vote_average": 4.8,
+  "vote_count": 51,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 31351,
+        "known_for_department": "Acting",
+        "name": "Paul Naschy",
+        "original_name": "Paul Naschy",
+        "popularity": 0.6527,
+        "profile_path": "/s2wsNO3BsF8pu1ybyNdyXHwJK8U.jpg",
+        "cast_id": 4,
+        "character": "Count Dracula / Dr. Wendell Marlow",
+        "credit_id": "52fe4546c3a368484e050db5",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 39672,
+        "known_for_department": "Acting",
+        "name": "Haydée Politoff",
+        "original_name": "Haydée Politoff",
+        "popularity": 0.5112,
+        "profile_path": "/uLY3Q7xHQAtIsWrAI3TKpH7AQ3S.jpg",
+        "cast_id": 5,
+        "character": "Karen",
+        "credit_id": "52fe4546c3a368484e050db9",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 97643,
+        "known_for_department": "Acting",
+        "name": "Rosanna Yanni",
+        "original_name": "Rosanna Yanni",
+        "popularity": 0.5393,
+        "profile_path": "/6A72615oC7rR31VeXt8UtbMPrWA.jpg",
+        "cast_id": 6,
+        "character": "Senta",
+        "credit_id": "52fe4546c3a368484e050dbd",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 97644,
+        "known_for_department": "Acting",
+        "name": "Ingrid Garbo",
+        "original_name": "Ingrid Garbo",
+        "popularity": 0.3246,
+        "profile_path": null,
+        "cast_id": 7,
+        "character": "Marlene",
+        "credit_id": "52fe4546c3a368484e050dc1",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 46426,
+        "known_for_department": "Acting",
+        "name": "Mirta Miller",
+        "original_name": "Mirta Miller",
+        "popularity": 0.4554,
+        "profile_path": "/yQiK4jCWdjHo6LZulWGbMGgNpzD.jpg",
+        "cast_id": 8,
+        "character": "Elke",
+        "credit_id": "52fe4546c3a368484e050dc5",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 97645,
+        "known_for_department": "Acting",
+        "name": "Víctor Barrera",
+        "original_name": "Víctor Barrera",
+        "popularity": 0.3336,
+        "profile_path": "/sQ70aWsDkLdJKs0wAhClmOVu8x4.jpg",
+        "cast_id": 9,
+        "character": "Imre Polvi",
+        "credit_id": "52fe4546c3a368484e050dc9",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 228494,
+        "known_for_department": "Acting",
+        "name": "Álvaro de Luna",
+        "original_name": "Álvaro de Luna",
+        "popularity": 0.2786,
+        "profile_path": "/qgJv39yc67gnm7Un97bMHiqc0Fi.jpg",
+        "cast_id": 10,
+        "character": "Porteador",
+        "credit_id": "570f7163925141016f0019f4",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 32153,
+        "known_for_department": "Acting",
+        "name": "José Manuel Martín",
+        "original_name": "José Manuel Martín",
+        "popularity": 0.5651,
+        "profile_path": "/6uNCkyQFJifkQZTD0WVQGJdOkFP.jpg",
+        "cast_id": 11,
+        "character": "Porteador",
+        "credit_id": "570f7172925141016f0019f7",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1605607,
+        "known_for_department": "Acting",
+        "name": "Susana Latour",
+        "original_name": "Susana Latour",
+        "popularity": 0.137,
+        "profile_path": null,
+        "cast_id": 12,
+        "character": "Victim in Karen's dream - Image in Negative",
+        "credit_id": "570f7188c3a3685385002b95",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1605608,
+        "known_for_department": "Acting",
+        "name": "Julia Peña",
+        "original_name": "Julia Peña",
+        "popularity": 0.2766,
+        "profile_path": null,
+        "cast_id": 13,
+        "character": "Peasant woman",
+        "credit_id": "570f719d92514143da000e27",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 72890,
+        "known_for_department": "Acting",
+        "name": "Loreta Tovar",
+        "original_name": "Loreta Tovar",
+        "popularity": 0.4389,
+        "profile_path": "/aXeQ180xkINFSBk9aPDKuhTc7EL.jpg",
+        "cast_id": 25,
+        "character": "Victim in Bed (uncredited)",
+        "credit_id": "57ec443dc3a3683a99000310",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2335531,
+        "known_for_department": "Acting",
+        "name": "Leandro San José",
+        "original_name": "Leandro San José",
+        "popularity": 0.0643,
+        "profile_path": null,
+        "cast_id": 26,
+        "character": "",
+        "credit_id": "5cffebde0e0a262d92cde7a4",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2335532,
+        "known_for_department": "Acting",
+        "name": "Benito Pavón",
+        "original_name": "Benito Pavón",
+        "popularity": 0.0059,
+        "profile_path": null,
+        "cast_id": 27,
+        "character": "",
+        "credit_id": "5cffebe7c3a3684f1b1ffd76",
+        "order": 12
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 25897,
+        "known_for_department": "Directing",
+        "name": "Javier Aguirre",
+        "original_name": "Javier Aguirre",
+        "popularity": 0.534,
+        "profile_path": "/pk8QSfvABUev4fD5mLqnoGjgwA3.jpg",
+        "credit_id": "52fe4546c3a368484e050da5",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 31351,
+        "known_for_department": "Acting",
+        "name": "Paul Naschy",
+        "original_name": "Paul Naschy",
+        "popularity": 0.6527,
+        "profile_path": "/s2wsNO3BsF8pu1ybyNdyXHwJK8U.jpg",
+        "credit_id": "52fe4546c3a368484e050db1",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 25897,
+        "known_for_department": "Directing",
+        "name": "Javier Aguirre",
+        "original_name": "Javier Aguirre",
+        "popularity": 0.534,
+        "profile_path": "/pk8QSfvABUev4fD5mLqnoGjgwA3.jpg",
+        "credit_id": "570f71bac3a36860a8000d35",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 100711,
+        "known_for_department": "Writing",
+        "name": "Alberto S. Insúa",
+        "original_name": "Alberto S. Insúa",
+        "popularity": 0.2786,
+        "profile_path": null,
+        "credit_id": "570f71ccc3a3684ff1001033",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 31351,
+        "known_for_department": "Acting",
+        "name": "Paul Naschy",
+        "original_name": "Paul Naschy",
+        "popularity": 0.6527,
+        "profile_path": "/s2wsNO3BsF8pu1ybyNdyXHwJK8U.jpg",
+        "credit_id": "570f71d9c3a3685385002ba3",
+        "department": "Writing",
+        "job": "Original Story"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 100713,
+        "known_for_department": "Directing",
+        "name": "Francisco Lara Polop",
+        "original_name": "Francisco Lara Polop",
+        "popularity": 0.4234,
+        "profile_path": "/qCel4KMvsyIm1ynaVNfBSrDp1Ck.jpg",
+        "credit_id": "570f71e7c3a3685385002ba6",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 103985,
+        "known_for_department": "Sound",
+        "name": "Carmelo Bernaola",
+        "original_name": "Carmelo Bernaola",
+        "popularity": 0.2181,
+        "profile_path": null,
+        "credit_id": "570f720e9251413a92000091",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 100714,
+        "known_for_department": "Camera",
+        "name": "Raúl Pérez Cubero",
+        "original_name": "Raúl Pérez Cubero",
+        "popularity": 0.0485,
+        "profile_path": "/fZ62DcF86VU14N4BZe7nHBP6AOh.jpg",
+        "credit_id": "570f721fc3a3685370002b30",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 99552,
+        "known_for_department": "Editing",
+        "name": "Petra de Nieva",
+        "original_name": "Petra de Nieva",
+        "popularity": 0.0785,
+        "profile_path": null,
+        "credit_id": "570f72f492514143da000e50",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 80945,
+        "known_for_department": "Art",
+        "name": "José Luis Galicia",
+        "original_name": "José Luis Galicia",
+        "popularity": 0.1812,
+        "profile_path": "/a7MXx6VKHJNUGEEngUvtyApkKBT.jpg",
+        "credit_id": "570f7302c3a368538b002b9c",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 80946,
+        "known_for_department": "Art",
+        "name": "Jaime Pérez Cubero",
+        "original_name": "Jaime Pérez Cubero",
+        "popularity": 0.195,
+        "profile_path": null,
+        "credit_id": "570f730ec3a36860a8000d58",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1605609,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Emilio Puyol",
+        "original_name": "Emilio Puyol",
+        "popularity": 0.1319,
+        "profile_path": null,
+        "credit_id": "570f732092514143da000e57",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1506926,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Mercedes Guillot",
+        "original_name": "Mercedes Guillot",
+        "popularity": 0.1317,
+        "profile_path": null,
+        "credit_id": "570f7332c3a3685385002bd2",
+        "department": "Costume & Make-Up",
+        "job": "Hairstylist"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 3133,
+        "name": "vampire"
+      },
+      {
+        "id": 13006,
+        "name": "torture"
+      },
+      {
+        "id": 15032,
+        "name": "gothic horror"
+      },
+      {
+        "id": 33981,
+        "name": "falling down stairs"
+      },
+      {
+        "id": 33998,
+        "name": "lesbian sex"
+      },
+      {
+        "id": 157758,
+        "name": "axe murder"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Four women spending the night in a deserted sanitarium on a mountain fall into the hands of an evil doctor with a terrible secret.",
+          "runtime": 85,
+          "tagline": "Sharing his hunger for female flesh was his thirst for human blood...",
+          "title": "Count Dracula's Great Love"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Cuatro mujeres y un hombre deciden refugiarse de la noche en un castillo. Por desgracia para ellos, el propietario del castillo, el Dr. Marlow resulta ser el mismísimo Conde Drácula.",
+          "runtime": 85,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Un groupe de voyageurs est contraint de se réfugier au château du Comte Dracula. Une des voyageuses succombe au charme du vampire et en tombe amoureuse. Elle devra choisir entre garder son âme ou vivre une éternité d'amour.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Le grand amour du comte Dracula"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Quattro donne passano la notte in un vecchio e deserto manicomio di montagna. A turno finiscono tutte fra le malvagie grinfie di un dottore che le costringe a succhiarsi il sangue l'una con l'altra e a frustare le ragazze vergini del villaggio per poi leccare e pulire le ferite fresche.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "I diabolici amori di Nosferatu"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "O Grande Amor do Conde Drácula"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 85,
+          "tagline": "",
+          "title": "吸血情圣"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Das junge Paar Marlene und Imre reist zusammen mit Marlenes Klosterschulfreundinnen Senta, Karen und Elke mit der Kutsche durch Transsylvanien. Imre erzählt ihnen Geschichten von Dracula, der vor vielen Jahren Angst und Grauen im Land verbreitet haben soll. Leider kommt es zu einem Unfall mit der Kutsche und alle fünf stecken mitten in der Nacht im Wald fest. Doch sie finden unerwartet Unterschlupf in einem alten Sanatorium, das dem reichen Doktor Wendell Marlow gehört, der die Gruppe bereitwilligt beherbergt. Seltsame Dinge gehen in dem alten, opulenten Gemäuer vor sich. In der Nacht wandelt eine bleiche Gestalt durch die Flure und der Doktor ist bei Tageslicht nicht aufzufinden. Zudem scheinen seine im Wald aufgestellten Jagdfallen nicht nur für wilde Tiere zu sein...",
+          "runtime": 83,
+          "tagline": "",
+          "title": "Draculas große Liebe"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 85,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Piątka znajomych - cztery kobiety i mężczyzna - podróżują dyliżansem przez Transylwanię do Bystrzycy. Na owianej złą sławą przełęczy Borgo ich powóz ulega uszkodzeniu. Ponieważ naprawa ma potrwać tydzień, piątka bohaterów - Imre Polvi , Karen , Elke , Marlene  i Senta postanawiają przyjąć ofertę gościny u dr Wendella Marlowe'a  w jego Klinice Kargos. Nazwa kliniki wywodzi się od nazwiska lekarza, który prowadził tam zbrodniczy eksperymenty z użyciem ludzkiej krwi i został za nie w końcu skazany na śmierć. W pobliżu przed setkami lat znajdował się też zamek hrabiego Drakuli.  Już pierwszej nocy Karen zostaje zaatakowana przez tajemniczego mężczyznę.  Następnego dnia bohaterowie odnajdują w pałacowej bibliotece książkę, z której wynika, że hrabia Drakula może zostać przywrócony do życia, jeśli dziewica zakocha się w nim i dobrowolnie zgodzi się umrzeć. Wtedy nie tylko Drakula odzyska pełnię mocy, ale wskrzeszona zostanie również jego córka Radna",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Wielka miłość hrabiego Drakuli"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Čtyři ženy stráví noc v horách ve starém opuštěném sanatoriu. Každá z nich se následně dostane do zlých rukou doktora, který je nutí, aby sály krev. Musí proto bičovat všechny nevinné panny z vesnice, aby mohly lízat jejich čisté vytékající rány.",
+          "runtime": 85,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Vier vrouwen brengen de nacht door in een oud verlaten sanatorium op een berg. Ze vallen elk op hun beurt in de kwade handen van een dokter...",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "Tulkaa mukaan Draculaan verisiin orgioihin... saatte juoda kupin kuumaa neitsyeen verta...",
+          "title": "Draculan suuri rakkaus"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "吸血情聖"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "US",
+        "title": "Cemetery Girls",
+        "type": "re-issue title"
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "The Great Love of Count Dracula",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "Le grand amour du comte Dracula",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "CA",
+        "title": "Dracula's Virgin Lovers",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "IT",
+        "title": "I diabolici amori di nosferatu",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0068654",
+    "wikidata_id": "Q3223168",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8vWezom2WvhZ4k9vob1sbUsya28.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qBu2dEfJyOGBtSrHisKBHiiIGzR.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pfTibx5Rm7o2acdp7k9H8IRnOti.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.78,
+        "height": 1101,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/aa6WLCNX7R5CP4f5xbbEeCtjBUl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1960
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/a5Xpw8C6lZOCj89oR0as76LZUJY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tEskaa2ehmpPQaKjntZ3QChf8um.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/wR1HbAy69nABOyuyzWiZC5IDWDB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.452,
+        "height": 312,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2KIbIP4FhFBvtVSL86NPgpooQwT.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 765
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2RS1moMU7VsPFPgTkzEJTMIr9DZ.jpg",
+        "vote_average": 1.562,
+        "vote_count": 8,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/uNqegXuFnjgANVWDXHb8bB1xQb2.jpg",
+        "vote_average": 6.312,
+        "vote_count": 8,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/sFcfekwQtQIsXY3QU0jNsfSYWpb.jpg",
+        "vote_average": 5.786,
+        "vote_count": 8,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ehiTola0vjxhn0rn2N5MnV7Ic6P.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1843,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5ENJYZjk8LpMk49tKPq5uuSRZoU.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1228
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jDEWi77KjVivwYffnpxZU14Nxal.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1920,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1NAqMKMx5TOnN6TIqa3L5pd6GJr.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1279
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "re-release",
+            "release_date": "1980-04-24T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "Draculas große Liebe",
+            "note": "Blu-ray",
+            "release_date": "2021-06-24T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "18",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1973-05-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "Paris Festival of Fantastic Films",
+            "release_date": "1973-04-01T00:00:00.000Z",
+            "type": 1
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "1974-03-02T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "R",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "re-release",
+            "release_date": "1979-01-01T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Count Dracula's Great Love ≣ 1973 ≣ Trailer",
+        "key": "j15c0W7w8Y8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6685b79df0de4f1d09bb065b",
+        "published_at": "2021-12-08T06:19:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Count Dracula's Great Love (1973) ORIGINAL TRAILER [HD 1080p]",
+        "key": "G94qswoaJXo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62e980531e6489005dc04f10",
+        "published_at": "2018-04-07T15:05:02.000Z"
+      }
+    ]
+  }
+}

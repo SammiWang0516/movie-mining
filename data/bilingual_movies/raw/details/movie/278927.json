@@ -1,0 +1,4317 @@
+{
+  "adult": false,
+  "backdrop_path": "/8oYykF1Qhrb8fC2qZqD71EzRywg.jpg",
+  "belongs_to_collection": null,
+  "budget": 175000000,
+  "genres": [
+    {
+      "id": 12,
+      "name": "Adventure"
+    },
+    {
+      "id": 10751,
+      "name": "Family"
+    },
+    {
+      "id": 14,
+      "name": "Fantasy"
+    }
+  ],
+  "homepage": "http://movies.disney.com/the-jungle-book-2016",
+  "id": 278927,
+  "imdb_id": "tt3040964",
+  "origin_country": [
+    "US",
+    "GB"
+  ],
+  "original_language": "en",
+  "original_title": "The Jungle Book",
+  "overview": "After a threat from the tiger Shere Khan, Mowgli, a man-cub fostered by wolves, is forced to flee the jungle, and he embarks on a journey of self-discovery with the help of the panther, Bagheera, and the free-spirited bear, Baloo.",
+  "popularity": 9.596,
+  "poster_path": "/2Epx7F9X7DrFptn4seqn4mzBVks.jpg",
+  "production_companies": [
+    {
+      "id": 2,
+      "logo_path": "/wdrCwmRnLFJhEoH8GSfymY85KHT.png",
+      "name": "Walt Disney Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 7297,
+      "logo_path": "/l29JYQVZbTcjZXoz4CUYFpKRmM3.png",
+      "name": "Fairview Entertainment",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2016-04-07",
+  "revenue": 966550600,
+  "runtime": 106,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "The legend comes to life.",
+  "title": "The Jungle Book",
+  "video": false,
+  "vote_average": 6.879,
+  "vote_count": 8736,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1414734,
+        "known_for_department": "Acting",
+        "name": "Neel Sethi",
+        "original_name": "Neel Sethi",
+        "popularity": 0.646,
+        "profile_path": "/aPAStca2iW94rfiosXWvGi6xRGM.jpg",
+        "cast_id": 12,
+        "character": "Mowgli",
+        "credit_id": "54baea82c3a3686c6f0068ca",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1532,
+        "known_for_department": "Acting",
+        "name": "Bill Murray",
+        "original_name": "Bill Murray",
+        "popularity": 3.1319,
+        "profile_path": "/nnCsJc9x3ZiG3AFyiyc3FPehppy.jpg",
+        "cast_id": 7,
+        "character": "Baloo (voice)",
+        "credit_id": "5489469092514161c7000f65",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2282,
+        "known_for_department": "Acting",
+        "name": "Ben Kingsley",
+        "original_name": "Ben Kingsley",
+        "popularity": 3.6741,
+        "profile_path": "/k3Dmu49B2akwDvgqy52MOxznI59.jpg",
+        "cast_id": 5,
+        "character": "Bagheera (voice)",
+        "credit_id": "53ad9bfb0e0a26598600239c",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 17605,
+        "known_for_department": "Acting",
+        "name": "Idris Elba",
+        "original_name": "Idris Elba",
+        "popularity": 7.2234,
+        "profile_path": "/be1bVF7qGX91a6c5WeRPs5pKXln.jpg",
+        "cast_id": 3,
+        "character": "Shere Khan (voice)",
+        "credit_id": "53ad9bd90e0a265986002399",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1245,
+        "known_for_department": "Acting",
+        "name": "Scarlett Johansson",
+        "original_name": "Scarlett Johansson",
+        "popularity": 10.4748,
+        "profile_path": "/TiJIJGNWk0r1Y4bYuB50clneUd.jpg",
+        "cast_id": 2,
+        "character": "Kaa (voice)",
+        "credit_id": "53ad9bce0e0a265989002461",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4690,
+        "known_for_department": "Acting",
+        "name": "Christopher Walken",
+        "original_name": "Christopher Walken",
+        "popularity": 3.7362,
+        "profile_path": "/ApgDL7nudR9T2GpjCG4vESgymO2.jpg",
+        "cast_id": 6,
+        "character": "King Louie (voice)",
+        "credit_id": "54894680c3a3686f4a000ecc",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1267329,
+        "known_for_department": "Acting",
+        "name": "Lupita Nyong'o",
+        "original_name": "Lupita Nyong'o",
+        "popularity": 3.482,
+        "profile_path": "/y40Wu1T742kynOqtwXASc5Qgm49.jpg",
+        "cast_id": 4,
+        "character": "Raksha (voice)",
+        "credit_id": "53ad9bee0e0a26597900245e",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4808,
+        "known_for_department": "Acting",
+        "name": "Giancarlo Esposito",
+        "original_name": "Giancarlo Esposito",
+        "popularity": 3.9569,
+        "profile_path": "/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg",
+        "cast_id": 8,
+        "character": "Akela (voice)",
+        "credit_id": "548946a392514161d0000ed0",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 52865,
+        "known_for_department": "Acting",
+        "name": "Garry Shandling",
+        "original_name": "Garry Shandling",
+        "popularity": 1.1224,
+        "profile_path": "/zGjPMqSqtZtP3npd5fhm7MYqxIU.jpg",
+        "cast_id": 39,
+        "character": "Ikki (voice)",
+        "credit_id": "5748c37dc3a368666400038f",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1259762,
+        "known_for_department": "Acting",
+        "name": "Emjay Anthony",
+        "original_name": "Emjay Anthony",
+        "popularity": 0.7835,
+        "profile_path": "/u7R4CWfmTqsLexejsMNxWrPYKMG.jpg",
+        "cast_id": 45,
+        "character": "Young Wolf #1 (voice)",
+        "credit_id": "57a67dd0c3a36812440020fd",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1662561,
+        "known_for_department": "Acting",
+        "name": "Brighton Rose",
+        "original_name": "Brighton Rose",
+        "popularity": 0.0643,
+        "profile_path": null,
+        "cast_id": 44,
+        "character": "Gray (voice)",
+        "credit_id": "57a67dd0c3a3681156001ee0",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15277,
+        "known_for_department": "Acting",
+        "name": "Jon Favreau",
+        "original_name": "Jon Favreau",
+        "popularity": 3.8034,
+        "profile_path": "/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg",
+        "cast_id": 40,
+        "character": "Pygmy Hog (voice)",
+        "credit_id": "5748c39cc3a368086600013a",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 7623,
+        "known_for_department": "Directing",
+        "name": "Sam Raimi",
+        "original_name": "Sam Raimi",
+        "popularity": 3.1574,
+        "profile_path": "/8gssvwiPrFRuFRlr5ruKx68k1Jl.jpg",
+        "cast_id": 41,
+        "character": "Giant Squirrel (voice)",
+        "credit_id": "5748c3a99251413739000317",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 82417,
+        "known_for_department": "Acting",
+        "name": "Russell Peters",
+        "original_name": "Russell Peters",
+        "popularity": 0.7901,
+        "profile_path": "/x0o1NclxcwvvliVR95NKjgMDwD7.jpg",
+        "cast_id": 42,
+        "character": "Rocky the Rhino (voice)",
+        "credit_id": "5748c3be92514137f500032a",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1662562,
+        "known_for_department": "Acting",
+        "name": "Max Favreau",
+        "original_name": "Max Favreau",
+        "popularity": 0.7611,
+        "profile_path": "/sgmhqF0kJ1ZrqG4Eabkn9iyTouq.jpg",
+        "cast_id": 46,
+        "character": "Young Wolf #2 (voice)",
+        "credit_id": "57a67dd19251417f2b001e43",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1662563,
+        "known_for_department": "Acting",
+        "name": "Chloe Hechter",
+        "original_name": "Chloe Hechter",
+        "popularity": 0.0174,
+        "profile_path": null,
+        "cast_id": 47,
+        "character": "Young Wolf #3 (voice)",
+        "credit_id": "57a67dd1c3a3681000002344",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1523670,
+        "known_for_department": "Acting",
+        "name": "Asher Blinkoff",
+        "original_name": "Asher Blinkoff",
+        "popularity": 0.8101,
+        "profile_path": "/jMGlMK31z98DOVU9Yh1yruo6Zp8.jpg",
+        "cast_id": 48,
+        "character": "Young Wolf #4 (voice)",
+        "credit_id": "57a67dd19251417eea001e3b",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1662564,
+        "known_for_department": "Acting",
+        "name": "Knox Gagnon",
+        "original_name": "Knox Gagnon",
+        "popularity": 0.2204,
+        "profile_path": null,
+        "cast_id": 49,
+        "character": "Young Wolf #5 (voice)",
+        "credit_id": "57a67dd2c3a36810260020a3",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1662565,
+        "known_for_department": "Acting",
+        "name": "Sasha Schreiber",
+        "original_name": "Sasha Schreiber",
+        "popularity": 0.129,
+        "profile_path": "/nnJGqfiL7K7m18ZPbNDaLV2MJxc.jpg",
+        "cast_id": 50,
+        "character": "Young Wolf #6 (voice)",
+        "credit_id": "57a67dd2c3a3681288001e84",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1662566,
+        "known_for_department": "Acting",
+        "name": "Kai Schreiber",
+        "original_name": "Kai Schreiber",
+        "popularity": 0.2094,
+        "profile_path": "/tuAmzPHW6zQpe94A5lNlbdXa0TV.jpg",
+        "cast_id": 51,
+        "character": "Young Wolf #7 (voice)",
+        "credit_id": "57a67dd29251417ca9001eeb",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1662567,
+        "known_for_department": "Acting",
+        "name": "Madeleine Favreau",
+        "original_name": "Madeleine Favreau",
+        "popularity": 0.1472,
+        "profile_path": null,
+        "cast_id": 52,
+        "character": "Raquel the Rhino (voice)",
+        "credit_id": "57a67dd3c3a3681097001f50",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1440178,
+        "known_for_department": "Acting",
+        "name": "Ritesh Rajan",
+        "original_name": "Ritesh Rajan",
+        "popularity": 0.4832,
+        "profile_path": "/jGvKcMTjaATcKdfyehK4AacDSvG.jpg",
+        "cast_id": 53,
+        "character": "Infant Mowgli's Father",
+        "credit_id": "57a67dd3c3a3680f1c001e13",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1662568,
+        "known_for_department": "Acting",
+        "name": "Kendrick Reyes",
+        "original_name": "Kendrick Reyes",
+        "popularity": 0.0437,
+        "profile_path": null,
+        "cast_id": 54,
+        "character": "Infant Mowgli",
+        "credit_id": "57a67dd3c3a3681288001e89",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1378628,
+        "known_for_department": "Acting",
+        "name": "Sara Arrington",
+        "original_name": "Sara Arrington",
+        "popularity": 0.2761,
+        "profile_path": null,
+        "cast_id": 55,
+        "character": "Neelgai Deer (voice)",
+        "credit_id": "57a67dd39251417ca9001ef1",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1662569,
+        "known_for_department": "Acting",
+        "name": "Artie Esposito",
+        "original_name": "Artie Esposito",
+        "popularity": 0.3906,
+        "profile_path": null,
+        "cast_id": 56,
+        "character": "Animal Voices (voice)",
+        "credit_id": "57a67dd4c3a3681156001ee6",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 97956,
+        "known_for_department": "Acting",
+        "name": "Allan Trautman",
+        "original_name": "Allan Trautman",
+        "popularity": 0.4183,
+        "profile_path": "/uBQwpq9z8lU8GOrHW0XxGxV4Sho.jpg",
+        "cast_id": 57,
+        "character": "Animal Voices (voice)",
+        "credit_id": "57a67dd49251412ee3010e08",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 23680,
+        "known_for_department": "Acting",
+        "name": "Dee Bradley Baker",
+        "original_name": "Dee Bradley Baker",
+        "popularity": 2.5897,
+        "profile_path": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg",
+        "cast_id": 58,
+        "character": "Animal Voices (voice)",
+        "credit_id": "57a67dd4c3a36812440020ff",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1769351,
+        "known_for_department": "Acting",
+        "name": "Sean W. Johnson",
+        "original_name": "Sean W. Johnson",
+        "popularity": 0.1352,
+        "profile_path": null,
+        "cast_id": 62,
+        "character": "Animal Voices (voice)",
+        "credit_id": "58b9bf6cc3a368668f00ba9e",
+        "order": 27
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10846,
+        "known_for_department": "Acting",
+        "name": "Daz Crawford",
+        "original_name": "Daz Crawford",
+        "popularity": 0.7071,
+        "profile_path": "/tmQZPJ9U784TJg5tzipeGewFWYw.jpg",
+        "cast_id": 63,
+        "character": "Shere Kahn (mo-cap) (uncredited)",
+        "credit_id": "58b9bfb3925141609b00d030",
+        "order": 28
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2116382,
+        "known_for_department": "Production",
+        "name": "Sally Potters",
+        "original_name": "Sally Potters",
+        "popularity": 0.1928,
+        "profile_path": null,
+        "credit_id": "6256fe6ac14fee0065f77fc4",
+        "department": "Production",
+        "job": "Assistant Production Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1634446,
+        "known_for_department": "Lighting",
+        "name": "Christopher Ferguson",
+        "original_name": "Christopher Ferguson",
+        "popularity": 0.418,
+        "profile_path": null,
+        "credit_id": "64f18536e0ca7f012eb2cef6",
+        "department": "Lighting",
+        "job": "Lighting Technician"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15277,
+        "known_for_department": "Acting",
+        "name": "Jon Favreau",
+        "original_name": "Jon Favreau",
+        "popularity": 3.8034,
+        "profile_path": "/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg",
+        "credit_id": "53ad9ba50e0a26597d00246a",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1438901,
+        "known_for_department": "Art",
+        "name": "Seth Engstrom",
+        "original_name": "Seth Engstrom",
+        "popularity": 0.1737,
+        "profile_path": null,
+        "credit_id": "55491e9f92514104ca0002bc",
+        "department": "Art",
+        "job": "Conceptual Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1463874,
+        "known_for_department": "Art",
+        "name": "Phil Langone",
+        "original_name": "Phil Langone",
+        "popularity": 0.4039,
+        "profile_path": null,
+        "credit_id": "61d4af111b722c004130e415",
+        "department": "Art",
+        "job": "Storyboard Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 92499,
+        "known_for_department": "Crew",
+        "name": "Casey O'Neill",
+        "original_name": "Casey O'Neill",
+        "popularity": 0.6019,
+        "profile_path": "/aoT1prEjm2i4BYk2UUwYYhUtwTZ.jpg",
+        "credit_id": "658f36529ac53546b304eeb5",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1459911,
+        "known_for_department": "Crew",
+        "name": "Mark S. Wright",
+        "original_name": "Mark S. Wright",
+        "popularity": 0.1738,
+        "profile_path": null,
+        "credit_id": "571261d5c3a36866360034ac",
+        "department": "Crew",
+        "job": "Visual Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1607513,
+        "known_for_department": "Production",
+        "name": "Brigham Taylor",
+        "original_name": "Brigham Taylor",
+        "popularity": 0.213,
+        "profile_path": null,
+        "credit_id": "57150857c3a368673d00b3ad",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 10574,
+        "known_for_department": "Editing",
+        "name": "Mark Livolsi",
+        "original_name": "Mark Livolsi",
+        "popularity": 0.2705,
+        "profile_path": null,
+        "credit_id": "571507e5925141387d00609a",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 9341,
+        "known_for_department": "Camera",
+        "name": "Bill Pope",
+        "original_name": "Bill Pope",
+        "popularity": 0.6298,
+        "profile_path": "/kpakvuSrk1D9D8WMt5SOi4Rs2EV.jpg",
+        "credit_id": "5715080b925141387d0060a0",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1607512,
+        "known_for_department": "Art",
+        "name": "Christopher Glass",
+        "original_name": "Christopher Glass",
+        "popularity": 0.14,
+        "profile_path": null,
+        "credit_id": "571507ffc3a368667800cf17",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1291656,
+        "known_for_department": "Production",
+        "name": "Karen Gilchrist",
+        "original_name": "Karen Gilchrist",
+        "popularity": 0.5466,
+        "profile_path": "/4E2ClW9wIKT3TDymucFnileeBGw.jpg",
+        "credit_id": "5715083bc3a368673d00b3a7",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 78428,
+        "known_for_department": "Writing",
+        "name": "Justin Marks",
+        "original_name": "Justin Marks",
+        "popularity": 1.2619,
+        "profile_path": "/dwUvMbNyljjafUzANkFWE64BNCu.jpg",
+        "credit_id": "571508679251413d2200085b",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1402031,
+        "known_for_department": "Visual Effects",
+        "name": "Robert Legato",
+        "original_name": "Robert Legato",
+        "popularity": 0.4079,
+        "profile_path": "/vilZ8z0XFqkwTtRJ2pLY6nn2thN.jpg",
+        "credit_id": "571507c9925141387d006094",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15277,
+        "known_for_department": "Acting",
+        "name": "Jon Favreau",
+        "original_name": "Jon Favreau",
+        "popularity": 3.8034,
+        "profile_path": "/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg",
+        "credit_id": "5715084a92514146c8000749",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 42265,
+        "known_for_department": "Production",
+        "name": "Peter M. Tobyansen",
+        "original_name": "Peter M. Tobyansen",
+        "popularity": 0.2119,
+        "profile_path": null,
+        "credit_id": "5715081c9251414766000839",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1392615,
+        "known_for_department": "Production",
+        "name": "Molly Allen",
+        "original_name": "Molly Allen",
+        "popularity": 0.2885,
+        "profile_path": null,
+        "credit_id": "5715082992514146c800073f",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 9551,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Laura Jean Shannon",
+        "original_name": "Laura Jean Shannon",
+        "popularity": 0.3659,
+        "profile_path": "/e7Cmmphpmw5SBwg5ypCY8zsI77o.jpg",
+        "credit_id": "571507d6c3a36870c30000ad",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 68016,
+        "known_for_department": "Sound",
+        "name": "Kevin Kaska",
+        "original_name": "Kevin Kaska",
+        "popularity": 0.3842,
+        "profile_path": "/azlSu8Sz9QGeK3xgQS9p3ZvR9q9.jpg",
+        "credit_id": "579cfdc4c3a36837b2000ea1",
+        "department": "Sound",
+        "job": "Orchestrator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1760516,
+        "known_for_department": "Production",
+        "name": "John Bartnicki",
+        "original_name": "John Bartnicki",
+        "popularity": 0.4094,
+        "profile_path": "/62UPeSThwSzahUNHmQA467fUI6S.jpg",
+        "credit_id": "58a86971c3a368668d009330",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1354916,
+        "known_for_department": "Art",
+        "name": "Ravi Bansal",
+        "original_name": "Ravi Bansal",
+        "popularity": 0.3809,
+        "profile_path": null,
+        "credit_id": "58b9c111c3a368666b00c5a5",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1271755,
+        "known_for_department": "Art",
+        "name": "John Lord Booth III",
+        "original_name": "John Lord Booth III",
+        "popularity": 0.1424,
+        "profile_path": null,
+        "credit_id": "58b9c11e925141608400d968",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1389126,
+        "known_for_department": "Art",
+        "name": "Amanda Moss Serino",
+        "original_name": "Amanda Moss Serino",
+        "popularity": 0.2158,
+        "profile_path": null,
+        "credit_id": "58b9c141925141606b00dda2",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1271756,
+        "known_for_department": "Art",
+        "name": "Andrew L. Jones",
+        "original_name": "Andrew L. Jones",
+        "popularity": 0.3823,
+        "profile_path": null,
+        "credit_id": "58b9c12c925141606b00dd94",
+        "department": "Art",
+        "job": "Supervising Art Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1401789,
+        "known_for_department": "Visual Effects",
+        "name": "Joyce Cox",
+        "original_name": "Joyce Cox",
+        "popularity": 0.1484,
+        "profile_path": null,
+        "credit_id": "58b9c0c8925141606f00d82f",
+        "department": "Production",
+        "job": "Co-Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1417890,
+        "known_for_department": "Crew",
+        "name": "Lois Yaroshefsky",
+        "original_name": "Lois Yaroshefsky",
+        "popularity": 0.1356,
+        "profile_path": null,
+        "credit_id": "66254cc3cb5c8e018740b721",
+        "department": "Crew",
+        "job": "Studio Teacher"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 52865,
+        "known_for_department": "Acting",
+        "name": "Garry Shandling",
+        "original_name": "Garry Shandling",
+        "popularity": 1.1224,
+        "profile_path": "/zGjPMqSqtZtP3npd5fhm7MYqxIU.jpg",
+        "credit_id": "6447025d02576404d026f2c3",
+        "department": "Crew",
+        "job": "In Memory Of"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4500,
+        "known_for_department": "Sound",
+        "name": "John Debney",
+        "original_name": "John Debney",
+        "popularity": 0.7737,
+        "profile_path": "/iUwBpunUEdknzkRpgAyodwIEh4n.jpg",
+        "credit_id": "66535bcff8ecad7dbf25f14d",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1049272,
+        "known_for_department": "Visual Effects",
+        "name": "Adam Valdez",
+        "original_name": "Adam Valdez",
+        "popularity": 0.5644,
+        "profile_path": null,
+        "credit_id": "5ae710130e0a26105e00a8b4",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1394070,
+        "known_for_department": "Visual Effects",
+        "name": "Dan Lemmon",
+        "original_name": "Dan Lemmon",
+        "popularity": 0.3329,
+        "profile_path": "/3CO2acKTvPLATjawvZX1VZLw8bm.jpg",
+        "credit_id": "5ae70fe70e0a26106000ac68",
+        "department": "Visual Effects",
+        "job": "Visual Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 14744,
+        "known_for_department": "Writing",
+        "name": "Rudyard Kipling",
+        "original_name": "Rudyard Kipling",
+        "popularity": 0.7214,
+        "profile_path": "/ti2CizpiGC51O96FTg328BO2Jpp.jpg",
+        "credit_id": "5b22bd5e0e0a264dae01ca49",
+        "department": "Writing",
+        "job": "Novel"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1427569,
+        "known_for_department": "Visual Effects",
+        "name": "Jerad Marantz",
+        "original_name": "Jerad Marantz",
+        "popularity": 0.3833,
+        "profile_path": null,
+        "credit_id": "5f296c014e67420035797fcf",
+        "department": "Art",
+        "job": "Concept Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5839,
+        "known_for_department": "Sound",
+        "name": "Robert B. Sherman",
+        "original_name": "Robert B. Sherman",
+        "popularity": 0.3157,
+        "profile_path": "/hPcoQvIiP8DYfnA5NVyO8BgoSPb.jpg",
+        "credit_id": "5f2a2c53a698cf003450caee",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5838,
+        "known_for_department": "Sound",
+        "name": "Richard M. Sherman",
+        "original_name": "Richard M. Sherman",
+        "popularity": 0.3603,
+        "profile_path": "/1uI7VEKd4RquqxEVaykX04fbqSs.jpg",
+        "credit_id": "5f2a2c49d8cc4a00381e09d7",
+        "department": "Sound",
+        "job": "Songs"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1760544,
+        "known_for_department": "Costume & Make-Up",
+        "name": "George Black",
+        "original_name": "George Black",
+        "popularity": 0.0447,
+        "profile_path": null,
+        "credit_id": "5f28cedf435abd00367bddcc",
+        "department": "Costume & Make-Up",
+        "job": "Key Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1531873,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Margie Kaklamanos",
+        "original_name": "Margie Kaklamanos",
+        "popularity": 0.1055,
+        "profile_path": null,
+        "credit_id": "5f28ceff9f37b000352a2206",
+        "department": "Costume & Make-Up",
+        "job": "Special Effects Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2254131,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Bryn E. Leetch",
+        "original_name": "Bryn E. Leetch",
+        "popularity": 0.1106,
+        "profile_path": null,
+        "credit_id": "5f28cf1a4e6742003379104e",
+        "department": "Costume & Make-Up",
+        "job": "Key Hair Stylist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 83071,
+        "known_for_department": "Directing",
+        "name": "David H. Venghaus Jr.",
+        "original_name": "David H. Venghaus Jr.",
+        "popularity": 0.2717,
+        "profile_path": null,
+        "credit_id": "5f28cf6d4e67420035784ce5",
+        "department": "Directing",
+        "job": "First Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1495958,
+        "known_for_department": "Directing",
+        "name": "Gregory J. Pawlik Jr.",
+        "original_name": "Gregory J. Pawlik Jr.",
+        "popularity": 0.2023,
+        "profile_path": null,
+        "credit_id": "5f28cf7db1f68d00386b44de",
+        "department": "Directing",
+        "job": "Second Assistant Director"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1532735,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Marie Larkin",
+        "original_name": "Marie Larkin",
+        "popularity": 0.175,
+        "profile_path": null,
+        "credit_id": "5f28cf0d4e67420034780733",
+        "department": "Costume & Make-Up",
+        "job": "Hair Department Head"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 83071,
+        "known_for_department": "Directing",
+        "name": "David H. Venghaus Jr.",
+        "original_name": "David H. Venghaus Jr.",
+        "popularity": 0.2717,
+        "profile_path": null,
+        "credit_id": "5f28cf5dd8cc4a00391baf20",
+        "department": "Production",
+        "job": "Unit Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1643713,
+        "known_for_department": "Directing",
+        "name": "David M. Bernstein",
+        "original_name": "David M. Bernstein",
+        "popularity": 0.2918,
+        "profile_path": null,
+        "credit_id": "5f28cf51d8cc4a00391baf05",
+        "department": "Production",
+        "job": "Unit Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 7232,
+        "known_for_department": "Production",
+        "name": "Sarah Halley Finn",
+        "original_name": "Sarah Halley Finn",
+        "popularity": 0.7901,
+        "profile_path": "/66jHgjBqbjkjWwZEPbAs6k6yMGb.jpg",
+        "credit_id": "5f28cfbd869e7500366d7805",
+        "department": "Production",
+        "job": "Casting Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2011008,
+        "known_for_department": "Visual Effects",
+        "name": "Bruce Franklin",
+        "original_name": "Bruce Franklin",
+        "popularity": 0.2305,
+        "profile_path": null,
+        "credit_id": "5f45a4ce414291003553ea00",
+        "department": "Visual Effects",
+        "job": "Visual Effects Production Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1339446,
+        "known_for_department": "Sound",
+        "name": "Frank E. Eulner",
+        "original_name": "Frank E. Eulner",
+        "popularity": 0.2899,
+        "profile_path": "/w1kMhUQmksPKFjlmRcQY7buzGF3.jpg",
+        "credit_id": "66d8f8650850835db49d8dc9",
+        "department": "Sound",
+        "job": "Supervising Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 900,
+        "known_for_department": "Sound",
+        "name": "Christopher Boyes",
+        "original_name": "Christopher Boyes",
+        "popularity": 0.8034,
+        "profile_path": "/tRNZcb36mHpVcVXsP1KFEEHJVK1.jpg",
+        "credit_id": "66d8f893c4b6460a443c14e3",
+        "department": "Sound",
+        "job": "Supervising Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1327030,
+        "known_for_department": "Sound",
+        "name": "Lora Hirschberg",
+        "original_name": "Lora Hirschberg",
+        "popularity": 0.7298,
+        "profile_path": "/8IJl1itNV99LhKg24yeIGHjYaQd.jpg",
+        "credit_id": "66d8f8b08fa923c8bcbd8a7f",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1418384,
+        "known_for_department": "Visual Effects",
+        "name": "Paul Story",
+        "original_name": "Paul Story",
+        "popularity": 0.2895,
+        "profile_path": "/DEsoDClRN2TtT0YEpVierpVF6e.jpg",
+        "credit_id": "67be79770ff6643e713d3dde",
+        "department": "Visual Effects",
+        "job": "Animation Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1692754,
+        "known_for_department": "Production",
+        "name": "Tina L. Newman",
+        "original_name": "Tina L. Newman",
+        "popularity": 0.0911,
+        "profile_path": null,
+        "credit_id": "67fd1173ef5ae687cbd913c9",
+        "department": "Production",
+        "job": "Production Executive"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1388865,
+        "known_for_department": "Sound",
+        "name": "David Chrastka",
+        "original_name": "David Chrastka",
+        "popularity": 0.2363,
+        "profile_path": null,
+        "credit_id": "682756aa0ac1319cbc768356",
+        "department": "Sound",
+        "job": "Sound Effects Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1457337,
+        "known_for_department": "Visual Effects",
+        "name": "Alexander Nowotny",
+        "original_name": "Alexander Nowotny",
+        "popularity": 0.3054,
+        "profile_path": "/hFbRV11ViC0ten0iz5DTeJOYFRW.jpg",
+        "credit_id": "684d4fb75aa37572d4294ac2",
+        "department": "Visual Effects",
+        "job": "Effects Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1915259,
+        "known_for_department": "Visual Effects",
+        "name": "Sidney Kombo",
+        "original_name": "Sidney Kombo",
+        "popularity": 0.2137,
+        "profile_path": "/crbHs874Kle1tBDel4iF5ijHC3W.jpg",
+        "credit_id": "686c691c6801694f41103b1c",
+        "department": "Visual Effects",
+        "job": "Senior Animator"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2674078,
+        "known_for_department": "Writing",
+        "name": "Meghan Malloy",
+        "original_name": "Meghan Malloy",
+        "popularity": 0.254,
+        "profile_path": null,
+        "credit_id": "688e56a7e9e976b25cde6604",
+        "department": "Production",
+        "job": "Producer's Assistant"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2373891,
+        "known_for_department": "Visual Effects",
+        "name": "Ludovic Chailloleau",
+        "original_name": "Ludovic Chailloleau",
+        "popularity": 0.1834,
+        "profile_path": "/4OwGiWB43RRP75gFx1y494XFCJ1.jpg",
+        "credit_id": "68cb4811f81c1f01744db61f",
+        "department": "Visual Effects",
+        "job": "Senior Animator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2144155,
+        "known_for_department": "Visual Effects",
+        "name": "Bryan Bartlett",
+        "original_name": "Bryan Bartlett",
+        "popularity": 0.3021,
+        "profile_path": null,
+        "credit_id": "694b19a6d44920a6037acdf8",
+        "department": "Crew",
+        "job": "Compositor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 56338,
+        "known_for_department": "Visual Effects",
+        "name": "Andrew R. Jones",
+        "original_name": "Andrew R. Jones",
+        "popularity": 0.3878,
+        "profile_path": "/w0NYbbNYEGJ6jjfwGaG5ekU54Fh.jpg",
+        "credit_id": "6974d3d68739a0b05deaea03",
+        "department": "Visual Effects",
+        "job": "Animation Supervisor"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 818,
+        "name": "based on novel or book"
+      },
+      {
+        "id": 1585,
+        "name": "snake"
+      },
+      {
+        "id": 2857,
+        "name": "elephant"
+      },
+      {
+        "id": 1994,
+        "name": "wolf"
+      },
+      {
+        "id": 4809,
+        "name": "tiger"
+      },
+      {
+        "id": 5650,
+        "name": "feral child"
+      },
+      {
+        "id": 11477,
+        "name": "anthropomorphism"
+      },
+      {
+        "id": 9714,
+        "name": "remake"
+      },
+      {
+        "id": 10787,
+        "name": "jungle"
+      },
+      {
+        "id": 10468,
+        "name": "bear"
+      },
+      {
+        "id": 13014,
+        "name": "orphan"
+      },
+      {
+        "id": 14759,
+        "name": "ape"
+      },
+      {
+        "id": 15149,
+        "name": "monkey"
+      },
+      {
+        "id": 18165,
+        "name": "animals"
+      },
+      {
+        "id": 167625,
+        "name": "talking to animals"
+      },
+      {
+        "id": 209220,
+        "name": "live action and animation"
+      },
+      {
+        "id": 245230,
+        "name": "live action remake"
+      },
+      {
+        "id": 270813,
+        "name": "clinical"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "http://movies.disney.com/the-jungle-book-2016",
+          "overview": "After a threat from the tiger Shere Khan, Mowgli, a man-cub fostered by wolves, is forced to flee the jungle, and he embarks on a journey of self-discovery with the help of the panther, Bagheera, and the free-spirited bear, Baloo.",
+          "runtime": 106,
+          "tagline": "The legend comes to life.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "毛克利（尼尔·塞西 Neel Sethi 饰）是一个由狼群养大的人类男孩，影片围绕他的森林冒险徐徐展开。谢利·可汗，一只受过人类伤害的老虎（伊德里斯·艾尔巴 Idris Elba 配音），发誓要将毛克利铲除。为了逃脱追捕，毛克利跟随严厉的导师黑豹巴希拉（本·金斯利 Ben Kingsley 配音）和自由自在的好友棕熊巴鲁（比尔·默瑞 Bill Murray 配音），踏上了一场精彩纷呈的自我探索旅程。在这趟旅途中，毛克利遇到了一些对他居心叵测的丛林生物，包括巨蟒卡奥（斯嘉丽·约翰逊 Scarlett Johansson 配音），她用迷人的声音和眼神迷惑毛克利；还有花言巧语的猩猩路易王（克里斯托弗·沃肯 Christopher Walken 配音），他试图通过威逼利诱让毛克利交出迷幻而致命的“红花”——火焰的秘密。当森林不再是安全的家园，毛克利该何去何从？而毕生难忘的伟大冒险，才刚刚拉开序幕……",
+          "runtime": 106,
+          "tagline": "",
+          "title": "奇幻森林"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Después de ser abandonado en la selva, una familia de lobos cría al pequeño cachorro humano Mowgli. Gracias a la manada de lobos, sale adelante hasta ser capaz de enfrentarse por sí mismo a los peligros de la selva. Pero con la llegada del peligroso Shere Khan, Mowgli deja de ser bien recibido. Este temible tigre, resentido por las heridas que le ha ocasionado el hombre, ha prometido eliminar toda amenaza humana en la selva. Así que a Mowgli no le queda más remedio que abandonar el único hogar que ha conocido en toda su vida.  El pequeño niño humano emprenderá entonces un arriesgado y fascinante viaje de autodescubrimiento, para regresar junto a su especie, acompañado de la siempre fiel Bagheera, la pantera mentora del niño, y el despreocupado y divertido oso Baloo.  Esta nueva adaptación de El Libro de la selva de Rudyard Kipling, que combina acción real con escenarios fotorrealistas y animales generados por ordenador, corre a cargo de Disney.",
+          "runtime": 105,
+          "tagline": "La leyenda nunca será lo mismo.",
+          "title": "El libro de la selva"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Les aventures de Mowgli, un petit homme élevé dans la jungle par une famille de loups. Mais Mowgli n'est plus le bienvenu dans la jungle depuis que le redoutable tigre Shere Khan, qui porte les cicatrices des hommes, promet d'éliminer celui qu'il considère comme une menace. Poussé à abandonner le seul foyer qu'il ait jamais connu, Mowgli se lance dans un voyage captivant, à la découverte de soi, guidé par son mentor la panthère Bagheera et l'ours Baloo. Sur le chemin, Mowgli rencontre des créatures comme Kaa, un pyton à la voix séduisante et au regard hypnotique et le Roi Louie, qui tente de contraindre Mowgli à lui révéler le secret de la fleur rouge et insaisissable : le feu.",
+          "runtime": 106,
+          "tagline": "Tu n'es plus en sécurité dans la jungle.",
+          "title": "Le Livre de la jungle"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Com base nas histórias intemporais de Rudyard Kipling e inspirado no clássico filme de animação da Disney, O Livro da Selva é uma aventura épica em imagem real sobre Mogli, um menino criado por uma família de lobos. Mogli descobre que já não é bem-vindo na selva quando o temido tigre Shere Khan, que carrega as cicatrizes do Homem, promete eliminar o que considera uma ameaça. Incitado a abandonar a única casa que alguma vez conheceu, Mogli embarca numa jornada de autodescoberta, conduzido pela pantera transformada em severo mentor Baguera e pelo urso de espírito livre Balu. Ao longo do caminho, Mogli encontra criaturas da selva que não têm as melhores intenções, incluindo Kaa, uma cobra cuja voz e olhar sedutor hipnotizam o menino, e o Rei Louie, que tenta coagir Mogli a revelar o segredo da flor vermelha elusiva e mortal: o fogo.",
+          "runtime": 106,
+          "tagline": "",
+          "title": "O Livro da Selva"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Der junge Mogli ist nach einem Zwischenfall von seiner Familie getrennt und von nun an alleine im indischen Dschungel unterwegs. Er findet jedoch schon bald Zuflucht bei der Wolfsmutter Rakcha, die ihn als einer seiner Kinder aufzieht. Allerdings hat es der Tiger Schir Khan auf ihn abgesehen und Mogli bringt das Wolfsrudel unfreiwilig in Gefahr. Als er letztendlich von den Wölfen verstoßen wird, nehmen sich der Bär Balu und der Panther Baghira seiner an. Gemeinsam machen sie sich auf, Mogli zurück zu den Menschen zu bringen. Auf dem Weg durch den Dschungel bekommen sie es aber mit allerhand Gefahren zu tun, so auch der hinterhältigen Schlange Kaa und allen voran der Tiger Schir Khan, der immer noch hinter dem Menschenjungen her ist...",
+          "runtime": 105,
+          "tagline": "Die Legende wird niemals dieselbe sein.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "http://www.thejunglebook.nl/",
+          "overview": "The Jungle Book gaat over Mowgli, een mensenjong dat opgroeit bij een wolvenroedel. Mowgli voelt zich niet langer thuis in de jungle wanneer de angstaanjagende Shere Khan, de tijger die zichtbaar getekend is door de mens, bezweert alles te elimineren wat hij als een bedreiging ziet. Als Mowgli de enige plek die hij kent moet verlaten, begint hij aan een fascinerende reis op zoek naar zichzelf. In gezelschap van zijn strenge mentor, panter Bagheera, en de zorgeloze beer Baloo komt hij onderweg junglebewoners tegen die nu niet bepaald het beste met hem voorhebben. Kaa, probeert het mensenjong te hypnotiseren met haar verleidelijke blik en stem, en koning Louie, probeert Mowgli het geheim te laten prijsgeven. Het geheim van de ongrijpbare en dodelijke rode bloem: vuur.",
+          "runtime": 107,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Egy árva fiú a dzsungelben cseperedik fel, de nem marad segítők nélkül. Társai között egy medve, egy fekete párduc és farkasok is akadnak. Sir Kán azonban már hosszú ideje feni a fogát az embercsemetére.Rudyard Kipling klasszikus meséjét, A dzsungel könyvét aligha kell bemutatni bárkinek is. Ki ne ismerné Mauglit, a fiúét, aki a dzsungel mélyén a farkasok nevelnek fel és akit gyerekkorában a mindig bölcs medve, Balu próbál meg terelgetni az élet tengerében, a fekete párduccal, Bagirával közösen.  A fákkal és indákkal övezet erdőségekben azonban a veszélynek sem vagyunk híján, hiszen Ká és Sírkán is állandó fenyegetést jelent, de talán a majomkirály Lajcsi sem éppen az ember legjobb barátja.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "A dzsungel könyve"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "https://www.facebook.com/DisneyJungleBook",
+          "overview": "Όταν ένας τρομακτικός τίγρης απειλεί την ζωή τού Μόγλη, του μεγαλωμένου από λύκους παιδιού, εκείνος αφήνει το σπίτι του στην ζούγκλα και με οδηγούς τον αυστηρό πάνθηρα Μπαγκίρα και τον αρκούδο με το ελεύθερο πνεύμα, τον Μπαλού, για να καταλήξει σε μία περιπέτεια αυτοανακάλυψης.",
+          "runtime": 106,
+          "tagline": "Ο θρύλος δεν θα είναι ποτέ ξανά ο ίδιος.",
+          "title": "Το Βιβλίο της Ζούγκλας"
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "מוגלי, ילד שגודל על ידי משפחה של זאבים, מגלה שהוא אינו רצוי עוד בג'ונגל לאחר שהנמר האימתני שירחאן, אשר נותר מצולק על ידי בני האדם, מחליט שמוגלי הוא סכנה שצריך לסלק מהג'ונגל. כשהוא נאלץ לעזוב את הבית היחיד שאי פעם הכיר, מוגלי יוצא למסע מרתק של גילוי עצמי, מובל על ידי מורו הרוחני- הפנתר בגירה ועל ידי באלו- הדוב החופשי בנשמתו. לאורך הדרך מוגלי פוגש ביצורים שונים בג'ונגל כמו קאה, נחשית פיתון שמפתה ומהפנטת את גור-האדם, והמלך לואי החלקלק, שמנסה לשכנע את מוגלי לוותר על הסוד לפרח האדום החמקמק והקטלני: אש.",
+          "runtime": 0,
+          "tagline": "הקלאסיקה מתעוררת לחיים",
+          "title": "ספר הג'ונגל"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "Celebra colecție de povestiri a lui Rudyard Kipling are parte de o nouă ecranizare în regia lui Jon Favreau. Vom vedea cum micul Mowgli este crescut de lupoaica Raksha în junglă, devenind prieten la cataramă cu voiosul urs Baloo și precauta panteră neagră Bagheera. Pornit în căutarea familiei sale, Mowgli va trebui să-l înfrunte pe regele maimuțelor, pe înfometatul piton Kaa, dar și pe fiorosul tigru Shere Khan, spaima întregii jungle! Va reuși micul Mowgli să-și regăsească părinții?",
+          "runtime": 105,
+          "tagline": "Legenda nu va mai fi niciodată la fel.",
+          "title": "Cartea Junglei"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "La storia, nata originariamente dalla fantasia dello scrittore inglese Rudyard Kipling, narra le vicende di Mowgli, un giovane cucciolo di uomo cresciuto da una famiglia di lupi e costretto a lasciare la giungla quando la temibile tigre Shere Khan, segnata dalle cicatrici dell’uomo, giura di eliminarlo per evitare che diventi una minaccia. Mentre abbandona la sua unica casa, Mowgli s’imbarca in un avvincente viaggio alla scoperta di se stesso, guidato dal suo severo mentore, la pantera Bagheera, e dallo spensierato orso Baloo.",
+          "runtime": 105,
+          "tagline": "La leggenda non sarà più la stessa.",
+          "title": "Il libro della giungla"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Hrdinou filmu je chlapec Mauglí, člověčí mládě vychované v džungli vlčí smečkou. Do džungle však přichází hrozivý tygr Šér Chán, jenž si nese jizvy způsobené člověkem. Šér Chán chce zničit vše, co vnímá jako ohrožení a Mauglí cítí, že již v džungli není vítán. A tak opouští svůj domov a vydává se na dobrodružnou cestu plnou poznání. Provází ho přísný mentor, pardál Baghíra, a veselý medvěd Balú. Cestou džunglí se Mauglí setká se zvířaty, které to s ním nemyslí vždy dobře. Patří mezi ně krajta Ká, jejíž svůdný hlas a pronikavý pohled hypnotizují člověčí mládě, a marnivý král Ludvík, který se snaží Mauglího přemluvit, aby mu prozradil tajemství překrásného, leč smrtonosného Rudého květu: ohně.",
+          "runtime": 105,
+          "tagline": "Legenda nebude nikdy stejná.",
+          "title": "Kniha džunglí"
+        }
+      },
+      {
+        "iso_3166_1": "ID",
+        "iso_639_1": "id",
+        "name": "Bahasa Indonesia",
+        "english_name": "Indonesian",
+        "data": {
+          "homepage": "",
+          "overview": "Seorang anak manusia bernama Mowgli yang diasuh oleh serigala. Setelah mendapat ancaman dari harimau Shere Khan, Mowgli terpaksa melarikan diri dari hutan, dan memulai perjalanan mencari jati diri dengan bantuan macan kumbang, Bagheera, dan beruang berjiwa bebas, Baloo.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Непримиримая борьба с опасным и внушающим страх тигром Шерханом вынуждает Маугли покинуть волчью стаю и отправиться в захватывающее путешествие. На пути мальчика ждут удивительные открытия и запоминающиеся встречи с пантерой Багирой, медведем Балу, питоном Каа и другими обитателями дремучих джунглей.",
+          "runtime": 101,
+          "tagline": "«Легенда никогда не будет прежней»",
+          "title": "Книга джунглей"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Mogli é um menino criado por uma família de lobos. Mas Mogli sente que não é mais bem-vindo na floresta quando o temido tigre Shere Khan, que carrega cicatrizes causadas por caçadores, promete eliminar o que ele considera uma ameaça. Forçado a abandonar o único lar que conhece, Mogli embarca em uma cativante jornada de autoconhecimento, guiado pela pantera e mentora Bagheera e pelo alegre urso Baloo. Pelo caminho, Mogli encontra criaturas da selva que não são exatamente bondosas, incluindo Kaa, uma cobra cuja voz sedutora e olhar penetrante hipnotizam o menino-lobo, e Rei Loiue, o nobre de fala mansa que tenta convencer Mogli a contar o segredo da ilusória flor vermelha mortal: o fogo.",
+          "runtime": 106,
+          "tagline": "Homem é proibido!",
+          "title": "Mogli: O Menino Lobo"
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "Drengebarnet Mowgli vokser op hos en ulvefamilie i junglen. Da den menneskehadende tiger Shere Khan vender tilbage til området, kommer Mowglis liv i fare. Drengens ven, panteren Bagheera, finder det klogt at flytte Mowgli tilbage til menneskenes landsby. Der bliver til en lang og begivenhedsrig tur gennem junglen, hvor Mowgli bl.a. møder den dovne bjørn Baloo og kæmpeaben kong Louie.",
+          "runtime": 106,
+          "tagline": "Jon Favreau instruerer denne episke eventyrfilm fra Disney, der handler om Mowgli, en menneskeunge, der er opfostret af ulve, som begiver sig ud på en selvopdagelsesrejse, da han må forlade sit hjem.",
+          "title": "Junglebogen"
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "Ailesini kaybeden bir erkek çocuk vahşi ormanın derinliklerinde bir ayı, bir siyah panter ve bir kurt sürüsü tarafından büyütülür. Bagheera, Mowgli’ye bu macerada akıl hocalığı yapacaktır. Canlı-aksiyon ve epik türündeki bu hikayede, kurtlar tarafından yetiştirilen Mowgli evi bildiği tek yeri terketmek zorunda kalınca, hem kendisini hem dış dünyayı keşfetmek için yeni bir arayışa çıkacaktır. Rudyard Kipling‘in klasik çocuk romanından uyarlanan filmin yönetmenliğini Jon Favreau sırtlarken uyarlama senaryo ise Justin Marks’a ait. Disney tarafından hayata geçirilen filmin orijinal seslendirme kadrosunda ise Ben Kingsley ve Neel Sethi isimleri başı çekerken kadroda onlara Scarlett Johansson, Idris Elba, Bill Murray, Christopher Walken, Lupita Nyong'o ve Giancarlo Esposito  isimleri yer alıyor.",
+          "runtime": 103,
+          "tagline": "",
+          "title": "Orman Çocuğu"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "En föräldralös pojke växer upp i djungeln och uppfostras av vargar, björnar och en svart panter. Efter den klassiska sagan skriven av Rudyard Kipling.",
+          "runtime": 106,
+          "tagline": "",
+          "title": "Djungelboken"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Przerażający tygrys Shere Khan, noszący na swym ciele szramy po walce z człowiekiem, postanawia wyeliminować z dżungli wszystko, co uważa za zagrożenie. Wychowany przez rodzinę wilków chłopiec o imieniu Mowgli przestaje być tam mile widziany. Zmuszony do porzucenia jedynego domu, jaki kiedykolwiek miał, Mowgli wyrusza w fascynującą podróż, podczas której odkryje swoje pochodzenie. Jego przewodnikami są pantera Bagheera, która przyjmuje rolę srogiego mentora, oraz niedźwiedź-filozof Baloo. Trójka bohaterów napotyka na swojej drodze stworzenia, które nie zawsze życzą Mowgliemu jak najlepiej. Są to między innymi pyton Kaa oraz podstępny King Louie, starający się wydobyć od Mowgliego tajemnicę nieuchwytnego i śmiertelnie niebezpiecznego „czerwonego kwiatu” – czyli ognia.",
+          "runtime": 106,
+          "tagline": "",
+          "title": "Księga dżungli"
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "homepage": "",
+          "overview": "เรื่องราวการผจญภัยของ เมาคลี เด็กน้อยที่ถูกเลี้ยงโดยครอบครัวของหมาป่า แต่เมาคลีพบว่าเขาไม่เป็นที่ต้อนรับในป่าแห่งนี้อีกต่อไปเมื่อแชร์คาน เสือร้ายผู้น่าเกรงขามที่มีแผลเป็นจากฝีมือมนุษย์ ให้คำมั่นว่าจะกำจัดทุกสิ่งที่เขาเห็นว่าเป็นภัยคุกคาม หลังจากถูกขับไล่จากบ้านเพียงหลังเดียวที่เขามี เมาคลีจึงออกเดินทางเพื่อค้นหาตัวเองในการผจญภัยครั้งยิ่งใหญ่ โดยได้รับการชี้แนะจากคู่หูที่กลายมาเป็นอาจารย์ บากีร่า และหมีผู้มีจิตวิญญาณอิสระ บาลู ระหว่างทาง เมาคลีได้เผชิญหน้ากับเหล่าสัตว์ป่าที่ไม่ได้ให้ความสนใจในจิตใจของเขา รวมถึง คา เหลือมที่เสียงอันเย้ายวนและจ้องสะกดจิตเด็กน้อยคนนี้ และคิง ลูอี้ผู้ปากหวาน ที่พยายามจะบังคับเมาคลีให้เปิดเผยความลับของพลังอันอัตรายและอธิบายไม่ได้ของดอกไม้แดงหรือที่เราเรียกกันว่า \"ไฟ\"",
+          "runtime": 105,
+          "tagline": "เมาคลีลูกหมาป่า",
+          "title": "เมาคลีลูกหมาป่า"
+        }
+      },
+      {
+        "iso_3166_1": "BS",
+        "iso_639_1": "bs",
+        "name": "Bosanski",
+        "english_name": "Bosnian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "Susilauman kasvattama orpo poika, Mowgli, joutuu pahan tiikerin, Shere Khanin, silmätikuksi. Suojellakseen laumaansa Mowgli päättää pantteri Bagheeran opastuksella lähteä ihmisten kylään. Matkalla Mowgli törmää jättiläiskäärme Kaahan sekä apinakuningas Louiehen ja ystävystyy huulikarhu Baloon kanssa. Lopulta välit on selvitettävä Shere Khanin kanssa. Intian viidakoihin sijoittuva Viidakkokirja on Rudyard Kiplingin (1865–1936) tunnetuimpia teoksia. Viidakkokirjasta on tehty useita elokuvasovituksia, joista tunnetuin on viidakkopoika Mowglin tarinoista ideoitu Walt Disneyn klassikkoanimaatio Viidakkokirja (1967). Teknisesti taiturimainen elokuva on suurelta osin tehty tietokoneella, mitä ei yllättävää kyllä kovin helpolla huomaa lopputuloksesta. Miljööt on luotu kokonaan tietokoneilla ja eläimet ovat perinteisten tehosteiden ja digitehosteiden saumatonta yhteispeliä.",
+          "runtime": 106,
+          "tagline": "Legenda ei tule koskaan olemaan samanlainen.",
+          "title": "Viidakkokirja"
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "意外中失去父母的男嬰，由狼群收養照料，隨著他漸漸長大，叢林裡的霸者老虎對他起了戒心，一心想將男孩驅逐，狼群無法與殘暴的老虎抗衡，唯一的希望就是將男孩送回人類村莊。就這樣，孤獨的孩子踏上一個人的旅程，在路上，他遇到了棕熊、黑豹、蟒蛇、還有猩猩王，各方人馬對於人類的出現各有盤算。不甘於離開從小長大的家園，男孩該如何起身對抗森林之王，爭回屬於自己的家？",
+          "runtime": 105,
+          "tagline": "",
+          "title": "與森林共舞"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "늑대 무리에서 길러진 인간 소년 모글리는 정글이 자신의 보금자리이고, 어미 늑대 락샤와 늑대들의 리더 아킬라가 자신의 부모라 여기며 살고 있다. 하지만 인간이 휘두른 횃불에 큰 상처를 입고 인간을 증오하게 된 정글의 무법자 쉬어칸은 모글리를 정글에서 쫓아내려 한다. 모글리는 쉬어칸의 위협을 피해 인간 세상으로 향하고, 그 여정에 든든한 멘토 바기라와 유쾌한 곰 발루가 동행한다. 정글을 떠나는 여정은 끝없는 위협으로 가득 차 있고, 쉬어칸 역시 그를 바짝 쫓는데...",
+          "runtime": 121,
+          "tagline": "인간에게 허락되지 않은 모험이 시작된다",
+          "title": "정글북"
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "بعد تهديد النمر \"شير خان\"، يُجبر \"ماوكلي\"، الطفل البشري الذي ربّته الذئاب، على مغادرة الغابة، ليبدأ رحلة لاكتشاف ذاته بمساعدة النمر الأسود \"باغيرا\" والدب المحب للحرية \"بالو\".",
+          "runtime": 106,
+          "tagline": "لن تكون الأسطورة كما كانت من قبل.",
+          "title": "كتاب الأدغال"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Историята проследява израстването на малко момченце, отгледано в джунглата от глутница вълци. Скоро Маугли разбира, че вече не е добре дошъл в единствения дом, когото познава, когато страховитият тигър Шир Хан, имащ горчив опит с Човека, се заканва да унищожи всичко, което сметне за заплаха. Детето предприема завладяващо пътешествие на самоопознаване под вещия взор на превърналата се в негов водач пантера Багира и свободолюбивия мечок Балу. Маугли среща и много създания, които не му мислят точно доброто, включително Ка, питон с хипнотизиращ поглед и глас, и убедителния Крал Луи, който се опитва да измъкне от Маугли тайната на огъня.",
+          "runtime": 0,
+          "tagline": "Легендата никога няма да бъде същата.",
+          "title": "Книга за джунглата"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Історія неймовірних пригод індійського хлопчика Мауглі, вихованого зграєю диких вовків. Хто ж він – один з мисливців Вільного Народу джунглів, чи все ж таки людина? На шляху до самопізнання Мауглі зустрічає різних істот: одні стануть його вірними друзями, інші постійно становитимуть загрозу, але гострий розум і сміливе серце допоможуть хлопчині пройти всі випробування.",
+          "runtime": 0,
+          "tagline": "Легенда ніколи не буде такою ж",
+          "title": "Книга джунглів"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Mowgli, un niño criado en la selva por una manada de lobos, emprende un fascinante viaje de autodescubrimiento cuando se ve obligado a abandonar el único hogar que ha conocido en toda su vida.",
+          "runtime": 106,
+          "tagline": "La leyenda nunca será la misma",
+          "title": "El Libro de la Selva"
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Mowgli est un orphelin qui a été sauvé d'une mort certaine par une panthère noire appelée Bagheera. Confié au clan des loups, le garçon grandira pour devenir un être très spécial que tous adorent dans la jungle. Tous sauf un, Shere Kan, un tigre assoiffé de vengeance qui souhaite la mort du petit d'homme à tout prix. Mowgli sera forcé de fuir et ainsi quitter la seule famille qu'il ait jamais connue, pour se trouver un nouveau repère. Sur son chemin, il fera la rencontre de bons et moins bons personnages et découvrira au passage qui il est vraiment.",
+          "runtime": 106,
+          "tagline": "La légende ne sera plus jamais la même.",
+          "title": "Le livre de la jungle"
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "homepage": "",
+          "overview": "Заснован на чувеним причама Ридлија Киплинга и инспирисан Дизнијевим анимираним класиком, „Књига о џунгли“ је потпуно нова играна епска авантура о Моглију, људском младунчету које је подигла породица вукова.",
+          "runtime": 106,
+          "tagline": "",
+          "title": "Књига о џунгли"
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "homepage": "",
+          "overview": "Jungelboken er et legendarisk eventyr om Mowgli, en gutt som har vokst opp hos en ulvefamilie. Mowgli må dra fra jungelen for å slippe unna den farlige tigeren Shere Khan. Han drar ut på en begivenhetsrik reise sammen med den strenge panteren Bagheera og den livlige bjørnen Baloo. Underveis møter Mowgli andre dyr i jungelen, som Kaa - en pytonslange som hypnotiserer gutten - og King Louie, som prøver å tvinge ham til å røpe hemmeligheten med den flyktige og dødelige \"røde blomsten\": ild.",
+          "runtime": 105,
+          "tagline": "",
+          "title": "Jungelboken"
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "homepage": "",
+          "overview": "Ľudské mláďa Mauglí sa kedysi zatúlal do džungle, kde sa ho ujala a vychovala vlčia svorka. Do džungle sa však vracia tiger Šer Chán, obávaný vládca pralesa. Šer Chán, ktorý si nesie jazvy, spôsobené človekom, prisahá, že odstráni všetko, čo vníma ako hrozbu. Mauglí cíti, že musí opustiť džungľu, jediný domov, ktorý kedy poznal. Spoločnosť mu robia len dvaja priatelia – čierny panter Baghíra a ľahkomyseľný medveď Balú. Počas svojej cesty stretáva v džungli veľa tvorov, ktoré však nemajú najčistejšie úmysly. Obrovský pytón so zvodným hlasom Kaa zláka ľudské mláďa do trosiek dávneho chrámu, kde sídli opičí kráľ Louie. Na prvý pohľad priateľský kráľ chce presvedčiť Mauglího, aby mu prezradil tajomstvo krásneho, prchavého a smrtiaceho červeného kvetu – ohňa.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Kniha džungle"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "Mowgli je maleni dječak iz džungle kojeg je odgojila obitelj vukova. No, kada opaki tigar Shere Khan obećaje riješiti ga se, jer ga smatnja prijetnjom, Mowgli shvati da više nije dobrodošao u džunglu. On napušta svoj dom i kreće u avanturu samootkrivenja sa svojim mentorom –  panterom Bagheerom, te luckastim medvjedom zvanim Baloo.  Na svom putu Mowgli će upoznati životinje koje mu ne žele sve najbolje, poput zlokobne zmije Kaa i kralja majmuna Louieja, koji želi da mu Mowgli otkrije tajnu smrtonosnog crvenog cvijeta – vatre.",
+          "runtime": 0,
+          "tagline": "Ponovno otkrijte priču o dječačiću Mowgliju i njegovim prijateljima panteri Bagheeri i medvjedu Baloou u spektakularnoj realnoj animaciji.",
+          "title": "Knjiga o džungli"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "homepage": "",
+          "overview": "Mowgli, un nen criat a la selva per una manada de llops, comença un fascinant viatge d'autoconeixement a l'haver d'abandonar l'única llar que ha conegut. Nova adaptació de la novel·la de Rudyard Kipling.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "El llibre de la selva"
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "homepage": "",
+          "overview": "Phim nói về chuyến phiêu lưu của Mowgli – một cậu bé mồ côi được đàn chó sói nuôi dưỡng trong rừng già Ấn Độ. Ngày qua ngày, Mowgli cảm thấy mình không còn được chào đón ở mái nhà tự nhiên này nữa, bởi một con hổ hung dữ tên Shere Khan tuyên bố sẽ tiêu diệt những sinh vật có khả năng gây nên hiểm họa, sau khi hắn bị loài người tấn công. Buộc phải rời khỏi chốn dung thân duy nhất, Mogwli dấn bước vào một hành trình khám phá, với sự dẫn dắt của báo đen Bagheera và gấu Baloo. Trên đường đi, Mowgli đã gặp những sinh vật xấu xa: một con trăn tên Kaa có ánh mắt thôimiên, con khỉ đột King Louie với khả năng nói tiếng người lưu loát. Chúng cố ép buộc Mowgli hé lộ công thức tạo ra “bông hoa đỏ” lập lòe, được gọi là Lửa.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Cậu Bé Rừng Xanh"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "モーグリは、生まれて間もなくジャングルに取り残されてしまう。黒ヒョウのバギーラから母オオカミのラクシャに託された彼は、愛情に包まれながら自然の厳しさと生き抜くための知恵と術を学んでいく。やがて少年となって動物たちと幸せな日々を過ごしていたモーグリは、人間に恨みを抱くトラのシア・カーンと出会う。シア・カーンから人間である自分の存在が、ジャングルやそこに住む動物たちの脅威になると言われる。",
+          "runtime": 0,
+          "tagline": "今、あふれ出すー生きる力。",
+          "title": "ジャングル・ブック"
+        }
+      },
+      {
+        "iso_3166_1": "LV",
+        "iso_639_1": "lv",
+        "name": "Latviešu",
+        "english_name": "Latvian",
+        "data": {
+          "homepage": "",
+          "overview": "Filmas pamatā ir Redjarda Kiplinga slavenā grāmatu sērija par Maugli. Uzaudzis džungļos vilku barā, viņš sastopas ar savu ienaidnieku - tīģeri Širhanu, kurš ir gatavs iznīcināt visu, kas Mauglim ir kļuvis tuvs. Lai tiktu skaidrībā pats ar sevi un gūtu rūdījumu pārbaudījumos, Mauglis dodas episkā ceļojumā kopā ar saviem pavadoņiem - lāci Balū un panteru Bagiru.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Džungļu grāmata"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "故事講述由狼群養大的人類小男孩毛克利（尼爾塞西），不能再容於森林，因為曾受人類傷害的森林霸主老虎謝爾汗（艾德里斯艾巴 ）決意鏟除任何潛在威脅，被迫離開他唯一熟悉的家園，毛克利展開一段發現自我之旅。途中由黑豹導師巴希拉（賓京士利）和無拘無束的熊人巴魯（標梅利 ）為他指引；卻也遇上心懷鬼胎的蟒蛇卡亞（史嘉莉祖安遜），以誘人聲音和眼神作出迷惑，還有花言巧語的猩猩路易王試圖套取致命紅花之火的秘密⋯",
+          "runtime": 0,
+          "tagline": "挑戰森林定律，生死一線！",
+          "title": "魔幻森林"
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "homepage": "",
+          "overview": "Mauglis – berniukas, kurį vilkai užaugino džiunglėse. Jo draugai – laukinėje gamtoje gyvenantys paukščiai ir žvėrys. Tačiau ne visiems patinka, kad tarp jų gyvena žmonių vaikas. Todėl lydimas geriausių draugų – panteros Bagiros ir lokio Balu – mažasis drąsuolis išsiruošia į nuotykių ir pavojų kupiną kelionę, ieškoti savo tikrųjų namų.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Džiunglių knyga"
+        }
+      },
+      {
+        "iso_3166_1": "IR",
+        "iso_639_1": "fa",
+        "name": "فارسی",
+        "english_name": "Persian",
+        "data": {
+          "homepage": "",
+          "overview": "پسر کوچکی به نام موگلی که تا ۱۰ سالگی در جنگل و در کنار حیوانات و توسط خانواده‌ای از گرگ‌ها بزرگ شده است، اما اکنون او باید برای اینکه توسط شیر خان کشته نشود، جنگل را ترک کند و…",
+          "runtime": 0,
+          "tagline": "",
+          "title": "کتاب جنگل"
+        }
+      },
+      {
+        "iso_3166_1": "SI",
+        "iso_639_1": "sl",
+        "name": "slovenščina",
+        "english_name": "Slovenian",
+        "data": {
+          "homepage": "",
+          "overview": "Priljubljena pravljična zgodba o izgubljenem džungelskem dečku nas v osupljivi igrani različici popelje na nove pustolovščine neustrašnega Mavglija in njegovih živalskih prijateljev. Čeprav ga je kot dojenčka posvojil trop volkov in je odraščal po zakonih džungle, se zlobni tiger Šir Kan nikakor ne more sprijazniti s človeškim prišlekom. Da bi ušel njegovim maščevalnim krempljem, mora Mavgli zapustiti svoj dom, na nepozabni dogodivščini pa ga spremljata zvesta prijatelja - premeteni panter Bagira in dobrodušni medved Balu.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Knjiga o džungli"
+        }
+      },
+      {
+        "iso_3166_1": "GE",
+        "iso_639_1": "ka",
+        "name": "ქართული",
+        "english_name": "Georgian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "ჯუნგლების წიგნი"
+        }
+      },
+      {
+        "iso_3166_1": "EE",
+        "iso_639_1": "et",
+        "name": "Eesti",
+        "english_name": "Estonian",
+        "data": {
+          "homepage": "",
+          "overview": "Rudyard Kiplingu ajatul ja samanimelisel kirjandusklassikal ning samuti 1967. aasta Disney filmistuudio animafilmil põhinev linateos, mis sobilik ja põnev vaatamine igas vanuses kinosõbrale ja mille peategelaseks on keset džunglit hundikarjas kasvanud inimlaps nimega Mowgli.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Džungliraamat"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "hi",
+        "name": "हिंदी",
+        "english_name": "Hindi",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "द जंगल बुक"
+        }
+      },
+      {
+        "iso_3166_1": "KZ",
+        "iso_639_1": "kk",
+        "name": "қазақ",
+        "english_name": "Kazakh",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Джунгли кітабы"
+        }
+      },
+      {
+        "iso_3166_1": "AZ",
+        "iso_639_1": "az",
+        "name": "Azərbaycan türkçəsi",
+        "english_name": "Azerbaijani",
+        "data": {
+          "homepage": "",
+          "overview": "Pələng Şirxanın təhdidindən sonra canavarlar tərəfindən böyüdülmüş insan balası Mauqli cəngəllikdən qaçmağa məcbur olur və panter Baqira ilə azad ruhlu ayı Balunun köməyi ilə özünü kəşf etmək yoluna çıxır.",
+          "runtime": 106,
+          "tagline": "",
+          "title": "Cəngəlliklər kitabı"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "BR",
+        "title": "Mogli - O Menino Lobo",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "ES",
+        "title": "El libro de la selva",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "Le Livre de la Jungle",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "RS",
+        "title": "Knjiga o džungli",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "Disney's The Jungle Book",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "MX",
+        "title": "El libro de la selva",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "KR",
+        "title": "정글북",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DE",
+        "title": "The Jungle Book - Das Dschungelbuch",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "NL",
+        "title": "Jungle Book - Herrie in de Jungle",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "NL",
+        "title": "The Jungle Book - De Film",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "ES",
+        "title": "El libro de la selva 2016",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DE",
+        "title": "Das Dschungelbuch",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "AZ",
+        "title": "Cəngəllik Kitabı",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt3040964",
+    "wikidata_id": "Q16857406",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": "TheJungleBook"
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xo4rQ0QxbB32JPbF2rVBMirbOzv.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8oYykF1Qhrb8fC2qZqD71EzRywg.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/uWHAG2WbZ76fX6QWWDW3X6QegTh.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wC3r8chAaKc9nvoUwTcHCnT1Xm.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9F78NZoF31IfDNnjYjSe3kPpkZr.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vGImS7Bp4XpDBK9Gdek9UV0iN6r.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xguGuu9UYJHMRShNJUa8ZQiG6rK.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/joszdk9dJj6GgCEJIFXsMinpLWQ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.781,
+        "height": 1617,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tB2w4m0rW62MTufTjRj0gFLMVBP.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 2880
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hleqBWYA80UV41FnGS4kGCBFEKM.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kOccWpdlHPMmkSU2gsmtz9Fjuhj.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sa8YhHXx4qMWE0wOVdA0AipgsH3.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xTSSycqwB9racbOtjttlhqOeEZy.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3Dotdp3MKIxXsRzxRfjPhMv1bXM.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/h87XbbFXIGE86osXjQ092UQyJkr.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jhzGDjui2btjERdDavTKnoLnbUu.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1WwJu68OPWR32ny7gDg85XETDGO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1040,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xSTQ0h3cxwD7U8huQuxGnx1fk7J.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1848
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1040,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tZD50HuXuNEDQBtams4GyiJFw4j.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1848
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1040,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iRcB6nZY6vVTtKrYwWlpTLMUSVI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1848
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1040,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/12fnF1g3oHj23XxXyE7ilGef77i.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1848
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xwTfUUXrKzwEWS9RCjskFBvUfli.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pK6sdVctdW1iJW5R516PrujxZgn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/49v9Mete66u3JDtvt3JiibghApo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zLxuN1VlLZ1gTr05E2tDqeeTdyz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wcM0r4JcXK4Wz2LeP7qLU92ZOG9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xER9UQ0lKuBlvn8NMe5QDFtNl75.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/q77vFyVXIAiXBLUwJIUGKsTEGcz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pYtxSoQyY09avBmFOgZlQvH1lKw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mvE4BnUi8tBBH5mtMmKGDYbm9qd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/udHGTkO82oTO2ld9WTPEXarvjfl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6cvbeNtusdCoCSBkfXrij6mPZ3o.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "file_path": "/e2XaZu9KPfjJGRu0FPxYTtwHXda.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4yYfLzrcALTFwzOZDNdwjvFUtQB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9laZKo2ppFMQxoCKFvLjb21dEBI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.785,
+        "height": 158,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/6mEsdvC11lXOSw6EUR5FcoPETgx.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 440
+      },
+      {
+        "aspect_ratio": 4.898,
+        "height": 98,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/AoMenqM9NvoL9od77ByWRsXfph4.png",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 480
+      },
+      {
+        "aspect_ratio": 4.48,
+        "height": 886,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dBa8FXmgDJtnx51xCXGW8qFyaLX.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3969
+      },
+      {
+        "aspect_ratio": 4.871,
+        "height": 886,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6JKWhSyvP6fliAbw07LHrWLjEwA.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 4316
+      },
+      {
+        "aspect_ratio": 5.006,
+        "height": 863,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yUwkmGmgJ9F6zJ5EIGZnF1Dmx8q.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 4320
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.699,
+        "height": 1024,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/zXOdLrOAMsHSm1yRwjau5gai9aM.jpg",
+        "vote_average": 10.0,
+        "vote_count": 5,
+        "width": 716
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/6BZx9zdSAEgBvhGu1wZX7FiTjyC.jpg",
+        "vote_average": 10.0,
+        "vote_count": 6,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.698,
+        "height": 2864,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/hBXm5f96oxm23eAiDTwyHos6cvP.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5AXmbdM9UI0tzftSsPqVnlMICIy.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2Epx7F9X7DrFptn4seqn4mzBVks.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.668,
+        "height": 1026,
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "file_path": "/25icKSAi552LCKlCWfgbWF0b0RV.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 685
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1125,
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "file_path": "/iSwVS1J7xHKTul6AhwdRxpwJGey.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 750
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fc7THOunWR5fKOn65cXrLrrv7s9.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tOEOlmLP71IojeJ91dyJ9Nsb8O8.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/lr3KQh0cW7PbCC5wxCCaujtA8j5.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vVai7KbVz6dS6u5K7O1IL94FeOV.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2100,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/AlhcID6tU8GNkNQpXx3f9qDdDqd.jpg",
+        "vote_average": 1.75,
+        "vote_count": 4,
+        "width": 1400
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/69CmplZ7M2bhZT6p3GBv4lPCQoj.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/vSdF2FIHGUilAagmGqR4Rnbtxti.jpg",
+        "vote_average": 1.75,
+        "vote_count": 5,
+        "width": 1012
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1185,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jaQs60oqJLnh63VIJ8ga9U1ZgHt.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xIGhgcLtzzTON56G905I5tuwNQM.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/c4srjTofg7c0O3AxWhfrRUHXPQV.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/x6JOIZ8tBY7rhlfA1QRl0W71nAD.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/e81QzoRVBhQHvQ8mmG0c9A9FX.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/54cfm3tZLBkF5sDPNRBmnBqI3ed.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/83MycF1YyNFFQMhnP4SyymsrIuV.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1300,
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "file_path": "/j7MwNEf0gWiJsRXtgSGYz3ZxiNH.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 867
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/eXYEObad8xRMImJaqS2gAZeY3QX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7kUsWvEKumfr0ZrTmS2QCuSg5Q0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9zmWljBGgh7CPzJBvbb0TEC5uko.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tmmKF6UxU0TsHvNqfALdFyA4F42.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qlZT4ks2XOdI54oEroT8h2O6vu0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4GynuK7SdcN1Lq8aclKypdlXjes.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/cQyBa0wM8cGGpB2kTLxvaw17zGs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tpHXPOXL8fGGW7SJIjPbd8AJvDO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xXqTCIJdUPf1PtyowRyYnHJB7Ss.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qbSdlCMgzcR22Q8FTq3kheCLIqV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yprov6OR85ghDA44jiQYZFU6hA1.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9Bg4Z9HwELvUI3AlIatOz66M3lk.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/iuilpChcqgLGRkLetzTZAQPFnPN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tJQ6CoNporhMR5FtmgPy5b4H0fq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zjIhBlDVFuRjRzRLgLHNRL9sQiY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/aEoVYtefNevSLLHp3K0rqtLNcRP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/n2wM5leydU9DGLetn7t5TuOWVuA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dH5vILt6kWUmApk1x2lqKuX9Mqc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tXRW9vzRkpayTAP2uJT55mxrZNh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fLn5fQk9yaYRnDSr8RNmRK7TRUg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jnzEC0GuBY0Skq0k3YLYWGvEGYn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5trcl7zH9LqF9gYej1hIPoInovQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xIDAUvoNm8XAeti3RjIc4omU2hu.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/eGpvLqUf23cnbXX4MHcU3qLEzky.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/663K0E3vwaG1wxrYk8ipnqRVldI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/4TxpyPYUhLcX1wYUKfEMGbrtcbn.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/663K2bxXfpPOAfhMmFYDpAaj2D2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1eQHoSJgIrAWrzhtdLqx1ZABFmF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/aA1bummppPqQWhaQBUuRrgdVS3B.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/yE7Zb2tGww4S8GvS3Bjrmibgf4V.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hLNVil4qnVxIWA179osrbbvaVBP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ImA346nPtaTV1lSSl0GrQiYLh7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pvwffbQVWYY2ZkJYPMMTSympsf2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pemgAbzINFiMlWEw8HGDCSKSnDi.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7ugFg9oH8P9iix6ynXsVvZMdk7P.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/b730gSIs30Av6cZZny1zVQh3RgT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hXYAMr5Ryd5G7NmZoMioPOocVk2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kYlqUNg2VA1DbiNskCCIgORiLx8.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xpIdoW0dotkuoJJybRYzqWDUVNV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1OQU8tzOuWVSE2Ld62jJSqxzUwK.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/43fdPPxHaUtx3E3fTYxXkAxMOzs.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ulMs3OnpOoQZaVYFpdb8aM7PFTd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5pCJKMCfYCzG6BBnsLWFtzq0SNq.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oOBGtbmB3nzvXmnZLpk8ztbyI9U.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hxzHDgqlRtsD0hQTUB9adLf1SNf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.704,
+        "height": 750,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/goSaDN231WgoVafg10ZyIPIofyY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 528
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2520,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7A2VuPF5vOnbpMCyL5A4Zp4HEl5.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1680
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hVuLao8yIndPng1aHmNSePjxNsl.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1xSinOBgWftVlzvpZUzGA8rZrDQ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "file_path": "/3TJuYar41v6gmJ3fdfRVM7VF136.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/sdpIoM5PY89Ujk4sXEZxEgAZiWN.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.672,
+        "height": 1200,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/fWXlo2fA7eJ4imA77FiXc8pGzg7.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 806
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/smGnrBAXYMhWPsFRY2EWEayQ6wY.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1827,
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "file_path": "/e9Hk0jErdf6mOYeVNfaiyxnsudw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1280,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/sigrrvRkdj0dfwVRs003wysRDbM.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 864
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2250,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qHrnNIRnlGLOGMWtKfgCsN1wg7M.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1500
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-06-06T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AL",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AZ",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BE",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BG",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BO",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "10",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BY",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CH",
+        "release_dates": [
+          {
+            "certification": "8",
+            "descriptors": [],
+            "iso_639_1": "fr",
+            "note": "",
+            "release_date": "2016-04-13T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "8",
+            "descriptors": [],
+            "iso_639_1": "de",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "8",
+            "descriptors": [],
+            "iso_639_1": "it",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CL",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CO",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CY",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-21T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CZ",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-21T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "6",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DK",
+        "release_dates": [
+          {
+            "certification": "7",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "EC",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "EE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "EG",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ES",
+        "release_dates": [
+          {
+            "certification": "Ai",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "ICAA 124115",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FI",
+        "release_dates": [
+          {
+            "certification": "K-12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "TP",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "A partir de 10 ans",
+            "release_date": "2016-04-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GR",
+        "release_dates": [
+          {
+            "certification": "Κ",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-21T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD, Blu-ray",
+            "release_date": "2016-08-29T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HK",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-05-26T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "HU",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-21T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ID",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IE",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IL",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IN",
+        "release_dates": [
+          {
+            "certification": "UA",
+            "descriptors": [],
+            "iso_639_1": "en",
+            "note": "",
+            "release_date": "2016-04-08T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IS",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "IT",
+        "release_dates": [
+          {
+            "certification": "T",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "G",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-08-11T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KH",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KR",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-06-09T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KW",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "KZ",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "LB",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "LT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "LU",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "LV",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MK",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MT",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MV",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MX",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-10T00:00:00.000Z",
+            "type": 2
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MY",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD, Blu ray",
+            "release_date": "2016-08-24T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NO",
+        "release_dates": [
+          {
+            "certification": "9",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NZ",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "OM",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PH",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PK",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PL",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "PT",
+        "release_dates": [
+          {
+            "certification": "M/6",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "RO",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "RS",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "RU",
+        "release_dates": [
+          {
+            "certification": "12+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SE",
+        "release_dates": [
+          {
+            "certification": "11",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-13T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "11",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD, Blu-ray",
+            "release_date": "2016-09-05T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SG",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SI",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SK",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TH",
+        "release_dates": [
+          {
+            "certification": "ท ทั่วไป ",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-13T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "TW",
+        "release_dates": [
+          {
+            "certification": "6+",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "UA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-14T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Los Angeles",
+            "release_date": "2016-04-04T00:00:00.000Z",
+            "type": 1
+          },
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-08-23T00:00:00.000Z",
+            "type": 4
+          },
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-08-30T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "UY",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "VE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-07T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "VN",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "ZA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-04-15T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Academy Conversations: The Jungle Book",
+        "key": "PVvRlrKUq7o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65c35a308c0a480184863137",
+        "published_at": "2016-05-11T22:43:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jon Favreau On Dolby Atmos and Dolby Vision",
+        "key": "doy3DZDeBEo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "65ce3bf113a38801879f3bb7",
+        "published_at": "2016-04-16T00:04:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "IMAX® Featurette",
+        "key": "6tVBEZLvDm8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65c3711ee7c097014acf3dc0",
+        "published_at": "2016-04-15T18:28:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Casting Mowgli",
+        "key": "7hYvH0MKePE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65c371792476f20163fe7c2f",
+        "published_at": "2016-04-13T14:59:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "IMAX® Exclusive Look (Tease)",
+        "key": "5D_UXthOUYc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65c35e788e2e000183a6356c",
+        "published_at": "2016-03-15T16:27:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "YW97nCUE3ZA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571ce1e4c3a36842aa000ef6",
+        "published_at": "2015-09-15T16:00:24.000Z"
+      }
+    ]
+  }
+}

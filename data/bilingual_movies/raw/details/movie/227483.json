@@ -1,0 +1,826 @@
+{
+  "adult": false,
+  "backdrop_path": "/70ExFnFoSBd3KpQ8wXInAcfOsBM.jpg",
+  "belongs_to_collection": null,
+  "budget": 0,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 227483,
+  "imdb_id": "tt0066850",
+  "origin_country": [
+    "DE",
+    "NL"
+  ],
+  "original_language": "nl",
+  "original_title": "Blue Movie",
+  "overview": "25-year-old Michael has been released from prison after a five-year sentence. He moves into a big apartment block, filled with young women who gladly have sex with him.",
+  "popularity": 2.9274,
+  "poster_path": "/7hG1B2pmumMGZhU3WhGp4fnmnVj.jpg",
+  "production_companies": [
+    {
+      "id": 1766,
+      "logo_path": null,
+      "name": "Dieter Geissler Filmproduktion",
+      "origin_country": "DE"
+    },
+    {
+      "id": 132819,
+      "logo_path": null,
+      "name": "Scorpio Verstappen Films",
+      "origin_country": "NL"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "DE",
+      "name": "Germany"
+    },
+    {
+      "iso_3166_1": "NL",
+      "name": "Netherlands"
+    }
+  ],
+  "release_date": "1971-07-16",
+  "revenue": 0,
+  "runtime": 88,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "German",
+      "iso_639_1": "de",
+      "name": "Deutsch"
+    },
+    {
+      "english_name": "Dutch; Flemish",
+      "iso_639_1": "nl",
+      "name": "Nederlands"
+    }
+  ],
+  "status": "Released",
+  "tagline": "",
+  "title": "Blue Movie",
+  "video": false,
+  "vote_average": 4.706,
+  "vote_count": 17,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 211010,
+        "known_for_department": "Acting",
+        "name": "Hugo Metsers",
+        "original_name": "Hugo Metsers",
+        "popularity": 0.2948,
+        "profile_path": "/cCwYS3uh4X5mKEOx662OQdIcFTe.jpg",
+        "cast_id": 24,
+        "character": "Michael",
+        "credit_id": "5fe0b433d70594003f2dfa87",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 211292,
+        "known_for_department": "Acting",
+        "name": "Helmert Woudenberg",
+        "original_name": "Helmert Woudenberg",
+        "popularity": 0.3414,
+        "profile_path": "/eeWUHwVVAEfqm41qNq9EC2zg2vN.jpg",
+        "cast_id": 4,
+        "character": "Eddie Faithful",
+        "credit_id": "578294a4c3a3685d4c000e51",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1648317,
+        "known_for_department": "Acting",
+        "name": "Bruni Heinke",
+        "original_name": "Bruni Heinke",
+        "popularity": 0.2521,
+        "profile_path": "/jIk9qLsSxjsNuvufdFi07ibwCiI.jpg",
+        "cast_id": 5,
+        "character": "Girl at Prison",
+        "credit_id": "578294e8925141710a000d88",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1648321,
+        "known_for_department": "Acting",
+        "name": "Ine Veen",
+        "original_name": "Ine Veen",
+        "popularity": 0.1692,
+        "profile_path": "/suKFwLagRKK79erpwJcf1EhdiUB.jpg",
+        "cast_id": 6,
+        "character": "Julia",
+        "credit_id": "578295899251415624001620",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1166306,
+        "known_for_department": "Acting",
+        "name": "Ursula Blauth",
+        "original_name": "Ursula Blauth",
+        "popularity": 0.3215,
+        "profile_path": "/oF6KSQtdPluxOmX57bnJlDr58Nv.jpg",
+        "cast_id": 7,
+        "character": "Marianne Cohn",
+        "credit_id": "578295ac9251417cba0056bc",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 323712,
+        "known_for_department": "Acting",
+        "name": "Kees Brusse",
+        "original_name": "Kees Brusse",
+        "popularity": 0.2685,
+        "profile_path": "/A7qNv1t4mr58V8AAYmXx91Vg0Rv.jpg",
+        "cast_id": 19,
+        "character": "Professor Bernard Cohn, zoöloog",
+        "credit_id": "5901f245c3a36810a800c949",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1249168,
+        "known_for_department": "Acting",
+        "name": "Bill van Dijk",
+        "original_name": "Bill Van Dijk",
+        "popularity": 0.257,
+        "profile_path": "/uYJNf8NzUN9JZad22kIFDkC9G2V.jpg",
+        "cast_id": 8,
+        "character": "Newman",
+        "credit_id": "578295cdc3a3685d4c000ed8",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1352819,
+        "known_for_department": "Acting",
+        "name": "Carry Tefsen",
+        "original_name": "Carry Tefsen",
+        "popularity": 0.247,
+        "profile_path": "/eOOFlPLxPs5fOaV9QGsbF9OsnYC.jpg",
+        "cast_id": 20,
+        "character": "Elly",
+        "credit_id": "5e18174825cd8500154dd179",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2538709,
+        "known_for_department": "Acting",
+        "name": "Wim de Meijer",
+        "original_name": "Wim de Meijer",
+        "popularity": 0.2088,
+        "profile_path": null,
+        "cast_id": 26,
+        "character": "Arthur",
+        "credit_id": "677c36b925e0e91c5775214d",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1355016,
+        "known_for_department": "Acting",
+        "name": "Marijke Boonstra",
+        "original_name": "Marijke Boonstra",
+        "popularity": 0.2233,
+        "profile_path": "/s3Zw0imxCLYyhkfCgPKGDoopZQ5.jpg",
+        "cast_id": 21,
+        "character": "Raouma",
+        "credit_id": "5f1124705e1200003667595c",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 49518,
+        "known_for_department": "Acting",
+        "name": "Johan te Slaa",
+        "original_name": "Johan te Slaa",
+        "popularity": 0.1783,
+        "profile_path": "/3FF6VKENPC33mD6RtEbRnepgprN.jpg",
+        "cast_id": 29,
+        "character": "Winkelier",
+        "credit_id": "677c37419cb089e05167148c",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1414430,
+        "known_for_department": "Acting",
+        "name": "Etha Coster",
+        "original_name": "Etha Coster",
+        "popularity": 0.1652,
+        "profile_path": null,
+        "cast_id": 31,
+        "character": "Meisje in de winkel",
+        "credit_id": "677c3778c2eab1faf9749768",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2714728,
+        "known_for_department": "Acting",
+        "name": "Monique Smal",
+        "original_name": "Monique Smal",
+        "popularity": 0.0697,
+        "profile_path": null,
+        "cast_id": 22,
+        "character": "Anna",
+        "credit_id": "5f1124a95e1200003466d73b",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5162988,
+        "known_for_department": "Acting",
+        "name": "Kaja Knies",
+        "original_name": "Kaja Knies",
+        "popularity": 0.0,
+        "profile_path": null,
+        "cast_id": 32,
+        "character": "Dochtertje van Julia",
+        "credit_id": "677c3795c2eab1faf974977c",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1440428,
+        "known_for_department": "Acting",
+        "name": "Mimi Kok",
+        "original_name": "Mimi Kok",
+        "popularity": 0.1885,
+        "profile_path": "/qKDzuQIMZcspjGXrFqGTMaQtmE2.jpg",
+        "cast_id": 23,
+        "character": "Housewife",
+        "credit_id": "5f1124bf43494f0033348ba0",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1804497,
+        "known_for_department": "Acting",
+        "name": "Jan Mey",
+        "original_name": "Jan Mey",
+        "popularity": 0.1053,
+        "profile_path": null,
+        "cast_id": 33,
+        "character": "Dokter",
+        "credit_id": "677c37b19cb089e0516714f1",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1284546,
+        "known_for_department": "Acting",
+        "name": "Wim Poncia",
+        "original_name": "Wim Poncia",
+        "popularity": 0.112,
+        "profile_path": "/afRlCjJamR5p2yaYaX3Ow0580gI.jpg",
+        "cast_id": 28,
+        "character": "Geweigerde gast op party",
+        "credit_id": "677c372a9cb089e05167147b",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5162992,
+        "known_for_department": "Acting",
+        "name": "Henno Eggenkamp",
+        "original_name": "Henno Eggenkamp",
+        "popularity": 0.0066,
+        "profile_path": null,
+        "cast_id": 34,
+        "character": "Gast op party",
+        "credit_id": "677c37c6c5070b8a4666ab7f",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5162995,
+        "known_for_department": "Acting",
+        "name": "Arlette Lohmeier",
+        "original_name": "Arlette Lohmeier",
+        "popularity": 0.0382,
+        "profile_path": null,
+        "cast_id": 35,
+        "character": "Meisje op het feest",
+        "credit_id": "677c37da8fd6f5109d72ebec",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5795545,
+        "known_for_department": "Acting",
+        "name": "Erotisch Panorama",
+        "original_name": "Erotisch Panorama",
+        "popularity": 0.0122,
+        "profile_path": null,
+        "cast_id": 38,
+        "character": "Performers",
+        "credit_id": "6909af3ae2e09edec8c969e1",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1182174,
+        "known_for_department": "Acting",
+        "name": "Jacques Luijer",
+        "original_name": "Jacques Luijer",
+        "popularity": 0.0384,
+        "profile_path": null,
+        "cast_id": 27,
+        "character": "Wesley",
+        "credit_id": "677c3706c5070b8a4666ab40",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1649494,
+        "known_for_department": "Acting",
+        "name": "Willem Sibbelee",
+        "original_name": "Willem Sibbelee",
+        "popularity": 0.0863,
+        "profile_path": null,
+        "cast_id": 30,
+        "character": "Buurman",
+        "credit_id": "677c37548fd6f5109d72ebb2",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 5162998,
+        "known_for_department": "Acting",
+        "name": "Ina Wallet",
+        "original_name": "Ina Wallet",
+        "popularity": 0.0063,
+        "profile_path": null,
+        "cast_id": 36,
+        "character": "Anna's vriendin",
+        "credit_id": "677c37e9a6def0111a74d3bb",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 32049,
+        "known_for_department": "Production",
+        "name": "Dieter Geissler",
+        "original_name": "Dieter Geissler",
+        "popularity": 0.3526,
+        "profile_path": "/eyAb4FZhxy01NOEGtailbkt7xQk.jpg",
+        "cast_id": 37,
+        "character": "Man op het feest",
+        "credit_id": "677c3800c5070b8a4666ab9c",
+        "order": 23
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1009978,
+        "known_for_department": "Directing",
+        "name": "Wim Verstappen",
+        "original_name": "Wim Verstappen",
+        "popularity": 0.2959,
+        "profile_path": "/5rXEkpFN3edKJgRccV7GvgtORhZ.jpg",
+        "credit_id": "5782968cc3a36861df000e80",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1009978,
+        "known_for_department": "Directing",
+        "name": "Wim Verstappen",
+        "original_name": "Wim Verstappen",
+        "popularity": 0.2959,
+        "profile_path": "/5rXEkpFN3edKJgRccV7GvgtORhZ.jpg",
+        "credit_id": "578296a9c3a36860a90010d6",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1175487,
+        "known_for_department": "Writing",
+        "name": "Charles Gormley",
+        "original_name": "Charles Gormley",
+        "popularity": 0.364,
+        "profile_path": null,
+        "credit_id": "578296bdc3a3685e08000e60",
+        "department": "Writing",
+        "job": "Screenplay"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 587452,
+        "known_for_department": "Acting",
+        "name": "Jürgen Drews",
+        "original_name": "Jürgen Drews",
+        "popularity": 0.2431,
+        "profile_path": "/fZup0sBr2sB9rU3n6TdgeRF7HRD.jpg",
+        "credit_id": "578296ddc3a36861df000ea9",
+        "department": "Sound",
+        "job": "Music"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 32049,
+        "known_for_department": "Production",
+        "name": "Dieter Geissler",
+        "original_name": "Dieter Geissler",
+        "popularity": 0.3526,
+        "profile_path": "/eyAb4FZhxy01NOEGtailbkt7xQk.jpg",
+        "credit_id": "582a1985c3a3683601037590",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1708795,
+        "known_for_department": "Art",
+        "name": "Mia Houweling",
+        "original_name": "Mia Houweling",
+        "popularity": 0.0316,
+        "profile_path": null,
+        "credit_id": "582a199e9251417b2c03aed4",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 995594,
+        "known_for_department": "Directing",
+        "name": "Bas van der Lecq",
+        "original_name": "Bas van der Lecq",
+        "popularity": 0.1545,
+        "profile_path": null,
+        "credit_id": "582a19a9c3a36836010375a9",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 543238,
+        "known_for_department": "Directing",
+        "name": "Pim de la Parra",
+        "original_name": "Pim de la Parra",
+        "popularity": 0.4394,
+        "profile_path": "/8cTFHQ8U60fNtYtK7iYaVY2U9bS.jpg",
+        "credit_id": "582a1977c3a368360b04004d",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2209,
+        "known_for_department": "Camera",
+        "name": "Jan de Bont",
+        "original_name": "Jan de Bont",
+        "popularity": 0.8569,
+        "profile_path": "/evj9vN5pxxjr4aFLZRvniU0gzof.jpg",
+        "credit_id": "582a19929251417b1d03adb4",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1196833,
+        "known_for_department": "Acting",
+        "name": "Les Humphries",
+        "original_name": "Les Humphries",
+        "popularity": 0.1547,
+        "profile_path": null,
+        "credit_id": "677c365725e0e91c57752139",
+        "department": "Sound",
+        "job": "Music"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 378,
+        "name": "prison"
+      },
+      {
+        "id": 1326,
+        "name": "infidelity"
+      },
+      {
+        "id": 33841,
+        "name": "incest"
+      },
+      {
+        "id": 33876,
+        "name": "swinger"
+      },
+      {
+        "id": 184422,
+        "name": "neglected wife"
+      },
+      {
+        "id": 208983,
+        "name": "probation"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Michael heeft vijf jaar in de gevangenis gezeten. Twee jaar omdat hij met de minderjarige dochter van een notaris heeft geslapen en toen nog eens drie jaar omdat hij een medegevangene heeft afgetuigd. Hij komt voorwaardelijk vrij, maar wordt goed in de gaten gehouden door een reclasseringsbeambte. In de tussentijd is er in de buitenwereld veel veranderd. Michael wordt in een flat geplaatst, maar voelt zich in eerste instantie erg eenzaam. Dit duurt echter niet lang, want hij is niet de enige die zich zo voelt. Al snel krijgt hij meer aanspraak en voelt hij zich meer thuis. Omringd door allemaal aanhankelijke vrouwen grijpt hij de kans om zijn achterstand in seks in te halen.",
+          "runtime": 88,
+          "tagline": "Blue Movie",
+          "title": "Blue Movie"
+        }
+      },
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "25-year-old Michael has been released from prison after a five-year sentence. He moves into a big apartment block, filled with young women who gladly have sex with him.",
+          "runtime": 88,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Nach einer 5-jährigen Haftstrafe zieht Michael in einen großes Appartmenthaus. Die meisten Bewohner sind junge Frauen, die glücklicherweise alle Sex mit ihm haben wollen.",
+          "runtime": 82,
+          "tagline": "",
+          "title": "Das Porno-Haus von Amsterdam"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "25岁的迈克尔在被判刑五年后获释。他搬进了一个大公寓楼，里面住满了乐于与他发生性关系的年轻女性。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "色情电影"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "DE",
+        "title": "Das nackte Gesicht der Pornographie",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FI",
+        "title": "Pornopaholainen",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FI",
+        "title": "Sininen elokuva",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "FR",
+        "title": "Les Affamées",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "DE",
+        "title": "Das Porno-Haus von Amsterdam",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0066850",
+    "wikidata_id": "Q2147436",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/70ExFnFoSBd3KpQ8wXInAcfOsBM.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/dXhhmIPehMWhBuSdjQZO8HoOf3m.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/x8ld2eoGEPH8TeKgvLu5KFqFLPd.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ApHjHiPlVTwiAssUDmxlMoftHZR.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 4.242,
+        "height": 252,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qr357At0TFUKCofYn0YZgdnyOsQ.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1069
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1954,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7hG1B2pmumMGZhU3WhGp4fnmnVj.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1303
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nmgUPHizjJYC3epnJuhln81st3m.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xVBVMswyJxFoA0prG7TUYaIDloT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.74,
+        "height": 1383,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yVmonx4xyQsaruvHY2QnHlKZSGw.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1024
+      },
+      {
+        "aspect_ratio": 0.751,
+        "height": 1038,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/auy41yQr6xd8TvI3Ajb9g7avzwV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 780
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lY8ozNO0FF6zHsbl3SrqRHLsypE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1200
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "de",
+            "note": "",
+            "release_date": "1971-07-16T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1971-10-12T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blue Movie (1971) ORIGINAL TRAILER",
+        "key": "A2x-FXwKzC4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62f6fa49ae2811007df3f239",
+        "published_at": "2021-07-16T08:57:22.000Z"
+      }
+    ]
+  }
+}

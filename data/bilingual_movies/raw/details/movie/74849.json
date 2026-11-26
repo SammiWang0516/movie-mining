@@ -1,0 +1,1875 @@
+{
+  "adult": false,
+  "backdrop_path": "/7WlXCoOTR0sqBswT7Q5HoKqRNg0.jpg",
+  "belongs_to_collection": null,
+  "budget": 1000000,
+  "genres": [
+    {
+      "id": 12,
+      "name": "Adventure"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    },
+    {
+      "id": 10751,
+      "name": "Family"
+    },
+    {
+      "id": 10770,
+      "name": "TV Movie"
+    }
+  ],
+  "homepage": "",
+  "id": 74849,
+  "imdb_id": "tt0193524",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "The Star Wars Holiday Special",
+  "overview": "Luke Skywalker and Han Solo battle evil Imperial forces to help Chewbacca reach his imperiled family on the Wookiee planet - in time for Life Day, their most important day of the year!",
+  "popularity": 2.7831,
+  "poster_path": "/lGJDx7RCgyMMa3owtp150umMnnJ.jpg",
+  "production_companies": [
+    {
+      "id": 1556,
+      "logo_path": "/31h94rG9hzjprXoYNy3L1ErUya2.png",
+      "name": "20th Century Fox Television",
+      "origin_country": "US"
+    },
+    {
+      "id": 3143,
+      "logo_path": null,
+      "name": "Smith-Hemion Productions",
+      "origin_country": ""
+    },
+    {
+      "id": 5484,
+      "logo_path": null,
+      "name": "Winters Hollywood Entertainment Holdings Corporation",
+      "origin_country": "US"
+    },
+    {
+      "id": 1,
+      "logo_path": "/tlVSws0RvvtPBwViUyOFAO0vcQS.png",
+      "name": "Lucasfilm Ltd.",
+      "origin_country": "US"
+    },
+    {
+      "id": 1023,
+      "logo_path": "/dJLh6G11paw58YGYYpcRZiKvzGW.png",
+      "name": "Nelvana",
+      "origin_country": "CA"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    },
+    {
+      "iso_3166_1": "CA",
+      "name": "Canada"
+    }
+  ],
+  "release_date": "1978-11-17",
+  "revenue": 0,
+  "runtime": 97,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "A galactic odyssey against oppression.",
+  "title": "The Star Wars Holiday Special",
+  "video": false,
+  "vote_average": 3.4,
+  "vote_count": 532,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 24343,
+        "known_for_department": "Acting",
+        "name": "Peter Mayhew",
+        "original_name": "Peter Mayhew",
+        "popularity": 0.7417,
+        "profile_path": "/rKIBv08O63pyC6PixjyhrjNB8Uh.jpg",
+        "cast_id": 9,
+        "character": "Chewbacca",
+        "credit_id": "52fe48e1c3a368484e10fbdf",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2,
+        "known_for_department": "Acting",
+        "name": "Mark Hamill",
+        "original_name": "Mark Hamill",
+        "popularity": 3.4491,
+        "profile_path": "/zMQ93JTLW8KxusKhOlHFZhih3YQ.jpg",
+        "cast_id": 6,
+        "character": "Luke Skywalker",
+        "credit_id": "52fe48e1c3a368484e10fbd3",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 4,
+        "known_for_department": "Acting",
+        "name": "Carrie Fisher",
+        "original_name": "Carrie Fisher",
+        "popularity": 2.2811,
+        "profile_path": "/of4yHmryKPy92eeskUQ7MRmjC3l.jpg",
+        "cast_id": 8,
+        "character": "Princess Leia Organa",
+        "credit_id": "52fe48e1c3a368484e10fbdb",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3,
+        "known_for_department": "Acting",
+        "name": "Harrison Ford",
+        "original_name": "Harrison Ford",
+        "popularity": 5.0821,
+        "profile_path": "/pjBMJVPpcZK23Vt1nzr1zEBTWrP.jpg",
+        "cast_id": 68,
+        "character": "Han Solo",
+        "credit_id": "66064f90303c850149b7e14b",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6,
+        "known_for_department": "Acting",
+        "name": "Anthony Daniels",
+        "original_name": "Anthony Daniels",
+        "popularity": 1.4266,
+        "profile_path": "/c876ZM5ObwYgXksrRWNNrL9KeZg.jpg",
+        "cast_id": 7,
+        "character": "C-3PO",
+        "credit_id": "52fe48e1c3a368484e10fbd7",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 15152,
+        "known_for_department": "Acting",
+        "name": "James Earl Jones",
+        "original_name": "James Earl Jones",
+        "popularity": 2.3905,
+        "profile_path": "/sgc8yxYr8ecNn1TXjWXWx3wmUYA.jpg",
+        "cast_id": 12,
+        "character": "Darth Vader (voice)",
+        "credit_id": "52fe48e1c3a368484e10fbed",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 79473,
+        "known_for_department": "Acting",
+        "name": "Bea Arthur",
+        "original_name": "Bea Arthur",
+        "popularity": 1.3552,
+        "profile_path": "/l9ELbYtl5acOfvgiqYuKY9R2upM.jpg",
+        "cast_id": 11,
+        "character": "Ackmena",
+        "credit_id": "52fe48e1c3a368484e10fbe9",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 40176,
+        "known_for_department": "Acting",
+        "name": "Art Carney",
+        "original_name": "Art Carney",
+        "popularity": 0.8967,
+        "profile_path": "/dXuApUbw2Wlfj5jg3Qv4PwCanR6.jpg",
+        "cast_id": 13,
+        "character": "Saun Dann",
+        "credit_id": "52fe48e1c3a368484e10fbf1",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1445,
+        "known_for_department": "Acting",
+        "name": "Paul Kantner",
+        "original_name": "Paul Kantner",
+        "popularity": 0.1423,
+        "profile_path": "/o81kFM4T9m0u557I9PT3udqqPnQ.jpg",
+        "cast_id": 32,
+        "character": "Holographic Band Member",
+        "credit_id": "5661b05ac3a36875ed007209",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 20158,
+        "known_for_department": "Acting",
+        "name": "Diahann Carroll",
+        "original_name": "Diahann Carroll",
+        "popularity": 1.2455,
+        "profile_path": "/7LrrYWQykcL0mFaGhXshwVCoByZ.jpg",
+        "cast_id": 28,
+        "character": "Mermeia",
+        "credit_id": "5661b059c3a36875f40076cb",
+        "order": 9
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1544702,
+        "known_for_department": "Acting",
+        "name": "David Freiberg",
+        "original_name": "David Freiberg",
+        "popularity": 0.2302,
+        "profile_path": "/f3s3rXoRUkC7Mv2Z49495IwSVWO.jpg",
+        "cast_id": 31,
+        "character": "Holographic Band Singer",
+        "credit_id": "5661b05ac3a36875f9008139",
+        "order": 10
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1433,
+        "known_for_department": "Acting",
+        "name": "Marty Balin",
+        "original_name": "Marty Balin",
+        "popularity": 0.2892,
+        "profile_path": "/kcXP3KO4uMdZvTXP19LYXUFhfdd.jpg",
+        "cast_id": 29,
+        "character": "Holographic Band Singer",
+        "credit_id": "5661b05ac3a36875e9007faf",
+        "order": 11
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1544701,
+        "known_for_department": "Acting",
+        "name": "Craig Chaquico",
+        "original_name": "Craig Chaquico",
+        "popularity": 0.0704,
+        "profile_path": "/al1LdCkbaXvCAvzNcpWUVGF1nLO.jpg",
+        "cast_id": 30,
+        "character": "Holographic Band Member",
+        "credit_id": "5661b05ac3a36875f1007b03",
+        "order": 12
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2115465,
+        "known_for_department": "Acting",
+        "name": "John Barbata",
+        "original_name": "John Barbata",
+        "popularity": 0.069,
+        "profile_path": "/b9mETBuzWRNnLdVViDjujvFaXUv.jpg",
+        "cast_id": 67,
+        "character": "Holographic Band Member",
+        "credit_id": "644a3351a0be280521de7518",
+        "order": 13
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 13640,
+        "known_for_department": "Acting",
+        "name": "Harvey Korman",
+        "original_name": "Harvey Korman",
+        "popularity": 0.9158,
+        "profile_path": "/cE5X1OAa6iDOo3JKj9uM8kHwQQI.jpg",
+        "cast_id": 14,
+        "character": "Chef Gormaanda / Amorphian Instructor / Krelman",
+        "credit_id": "52fe48e1c3a368484e10fbf5",
+        "order": 14
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 16000,
+        "known_for_department": "Acting",
+        "name": "Mickey Morton",
+        "original_name": "Mickey Morton",
+        "popularity": 0.2364,
+        "profile_path": null,
+        "cast_id": 33,
+        "character": "Malla",
+        "credit_id": "5661b05b925141790a007b78",
+        "order": 15
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 186151,
+        "known_for_department": "Acting",
+        "name": "Paul Gale",
+        "original_name": "Paul Gale",
+        "popularity": 0.1339,
+        "profile_path": null,
+        "cast_id": 34,
+        "character": "Itchy",
+        "credit_id": "5661b05bc3a36875f900813d",
+        "order": 16
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 2436195,
+        "known_for_department": "Acting",
+        "name": "Patty Maloney",
+        "original_name": "Patty Maloney",
+        "popularity": 0.3626,
+        "profile_path": "/8M4Tmj95RYnNlzkrLVrR4DybP6h.jpg",
+        "cast_id": 35,
+        "character": "Lumpy",
+        "credit_id": "5661b05bc3a36875f1007b07",
+        "order": 17
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 79477,
+        "known_for_department": "Acting",
+        "name": "Jack Rader",
+        "original_name": "Jack Rader",
+        "popularity": 0.5534,
+        "profile_path": "/veZGDbgHdds3n7f6DJn6oneKqMc.jpg",
+        "cast_id": 36,
+        "character": "Imperial Guard Officer",
+        "credit_id": "5661b05c925141220400660e",
+        "order": 18
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1544703,
+        "known_for_department": "Acting",
+        "name": "Stephanie Stromer",
+        "original_name": "Stephanie Stromer",
+        "popularity": 0.0712,
+        "profile_path": null,
+        "cast_id": 37,
+        "character": "The Great Zorbak (Holographic Gymnast)",
+        "credit_id": "5661b05cc3a36875e2007b63",
+        "order": 19
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1544704,
+        "known_for_department": "Acting",
+        "name": "Michael Potter",
+        "original_name": "Michael Potter",
+        "popularity": 0.3389,
+        "profile_path": "/dxBAEomMb537OwQdcrVsLmBFMtO.jpg",
+        "cast_id": 38,
+        "character": "Imperial Guard Officer",
+        "credit_id": "5661b05c9251417918007670",
+        "order": 20
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1544706,
+        "known_for_department": "Acting",
+        "name": "Yûichi Sugiyama",
+        "original_name": "Yûichi Sugiyama",
+        "popularity": 0.0551,
+        "profile_path": null,
+        "cast_id": 40,
+        "character": "Ringleader",
+        "credit_id": "5661b05d9251417913007c2b",
+        "order": 21
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 79482,
+        "known_for_department": "Acting",
+        "name": "Claude Woolman",
+        "original_name": "Claude Woolman",
+        "popularity": 0.2901,
+        "profile_path": null,
+        "cast_id": 42,
+        "character": "Imperial Officer (wallscreen)",
+        "credit_id": "5661b05d925141790c00769f",
+        "order": 22
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1472601,
+        "known_for_department": "Acting",
+        "name": "Lev Mailer",
+        "original_name": "Lev Mailer",
+        "popularity": 0.2559,
+        "profile_path": "/4myv7JkzQeUar54QyO2A8XRU6VE.jpg",
+        "cast_id": 43,
+        "character": "Imperial Guard #1",
+        "credit_id": "5661b05ec3a36875f1007b09",
+        "order": 23
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 24342,
+        "known_for_department": "Acting",
+        "name": "David Prowse",
+        "original_name": "David Prowse",
+        "popularity": 0.999,
+        "profile_path": "/nPFKENjKHuklJ8i54mZroNAgKaI.jpg",
+        "cast_id": 44,
+        "character": "Darth Vader",
+        "credit_id": "5661b05e9251417904007738",
+        "order": 24
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1473184,
+        "known_for_department": "Acting",
+        "name": "Mary Ann Hay",
+        "original_name": "Mary Ann Hay",
+        "popularity": 0.1406,
+        "profile_path": null,
+        "cast_id": 47,
+        "character": "Dancer (uncredited)",
+        "credit_id": "5661b05f9251412204006611",
+        "order": 25
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 89750,
+        "known_for_department": "Acting",
+        "name": "Gabriel Dell",
+        "original_name": "Gabriel Dell",
+        "popularity": 0.8815,
+        "profile_path": "/R4qxT0LPEcwU3CViix90xSqYcY.jpg",
+        "cast_id": 71,
+        "character": "Boba Fett (voice) (uncredited)",
+        "credit_id": "6993118619bc3cd2ec6f6ee7",
+        "order": 26
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12248,
+        "known_for_department": "Acting",
+        "name": "Alec Guinness",
+        "original_name": "Alec Guinness",
+        "popularity": 2.065,
+        "profile_path": "/qaN3cZdd2pvKaOXIIJ5BXnbjPp3.jpg",
+        "cast_id": 46,
+        "character": "Ben (Obi-Wan) Kenobi (archive footage) (uncredited)",
+        "credit_id": "5661b05f92514179060079a5",
+        "order": 27
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2257230,
+        "known_for_department": "Sound",
+        "name": "Ed Greene",
+        "original_name": "Ed Greene",
+        "popularity": 0.1179,
+        "profile_path": null,
+        "credit_id": "607cc237aa659e0057ed519f",
+        "department": "Sound",
+        "job": "Sound"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 49949,
+        "known_for_department": "Directing",
+        "name": "Steve Binder",
+        "original_name": "Steve Binder",
+        "popularity": 0.5024,
+        "profile_path": "/p6mt1xPRz957hckdE0UNYTHv8sD.jpg",
+        "credit_id": "52fe48e1c3a368484e10fbe5",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 79470,
+        "known_for_department": "Production",
+        "name": "Gary Smith",
+        "original_name": "Gary Smith",
+        "popularity": 0.2737,
+        "profile_path": null,
+        "credit_id": "52fe48e1c3a368484e10fbfb",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12991,
+        "known_for_department": "Writing",
+        "name": "Pat Proft",
+        "original_name": "Pat Proft",
+        "popularity": 0.6831,
+        "profile_path": "/wf35jpTpuD4ev7fy79gJQ00J4w8.jpg",
+        "credit_id": "54850c479251416a600019ce",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 125441,
+        "known_for_department": "Writing",
+        "name": "Leonard Ripps",
+        "original_name": "Leonard Ripps",
+        "popularity": 0.4017,
+        "profile_path": null,
+        "credit_id": "54850c589251416a6c001a2d",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 119713,
+        "known_for_department": "Acting",
+        "name": "Bruce Vilanch",
+        "original_name": "Bruce Vilanch",
+        "popularity": 1.1238,
+        "profile_path": "/7sdYgs67wtdJgliCuoDuEeo5uBg.jpg",
+        "credit_id": "54850c6c9251416a72001807",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1240463,
+        "known_for_department": "Writing",
+        "name": "Rod Warren",
+        "original_name": "Rod Warren",
+        "popularity": 0.3533,
+        "profile_path": null,
+        "credit_id": "54850c7dc3a3680b3a001e6e",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1260047,
+        "known_for_department": "Writing",
+        "name": "Mitzie Welch",
+        "original_name": "Mitzie Welch",
+        "popularity": 0.2055,
+        "profile_path": null,
+        "credit_id": "54850c8dc3a3680b38001ab9",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 79464,
+        "known_for_department": "Directing",
+        "name": "Joe Layton",
+        "original_name": "Joe Layton",
+        "popularity": 0.2667,
+        "profile_path": null,
+        "credit_id": "54850ca2c3a3680b36001afc",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1396190,
+        "known_for_department": "Production",
+        "name": "Jeff Starsh",
+        "original_name": "Jeff Starsh",
+        "popularity": 0.0188,
+        "profile_path": null,
+        "credit_id": "54850cb3c3a368591200155e",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1260048,
+        "known_for_department": "Writing",
+        "name": "Ken Welch",
+        "original_name": "Ken Welch",
+        "popularity": 0.1651,
+        "profile_path": null,
+        "credit_id": "54850cc59251416a6600180b",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1260047,
+        "known_for_department": "Writing",
+        "name": "Mitzie Welch",
+        "original_name": "Mitzie Welch",
+        "popularity": 0.2055,
+        "profile_path": null,
+        "credit_id": "54850cd5c3a368591200156f",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2123410,
+        "known_for_department": "Crew",
+        "name": "John B. Field",
+        "original_name": "John B. Field",
+        "popularity": 0.229,
+        "profile_path": null,
+        "credit_id": "665a881deae8eae7feaf08db",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1396191,
+        "known_for_department": "Sound",
+        "name": "Ian Fraser",
+        "original_name": "Ian Fraser",
+        "popularity": 0.1158,
+        "profile_path": "/4qJu2iLe3xRjnroI6Fi1wEvDbeS.jpg",
+        "credit_id": "665a88293c32cb1abfaf064c",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 79469,
+        "known_for_department": "Production",
+        "name": "Dwight Hemion",
+        "original_name": "Dwight Hemion",
+        "popularity": 0.5309,
+        "profile_path": "/n46iCO4M4G5KFTJ2K60XEIxzNdo.jpg",
+        "credit_id": "5ac7fa6892514162a802c72c",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1,
+        "known_for_department": "Directing",
+        "name": "George Lucas",
+        "original_name": "George Lucas",
+        "popularity": 2.9614,
+        "profile_path": "/mDLDvsx8PaZoEThkBdyaG1JxPdf.jpg",
+        "credit_id": "5b9287f80e0a26609600efe0",
+        "department": "Writing",
+        "job": "Characters"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2123411,
+        "known_for_department": "Editing",
+        "name": "Jerry Bixman",
+        "original_name": "Jerry Bixman",
+        "popularity": 0.0335,
+        "profile_path": null,
+        "credit_id": "5b928816c3a3681bde00e7e2",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1838656,
+        "known_for_department": "Editing",
+        "name": "Vince Humphrey",
+        "original_name": "Vince Humphrey",
+        "popularity": 0.0664,
+        "profile_path": null,
+        "credit_id": "5b92881f0e0a26609c00e2b2",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2123412,
+        "known_for_department": "Art",
+        "name": "Brian Bartholomew",
+        "original_name": "Brian Bartholomew",
+        "popularity": 0.0625,
+        "profile_path": null,
+        "credit_id": "5b92882fc3a3681bf300dd47",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 11413,
+        "known_for_department": "Art",
+        "name": "Garrett Lewis",
+        "original_name": "Garrett Lewis",
+        "popularity": 0.3999,
+        "profile_path": null,
+        "credit_id": "5b928839c3a3681be300e261",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 92178,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Bob Mackie",
+        "original_name": "Bob Mackie",
+        "popularity": 0.5427,
+        "profile_path": "/gNhwliizuE3zNPIhKwWEHxpZmGb.jpg",
+        "credit_id": "5b9288449251416f5700bbfd",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2123413,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Keith Crary",
+        "original_name": "Keith Crary",
+        "popularity": 0.1017,
+        "profile_path": null,
+        "credit_id": "5b928850c3a3681bf000e3f8",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1972982,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Verne Langdon",
+        "original_name": "Verne Langdon",
+        "popularity": 0.2768,
+        "profile_path": null,
+        "credit_id": "5b92886bc3a3681be300e2a6",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2123414,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Michael Lorenz",
+        "original_name": "Michael Lorenz",
+        "popularity": 0.1118,
+        "profile_path": null,
+        "credit_id": "5b928879c3a3681bed00dd04",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 670,
+        "known_for_department": "Sound",
+        "name": "Ben Burtt",
+        "original_name": "Ben Burtt",
+        "popularity": 1.1015,
+        "profile_path": "/7asFDWjls2bYQSfXJf5StjXmlhI.jpg",
+        "credit_id": "5b9288aec3a3681be100dd22",
+        "department": "Sound",
+        "job": "Sound Effects"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1543239,
+        "known_for_department": "Sound",
+        "name": "Peter Cole",
+        "original_name": "Peter Cole",
+        "popularity": 0.0573,
+        "profile_path": null,
+        "credit_id": "5b9288bac3a3681be100dd2e",
+        "department": "Sound",
+        "job": "Sound"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1396413,
+        "known_for_department": "Sound",
+        "name": "Dean Okrand",
+        "original_name": "Dean Okrand",
+        "popularity": 0.2348,
+        "profile_path": null,
+        "credit_id": "5b9288d0c3a3681bed00dd4b",
+        "department": "Sound",
+        "job": "Sound Recordist"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1572550,
+        "known_for_department": "Acting",
+        "name": "Ralph McQuarrie",
+        "original_name": "Ralph McQuarrie",
+        "popularity": 0.2848,
+        "profile_path": "/co1vBL2JmWubBWHvFPQz8ld18aA.jpg",
+        "credit_id": "5b928917c3a3681bed00ddae",
+        "department": "Art",
+        "job": "Art Designer"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 6458996,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Evelyn Trimmer",
+        "original_name": "Evelyn Trimmer",
+        "popularity": 0.0614,
+        "profile_path": null,
+        "credit_id": "6a9c3f6a00c08b59f8b79f7f",
+        "department": "Costume & Make-Up",
+        "job": "Hairstylist"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 65,
+        "name": "holiday"
+      },
+      {
+        "id": 3741,
+        "name": "talk show"
+      },
+      {
+        "id": 2005,
+        "name": "tree house"
+      },
+      {
+        "id": 3249,
+        "name": "hologram"
+      },
+      {
+        "id": 4344,
+        "name": "musical"
+      },
+      {
+        "id": 9882,
+        "name": "space"
+      },
+      {
+        "id": 161176,
+        "name": "space opera"
+      },
+      {
+        "id": 165317,
+        "name": "based on movie"
+      },
+      {
+        "id": 193172,
+        "name": "vignette"
+      },
+      {
+        "id": 194610,
+        "name": "variety show"
+      },
+      {
+        "id": 209220,
+        "name": "live action and animation"
+      },
+      {
+        "id": 277050,
+        "name": "bar"
+      },
+      {
+        "id": 309974,
+        "name": "absurd"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "Luke Skywalker and Han Solo battle evil Imperial forces to help Chewbacca reach his imperiled family on the Wookiee planet - in time for Life Day, their most important day of the year!",
+          "runtime": 97,
+          "tagline": "A galactic odyssey against oppression.",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "Son histoire se situe, dans la chronologie de la série, entre les épisodes IV et V. On y retrouve Chewbacca, Han Solo et Luke Skywalker, joués par les acteurs des films. C'est également la première apparition de Boba Fett (du moins, avant que l'épisode IV ne le réintègre depuis sa réédition de 1997).  Chewbacca et Han Solo tentent d'échapper à des Destroyers Stellaires pour pouvoir rentrer sur Kashyyyk fêter la Journée de la vie (la célébration la plus  importante chez les Wookiees) avec la famille de Chewie : Malla, sa femme, Lumpy, son fils, ainsi que son père, Itchy. Pendant ce temps sur Kashyyyk, Malla prépare la fête avec l'aide de son fils et de son beau-père. La famille s'inquiète du retard des deux amis. Luke Skywalker, Leia Organa, C-3PO, R2-D2 et Saun Dann vont les aider à traverser cette attente inquiétante. Ils ne vont pas tarder à devoir affronter des Stormtroopers à la recherche de rebelles.",
+          "runtime": 72,
+          "tagline": "Épisode IV ½.",
+          "title": "Au temps de la guerre des étoiles"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Han Solo en Luke Skywalker trekken ten strijde tegen het rijk om de familie van Chewbacca te bevrijden, zodat zij in de gelegenheid zullen zijn hun nationale feestdag te vieren.",
+          "runtime": 97,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "Chewbacca és Han Solo meglátogatja Chewbacca családját.",
+          "runtime": 97,
+          "tagline": "",
+          "title": "Csillagok háborúja: Karácsonyi különkiadás"
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Люк Скайуокер и Хан Соло сражаются со злыми имперскими силами, чтобы помочь Чубакке добраться до своей семьи, оказавшейся в опасности на планете Вуки, - как раз к Дню Жизни, самому важному дню в году для них!",
+          "runtime": 97,
+          "tagline": "",
+          "title": "Звёздные войны: Праздничный спецвыпуск"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Special de sărbătoare Războaiele stelare"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Chewbacca y Han Solo viajan a Kashyyyk, el planeta natal de Chewie, para celebrar el Life Day (una especie de navidad wookie). Pero Darth Vader, convertido en una especie de Scrooge intergaláctico, ha decidido capturarlos. El especial continuaba con números musicales, largos diálogos en lenguaje wookie, así como un segmento de animación. Oscuro especial para televisión basado en el universo Star Wars. Contó con los mismos actores de las películas, si bien George Lucas reniega de él y, tras su primera y única emisión en 1978, censuró su repetición para siempre.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "El especial navideño de Star Wars"
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "Der Tag des Lebens steht kurz bevor, ein Feiertag der Wookiees. Chewbacca ist auf dem Weg nach Hause, um seine Wookiee-Familie wiederzusehen und dort den Feiertag mit ihnen zu verbringen. Der Schmuggler Han Solo begleitet seinen Copiloten Chewbacca mit seinem Raumschiff, der Millennium Falcon. Auf dem Weg zu Chewbaccas Heimatplaneten Kashyyyk werden sie von zwei Sternenzerstörern angegriffen. Han beschließt umzukehren, jedoch möchte Chewbacca unbedingt zu seiner Familie und dort den Feiertag verbringen. Nach kurzer Überlegung lässt sich Han darauf ein, aber sie werden sich wohl verspäten, da der Hyperantrieb ihres Raumschiffs schwer beschädigt wurde.",
+          "runtime": 97,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "homepage": "",
+          "overview": "\"the star wars holiday special\" adı ile geçen program 1978 yılında televizyonlarda yayınlanmış olup gelmiş geçmiş, herhangi bir tartışmaya izin vermeden en kötü star wars yapımıdır... 2 saatlik bu atraksiyon ne bir daha yayınlanmış ne de herhangi bir manyetik yada dijital ortama official kaydı yapılmıştır... olay sevgili kıl yumağımız chewbacca'nın ailesi ile özel bir güne hazırlanması etrafında gelişir... luke, leia, han, r2, c-3po hatta vader bile birşekilde vardır bu utanç kaynağında... söylentiye göre george lucas tam olarak şuna benzer birşeyler söylemiştir... \"eğer zamanım olsaydı elimde bir çekiçle bunun tüm kopyalarını avlar ve kasetlerini kırardım!\"",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Na Kashyyyku trwa ważne dla Wookiech święto, Dzień Życia. Han Solo (Harrison Ford) i Chewbacca (Peter Mayhew) próbują dostać się na planetę, gdzie rodzina już czeka na Chewiego. Nie jest to łatwe zadanie, bowiem mroczne Imperium stara się za wszelką cenę pochwycić rebeliantów.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "The Star Wars Holiday Special"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Luke Skywalker e Han Solo sfidano le forse imperiali per aiutare Chewbacca, che deve raggiungere la sua famiglia in pericolo in tempo per il Giorno della Vita, la giornata più importante dell'anno per il popolo Wookie.",
+          "runtime": 97,
+          "tagline": "Tanto tempo fa, in una galassia lontana lontana....",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "《星战假日特别版》是一部以《星球大战》的银河系为背景，长度约为两个小时的电视特别节目（中间包括广告），第一次也是唯一一次完整播出实在1978年 12月17日周五晚上8点整到10点（美国东部时间）的美国CBS电视台。片中乔巴卡和汉索罗回到了乔巴卡的家兄Kashyyyk星球庆祝Life Day，途中遭到正在到处搜寻叛军的银河帝国军队的追击。乔巴卡的家人，包括岳父、妻子和儿子也都在其中登场。故事的主要场景设置在雅汶战役刚刚结束后的 Kashyyyk星球，也穿插着一些在千年隼号和帝国星际驱逐舰上的情景。此外还通过综艺秀和卡通段落介绍了一些其他场景，包括塔图因沙漠中的一家酒馆以及一个名为Panna的水星等等。《星球大战》中的主要角色，包括卢克天行者、C-3PO、R2-D2、达斯维达、汉索罗以及莉亚公众全都在片中客串登场（但是在演员表上被列成了主演），一些《星球大战》中被剪下的段落也用到了本片中。《星战假日特别版》最为人称道的一点便是在卡通场景中首次引入了赏金猎人波巴费特这个角色，此外它也是星战系列的第一部官方授权衍生影片。",
+          "runtime": 97,
+          "tagline": "",
+          "title": "星球大战节日特典"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "루크 스카이워커와 한 솔로는 츄바카의 1년 중 가장 중요한 날인 '생명의 날'에 맞춰 우키 행성으로 위태로운 가족을 데려가기로 한다. 그러기 위해서는 사악한 제국군과 맞서 싸워야 하는데...!",
+          "runtime": 0,
+          "tagline": "",
+          "title": "스타 워즈 홀리데이 스페셜"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "Luke Skywalker i Han Solo bore se sa zlim snagama Imperije kako bi pomogli Chewbacci da stigne do svoje obitelji na planetu Wookiee - na vrijeme za Dan života, njihov najvažniji dan u godini!",
+          "runtime": 0,
+          "tagline": "Nekoć davno, u dalekoj, dalekoj galaksiji...",
+          "title": "Ratovi zvijezda: Specijalno za blagdane"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Luke Skywalker e Han Solo lutam contra as forças imperiais do mal para ajudar Chewbacca a alcançar sua família em perigo no planeta Wookiee - a tempo para o Dia da Vida, o dia mais importante do ano!",
+          "runtime": 97,
+          "tagline": "Que a Força esteja com você.",
+          "title": "Guerra nas Estrelas - Especial de Natal"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "Chewbacca y Han Solo viajan a Kashyyyk, el planeta natal de Chewie, para celebrar el Life Day (una especie de navidad wookie). Pero Darth Vader, convertido en una especie de Scrooge intergaláctico, ha decidido capturarlos. El especial continuaba con números musicales, largos diálogos en lenguaje wookie, así como un segmento de animación. Oscuro especial para televisión basado en el universo Star Wars. Contó con los mismos actores de las películas, si bien George Lucas reniega de él y, tras su primera y única emisión en 1978, censuró su repetición para siempre.",
+          "runtime": 97,
+          "tagline": "",
+          "title": "El especial navideño de la Guerra de las Galaxias"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "《星戰假日特別版》是一部以《星球大戰》的銀河系為背景，長度約為兩個小時的電視特別節目（中間包括廣告），第一次也是唯一一次完整播出實在 1978 年 12 月 17 日週五晚上 8 點整到 10 點（美國東部時間）的美國 CBS 電視台。片中喬巴卡和漢索羅回到了喬巴卡的家兄 Kashyyyk 星球慶祝 Life Day，途中遭到正在到處搜尋叛軍的銀河帝國軍隊的追擊。喬巴卡的家人，包括岳父、妻子和兒子也都在其中登場。故事的主要場景設置在雅汶戰役剛剛結束後的 Kashyyyk 星球，也穿插着一些在千年隼號和帝國星際驅逐艦上的情景。此外還通過綜藝秀和卡通段落介紹了一些其他場景，包括塔圖因沙漠中的一家酒館以及一個名為 Panna 的水星等等。《星球大戰》中的主要角色，包括盧克天行者、C - 3PO、R2 - D2、達斯維達、漢索羅以及莉亞公眾全都在片中客串登場（但是在演員表上被列成了主演），一些《星球大戰》中被剪下的段落也用到了本片中。《星戰假日特別版》最為人稱道的一點便是在卡通場景中首次引入了賞金獵人波巴費特這個角色，此外它也是星戰系列的第一部官方授權衍生影片。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "星球大戰節日特典"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "У центрі сюжету - Чубакка, який разом із Ганом Соло намагається дістатися рідної планети, щоб відсвяткувати з родиною День Життя. А тим часом Імперія приходить до будинку Чуї.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Святковий спецвипуск Зоряних Війн"
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "US",
+        "title": "The 'Star Wars' Christmas Special",
+        "type": "unauthorized video title"
+      },
+      {
+        "iso_3166_1": "US",
+        "title": "Star Wars - The Holiday Special",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "ES",
+        "title": "El especial navideño de la Guerra de las Galaxias (The Star Wars Holiday Special)",
+        "type": ""
+      },
+      {
+        "iso_3166_1": "ES",
+        "title": "El especial navideño de la Guerra de las Galaxias",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0193524",
+    "wikidata_id": "Q1538082",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/eYQUfT9S9aAoiWeOycVTWdBBfNA.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 864,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/j00MJnndW49urbPBl3BhzJEKu81.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1536
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 864,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7WlXCoOTR0sqBswT7Q5HoKqRNg0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1536
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sZTI1NmBYkTnKvmODY5uMcyt65m.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2880
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/d5RZwj8pBQUBT7fyCUxFPA3d73W.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/grImcYT3dqsLyPI0xBDzuNCVMDO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vqaCxMa5NMyHz5fHZbplFSYRxbS.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1qfIgr9572tlhkpYckopnVgCaL4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.775,
+        "height": 721,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qS1o1pvBbLmhdcx2LeXpbJiZrYO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/lhOc1cVj6YWqiPY0TEGFWFtQJs9.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/z0ra9zJwq0osYo933dWMMg8Afl6.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/Atswl3DcY6abnFAtSeqhQX66amJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/g5s5E4sT29kMvCsCf6M1lrvIRwj.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vHzwm7ibhE5pLBWvVfXYWJLCGr0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/bUz9KB44ITRXsKbjiNFv1oEtx2q.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vfx4zCV8Vqwx05THzVhXmZ5mO2V.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/66zwudytcRV2KiRTXgUDBQlWcCE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/50LM8tNRoiQ372LALiYFWPaIV.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/zcqfGduNVAHv2Df5z7aPBR2JXau.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1281
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/gxbJBVzThBQmpDxpScJKnCcq2xH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1440,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hCKl8iu7UmCa6R5IuEKPP5xdXsH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2560
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.57,
+        "height": 437,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/zRxZk8RFwpMHd2VkrjZiZ7c1hpw.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 686
+      },
+      {
+        "aspect_ratio": 2.959,
+        "height": 171,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ad68rpMYmpOhpA04c1G35nMnRoJ.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 506
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/lGJDx7RCgyMMa3owtp150umMnnJ.jpg",
+        "vote_average": 5.25,
+        "vote_count": 14,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2175,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/eLIKCGIiYVaplbhKFGcPzmiywF2.jpg",
+        "vote_average": 4.52,
+        "vote_count": 26,
+        "width": 1450
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/eRSKviGcTqHd34vCLjcztJF6Eaw.jpg",
+        "vote_average": 4.5,
+        "vote_count": 19,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ucJSYbp7OuM4In3pUBsNZNOVwcP.jpg",
+        "vote_average": 3.892,
+        "vote_count": 14,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rI2lmpfVfRIGmHbuU8N3ZXdzgW5.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1800,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/aKPZUGVp7HlIiisw16woeUEEV89.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 1200
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pf7uOjEhXtZoCQy921TvrmJyzPW.jpg",
+        "vote_average": 1.434,
+        "vote_count": 5,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1TY4OAkcHRovlHDxSLW7UDJlild.jpg",
+        "vote_average": 1.35,
+        "vote_count": 10,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2175,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/2X17DnEtlI6ULf95wXC6sA4GrlL.jpg",
+        "vote_average": 1.31,
+        "vote_count": 8,
+        "width": 1450
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bzCpfvtomwPXLSRqgny0mReQBdn.jpg",
+        "vote_average": 1.208,
+        "vote_count": 8,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/z9bGTnHCdCjKhCXzb8iq4qAzgxD.jpg",
+        "vote_average": 1.13,
+        "vote_count": 9,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/e9PjmRR7XgFx7Vkq42Q70BLfFt3.jpg",
+        "vote_average": 1.066,
+        "vote_count": 10,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ApONwC682F8yQe4gNFX7rvcMV0T.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6WgC5SNMVh6fn61m5omezM2OktR.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oCVIzRkxjwvUankXHrOoIVAnRD5.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/44Mf2QGfH87zPDZI73bn0eqOxdZ.jpg",
+        "vote_average": 0.5,
+        "vote_count": 4,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1dpwhraMVZVXcefBYTDBhBo6DMT.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/cZI1GVQBdr7dCC0N1E0KZ2Jkf38.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/s3xoMUHRg2lTkdEPErvom6l5kJ2.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6C5knlnEOK6hJ3KxQZXhKrxrvOT.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ufS0OXLOMSGuEXIz2vp9ijhqkc4.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/kWITTDfTP6ThOY3QVf3fGHFyDbz.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2475,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/arLNz6dwpzBxjce0d8x0nsz7eol.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1650
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jwf9ti0eUobZYVTUiu0YuEo4hUA.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1620,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qxoHd9J34WlhIg3amdHRcSmvB5T.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1080
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9vHXjZdRjcgxwSrh0uBIfoQ1ihf.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/khVjbCHjrj0vHSjRXS4tjHy3uoP.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/sn9VKVQ0Cp31obaw35PH1Hvzyp3.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/xCmiwNrzGt0itE9LIkrLQA3GRUp.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/efs1usoPK12hXm7z57MsUtbYdSI.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qW3wBA8z7lVdg1IywrP9wsq7rH2.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2048,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gQqceu5kT0NdaZLCiom9J39Djm4.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1365
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1978-12-01T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "TEN",
+            "release_date": "1979-03-16T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "CA",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1978-11-17T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "TP",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "TF1",
+            "release_date": "1980-01-01T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "MX",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1978-12-01T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1979-03-30T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "CBS",
+            "release_date": "1978-11-17T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "StarWars: Holiday Special (trailer)",
+        "key": "F3-Df7ROAxA",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "67e1c3ac7b7313b5aef042b8",
+        "published_at": "2014-11-13T19:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Star Wars: Holiday Special Clip",
+        "key": "b-mT-5mk-v4",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": false,
+        "id": "667331d5d9d3d785c0a3a4ec",
+        "published_at": "2012-10-10T05:56:35.000Z"
+      }
+    ]
+  }
+}

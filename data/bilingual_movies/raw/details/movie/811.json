@@ -1,0 +1,1843 @@
+{
+  "adult": false,
+  "backdrop_path": "/iapOB1ZbZbrxmGaCKc9ndAv7M1a.jpg",
+  "belongs_to_collection": null,
+  "budget": 1000000,
+  "genres": [
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    },
+    {
+      "id": 12,
+      "name": "Adventure"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "",
+  "id": 811,
+  "imdb_id": "tt0067756",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "Silent Running",
+  "overview": "After the entire flora goes extinct, ecologist Lowell maintains a greenhouse aboard a space station for the future with his android companions. However, he rebels after being ordered to destroy the greenhouse in favor of carrying cargo, a decision that puts him at odds with everyone but his mechanical companions.",
+  "popularity": 3.2286,
+  "poster_path": "/ahasZ5HILZHtlrl6cbXgpfk0y8H.jpg",
+  "production_companies": [
+    {
+      "id": 33,
+      "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+      "name": "Universal Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 23276,
+      "logo_path": null,
+      "name": "Trumbull/Gruskoff Productions",
+      "origin_country": ""
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "1972-03-09",
+  "revenue": 0,
+  "runtime": 89,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Amazing companions on an incredible adventure... that journeys beyond imagination!",
+  "title": "Silent Running",
+  "video": false,
+  "vote_average": 6.373,
+  "vote_count": 690,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 6905,
+        "known_for_department": "Acting",
+        "name": "Bruce Dern",
+        "original_name": "Bruce Dern",
+        "popularity": 3.0664,
+        "profile_path": "/xh9e0AeDHsaiQWOhs3t7uPuSvb0.jpg",
+        "cast_id": 12,
+        "character": "Freeman Lowell",
+        "credit_id": "52fe427ac3a36847f8021ac5",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12121,
+        "known_for_department": "Acting",
+        "name": "Cliff Potts",
+        "original_name": "Cliff Potts",
+        "popularity": 0.5161,
+        "profile_path": "/cJHtaOUL1OQ2ou9rcadNk5PTfEf.jpg",
+        "cast_id": 13,
+        "character": "John Keenan",
+        "credit_id": "52fe427ac3a36847f8021ac9",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12122,
+        "known_for_department": "Acting",
+        "name": "Ron Rifkin",
+        "original_name": "Ron Rifkin",
+        "popularity": 1.961,
+        "profile_path": "/fj2u4t6nG0HGYFtRVDUTNbUtEtl.jpg",
+        "cast_id": 14,
+        "character": "Marty Barker",
+        "credit_id": "52fe427ac3a36847f8021acd",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12123,
+        "known_for_department": "Acting",
+        "name": "Jesse Vint",
+        "original_name": "Jesse Vint",
+        "popularity": 0.4783,
+        "profile_path": "/h87WgEkcFDjXFmQ5lQ8yYiC3cmI.jpg",
+        "cast_id": 15,
+        "character": "Andy Wolf",
+        "credit_id": "52fe427ac3a36847f8021ad1",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12125,
+        "known_for_department": "Acting",
+        "name": "Mark Persons",
+        "original_name": "Mark Persons",
+        "popularity": 0.1694,
+        "profile_path": "/1hfA4mYMGreFCIgYTh7IpEDCSna.jpg",
+        "cast_id": 17,
+        "character": "Grey Drone #1 “Dewey”",
+        "credit_id": "52fe427ac3a36847f8021ad9",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12124,
+        "known_for_department": "Acting",
+        "name": "Steven Brown",
+        "original_name": "Steven Brown",
+        "popularity": 0.043,
+        "profile_path": "/e4EJPcFaZFu3RdcRFtTPqsVbFy2.jpg",
+        "cast_id": 16,
+        "character": "Orange Drone #2 “Huey”",
+        "credit_id": "52fe427ac3a36847f8021ad5",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 12126,
+        "known_for_department": "Acting",
+        "name": "Cheryl Sparks",
+        "original_name": "Cheryl Sparks",
+        "popularity": 0.1411,
+        "profile_path": "/lWGeTNJU1QXgrbQscGmXph12zBF.jpg",
+        "cast_id": 18,
+        "character": "Orange Drone #2 “Huey”",
+        "credit_id": "52fe427ac3a36847f8021add",
+        "order": 6
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3918624,
+        "known_for_department": "Acting",
+        "name": "Larry Whisenhunt",
+        "original_name": "Larry Whisenhunt",
+        "popularity": 0.0291,
+        "profile_path": "/d4Qvgxx2FhqoB72F7aMFEJO06S1.jpg",
+        "cast_id": 25,
+        "character": "Green Drone #3 “Louie”",
+        "credit_id": "63e9d7046c849200cfb30203",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 121144,
+        "known_for_department": "Acting",
+        "name": "Joseph Campanella",
+        "original_name": "Joseph Campanella",
+        "popularity": 1.0482,
+        "profile_path": "/o6A0IZkjcDNDVBTFCVLsdySz3w3.jpg",
+        "cast_id": 26,
+        "character": "Neal - Berkshire’ Captain (voice/uncredited)",
+        "credit_id": "63e9d7b8a2e60200d4afb125",
+        "order": 8
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 100582,
+        "known_for_department": "Acting",
+        "name": "Roy Engel",
+        "original_name": "Roy Engel",
+        "popularity": 0.5062,
+        "profile_path": "/44Fx45qqLJaCkqEXE3Wl4Y26eh5.jpg",
+        "cast_id": 27,
+        "character": "Anderson (voice/uncredited)",
+        "credit_id": "63e9d80363aad200bd92ee07",
+        "order": 9
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12112,
+        "known_for_department": "Visual Effects",
+        "name": "Douglas Trumbull",
+        "original_name": "Douglas Trumbull",
+        "popularity": 0.3497,
+        "profile_path": "/wVDG2FBqenOpVwNUySqhXfBjifr.jpg",
+        "credit_id": "52fe4279c3a36847f8021a85",
+        "department": "Directing",
+        "job": "Director"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12116,
+        "known_for_department": "Production",
+        "name": "Michael Gruskoff",
+        "original_name": "Michael Gruskoff",
+        "popularity": 0.246,
+        "profile_path": null,
+        "credit_id": "52fe427ac3a36847f8021a9d",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 8484,
+        "known_for_department": "Editing",
+        "name": "Aaron Stell",
+        "original_name": "Aaron Stell",
+        "popularity": 0.2639,
+        "profile_path": null,
+        "credit_id": "52fe427ac3a36847f8021abb",
+        "department": "Editing",
+        "job": "Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12119,
+        "known_for_department": "Camera",
+        "name": "Charles F. Wheeler",
+        "original_name": "Charles F. Wheeler",
+        "popularity": 0.2575,
+        "profile_path": null,
+        "credit_id": "52fe427ac3a36847f8021ab5",
+        "department": "Camera",
+        "job": "Director of Photography"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12120,
+        "known_for_department": "Art",
+        "name": "Frank Lombardo",
+        "original_name": "Frank Lombardo",
+        "popularity": 0.1386,
+        "profile_path": null,
+        "credit_id": "52fe427ac3a36847f8021ac1",
+        "department": "Art",
+        "job": "Set Decoration"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2504,
+        "known_for_department": "Production",
+        "name": "Marty Hornstein",
+        "original_name": "Marty Hornstein",
+        "popularity": 0.1862,
+        "profile_path": null,
+        "credit_id": "52fe427ac3a36847f8021aa3",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12112,
+        "known_for_department": "Visual Effects",
+        "name": "Douglas Trumbull",
+        "original_name": "Douglas Trumbull",
+        "popularity": 0.3497,
+        "profile_path": "/wVDG2FBqenOpVwNUySqhXfBjifr.jpg",
+        "credit_id": "52fe427ac3a36847f8021aa9",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1490,
+        "known_for_department": "Acting",
+        "name": "Joan Baez",
+        "original_name": "Joan Baez",
+        "popularity": 0.758,
+        "profile_path": "/blirnm784OsM2csUEZUBunrqXkt.jpg",
+        "credit_id": "62046aa10dea6e001c6e3470",
+        "department": "Sound",
+        "job": "Theme Song Performance"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3919490,
+        "known_for_department": "Crew",
+        "name": "Marlin Jones",
+        "original_name": "Marlin Jones",
+        "popularity": 0.0293,
+        "profile_path": null,
+        "credit_id": "63eab021699fb70084e077e2",
+        "department": "Crew",
+        "job": "Special Effects"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2559641,
+        "known_for_department": "Crew",
+        "name": "James Rugg",
+        "original_name": "James Rugg",
+        "popularity": 0.0506,
+        "profile_path": null,
+        "credit_id": "63eaafc31b729400aab3fb57",
+        "department": "Crew",
+        "job": "Special Effects"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1411266,
+        "known_for_department": "Crew",
+        "name": "Richard O. Helmer",
+        "original_name": "Richard O. Helmer",
+        "popularity": 0.1653,
+        "profile_path": null,
+        "credit_id": "63eaaf93699fb7009e3c2a25",
+        "department": "Crew",
+        "job": "Special Effects"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3919492,
+        "known_for_department": "Crew",
+        "name": "Vernon Archer",
+        "original_name": "Vernon Archer",
+        "popularity": 0.0889,
+        "profile_path": null,
+        "credit_id": "63eab0641b7294008e1503cb",
+        "department": "Crew",
+        "job": "Special Effects"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 3919493,
+        "known_for_department": "Crew",
+        "name": "R.L. Helmer",
+        "original_name": "R.L. Helmer",
+        "popularity": 0.0264,
+        "profile_path": null,
+        "credit_id": "63eab0bef925320079c8406b",
+        "department": "Crew",
+        "job": "Special Effects"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2040670,
+        "known_for_department": "Sound",
+        "name": "John H. Newman",
+        "original_name": "John H. Newman",
+        "popularity": 0.0801,
+        "profile_path": null,
+        "credit_id": "5af5a2f60e0a264251005837",
+        "department": "Sound",
+        "job": "Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 2040669,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Dick Dawson",
+        "original_name": "Dick Dawson",
+        "popularity": 0.0959,
+        "profile_path": null,
+        "credit_id": "5af5a2dd0e0a264257005ddf",
+        "department": "Costume & Make-Up",
+        "job": "Makeup Artist"
+      },
+      {
+        "adult": false,
+        "gender": 0,
+        "id": 1442518,
+        "known_for_department": "Directing",
+        "name": "Ray Quiroz",
+        "original_name": "Ray Quiroz",
+        "popularity": 0.1726,
+        "profile_path": null,
+        "credit_id": "5af5a3879251416a77004d86",
+        "department": "Directing",
+        "job": "Script Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 117708,
+        "known_for_department": "Sound",
+        "name": "Charles T. Knight",
+        "original_name": "Charles T. Knight",
+        "popularity": 0.0809,
+        "profile_path": null,
+        "credit_id": "5af5a325c3a3682a5d0098d5",
+        "department": "Sound",
+        "job": "Sound"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12118,
+        "known_for_department": "Sound",
+        "name": "Peter Schickele",
+        "original_name": "Peter Schickele",
+        "popularity": 0.1094,
+        "profile_path": null,
+        "credit_id": "64d37df5dd926a01e897108f",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 2278983,
+        "known_for_department": "Visual Effects",
+        "name": "Gerald Endler",
+        "original_name": "Gerald Endler",
+        "popularity": 0.1228,
+        "profile_path": null,
+        "credit_id": "5ca35d2ec3a3682b1e1117fd",
+        "department": "Visual Effects",
+        "job": "Mechanical Designer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12113,
+        "known_for_department": "Writing",
+        "name": "Deric Washburn",
+        "original_name": "Deric Washburn",
+        "popularity": 0.1799,
+        "profile_path": null,
+        "credit_id": "6ab61ebb0df4d1cb64a82145",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12114,
+        "known_for_department": "Directing",
+        "name": "Michael Cimino",
+        "original_name": "Michael Cimino",
+        "popularity": 0.9259,
+        "profile_path": "/7LyJWnmesjNnmpLDtWcYXVnkfkW.jpg",
+        "credit_id": "6ab61ec5e02427a99e976120",
+        "department": "Writing",
+        "job": "Writer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12115,
+        "known_for_department": "Writing",
+        "name": "Steven Bochco",
+        "original_name": "Steven Bochco",
+        "popularity": 0.8751,
+        "profile_path": "/7xzmxnzITBVY2Y8XO5hRYzeu59g.jpg",
+        "credit_id": "6ab61ed1035973d0c50b617b",
+        "department": "Writing",
+        "job": "Writer"
+      }
+    ]
+  },
+  "keywords": {
+    "keywords": [
+      {
+        "id": 4565,
+        "name": "dystopia"
+      },
+      {
+        "id": 2725,
+        "name": "sunlight"
+      },
+      {
+        "id": 3801,
+        "name": "space travel"
+      },
+      {
+        "id": 4165,
+        "name": "saturn"
+      },
+      {
+        "id": 4166,
+        "name": "biotope"
+      },
+      {
+        "id": 4168,
+        "name": "greenhouse"
+      },
+      {
+        "id": 5774,
+        "name": "forest"
+      },
+      {
+        "id": 9882,
+        "name": "space"
+      },
+      {
+        "id": 10637,
+        "name": "food"
+      },
+      {
+        "id": 14544,
+        "name": "robot"
+      },
+      {
+        "id": 15174,
+        "name": "ecology"
+      },
+      {
+        "id": 156039,
+        "name": "space station"
+      },
+      {
+        "id": 210434,
+        "name": "thoughtful"
+      },
+      {
+        "id": 231287,
+        "name": "enviromentalism"
+      },
+      {
+        "id": 234691,
+        "name": "plant life"
+      },
+      {
+        "id": 241609,
+        "name": "human android relationship"
+      },
+      {
+        "id": 255612,
+        "name": "biosphere"
+      },
+      {
+        "id": 359803,
+        "name": "droid"
+      },
+      {
+        "id": 373064,
+        "name": "isolated spaceship"
+      },
+      {
+        "id": 373388,
+        "name": "radical enviromentalism"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "homepage": "",
+          "overview": "After the entire flora goes extinct, ecologist Lowell maintains a greenhouse aboard a space station for the future with his android companions. However, he rebels after being ordered to destroy the greenhouse in favor of carrying cargo, a decision that puts him at odds with everyone but his mechanical companions.",
+          "runtime": 89,
+          "tagline": "Amazing companions on an incredible adventure... that journeys beyond imagination!",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "homepage": "",
+          "overview": "In einem Raumfrachter werden unter Glaskuppeln die letzten Pflanzen von der Erde aufbewahrt und von dem Bordbiologen Lowell liebevoll gepflegt. Als der Befehl kommt, die Kuppeln zu zerstören und zur Erde zurückzukehren, wird Lowell zum Rebell. Ein von Trickspezialist Douglas Trumbull inszenierter Science-Fiction Film, der als Vertreter des New Hollywood angesehen werden kann.",
+          "runtime": 89,
+          "tagline": "Fantastische Begleiter auf einem unglaublichen Abenteuer... das alle Vorstellungskraft übersteigt !",
+          "title": "Lautlos im Weltraum"
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "En 2001, la végétation a disparu de la Terre suite à une guerre nucléaire. Pour remédier à cet état de fait, on cultive dans l'espace de grandes serres en espérant ensuite les réimplanter librement à la surface. C'est à cette tâche que se consacre le botaniste Freeman Lowell à bord du vaisseau spatial Valley Forge. Mais un jour, la décision tombe : les serres doivent être détruites pour des raisons économiques...",
+          "runtime": 89,
+          "tagline": "Des compagnons incroyables pour un voyage incroyable ... qui dépasse l'imagination !",
+          "title": "Et la Terre survivra"
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "homepage": "",
+          "overview": "Ainutlaatuinen scifi-jännäri yksinäisestä avaruusaluksesta, jolla säilytetään viimeisiä rippeitä maapallon alkuperäisestä luonnosta. Elokuvan viesti tuntuu yhtä ajankohtaiselta nyt kuin elokuvan valmistuessa vuonna 1972.Hiljainen pako (Silent Running) tapahtuu kaukaisessa avaruusaluksessa mutta käsittelee ihmisen, luonnon ja teknologian suhdetta otteella, joka tekee siitä elokuvahistorian ehkä ensimmäisen ekologisen elokuvan.Hiljainen pako kertoo avaruusaluksesta, joka kiertää hiljalleen aurinkokuntaa Saturnuksen lähettyvillä kuljettaen maan luonnon viimeisiä jäänteitä. Mutta maan konfliktit leviävät myös tälle viimeiselle keitaalle ja miehistön käsketään tuhota kasvitarhat ja palata maapallolle. Eräs miehistön jäsenistä nousee kuitenkin kapinaan kolmen pienen robottinsa avulla.",
+          "runtime": 89,
+          "tagline": "",
+          "title": "Hiljainen pako"
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "homepage": "",
+          "overview": "Sulla gigantesca astronave Valley Forge viaggia quel che resta della vegetazione terrestre dopo che il pianeta è stato devastato dalle guerre nucleari. Quando il comandante riceve l'ordine di distruggere tutto, si ribella e, uccisi i compagni, guida l'astronave oltre gli anelli di Saturno. Diretto dal realizzatore degli effetti speciali di 2001: Odissea nello spazio, esordiente nella regia, (sceneggiato, tra gli altri da Michael Cimino), è, pur con ingenuità e pesantezze didattiche, un buon esempio di cinema fantaecologico e apocalittico. Quasi un monologo per Dern, aiutato nel suo lavoro da simpatici robot. Bella colonna musicale di Peter Schickele.",
+          "runtime": 89,
+          "tagline": "Compagni straordinari in un'avventura incredibile... che viaggia oltre l'immaginazione!",
+          "title": "2002 - La seconda odissea"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "La última vegetación terrestre se encuentra a bordo de una nave espacial. Un solitario biólogo se encarga de su cuidado. Cuando es ordenado a destruir sus plantas y volver a casa él se resiste. Una película de ciencia ficción del artista en efectos especiales Douglas Trumbull y un paso hacia el \"nuevo Hollywood\".",
+          "runtime": 89,
+          "tagline": "La última batalla de la Tierra se librará en el espacio.",
+          "title": "Naves misteriosas"
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "homepage": "",
+          "overview": "Freeman Lowell zorgt voor de planten in gigantische plantenkassen in de ruimte. Aangezien op de aarde de laatste bomen allang zijn verdwenen, verzorgt Lowell het groen met hart en ziel. Wanneer hij vanuit aarde het bevel krijgt om de kassen te vernietigen, weigert hij dit dan ook.",
+          "runtime": 89,
+          "tagline": "",
+          "title": ""
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "homepage": "",
+          "overview": "Дело происходит на космической станции, где cамоотверженные ученые из последних сил стараются сохранить последние образцы земной флоры. Но это практически невозможно…",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Молчаливое бегство"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "O tripulante de uma nave espacial que abriga as últimas reservas botânicas da Terra se rebela quando ele é instruído a abandonar seu projeto e voltar para casa, mergulhando na escuridão espacial após sequestrar a nave.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "O Cosmonauta Perdido"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "homepage": "",
+          "overview": "En una estació espacial, un científic (Bruce Dern) és el responsable de mantenir amb vida les últimes espècies botàniques de la Terra, però rep l'ordre de destruir-les.",
+          "runtime": 0,
+          "tagline": "L'última batalla de la Terra es lliurarà a l'espai.",
+          "title": "Naus silencioses"
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "homepage": "",
+          "overview": "הסרט שנחשב בעיני חוקרי קולנוע רבים לסרט הראשון בעל המסר האקולוגי המובהק. ברוס דרן (כל הסוסים היפים) הוא האסטרונאוט פרימן לוואל, שמנהל מעין גן בוטני בתחנת החלל Valley Forge. הרעיון הוא לשמר את כל הזנים הקיימים על כדור הארץ על מנת שלא ייכחדו. כשהוא מקבל הוראה לחסל את הפרויקט, הוא מחליט למרוד, להרוג את אנשי הצוות המתנגדים לו ולברוח יחד עם הגן ועם שלושת הרובוטים לואי, היואי ודיואי, לעומקה של הגלקסיה. סרטו של דגלאס טראמבל, יחד עם \"אמריקן גרפיטי\" ו-The Hired Hand, הוא אחד מהסרטים שהאולפנים ניסו לייצר בתקציב דל, לאחר הצלחת \"אדם בעקבות גורלו\".",
+          "runtime": 0,
+          "tagline": "",
+          "title": "ריצה שקטה"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "homepage": "",
+          "overview": "",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Fuga silențioasă"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "homepage": "",
+          "overview": "Um tripulante de uma nave espacial que abriga as últimas reservas botânicas da Terra se rebela quando ele é instruído a abandonar seu projeto e voltar para casa, mergulhando na escuridão espacial após sequestrar a nave.",
+          "runtime": 0,
+          "tagline": "Companheiros incríveis em uma aventura extraordinária... que vai além da imaginação!",
+          "title": "Corrida Silenciosa"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "homepage": "",
+          "overview": "Efter en miljökatastrof finns de enda träden kvar i gigantiska växthus ombord på rymdskepp i omloppsbana ute i solsystemet. När ordern kommer att förstöra växthusen och återvända till jorden vägrar en astronaut och försöker rädda odlingarna.",
+          "runtime": 91,
+          "tagline": "",
+          "title": "Den tysta flykten"
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "homepage": "",
+          "overview": "地球上の植物が絶滅状態となり、わずかに残った木々や生きものたちが「植物保存計画」により土星軌道上の宇宙船のドームで育てられていた。ある日、地球から、計画を中止し、ドームを爆破、帰還せよとの指令が届く。植物学者のローウェルは、植物を絶滅させる指令に耐えられず、反乱を起こす…。",
+          "runtime": 0,
+          "tagline": "",
+          "title": "サイレント・ランニング"
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "homepage": "",
+          "overview": "Året er 2000, og jorden er fuldstændig lagt øde. Den eneste rest af natur befinder sig i nogle kæmpe drivhuse om bord på rumskibet \"Valley Forge\". Drivhusene passes af Lowell Freeman, der sammen med sine tre kolleger og tre små robotter udgør den eneste besætning. En dag kommer ordren: Haverne skal destrueres, fordi rumskibene skal bruges til noget andet! Det kan Lowell selvfølgelig ikke acceptere, og da han ikke kan overtale sine kolleger til at redde haverne, må han finde en anden løsning.",
+          "runtime": 89,
+          "tagline": "",
+          "title": "Verdens sidste have"
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "　　一名植物学家花费了8年的时间通过太空飞船Valley Forge保存着地球上带出来的植物标本。当接到命令要摧毁标本并返航的时候，他劫持了飞船...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "宇宙静悄悄"
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "homepage": "",
+          "overview": "Filmo veiksmas vyksta tolimoje ateityje. Žemėje sunaikinta visa augmenija ir gyvūnija. Tik keletas jo pavyzdžių išsaugota didžiuliuose šiltnamius primenančiuose kupoluose, esančiuose kosminėje stotyje. Tarp keturių stoties mokslininkų įgulos yra botanikas ir ekologas Frimanas Lovelas, kuris rūpinasi miškų augmenija iki būsimo jos sugrįžimo į Žemę.  Didžiausią savo gyvenimo dalį jis ir praleidžia šiame dirbtiniame miške augindamas įvairius augalus ir veisdamas įvairias gyvūnų rūšis. Kai iš Žemės atkeliauja įsakymas sunaikinti kupolus, Frimanas pradeda maištą. Kartu su trimis sumaniais robotais jis stengiasi žūtbūt išsaugoti žmonijai likusius gyvosios gamtos pavyzdžius. O tai nėra lengva...",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Tylus skrydis"
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "homepage": "",
+          "overview": "무분별한 개발과 오염으로 지구상의 모든 숲이 사라진 미래. 마지막 남은 식물과 동물들은 거대한 돔 형태의 온실에 담겨 우주 화물선에 실린 채 토성 궤도 너머를 떠돌고 있다. 화물선 밸리 포지호의 식물학자 프리먼 로웰은 언젠가 지구를 다시 푸르게 되살릴 날을 꿈꾸며 8년째 이 숲을 정성껏 가꾸어 왔다. 그러나 어느 날 모든 돔을 폭파하고 화물선을 상업 운송에 복귀시키라는 지구의 명령이 떨어진다. 귀환 소식에 들뜬 동료들이 핵폭탄으로 돔을 하나씩 날려 버리는 광경을 지켜보던 로웰은 마지막 숲만큼은 지켜 내기 위해 돌이킬 수 없는 선택을 내리고, 함대를 벗어나 토성의 고리를 향해 홀로 위험천만한 항해를 시작한다. 이제 그의 곁에 남은 것은 푸른 숲과 그가 휴이, 듀이, 루이라는 이름을 붙여 준 작은 정비 로봇들뿐. 끝없는 우주의 고요 속에서 한 남자는 과연 인류의 마지막 숲을 지켜 낼 수 있을까?",
+          "runtime": 0,
+          "tagline": "",
+          "title": "싸일런트 러닝"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "homepage": "",
+          "overview": "A Földön már kipusztult minden élőlény és a növényekből is csak néhány maradt fenn, az is egy üvegházszerű űrhajó veteményes kertjében. Az ökológus és botanikusból álló legénység azon dolgozik, hogy megőrizze és később visszatelepítse a Földre a még megőrzött növényzetet. Később utasítást kapnak, hogy semmisítsék meg az üvegházat és szolgáltassák vissza a kereskedelmi célokat szolgáló űrhajót. A két tudós nem hagyja annyiban a dolgot és megtagadja a parancsot.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Néma futás"
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "homepage": "",
+          "overview": "Далеч в бъдещето Земята се е превърнала в безплодна пустош лишена от всякаква флора и фауна. Растителността се отглежда в големи саксии прикрепени към космическите кораби. До екипажа на такъв кораб достига слух ,че растителността, която отглеждат ще бъде изхвърлена ,а кораба им ще бъде преустроен в търговски. Повечето от тях се радват ,защото ще могат да се завърнат по домовете си. Това ,обаче никак не радва ботаникът Фрийман Лоуел ,който обича извънредно много природата и нейните обитатели. Той решава да се заеме лично и да се опита да защити това ,което обича.",
+          "runtime": 0,
+          "tagline": "Страхотни приятели на невероятно пътешествие  отвъд нашето въображение.",
+          "title": "Тихо бягство"
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "homepage": "",
+          "overview": "Příběh se odehrává v budoucnosti na gigantické vesmírné lodi. Pěstují se zde lesy, které již na zemi nemohou dále existovat. Stará se o ně vědecký personál, včetně Freemana Lowella. Když je obdržen příkaz lesy zničit, Lowell se ve své lásce k nim rozhoduje zabít své pohrdavé kolegy a les zachránit. Jedinými společníky mu zůstává trojice malých robotů. Otázkou je, co bude s Lowellem a jeho lesem dál...  Film je režijní prvotinou Douglase Trumbulla, který stál u zrodu speciálních efektů ve filmech Blade Runner a Blízká setkání třetího druhu.",
+          "runtime": 0,
+          "tagline": "Úžasní společníci na neuvěřitelném dobrodružství... které přesahuje hranice představivosti!",
+          "title": "Tichý běh"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "homepage": "",
+          "overview": "Η χλωρίδα της Γης αποτελεί παρελθόν, ενώ ό,τι έχει απομείνει φυλάσσεται σε έξι γιγάντιους θόλους, συνδεδεμένους με ένα διαστημόπλοιο με τετραμελές πλήρωμα. Όταν έρχεται εντολή να καταστραφούν οι θόλοι, ο αστροναύτης Φρίμαν Λόουλ, παρότι ρισκάρει τη ζωή του, αρνείται να υπακούσει. Ο Μπρους Ντερν, σαν ένας Νώε από το μέλλον, αναλαμβάνει να διασώσει την τιμή και την ομορφιά ενός κόσμου που κάνει ό,τι περνά από το χέρι του για να πετύχει ακριβώς το αντίθετο: τον αυτοαφανισμό.",
+          "runtime": 89,
+          "tagline": "",
+          "title": "Περιπέτεια στο διάστημα"
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "homepage": "",
+          "overview": "En una tierra futura estéril de todas las flores y fauna, los ecosistemas del planeta existen solo en grandes plataformas unidas a la nave espacial. Cuando la instrucción de que las plataformas deben estar desactivadas en el espacio y destruidas para que la nave espacial se pueda reutilizar con fines comerciales, la mayor parte de la tripulación de la Forja del Valle se regocija ante la posibilidad de irse a casa. No es así para Botanist Freeman Lowell, quien ama el bosque y sus criaturas, así que decide tomar asuntos en sus propias manos para proteger lo que ama.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Naves misteriosas"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "homepage": "",
+          "overview": "Botaničar zaljubljen u biljke, Freeman Lowell (Bruce Dern), nalazi se na svemirskom brodu \"Valley Forge\", ogromnom stakleniku koji sadrži posljednje preostale uzorke flore sa Zemlje, koja je sada postala planet potpuno uništen zagađenjem. Kada mu narede da uništi svoj tovar, kako bi brod ponovo vratili u komercijalne svrhe, Freeman se pobuni, pobije posadu i otisne se duboko u svemir sa svojim robotima pomoćnicima i biljkama.",
+          "runtime": 0,
+          "tagline": "Botaničar pokušava spasiti posljednje uzorke Zemljine flore",
+          "title": "Tihi bijeg"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "homepage": "",
+          "overview": "Далеке майбутнє. Екологічна катастрофа знищила всю рослинність на Землі. Аби зберегти зразки рослинного та тваринного світу, що вижили, прийнято рішення відправити їх на космічну станцію разом із вченими-біологами, створивши при цьому всі необхідні умови. Згодом виявляється, що їхня праця була марною.",
+          "runtime": 0,
+          "tagline": "",
+          "title": "Мовчазна втеча"
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "homepage": "",
+          "overview": "Freeman Lowell (Bruce Dern) jest kierownikiem szklarni na jednej ze stacji orbitalnych, gdzie zajmuje się pielęgnowaniem próbek roślin oraz hodowaniem ginących gatunków. Jego praca ma pomóc w przywróceniu normalnego życia na Ziemi, które zostało zniszczone w wyniku wojny nuklearnej. Pewnego dnia Lowell otrzymuje wiadomość, że jego szklarnia ma zostać zniszczona. Zdesperowany, sprzeciwia się decyzji władz i postanawia zniweczyć każdą próbę naruszenia swego ekologicznego raju.",
+          "runtime": 89,
+          "tagline": "",
+          "title": "Niemy wyścig"
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "homepage": "",
+          "overview": "En 2001, la végétation a disparu de la Terre suite à une guerre nucléaire. Pour remédier à cet état de fait, on cultive dans l'espace de grandes serres en espérant ensuite les réimplanter librement à la surface. C'est à cette tâche que se consacre le botaniste Freeman Lowell à bord du vaisseau spatial Valley Forge. Mais un jour, la décision tombe : les serres doivent être détruites pour des raisons économiques...",
+          "runtime": 89,
+          "tagline": "Des compagnons incroyables pour un voyage incroyable ... qui dépasse l'imagination !",
+          "title": "Et la terre survivra"
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "homepage": "",
+          "overview": "一名植物學家花費了 8 年的時間通過太空飛船 Valley Forge 保存着地球上帶出來的植物標本。當接到命令要摧毀標本並返航的時候，他劫持了飛船. . .",
+          "runtime": 0,
+          "tagline": "",
+          "title": "宇宙靜悄悄"
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "homepage": "",
+          "overview": "بعد انقراض النباتات كلها على الأرض، يحافظ عالم بيئة على دفيئة على متن محطة فضائية للمستقبل مع رفاقه الآليين، وحين يُؤمر بتدميرها يتمرد، فيصبح في مواجهة الجميع إلا رفاقه الآليين.",
+          "runtime": 0,
+          "tagline": "",
+          "title": ""
+        }
+      }
+    ]
+  },
+  "alternative_titles": {
+    "titles": [
+      {
+        "iso_3166_1": "ES",
+        "title": "Naves misteriosas",
+        "type": ""
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0067756",
+    "wikidata_id": "Q770904",
+    "facebook_id": null,
+    "instagram_id": null,
+    "twitter_id": null
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iapOB1ZbZbrxmGaCKc9ndAv7M1a.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5QTwfS9vcr22Nl7PCcUro7dEMFq.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9WmPbUHvyLc7zs3KdbopoRYBP7r.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.779,
+        "height": 1012,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/qPjanna1OlxnTIqfOQSTgNLXsaM.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1800
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ypJSBRMG4rKJDcIrl1EZOpgNMmG.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/x8TliaPTOoSE564O6gPQrQPCPs4.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3JYoLYlaqmenBx9kqcku736A1i.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 962,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3c8PtJy9NgREKGeJEd6LjkyeLpT.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1710
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 962,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9VfHyB0PTlgY5jvFpb1nOBhsWud.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1710
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bBfRv1WDuZ62Rr5vuMw2wXwuCfX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/imTpbNsSlrzCVZL37hK85JIr5M0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7vEPxZuN5QsOqkfaNSMLqdeV26a.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 5.941,
+        "height": 219,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dkokPtdVo8duvvirlvbusupm7KJ.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1301
+      },
+      {
+        "aspect_ratio": 5.91,
+        "height": 134,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/lSuoMEbXxyyc5ClAGRxtuYERr5Q.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 792
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ahasZ5HILZHtlrl6cbXgpfk0y8H.jpg",
+        "vote_average": 6.2,
+        "vote_count": 15,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/uWoj7EfHBprcssXUzCCWeI383Tx.jpg",
+        "vote_average": 5.566,
+        "vote_count": 15,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/hZx5yUPwyMfftRJVdeg77biuw8u.jpg",
+        "vote_average": 5.25,
+        "vote_count": 8,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/6w5kSLoxF7OEXhyYSI7Amfe892T.jpg",
+        "vote_average": 5.25,
+        "vote_count": 8,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oWLdnBKgVVUd7DougF5pNuIkZZJ.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.743,
+        "height": 1346,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/Ac6brjUpbylnkD4Hv0gYxr0I720.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/h0EqnMqAA8MDdEobGGkID1lc9AV.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.702,
+        "height": 2138,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/d1RzD8gkdH5rzFl4VmT7ZCe92Ky.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/t2TaCsfuhbySaD8F1kBaaRkcr8V.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.706,
+        "height": 1865,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/bmpzk6XlX8c4SiL1J5hTzSiieJc.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1317
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7qDSfs85ZCr4gYibDTqbtC0cxpB.jpg",
+        "vote_average": 1.75,
+        "vote_count": 6,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1237,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/z3KOZweHLRuOUzgCedjrHmDFD6r.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 825
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/k40MOUXU2HoVAD99OBUZEvM1hrx.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/brXIX2EzISA8v5qlHY1DA9m1xoU.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8okmc1gAD2sUFSwdML3GOYngDOG.jpg",
+        "vote_average": 0.166,
+        "vote_count": 2,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/ArEdjv485nrQEz2zhm0kdU2rPiE.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9JAn4USvhZbSKixOya8G2DvFomH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.707,
+        "height": 1024,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/sqTt74aIg8UHIusYbqUCSQT6Brh.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 724
+      },
+      {
+        "aspect_ratio": 0.75,
+        "height": 2000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/r05vptFUozN4OGBm0VDu0ZcSmaZ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 0.75,
+        "height": 2000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iSoKogrOTYJ6RAXgSIcD6Mgnb8C.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2850,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/jvpTNFlDmA5oVy7NuJ0mAlzhaRU.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1900
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/69ityQ1Npi9b56MqbC4eDS5BJBg.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.707,
+        "height": 1024,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/dHp0VNKRgCI9LO9QHcv5pQxun0c.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 724
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nc24jl0oT45Tz1OXUYmTukyGLwv.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2250,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3koumxPDO2i7d4vOW4HtFbUSiNz.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1500
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5n6oZ5MYedBRYceCpaqqYR2T4Sd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pmbDa6rZ6tfeM1rXVjXB9v26L4Z.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/z54LdCw3V5aXnjPkxLR60Uusogo.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "AU",
+        "release_dates": [
+          {
+            "certification": "PG",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1972-03-09T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "BR",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1972-07-21T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD/VHS Universal",
+            "release_date": "2004-01-13T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "TV Globo",
+            "release_date": "2001-04-25T00:00:00.000Z",
+            "type": 6
+          },
+          {
+            "certification": "L",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "TV Globo",
+            "release_date": "2001-05-08T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "12",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2002-01-31T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "TV premiere",
+            "release_date": "1974-04-26T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "FR",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1975-12-03T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-07-06T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "GB",
+        "release_dates": [
+          {
+            "certification": "U",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1972-09-28T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "JP",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1979-05-13T00:00:00.000Z",
+            "type": 6
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "NL",
+        "release_dates": [
+          {
+            "certification": "6",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1972-03-10T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "SE",
+        "release_dates": [
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1972-11-13T00:00:00.000Z",
+            "type": 3
+          },
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "DVD",
+            "release_date": "2002-02-21T00:00:00.000Z",
+            "type": 5
+          },
+          {
+            "certification": "15",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "Blu-ray",
+            "release_date": "2015-08-24T00:00:00.000Z",
+            "type": 5
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "G",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "1972-03-10T00:00:00.000Z",
+            "type": 3
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running (1972) Behind The Scenes | Animatronics | Miniatures and More...",
+        "key": "nGGnUiz3m60",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "6ac5c2f3b8c8f92e482f4eb4",
+        "published_at": "2026-10-06T10:12:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running (50th Anniversary) | Bruce Dern Teaches Poker to Robots",
+        "key": "UpvWL6igYHw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "625d7ca64557a000503629e7",
+        "published_at": "2022-03-09T23:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running HD Trailer Remastered and Reconstructed",
+        "key": "X1C3YB4dJnU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "67dede5f338e77783ff5a602",
+        "published_at": "2021-11-13T11:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running (1972) - Saying Goodbye Scene (10/10) | Movieclips",
+        "key": "gsNBcmD3gnA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "64f14119dbbb4200ab5f053d",
+        "published_at": "2021-09-27T15:37:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running (1972) - Saving the Forest Scene (9/10) | Movieclips",
+        "key": "_ntlO4p3ioA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "64f141e0dbbb4200e162c81d",
+        "published_at": "2021-09-27T15:37:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running (1972) - Running Over Huey Scene (8/10) | Movieclips",
+        "key": "cZ9p5TMmU3w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "64f1423a3a993700e2f80141",
+        "published_at": "2021-09-27T15:37:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running (1972) - Silent Running Scene (6/10) | Movieclips",
+        "key": "3Bzt-g-9_GI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "64f1428d5f2b8d011b4d0280",
+        "published_at": "2021-09-27T15:37:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running (1972) - Burying the Body Scene (5/10) | Movieclips",
+        "key": "sC7sS5MIcxg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "64f1426977d23b00cb863715",
+        "published_at": "2021-09-27T15:37:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running (1972) - Through Saturn's Rings Scene (4/10) | Movieclips",
+        "key": "ixnVJ059oDU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "64f1421177d23b010d6bfe47",
+        "published_at": "2021-09-27T15:36:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running (1972) - Robotic Surgery Scene (3/10) | Movieclips",
+        "key": "KeY0C1CiLbs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "64f141f277d23b010d6bfe32",
+        "published_at": "2021-09-27T15:36:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running (1972) - Killing the Crew Scene (2/10) | Movieclips",
+        "key": "ZpnTy-78oyk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "64f1414bdbbb4200c4ea631f",
+        "published_at": "2021-09-27T15:36:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running - (1972) - Rejoice In The Sun Scene (1/10) | Movieclips",
+        "key": "10JQo-mp1Ko",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "64f1416f5f2b8d00abc94e12",
+        "published_at": "2021-09-27T15:36:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mike + The Mechanics - Silent Running (On Dangerous Ground) (Official Video)",
+        "key": "i17mgRK3GX8",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": false,
+        "id": "64f147aa77d23b00cb8639f8",
+        "published_at": "2018-03-20T12:28:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running (1972) Last Remaining Forests",
+        "key": "6WVspvb3c3o",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Clip",
+        "official": false,
+        "id": "5e685b20151c5c0015047cb5",
+        "published_at": "2015-12-16T19:40:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running Soundtrack (Peter Schickele 1972). Vinyl + Samples from Film",
+        "key": "RTFFmH85y5A",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": false,
+        "id": "64f144bae0ca7f014f6a839e",
+        "published_at": "2014-09-16T01:10:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Edgar Wright on SILENT RUNNING",
+        "key": "4YoJaG-9XZE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "533ec656c3a36854480005fc",
+        "published_at": "2013-08-22T23:13:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "p69lEMn0I8k",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "63374177f8e982007c6a2b82",
+        "published_at": "2013-03-06T17:00:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Silent Running Ending",
+        "key": "5_C5NIUu6FM",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Clip",
+        "official": false,
+        "id": "64f143675f2b8d00fef2da27",
+        "published_at": "2012-05-06T04:01:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Joan Baez 'Silent Running' - Silent Running",
+        "key": "6B2pfSelIKo",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": false,
+        "id": "64f1440877d23b0150393edb",
+        "published_at": "2008-02-21T21:42:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Joan Baez 'Rejoice in the Sun' - Silent Running",
+        "key": "NkF05D-NJMU",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": false,
+        "id": "64f1444ee0ca7f014f6a8358",
+        "published_at": "2008-02-21T21:41:20.000Z"
+      }
+    ]
+  }
+}

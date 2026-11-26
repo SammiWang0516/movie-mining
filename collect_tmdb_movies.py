@@ -6,6 +6,13 @@ movies by popularity. A movie is accepted only when it has:
 
 1. A usable English title and overview.
 2. A zh-CN or zh-TW translation with both a title and overview. (for future multi-lingual queries)
+
+Optional flags:
+
+- --per-year-cap N stops each year after N accepted movies, so older years are
+  sampled evenly instead of filling the whole target from the newest years.
+- --append keeps the movies already in accepted_movies.json and adds new ones,
+  so a run over older years does not drop movies collected earlier.
 """
 
 import argparse
@@ -94,6 +101,24 @@ def parse_args() -> argparse.Namespace:
         help="Maximum discover pages to scan in each year (default: 500).",
     )
     parser.add_argument(
+        "--per-year-cap",
+        type=int,
+        default=None,
+        help=(
+            "Stop each release year after this many accepted movies "
+            "(default: no cap). With --append, movies already accepted for a "
+            "year count toward its cap."
+        ),
+    )
+    parser.add_argument(
+        "--append",
+        action="store_true",
+        help=(
+            "Keep the movies already listed in accepted_movies.json and add new "
+            "ones. --target then counts the combined total."
+        ),
+    )
+    parser.add_argument(
         "--output-dir",
         type=Path,
         default=script_folder / "data" / "bilingual_movies",
@@ -114,6 +139,8 @@ def validate_args(args: argparse.Namespace) -> None:
         raise ValueError("--max-pages-per-year must be between 1 and 500.")
     if args.delay < 0:
         raise ValueError("--delay cannot be negative.")
+    if args.per_year_cap is not None and args.per_year_cap < 1:
+        raise ValueError("--per-year-cap must be at least 1.")
     try:
         cutoff = date.fromisoformat(args.cutoff_date)
     except ValueError as error:
@@ -281,6 +308,11 @@ def evaluate_movie(movie: dict[str, Any]) -> tuple[bool, str, list[str]]:
     return True, "accepted", chinese_regions
 
 
+def year_is_full(accepted_by_year: Counter[int], year: int, cap: int | None) -> bool:
+    """Return True when a year has reached --per-year-cap."""
+    return cap is not None and accepted_by_year[year] >= cap
+
+
 def year_date_range(year: int, cutoff: date) -> tuple[str, str] | None:
     """Return the searchable date range for one release year."""
     start = date(year, 1, 1)
@@ -316,13 +348,34 @@ def collect(args: argparse.Namespace) -> int:
     rejection_counts: Counter[str] = Counter()
     failures: list[dict[str, Any]] = []
     pages_scanned_by_year: dict[str, int] = {}
+    # Accepted movies per release year, used by --per-year-cap.
+    accepted_by_year: Counter[int] = Counter()
+    previous_summary = read_valid_json(summary_path) if args.append else None
     started_at = datetime.now(timezone.utc)
+
+    if args.append and accepted_path.exists():
+        with accepted_path.open(encoding="utf-8") as file:
+            existing_movies = json.load(file)
+        if not isinstance(existing_movies, list):
+            raise ValueError(f"{accepted_path} must contain a JSON list.")
+        for entry in existing_movies:
+            movie_id = entry.get("tmdb_id")
+            if not isinstance(movie_id, int) or movie_id in accepted_ids:
+                continue
+            accepted_ids.add(movie_id)
+            accepted_movies.append(entry)
+            release_date = entry.get("release_date") or ""
+            if release_date[:4].isdigit():
+                accepted_by_year[int(release_date[:4])] += 1
+        print(f"Appending to {len(accepted_movies)} previously accepted movies.")
 
     print(f"Output directory: {output_dir}")
     print(
         f"Target: {args.target} movies with English metadata and a complete "
         f"zh-CN or zh-TW translation."
     )
+    if args.per_year_cap is not None:
+        print(f"Per-year cap: {args.per_year_cap} accepted movies.")
 
     try:
         # range needs end_year - 1 because its stopping value is excluded.
@@ -335,6 +388,10 @@ def collect(args: argparse.Namespace) -> int:
                 continue
             start_date, end_date = searchable_range
 
+            if year_is_full(accepted_by_year, year, args.per_year_cap):
+                print(f"\nSkipping {year}: already has {accepted_by_year[year]} accepted.")
+                continue
+
             print(f"\nSearching {year}, sorted by popularity...")
             year_folder = discover_dir / f"year_{year}"
             year_folder.mkdir(parents=True, exist_ok=True)
@@ -344,6 +401,8 @@ def collect(args: argparse.Namespace) -> int:
 
             while page_number <= min(total_pages, args.max_pages_per_year):
                 if len(accepted_movies) >= args.target:
+                    break
+                if year_is_full(accepted_by_year, year, args.per_year_cap):
                     break
 
                 discover_path = year_folder / f"page_{page_number:04d}.json"
@@ -386,6 +445,8 @@ def collect(args: argparse.Namespace) -> int:
 
                 for candidate in results:
                     if len(accepted_movies) >= args.target:
+                        break
+                    if year_is_full(accepted_by_year, year, args.per_year_cap):
                         break
 
                     movie_id = candidate.get("id")
@@ -432,6 +493,7 @@ def collect(args: argparse.Namespace) -> int:
                         continue
 
                     accepted_ids.add(movie_id)
+                    accepted_by_year[year] += 1
                     accepted_movies.append(
                         {
                             "tmdb_id": movie_id,
@@ -474,10 +536,20 @@ def collect(args: argparse.Namespace) -> int:
             "required_chinese_regions": ["CN", "TW"],               # grab only taiwan or chinese translation
             "required_translation_fields": ["title", "overview"],   # only title and overview need translation for now
             "pages_scanned_by_year": pages_scanned_by_year,         # each year in one page
+            "per_year_cap": args.per_year_cap,
+            "append": args.append,
+            "accepted_by_year": {
+                str(year): count for year, count in sorted(accepted_by_year.items(), reverse=True)
+            },
             "rejection_counts": dict(rejection_counts),
             "failure_count": len(failures),
             "failures": failures,
         }
+        # In append mode, keep the statistics of earlier runs instead of
+        # overwriting them. Candidate and rejection counts above cover this run only.
+        if previous_summary is not None:
+            earlier_runs = previous_summary.pop("previous_runs", [])
+            summary["previous_runs"] = earlier_runs + [previous_summary]
         write_json_atomic(summary_path, summary)
 
         print(f"\nAccepted-movie list: {accepted_path}")
