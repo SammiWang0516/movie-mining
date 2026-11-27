@@ -1,0 +1,5 @@
+,cross-validated AUC
+Logistic: query features only,0.896
+Logistic: movie and plot features only,0.678
+Logistic: all features,0.901
+Random forest: all features,0.903

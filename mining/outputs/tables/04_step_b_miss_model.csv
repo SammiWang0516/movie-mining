@@ -1,0 +1,37 @@
+,odds_ratio,low,high,p
+Word overlap: 0.1-0.2 (vs 0-0.1),0.1706,0.1495,0.1946,0.0
+Word overlap: 0.2-0.3 (vs 0-0.1),0.0406,0.0331,0.0497,0.0
+Word overlap: 0.3-0.5 (vs 0-0.1),0.0118,0.009,0.0155,0.0
+Word overlap: 0.5+ (vs 0-0.1),0.0018,0.0008,0.0041,0.0
+Script: zh-TW,1.2506,0.9316,1.6789,0.1366
+Query from a film-not-plot sentence,0.5856,0.3787,0.9056,0.0161
+Title removed from query,1.2512,0.9723,1.6102,0.0816
+Query names not in the English text,1.6916,1.5019,1.9052,0.0
+Period: 1970s (vs 2010s),0.5534,0.4221,0.7257,0.0
+Period: 1980s (vs 2010s),0.7359,0.5702,0.9497,0.0184
+Period: 1990s (vs 2010s),0.708,0.5531,0.9062,0.0061
+Period: 2000s (vs 2010s),0.8084,0.6366,1.0267,0.0812
+Period: 2020-2023 (vs 2010s),0.7528,0.5327,1.0636,0.1073
+Period: 2024-2026 (vs 2010s),0.4224,0.3197,0.5581,0.0
+Language: Cantonese (vs English),3.5105,2.341,5.2643,0.0
+Language: Japanese (vs English),1.9476,1.4894,2.5468,0.0
+Language: Korean (vs English),0.8241,0.5543,1.225,0.3388
+Language: Mandarin (vs English),2.4638,1.7576,3.4538,0.0
+Language: Other (vs English),1.2247,1.0344,1.4501,0.0187
+Animated film,0.867,0.6953,1.0811,0.205
+Cluster: (short overview),1.2098,0.6933,2.1112,0.5025
+Cluster: Cops and killers,1.1485,0.8724,1.512,0.3237
+"Cluster: Crime, drugs and agents",0.9242,0.6923,1.2337,0.5927
+Cluster: Documentaries and music,0.6273,0.4478,0.8788,0.0067
+Cluster: East Asian action and school,0.9509,0.6704,1.3488,0.7778
+Cluster: Family and relationships,0.9171,0.6888,1.2209,0.5532
+Cluster: Groups in peril,0.9484,0.7247,1.2413,0.6998
+Cluster: Haunted houses,1.3827,1.0172,1.8795,0.0386
+Cluster: Kingdoms and fairy tales,0.87,0.6476,1.1689,0.3555
+Cluster: Love and marriage,1.3815,1.0394,1.8361,0.026
+Cluster: Space and aliens,0.9397,0.7019,1.2581,0.6761
+Cluster: Young women and girls,0.9276,0.6981,1.2327,0.6047
+Query length (per 10 characters),0.7127,0.6878,0.7386,0.0
+Popularity (per 10x more votes),0.7999,0.7266,0.8806,0.0
+English overview length (per 2x words),0.9758,0.8674,1.0976,0.6827
+Plot crowding (per +0.01 similarity to nearest neighbor),1.0551,1.0266,1.0844,0.0001

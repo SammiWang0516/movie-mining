@@ -34,8 +34,8 @@ Objective 2 is largely covered by the retrieval project. The work below focuses 
 | 1 | — | Add 100 movies per year for 1970-2023 | 4 | Done |
 | 2 | `01_eda_dedup.ipynb` | Collection profile, genre co-occurrence lift, outliers, MinHash + LSH near-duplicates | 1 | Done |
 | 3 | `02_clustering_topics.ipynb` | k-means on overview embeddings and TF-IDF, silhouette + stability to choose k, NMI/ARI and lift vs. genres, UMAP map, NMF topic trends by period | 3 | Done |
-| 4 | `03_pseudo_queries.ipynb` | About 5,000 automatic Chinese known-item queries from stored translations; rank of the target per method | 4 | Planned |
-| 5 | `04_failure_analysis.ipynb` | Logistic regression, random forest, chi-square test of language bias | 4 | Planned |
+| 4 | `03_auto_queries.ipynb` | 10,374 automatic Chinese known-item queries; 5 methods rank the full collection; Recall@10, MRR@10, overlap and confounding checks, language bias | 2, 4 | Done |
+| 5 | `04_failure_analysis.ipynb` | Step A (what makes descriptions diverge, OLS), Step B (what predicts a miss, logistic regression with adjusted recall), cross-validated AUC and random-forest importance, crowding and same-cluster confusion, name and per-method language tests, chi-square test of language bias | 4 | Done |
 | 6 | `05_findings.ipynb` | Summary tables, figures, recommendations | 5 | Planned |
 
 ### Collection
@@ -48,9 +48,24 @@ python collect_tmdb_movies.py --append --per-year-cap 100 --start-year 2023 --en
 
 The collection now holds 10,400 movies: 1,000 per decade from the 1970s to the 2010s, 400 for 2020-2023, and 5,000 for 2024-2026. Period sizes are set by the sampling, so periods are compared with rates rather than counts. Period, original language, and popularity are confounded (see notebook 01), so models include all three.
 
-### Note on automatic queries
+### Automatic queries from notebook 03
 
-Step 4 builds a Chinese query for each movie from its stored Chinese overview (only 24% of movies have a Chinese tagline). Notebook 01 found that Chinese overviews are written independently of the English ones rather than translated, so these queries do not simply restate the English document. Their first sentence is sometimes not about the plot (for example, "adapted from a best-selling novel"), which the query builder must handle. The 40 hand-written queries remain the realistic test.
+`src/auto_queries.py` cuts a short Chinese plot query from each movie's Chinese overview, which is not indexed. It skips sentences about the film rather than its plot, removes the movie's title and parenthetical actor names, and caps the query at 80 characters. Queries are machine-translated once with `opus-mt-zh-en` (about 35 minutes on CPU) and saved in `mining/data/auto_queries.csv`.
+
+English automatic queries are not built, because every English TMDB field, the tagline included, is part of the indexed document.
+
+Each query ranks all 10,400 movies under five methods: BM25 + MT, Dense (Chinese), Dense (MT English), and two reciprocal-rank-fusion hybrids. BM25 runs as a sparse matrix product and was verified to return the same top 10 and scores as `baseline_retrieval.py`. `mining/data/auto_query_ranks.csv` stores the rank of the correct movie per method. The best method, Hybrid (MT), reaches Recall@10 0.709 and MRR@10 0.580.
+
+Word overlap between the translated query and the English overview separates easy from hard queries largely by construction, so later analyses treat it as a control rather than a finding.
+
+### Failure analysis from notebook 04
+
+`mining/data/failure_table.csv` holds one row per usable query: the outcome (missed by Hybrid (MT)) and every query, movie, and plot feature, including two added here: plot crowding (similarity to the nearest other overview) and unmatched names. Main results:
+
+- Cantonese, Mandarin, and Japanese films are 3.5x, 2.5x, and 1.9x more likely to be missed than English films with all other features held fixed. The gap appears with every translated method and mostly disappears without translation; unmatched names do not explain it.
+- Popularity and period reverse once confounding is removed (Simpson's paradox): popular films are easier, and the 2010s are hardest.
+- Query features alone predict misses with AUC 0.896; all features reach 0.901 (logistic) and 0.903 (random forest).
+- Two plot-related failure modes: confusion with look-alike films in tight premises, and generic premises (romance, cop stories) whose wording matches films everywhere.
 
 ### Flags from notebook 01
 
@@ -75,6 +90,7 @@ mining/
 ├── src/
 │   ├── movie_data.py       # load_movies(): documents + derived columns + saved flags
 │   ├── embeddings.py       # overview-only e5 embeddings, cached
+│   ├── auto_queries.py     # query builder, translation, matrix BM25, full-collection ranking
 │   └── plot_style.py       # shared figure style and colorblind-safe palette
 ├── data/                   # derived data (movie_flags.csv, clusters.csv, rankings)
 │   └── cache/              # large regenerable files, gitignored
