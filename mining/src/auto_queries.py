@@ -45,16 +45,20 @@ def _chinese_title(translations: dict) -> str:
     return ""
 
 
-def build_query(overview_zh: str, translations: dict, title_en: str) -> dict:
+def build_query(overview_zh: str, translations: dict, title_en: str,
+                min_chars: int = MIN_QUERY_CHARS, max_chars: int = MAX_QUERY_CHARS) -> dict:
     """Build one short Chinese plot query from a Chinese overview.
 
     1. Split into sentences and skip leading sentences about the film itself
        (adaptation, cast, release, praise). If every sentence is like that,
        fall back to the first sentence and flag it.
-    2. Join sentences until the query has at least MIN_QUERY_CHARS characters.
+    2. Join sentences until the query has at least min_chars characters.
     3. Remove parenthetical notes (actor names), titles in 《》, and the movie's
        own Chinese and English titles, so the query describes the plot only.
-    4. Shorten to at most MAX_QUERY_CHARS characters at a comma.
+    4. Shorten to at most max_chars characters at a comma.
+
+    The defaults give one short plot sentence; larger values simulate a user
+    who gives more detail.
     """
     sentences = [s.strip() for s in SENTENCE_END.split(overview_zh) if s.strip()]
     plot = [s for s in sentences if not META_PATTERN.search(s)]
@@ -64,7 +68,7 @@ def build_query(overview_zh: str, translations: dict, title_en: str) -> dict:
     query = ""
     for sentence in candidates:
         query += sentence
-        if len(PARENTHESES.sub("", query)) >= MIN_QUERY_CHARS:
+        if len(PARENTHESES.sub("", query)) >= min_chars:
             break
 
     query = PARENTHESES.sub("", query)
@@ -76,9 +80,9 @@ def build_query(overview_zh: str, translations: dict, title_en: str) -> dict:
             title_removed = True
     query = EMPTY_QUOTES.sub("", query)
 
-    if len(query) > MAX_QUERY_CHARS:
-        cut = max(query.rfind(mark, 0, MAX_QUERY_CHARS) for mark in "，、,；")
-        query = query[:cut] if cut >= 20 else query[:MAX_QUERY_CHARS]
+    if len(query) > max_chars:
+        cut = max(query.rfind(mark, 0, max_chars) for mark in "，、,；")
+        query = query[:cut] if cut >= 20 else query[:max_chars]
     query = query.strip(" ，、,。.；;：:")
 
     return {
@@ -94,6 +98,9 @@ def translate(texts: list[str], batch_size: int = 32) -> list[str]:
     """Translate Chinese texts to English with the retrieval project's MarianMT model."""
     import torch
     from transformers import MarianMTModel, MarianTokenizer
+    from transformers.utils import logging as transformers_logging
+
+    transformers_logging.set_verbosity_error()   # silence a per-batch generation-length notice
 
     tokenizer = MarianTokenizer.from_pretrained(MT_MODEL)
     model = MarianMTModel.from_pretrained(MT_MODEL).eval()

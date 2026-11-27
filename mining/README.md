@@ -36,7 +36,20 @@ Objective 2 is largely covered by the retrieval project. The work below focuses 
 | 3 | `02_clustering_topics.ipynb` | k-means on overview embeddings and TF-IDF, silhouette + stability to choose k, NMI/ARI and lift vs. genres, UMAP map, NMF topic trends by period | 3 | Done |
 | 4 | `03_auto_queries.ipynb` | 10,374 automatic Chinese known-item queries; 5 methods rank the full collection; Recall@10, MRR@10, overlap and confounding checks, language bias | 2, 4 | Done |
 | 5 | `04_failure_analysis.ipynb` | Step A (what makes descriptions diverge, OLS), Step B (what predicts a miss, logistic regression with adjusted recall), cross-validated AUC and random-forest importance, crowding and same-cluster confusion, name and per-method language tests, chi-square test of language bias | 4 | Done |
-| 6 | `05_findings.ipynb` | Summary tables, figures, recommendations | 5 | Planned |
+| 6 | `05_recommendations.ipynb` | Six recommendations, four tested on the data: fusion variants, search-time confidence signals, a simulation of longer queries, help for East Asian films; plus limitations | 5 | Done |
+
+### Recommendations from notebook 05
+
+| # | Recommendation | Measured effect |
+|---|---|---|
+| R1 | Translate the query, then fuse word and meaning matching | Recall@10 0.709 vs. 0.378 untranslated |
+| R2 | Detect low-confidence searches and ask a follow-up question | When BM25 and dense agree on the top result (39% of searches), 97% are correct |
+| R3 | Ask users for more detail | +12 points on the same movies (69% to 81%), an upper bound |
+| R4 | Give East Asian films extra help | A low-weight untranslated vote adds about 2 points; name and term matching is the next step |
+| R5 | Do not rely on an untranslated multilingual model alone | 7x over-representation of Chinese-language films |
+| R6 | Use plot clusters for filters and grouping | Design proposal |
+
+The longer queries for R3 are saved in `mining/data/detail_simulation.csv`.
 
 ### Collection
 
