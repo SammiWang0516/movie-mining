@@ -59,7 +59,7 @@ def main() -> int:
         return 2
 
     query = {"language": "en-US"}
-    headers = {"Accept": "application/json", "User-Agent": "SI650-TMDB-Test/1.0"}
+    headers = {"Accept": "application/json", "User-Agent": "TMDB-Test/1.0"}
 
     if read_token:
         headers["Authorization"] = f"Bearer {read_token}"

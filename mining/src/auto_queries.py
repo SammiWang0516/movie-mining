@@ -95,7 +95,7 @@ def build_query(overview_zh: str, translations: dict, title_en: str,
 
 
 def translate(texts: list[str], batch_size: int = 32) -> list[str]:
-    """Translate Chinese texts to English with the retrieval project's MarianMT model."""
+    """Translate Chinese texts to English with the retrieval pipeline's MarianMT model."""
     import torch
     from transformers import MarianMTModel, MarianTokenizer
     from transformers.utils import logging as transformers_logging
@@ -160,7 +160,7 @@ def encode_queries(texts: list[str], name: str, batch_size: int = 64) -> np.ndar
 
 
 def load_plot_index(doc_ids: list[str]) -> np.ndarray:
-    """Load the retrieval project's cached e5 'plot' document vectors in doc_ids order."""
+    """Load the retrieval pipeline's cached e5 'plot' document vectors in doc_ids order."""
     folder = REPO_ROOT / "data" / "indexes"
     name = f"dense_{E5_MODEL.replace('/', '__')}_plot"
     cached_ids = json.loads((folder / f"{name}_ids.json").read_text(encoding="utf-8"))
@@ -175,7 +175,7 @@ def tokenize(text: str) -> list[str]:
 
 
 class BM25Matrix:
-    """BM25 with the retrieval project's settings, as one sparse matrix.
+    """BM25 with the retrieval pipeline's settings, as one sparse matrix.
 
     baseline_retrieval.BM25 scores a document as the sum, over the query's
     distinct terms, of idf * saturated tf. Precomputing that weight for every

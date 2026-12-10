@@ -170,7 +170,7 @@ def create_session(read_token: str | None) -> requests.Session:
     session.headers.update(
         {
             "Accept": "application/json",
-            "User-Agent": "UMich-SI650-TMDB-Collector/2.0",
+            "User-Agent": "TMDB-Collector/2.0",
         }
     )
     if read_token:

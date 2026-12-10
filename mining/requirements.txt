@@ -1,5 +1,5 @@
 # Data-mining dependencies.
-# Includes the retrieval project's requirements, so one command installs everything:
+# Includes the retrieval pipeline's requirements, so one command installs everything:
 #   .venv\Scripts\python -m pip install -r mining\requirements.txt
 # On CPU-only machines, install torch first (see the root README).
 -r ../requirements.txt

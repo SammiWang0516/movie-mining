@@ -1,10 +1,10 @@
 # Mining Multilingual Movie Data
 
-This folder holds the data-mining analysis built on top of the multilingual movie retrieval project in the repository root. The retrieval project asks *how well* each method ranks movies for English and Chinese queries. This analysis asks *why*: what structure exists in the collection, and which movie and query characteristics explain when retrieval succeeds or fails.
+This folder holds the data-mining analysis built on top of the multilingual movie retrieval code in the repository root. The retrieval code measures *how well* each method ranks movies for English and Chinese queries. This analysis asks *why*: what structure exists in the collection, and which movie and query characteristics explain when retrieval succeeds or fails.
 
-## Relationship to the Retrieval Project
+## Relationship to the Retrieval Code
 
-The root of this repository started as a snapshot of the retrieval project. The analysis here treats its outputs as inputs and does not modify them.
+The root of this repository holds the data collection and retrieval scripts. The analysis here treats their outputs as inputs and does not modify them.
 
 | Input (from the root) | Used for |
 |---|---|
@@ -24,7 +24,7 @@ All new code and outputs live in `mining/`.
 4. Identify movie and query characteristics associated with successful or failed retrieval.
 5. Turn the findings into recommendations for multilingual movie search.
 
-Objective 2 is largely covered by the retrieval project. The work below focuses on objectives 1, 3, 4, and 5.
+Objective 2 is largely covered by the retrieval scripts in the repository root. The work below focuses on objectives 1, 3, 4, and 5.
 
 ## Plan
 
@@ -89,7 +89,7 @@ Word overlap between the translated query and the English overview separates eas
 
 ### Clusters from notebook 02
 
-Clustering uses e5 embeddings of the **overview alone**, cached in `mining/data/cache/e5_overview.npy` by `src/embeddings.py`. The retrieval project's "plot" embeddings include the genre names in the embedded text, so comparing clusters built from them with genres would be circular.
+Clustering uses e5 embeddings of the **overview alone**, cached in `mining/data/cache/e5_overview.npy` by `src/embeddings.py`. The retrieval pipeline's "plot" embeddings include the genre names in the embedded text, so comparing clusters built from them with genres would be circular.
 
 `mining/data/clusters.csv` gives each movie one of 12 plot clusters (chosen by stability across random starts) and its dominant NMF topic. The 107 short-overview movies have blank clusters. Notebook 04 uses both as features.
 
@@ -160,4 +160,4 @@ A TMDB token in `.env` is needed only if movies are re-collected.
 | datasketch | MinHash signatures and LSH for near-duplicate detection |
 | umap-learn | 2-D maps of document embeddings |
 | matplotlib | Figures |
-| sentence-transformers, torch | Multilingual e5 embeddings (from the retrieval project) |
+| sentence-transformers, torch | Multilingual e5 embeddings (for retrieval) |

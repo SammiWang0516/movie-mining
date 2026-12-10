@@ -1,6 +1,6 @@
 """Overview-only document embeddings for clustering.
 
-The retrieval project's "plot" embeddings include the genre names in the
+The retrieval pipeline's "plot" embeddings include the genre names in the
 embedded text. Clustering them and comparing the clusters with genres would be
 circular, so clustering uses embeddings of the English overview alone.
 Vectors are cached under mining/data/cache/ and reused when the IDs match.
@@ -16,7 +16,7 @@ import pandas as pd
 
 from movie_data import MINING_DIR
 
-MODEL_NAME = "intfloat/multilingual-e5-base"  # same model as the retrieval project
+MODEL_NAME = "intfloat/multilingual-e5-base"  # same model as the retrieval scripts
 CACHE_DIR = MINING_DIR / "data" / "cache"
 
 
